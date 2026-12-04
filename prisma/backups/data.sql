@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict A9YR0w5XE4deYAS4eukDho0eXVppoLypl9plQpEpQsPfCDI2leUopG7XY3RvAMs
+-- \restrict kBfoXXFW4MDiQOXVjfsFPzEjVwE19CT7d9hihelWoAzVpgmERHZco0cxmGohwif
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -293,6 +293,7 @@ cmvycsnes000008l55fzjvt3p	bt:txn_3UX6TDGrwsKLqRAQ1zBUxDAD	SUBSCRIPTION_CHARGE	RE
 cmvyp4auc000a08kz5bffr3v8	bt:txn_1UXBjGGrwsKLqRAQW8fL6TpP	FEES	SKIPPED	txn_1UXBjGGrwsKLqRAQW8fL6TpP	stripe_fee	\N	-0.51	0.00	2026-11-02 03:16:13	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-11"}	\N	0	\N	\N	\N	2026-11-02 03:25:03.588	2026-11-02 03:25:03.588
 cmvysvcop000008jkwx3pb0yb	bt:txn_1UXDQOGrwsKLqRAQgKxkLzQR	FEES	SKIPPED	txn_1UXDQOGrwsKLqRAQgKxkLzQR	stripe_fee	\N	-0.10	0.00	2026-11-02 05:04:52	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-11"}	\N	0	\N	\N	\N	2026-11-02 05:10:04.537	2026-11-02 05:10:04.537
 cmw1aw2o2000l08l201c9ajst	fees:2026-10	FEES	RECONCILED	\N	\N	\N	-14.12	0.00	2026-10-31 22:59:59.999	\N	\N	\N	\N	\N	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-10-31", "amount": -14.12, "description": "Comisiones de Stripe de 2026-10 [fees:2026-10]"}, "documents": [{"type": "purchase", "label": "Factura de Stripe", "amount": -14.12, "holdedId": "6af4b88042107989370b3e11"}]}	6aea69cc146dcb5e6e0d41b1	234.85	\N	\N	\N	1	\N	2026-11-12 18:10:03.339	2026-11-12 18:10:03.339	2026-11-03 23:10:03.65	2026-11-12 18:10:06.659
+cmx863mw9002q08la5qw8cibp	fees:2026-11	FEES	WAITING	\N	\N	\N	-22.53	0.00	2026-11-30 22:59:59.999	\N	\N	\N	\N	\N	\N	{"reason": "FEES_INVOICE_MISSING {\\"month\\":\\"2026-11\\",\\"amount\\":22.53}", "entries": [], "outcome": "waiting", "movement": {"date": "2026-11-30", "amount": -22.53, "description": "Comisiones de Stripe de 2026-11 [fees:2026-11]"}, "documents": []}	6b11f6cc3560d93cda09a43d	251.82	\N	FEES_INVOICE_MISSING {"month":"2026-11","amount":22.53}	\N	1	\N	\N	\N	2026-12-03 23:10:03.945	2026-12-04 08:55:03.876
 cmw1xea64000208l0ehyipwch	bt:txn_1UY0Z6GrwsKLqRAQICxS8O0Z	OTHER	RECONCILED	txn_1UY0Z6GrwsKLqRAQICxS8O0Z	transfer_refund	tr_3ULNsXGrwsKLqRAQ1O4vwVpG	21.92	0.00	2026-11-04 09:33:08	\N	\N	\N	\N	\N	\N	{"reason": "REVERSAL_UNKNOWN", "entries": [], "outcome": "review", "movement": {"date": "2026-11-04", "amount": 21.92, "description": "Stripe tr_3ULNsXGrwsKLqRAQ1O4vwVpG · movimiento [bt:txn_1UY0Z6GrwsKLqRAQICxS8O0Z]"}, "documents": []}	6aeafd78fb50902bdf09e685	209.12	[{"ref": "manual", "state": "posted", "entryId": "6aeb0180d6f14337560e9ac3", "paymentId": "6aeb0180d6f14337560e9ac6", "paymentType": "collection"}]	MANUALLY_RESOLVED	\N	1	\N	\N	2026-11-04 09:57:22.326	2026-11-04 09:40:04.732	2026-11-04 09:57:22.326
 cmw1kjauy000f08leqs5j150c	bt:txn_3UVVE3GrwsKLqRAQ1d9lAjHC	REFUND	RECONCILED	txn_3UVVE3GrwsKLqRAQ1d9lAjHC	refund	re_3UVVE3GrwsKLqRAQ15ls7QUQ	-9.00	0.00	2026-11-04 03:30:28	cmvs1mwg3000007js1sfu7xj7	\N	\N	cmw1k6zlu000408jvnmmphspk	\N	\N	{"reason": null, "entries": [{"ref": "refund", "lines": [{"debit": 9, "credit": 0, "account": {"kind": "seller", "sellerId": "cmqmvftzu000504jxy963ldl9"}, "description": "Reembolso re_3UVVE3GrwsKLqRAQ15ls7QUQ"}, {"debit": 0, "credit": 9, "account": {"kind": "stripe"}, "description": "Reembolso re_3UVVE3GrwsKLqRAQ15ls7QUQ"}], "notes": "Reembolso del pedido CG-20261028-P7Q9RL: parte de Granja Cervesera Lo Vilot [bt:txn_3UVVE3GrwsKLqRAQ1d9lAjHC]", "contactId": "6abd66efdc3ed15c530045c7"}], "outcome": "ready", "movement": {"date": "2026-11-04", "amount": -9, "description": "Stripe re_3UVVE3GrwsKLqRAQ15ls7QUQ · reembolso del pedido CG-20261028-P7Q9RL [bt:txn_3UVVE3GrwsKLqRAQ1d9lAjHC]"}, "documents": []}	6aeaa914e7d8476e4f0c29a8	225.85	[{"ref": "refund", "state": "posted", "entryId": "6aeaa915974694236b0aef6a", "paymentId": "6aeaa915974694236b0aef6d", "paymentType": "payment"}]	\N	\N	1	\N	2026-11-04 03:40:03.526	2026-11-04 03:40:03.526	2026-11-04 03:40:03.898	2026-11-04 03:40:07.506
 cmw1xea64000008l0fh6d52cv	bt:txn_1UY0ZCGrwsKLqRAQJtOfVpaq	OTHER	RECONCILED	txn_1UY0ZCGrwsKLqRAQJtOfVpaq	reserve_transaction	rtx_1UY0ZCGrwsKLqRAQx6qr117K	-21.92	0.00	2026-11-04 09:33:14	\N	\N	\N	\N	\N	\N	{"reason": "TYPE_NOT_AUTOMATED {\\"type\\":\\"reserve_transaction\\"}", "entries": [], "outcome": "review", "movement": {"date": "2026-11-04", "amount": -21.92, "description": "Stripe rtx_1UY0ZCGrwsKLqRAQx6qr117K · movimiento [bt:txn_1UY0ZCGrwsKLqRAQJtOfVpaq]"}, "documents": []}	6aeafd7b15d5c12e3308ab31	182.44	[{"ref": "manual", "state": "posted", "entryId": "6aeb0182d9ae8ce6800240cc", "paymentId": "6aeb0182d9ae8ce6800240cf", "paymentType": "payment"}]	MANUALLY_RESOLVED	\N	1	\N	\N	2026-11-04 09:57:24.492	2026-11-04 09:40:04.732	2026-11-04 09:57:24.492
@@ -27330,6 +27331,28 @@ cmx7xusmk000007l3forsgu4f	Portafilter	portafilter	en	439	\N	2026-12-03 19:19:14.
 cmx7xv736000107l3j8a2livn	Portafilter 51 mm	portafilter 51 mm	en	19	\N	2026-12-03 19:19:33.282
 cmx82wg69000007ktt350eoa3	Cosmètics	cosmetics	ca	53	\N	2026-12-03 21:40:29.793
 cmx85626l000008jwd7b0gzdn	velas	velas	es	185	\N	2026-12-03 22:43:57.453
+cmx85dkom000008jwp0g4t45i	velas	velas	es	185	\N	2026-12-03 22:49:48.022
+cmx85enn3000108jwt4nnba88	velas	velas	es	185	\N	2026-12-03 22:50:38.511
+cmx85f50m000108jwqdybr9wn	velas	velas	es	185	\N	2026-12-03 22:51:01.03
+cmx8lvwes000008l9bw9ci71f	Perfums o colonoes	perfums o colonoes	ca	0	\N	2026-12-04 06:31:56.884
+cmx8lw0ag000108l927q1t2go	Perfums o colonies	perfums o colonies	ca	0	\N	2026-12-04 06:32:01.912
+cmx8lw1p2000208l9g8sjoycp	Perfums o colonies	perfums o colonies	ca	0	\N	2026-12-04 06:32:03.734
+cmx8lw6wj000007iaepni57a3	Colonir	colonir	ca	0	\N	2026-12-04 06:32:10.483
+cmx8lw7f3000107iaodvuv8gu	Colonir	colonir	ca	0	\N	2026-12-04 06:32:11.151
+cmx8lw8ll000207iaifkcmaoj	Colonir	colonir	ca	0	\N	2026-12-04 06:32:12.681
+cmx8lwc2q000307iapqvzpuay	Colonia	colonia	ca	3	\N	2026-12-04 06:32:17.186
+cmx8lwknr000407ia6zcjs9g3	Perfum	perfum	ca	160	\N	2026-12-04 06:32:28.311
+cmx8lx0c0000308l99yo8vu09	Perfum	perfum	ca	160	\N	2026-12-04 06:32:48.624
+cmx8lxhvh000507iadwuwvfwr	Perfum	perfum	ca	160	\N	2026-12-04 06:33:11.357
+cmx8sjhup000008l8n92s6y2w	Tio	tio	ca	0	\N	2026-12-04 09:38:15.457
+cmx8sjrxu000108l8y60lhfkr	Nadal	nadal	ca	43	\N	2026-12-04 09:38:28.53
+cmx8sk78t000208l8ifneegh6	Nadal	nadal	ca	43	\N	2026-12-04 09:38:48.365
+cmx8xiiea000008l5aznnfqkp	Llangonissa	llangonissa	ca	0	\N	2026-12-04 11:57:27.586
+cmx8xipti000008jsoboueune	Fuet	fuet	ca	0	\N	2026-12-04 11:57:37.207
+cmx8xiyna000108jsh4fz4ji9	Alimentació	alimentacio	ca	23	\N	2026-12-04 11:57:48.646
+cmx8xjue1000208jscqu3n8hn	Menjar	menjar	ca	20	\N	2026-12-04 11:58:29.785
+cmx8xkace000108l5t8u6i0if	Embotit	embotit	ca	5	\N	2026-12-04 11:58:50.462
+cmx8xknws000208l5hohp25g2	Alimentació	alimentacio	ca	23	\N	2026-12-04 11:59:08.044
 \.
 
 
@@ -29939,7 +29962,40 @@ cmx80insq000408lbt8twnyyv	cmtt5e5ni000504jpg4lzgr78	PURCHASE_CLICK	WEBSITE	INTER
 cmx82xbzf000508lb916bxn4i	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-03 21:41:11.019	cmvetb14ifwhw2lznttcbb8lo
 cmx847y7h000007l5jklcbrap	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-03 22:17:25.997	cmwbpu4te71b74zb57dhukq2k
 cmx857v19000407l57jw40gx9	cmvf45woi000608i3j2edq9ve	PURCHASE_CLICK	WEBSITE	INTERNAL	es	2026-12-03 22:45:21.501	cmvf74hg6sc4o0ai301uxe3u2
+cmx858z00000707l5creoiw18	cmutnkcio000604l30ke9ahad	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-03 22:46:13.296	cmuwvprgh000004jymh5fzfrc
 cmx857npn000307l520s38f81	cmvf45woi000608i3j2edq9ve	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-03 22:45:12.011	cmvf74hg6sc4o0ai301uxe3u2
+cmx858o1m000507l5dzyw2i3h	cmveacks3000808jwogg6z0kj	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-03 22:45:59.098	cmvfdspdq3d0w0u9qwo6w9a3t
+cmx858van000607l5mqzjvitl	cmvf45woi000608i3j2edq9ve	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-03 22:46:08.495	cmvf74e35sc3e3iybvb5hdfgn
+cmx85986c000807l5ez5ipstd	cmutnkcio000604l30ke9ahad	PURCHASE_CLICK	WEBSITE	INTERNAL	es	2026-12-03 22:46:25.188	cmuwvprgh000004jymh5fzfrc
+cmx859dgv000907l5tu3envjy	cmx1r9g6n000408jm229l1ost	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-03 22:46:32.047	cmx1yx3kfe0s64p3au3gq264d
+cmx859haq000a07l5cjdwwnx1	cmx1r9g6n000408jm229l1ost	PURCHASE_CLICK	INSTAGRAM	INTERNAL	es	2026-12-03 22:46:37.01	cmx1yx3kfe0s64p3au3gq264d
+cmx859iug000b07l5h6ijcylm	cmvf45woi000608i3j2edq9ve	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-03 22:46:39.016	cmvf74flasc3y3loyy471zkaw
+cmx85feej000c07l5zz3f465x	cmx1r9g6n000408jm229l1ost	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-03 22:51:13.195	cmx1yx3d6e0s347xh9n1ytl7q
+cmx85fja8000d07l5z6rr6k6x	cmx1r9g6n000408jm229l1ost	PURCHASE_CLICK	INSTAGRAM	INTERNAL	es	2026-12-03 22:51:19.52	cmx1yx3d6e0s347xh9n1ytl7q
+cmx85no4x000f07l5briq3hrj	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-03 22:57:39.057	cmvkzzw8c000008l0lb9bshbj
+cmx85ofkm000i07l5stvsmdj2	cmvb37nm5000606k04r27atac	VIEW	\N	INTERNAL	es	2026-12-03 22:58:14.614	\N
+cmx85wqwk000j07l5uju49e3i	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-03 23:04:42.548	cmvkzzw8c000008l0lb9bshbj
+cmx85i5ai000e07l5kx93yfc1	cmutnkcio000604l30ke9ahad	PURCHASE_CLICK	WEBSITE	INTERNAL	es	2026-12-03 22:53:21.354	cmuwvprgh000004jymh5fzfrc
+cmx85npwg000g07l527lyhb5r	cmvb37nm5000606k04r27atac	PURCHASE_CLICK	WHATSAPP	INTERNAL	es	2026-12-03 22:57:41.344	cmvkzzw8c000008l0lb9bshbj
+cmx85ns4z000h07l547ndb2g9	cmvb37nm5000606k04r27atac	PURCHASE_CLICK	INSTAGRAM	INTERNAL	es	2026-12-03 22:57:44.243	cmvkzzw8c000008l0lb9bshbj
+cmx85xmn5000k07l57gl2gq5h	cmumzn74i000504l6rajo6gsl	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-03 23:05:23.681	cmus1bstv000004l6nxb0u74q
+cmx85xpqe000l07l5gm6bafrw	cmumzn74i000504l6rajo6gsl	PURCHASE_CLICK	WEBSITE	INTERNAL	es	2026-12-03 23:05:27.686	cmus1bstv000004l6nxb0u74q
+cmx89rt6d000007l50regih31	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-04 00:52:50.677	cmwbpwx9n72rw4zlh9yw5wh56
+cmx89s5b1000107l5s82lj6n8	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-04 00:53:06.397	cmwbpwx9n72rw4zlh9yw5wh56
+cmx8a81g9000207l54ii2pnhz	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-04 01:05:27.897	cmwbpy8d373hc1iy5zx4k04wk
+cmx8m0kil000007jzy23u7wbg	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-04 06:35:34.749	cmwbpst8070m42zg2mpj1jng5
+cmx8mmhmt000107jzzvtr1ady	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-04 06:52:37.445	cmwbpv5zv71u53yvt0is5isu6
+cmx8oy4fe000207jz69pq47cd	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-04 07:57:39.434	cmwbpwhel72j92kszs3eksno6
+cmx8oyi7p000007l27w9fbkix	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-04 07:57:57.301	cmwbq0gwc74nv2itucvmybzcd
+cmx8ptqty000107l2c4liwh50	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-04 08:22:14.806	cmwbq00oz74fo4kh78uku0ml4
+cmx8sihlf000207l2t6iqd9ot	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-04 09:37:28.467	cmurd3jx3000006qjjoqstymx
+cmx8sm36p000307l2kfisc3rj	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-04 09:40:16.417	cmwpka76gc5it4u6s5ddkufr8
+cmx8so8d1000407l21ad4jdo6	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-04 09:41:56.437	cmtr1fuic000704jyas750pfv
+cmx8soxbu000507l2kaixcqdk	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-04 09:42:28.794	cmtse67f7000004jrtd38luus
+cmx8sp45h000607l25d31pfgb	cmtmtvvcf000504l2a133x04p	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-04 09:42:37.637	cmtse67f7000004jrtd38luus
+cmx8sqhk5000707l23mzbbkpr	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-04 09:43:41.669	cmtr1fuic000704jyas750pfv
+cmx8u65vd000007l6todqcvmr	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-04 10:23:52.633	cmx58afnvjwgi45zwfep7xwyr
+cmx8xfcbp000107l6ld3vy7gb	cmqmvftzu000504jxy963ldl9	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-04 11:54:59.749	cmqndbk71000004jvsb6gjiyq
 \.
 
 
@@ -30117,9 +30173,9 @@ platform.mode	marketplace	2026-11-05 06:09:45.454
 accounting.clearingTreasuryId	6af4b13727323916c001779a	2026-11-11 18:17:27.292
 accounting.clearingAccount	55500001	2026-11-11 18:17:28.191
 accounting.clearingBalance	0	2026-11-11 18:17:30.265
-accounting.treasuryBalance	274.35	2026-12-01 20:55:04.747
-accounting.lockedAt		2026-12-03 22:40:03.642
+accounting.lockedAt		2026-12-04 11:55:03.649
 subscriptions.plans	{"monthly":{"enabled":false,"priceNet":10},"yearly":{"enabled":true,"priceNet":12},"trialDays":0}	2026-11-20 16:38:53.761
+accounting.treasuryBalance	251.82	2026-12-03 23:10:05.62
 \.
 
 
@@ -30690,6 +30746,6 @@ SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 1, false);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict A9YR0w5XE4deYAS4eukDho0eXVppoLypl9plQpEpQsPfCDI2leUopG7XY3RvAMs
+-- \unrestrict kBfoXXFW4MDiQOXVjfsFPzEjVwE19CT7d9hihelWoAzVpgmERHZco0cxmGohwif
 
 RESET ALL;
