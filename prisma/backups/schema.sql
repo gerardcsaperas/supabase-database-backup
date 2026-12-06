@@ -107,6 +107,15 @@ CREATE TYPE "public"."CancellationCause" AS ENUM (
 ALTER TYPE "public"."CancellationCause" OWNER TO "postgres";
 
 
+CREATE TYPE "public"."ChatSide" AS ENUM (
+    'USER',
+    'SELLER'
+);
+
+
+ALTER TYPE "public"."ChatSide" OWNER TO "postgres";
+
+
 CREATE TYPE "public"."ConsentType" AS ENUM (
     'PRIVACY_NOTICE',
     'EBOOK_IMMEDIATE_EXECUTION',
@@ -134,6 +143,15 @@ CREATE TYPE "public"."ContactReason" AS ENUM (
 
 
 ALTER TYPE "public"."ContactReason" OWNER TO "postgres";
+
+
+CREATE TYPE "public"."ConversationReportOutcome" AS ENUM (
+    'CLOSED',
+    'DISMISSED'
+);
+
+
+ALTER TYPE "public"."ConversationReportOutcome" OWNER TO "postgres";
 
 
 CREATE TYPE "public"."DsaNoticeStatus" AS ENUM (
@@ -331,7 +349,20 @@ CREATE TYPE "public"."NotificationType" AS ENUM (
     'SELLER_DELIVERY_PROOF_REJECTED',
     'ORDER_READY_FOR_PICKUP',
     'SELLER_SUBSCRIPTION_CREDIT_NOTE',
-    'SELLER_BROKEN_LINK'
+    'SELLER_BROKEN_LINK',
+    'ADMIN_PHYSICAL_SHOP_ACTIVATED',
+    'SELLER_PHYSICAL_SHOP_REMOVED',
+    'SUPPORTER_SUBSCRIPTION_STARTED',
+    'SUPPORTER_SUBSCRIPTION_PAYMENT_FAILED',
+    'SUPPORTER_SUBSCRIPTION_RECEIPT',
+    'ADMIN_SERVICE_REQUEST_PENDING',
+    'SERVICE_REQUEST_PUBLISHED',
+    'SERVICE_REQUEST_REJECTED',
+    'CHAT_UNREAD',
+    'SELLER_CHAT_UNREAD',
+    'CHAT_CLOSED',
+    'CHAT_REPORT_DISMISSED',
+    'ADMIN_CHAT_REPORTED'
 );
 
 
@@ -384,11 +415,40 @@ CREATE TYPE "public"."PaymentStatus" AS ENUM (
     'PENDING',
     'SUCCEEDED',
     'FAILED',
-    'REFUNDED'
+    'REFUNDED',
+    'PROCESSING'
 );
 
 
 ALTER TYPE "public"."PaymentStatus" OWNER TO "postgres";
+
+
+CREATE TYPE "public"."PhysicalShopGeoSource" AS ENUM (
+    'GEOCODER',
+    'MANUAL'
+);
+
+
+ALTER TYPE "public"."PhysicalShopGeoSource" OWNER TO "postgres";
+
+
+CREATE TYPE "public"."PhysicalShopKind" AS ENUM (
+    'SHOP',
+    'PROFESSIONAL'
+);
+
+
+ALTER TYPE "public"."PhysicalShopKind" OWNER TO "postgres";
+
+
+CREATE TYPE "public"."PhysicalShopStatus" AS ENUM (
+    'DRAFT',
+    'ACTIVE',
+    'REMOVED'
+);
+
+
+ALTER TYPE "public"."PhysicalShopStatus" OWNER TO "postgres";
 
 
 CREATE TYPE "public"."PlatformInvoiceConcept" AS ENUM (
@@ -586,6 +646,16 @@ CREATE TYPE "public"."SellerInternationalScope" AS ENUM (
 ALTER TYPE "public"."SellerInternationalScope" OWNER TO "postgres";
 
 
+CREATE TYPE "public"."SellerOffering" AS ENUM (
+    'PRODUCTS',
+    'SHOP',
+    'SERVICES'
+);
+
+
+ALTER TYPE "public"."SellerOffering" OWNER TO "postgres";
+
+
 CREATE TYPE "public"."SellerSaleMode" AS ENUM (
     'MARKETPLACE',
     'SHOWCASE'
@@ -638,6 +708,17 @@ CREATE TYPE "public"."SellerSubscriptionStatus" AS ENUM (
 
 
 ALTER TYPE "public"."SellerSubscriptionStatus" OWNER TO "postgres";
+
+
+CREATE TYPE "public"."ServiceRequestStatus" AS ENUM (
+    'PENDING',
+    'OPEN',
+    'CLOSED',
+    'REMOVED'
+);
+
+
+ALTER TYPE "public"."ServiceRequestStatus" OWNER TO "postgres";
 
 
 CREATE TYPE "public"."ShippingRateBasis" AS ENUM (
@@ -881,6 +962,59 @@ CREATE TABLE IF NOT EXISTS "public"."ContactMessage" (
 
 
 ALTER TABLE "public"."ContactMessage" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."Conversation" (
+    "id" "text" NOT NULL,
+    "key" "text" NOT NULL,
+    "userId" "text" NOT NULL,
+    "sellerId" "text" NOT NULL,
+    "shopId" "text",
+    "requestId" "text",
+    "requestTitle" "text",
+    "startedBy" "public"."ChatSide" NOT NULL,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "lastMessageAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "lastMessageText" "text" DEFAULT ''::"text" NOT NULL,
+    "lastMessageSide" "public"."ChatSide" NOT NULL,
+    "userUnreadSince" timestamp(3) without time zone,
+    "sellerUnreadSince" timestamp(3) without time zone,
+    "userNotifiedAt" timestamp(3) without time zone,
+    "sellerNotifiedAt" timestamp(3) without time zone,
+    "blockedAt" timestamp(3) without time zone,
+    "blockedBy" "public"."ChatSide",
+    "closedAt" timestamp(3) without time zone,
+    "closedReason" "text"
+);
+
+
+ALTER TABLE "public"."Conversation" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."ConversationMessage" (
+    "id" "text" NOT NULL,
+    "conversationId" "text" NOT NULL,
+    "side" "public"."ChatSide" NOT NULL,
+    "body" "text" NOT NULL,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
+
+
+ALTER TABLE "public"."ConversationMessage" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."ConversationReport" (
+    "id" "text" NOT NULL,
+    "conversationId" "text" NOT NULL,
+    "side" "public"."ChatSide" NOT NULL,
+    "reason" "text" NOT NULL,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "resolvedAt" timestamp(3) without time zone,
+    "outcome" "public"."ConversationReportOutcome"
+);
+
+
+ALTER TABLE "public"."ConversationReport" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."DigitalDownload" (
@@ -1209,6 +1343,59 @@ CREATE TABLE IF NOT EXISTS "public"."PayoutRelease" (
 
 
 ALTER TABLE "public"."PayoutRelease" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."PhysicalShop" (
+    "id" "text" NOT NULL,
+    "sellerId" "text" NOT NULL,
+    "slug" "text" NOT NULL,
+    "name" "text" NOT NULL,
+    "status" "public"."PhysicalShopStatus" DEFAULT 'DRAFT'::"public"."PhysicalShopStatus" NOT NULL,
+    "sellsOwnProducts" boolean DEFAULT false,
+    "street" "text" NOT NULL,
+    "postalCode" "text" NOT NULL,
+    "city" "text" NOT NULL,
+    "province" "text",
+    "country" "text" DEFAULT 'ES'::"text" NOT NULL,
+    "municipalityCode" "text",
+    "comarcaCode" "text",
+    "latitude" double precision,
+    "longitude" double precision,
+    "geocodedLatitude" double precision,
+    "geocodedLongitude" double precision,
+    "geoSource" "public"."PhysicalShopGeoSource",
+    "geoConfirmedAt" timestamp(3) without time zone,
+    "openingHours" "jsonb",
+    "hoursNote" "text",
+    "phone" "text",
+    "website" "text",
+    "instagram" "text",
+    "descriptionCa" "text",
+    "descriptionEs" "text",
+    "descriptionEn" "text",
+    "departmentIds" "text"[] DEFAULT ARRAY[]::"text"[],
+    "imageUrls" "text"[] DEFAULT ARRAY[]::"text"[],
+    "activatedAt" timestamp(3) without time zone,
+    "removedAt" timestamp(3) without time zone,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "updatedAt" timestamp(3) without time zone NOT NULL,
+    "closures" "jsonb" DEFAULT '[]'::"jsonb" NOT NULL,
+    "sellsCatalanProducts" boolean DEFAULT false NOT NULL,
+    "email" "text",
+    "kind" "public"."PhysicalShopKind" DEFAULT 'SHOP'::"public"."PhysicalShopKind" NOT NULL,
+    "servesAtHome" boolean DEFAULT false NOT NULL,
+    "servesAtPremises" boolean DEFAULT false NOT NULL,
+    "servesOnline" boolean DEFAULT false NOT NULL,
+    "serviceRadiusKm" integer,
+    "specialty" "text",
+    "trade" "text",
+    "tradeOther" "text",
+    "tags" "text"[] DEFAULT ARRAY[]::"text"[] NOT NULL,
+    "logoUrl" "text"
+);
+
+
+ALTER TABLE "public"."PhysicalShop" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."PlatformInvoice" (
@@ -1600,7 +1787,8 @@ CREATE TABLE IF NOT EXISTS "public"."SellerProfile" (
     "internationalCountries" "text"[] DEFAULT ARRAY[]::"text"[],
     "internationalScope" "public"."SellerInternationalScope",
     "saleMode" "public"."SellerSaleMode" DEFAULT 'SHOWCASE'::"public"."SellerSaleMode" NOT NULL,
-    "verifiedAt" timestamp(3) without time zone
+    "verifiedAt" timestamp(3) without time zone,
+    "offerings" "public"."SellerOffering"[] DEFAULT ARRAY[]::"public"."SellerOffering"[] NOT NULL
 );
 
 
@@ -1751,7 +1939,7 @@ ALTER TABLE "public"."SellerStoreLink" OWNER TO "postgres";
 
 CREATE TABLE IF NOT EXISTS "public"."SellerSubscriptionPayment" (
     "id" "text" NOT NULL,
-    "sellerId" "text" NOT NULL,
+    "sellerId" "text",
     "stripeInvoiceId" "text" NOT NULL,
     "stripeSubscriptionId" "text",
     "plan" "public"."SellerSubscriptionPlan",
@@ -1769,11 +1957,68 @@ CREATE TABLE IF NOT EXISTS "public"."SellerSubscriptionPayment" (
     "lastError" "text",
     "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
     "updatedAt" timestamp(3) without time zone NOT NULL,
-    "refundedAt" timestamp(3) without time zone
+    "refundedAt" timestamp(3) without time zone,
+    "receiptSentAt" timestamp(3) without time zone,
+    "supporterUserId" "text"
 );
 
 
 ALTER TABLE "public"."SellerSubscriptionPayment" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."ServiceRequest" (
+    "id" "text" NOT NULL,
+    "authorId" "text" NOT NULL,
+    "title" "text" NOT NULL,
+    "description" "text" NOT NULL,
+    "trade" "text",
+    "tradeOther" "text",
+    "country" "text" DEFAULT 'ES'::"text" NOT NULL,
+    "postalCode" "text" DEFAULT ''::"text" NOT NULL,
+    "city" "text" NOT NULL,
+    "comarcaCode" "text",
+    "municipalityCode" "text",
+    "latitude" double precision,
+    "longitude" double precision,
+    "phone" "text",
+    "locale" "text" DEFAULT 'ca'::"text" NOT NULL,
+    "status" "public"."ServiceRequestStatus" DEFAULT 'PENDING'::"public"."ServiceRequestStatus" NOT NULL,
+    "expiresAt" timestamp(3) without time zone NOT NULL,
+    "closedAt" timestamp(3) without time zone,
+    "removedAt" timestamp(3) without time zone,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "updatedAt" timestamp(3) without time zone NOT NULL,
+    "publishedAt" timestamp(3) without time zone,
+    "reviewedAt" timestamp(3) without time zone,
+    "reviewNote" "text"
+);
+
+
+ALTER TABLE "public"."ServiceRequest" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."ServiceRequestContact" (
+    "id" "text" NOT NULL,
+    "requestId" "text" NOT NULL,
+    "sellerId" "text" NOT NULL,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
+
+
+ALTER TABLE "public"."ServiceRequestContact" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."SessionBridgeToken" (
+    "id" "text" NOT NULL,
+    "tokenHash" "text" NOT NULL,
+    "userId" "text" NOT NULL,
+    "expiresAt" timestamp(3) without time zone NOT NULL,
+    "usedAt" timestamp(3) without time zone,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
+
+
+ALTER TABLE "public"."SessionBridgeToken" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."Setting" (
@@ -1842,6 +2087,26 @@ CREATE TABLE IF NOT EXISTS "public"."Shipment" (
 
 
 ALTER TABLE "public"."Shipment" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."SupporterSubscription" (
+    "id" "text" NOT NULL,
+    "userId" "text" NOT NULL,
+    "stripeCustomerId" "text",
+    "stripeSubscriptionId" "text",
+    "status" "public"."SellerSubscriptionStatus" DEFAULT 'NONE'::"public"."SellerSubscriptionStatus" NOT NULL,
+    "amountTotal" numeric(10,2),
+    "currentPeriodEnd" timestamp(3) without time zone,
+    "cancelAtPeriodEnd" boolean DEFAULT false NOT NULL,
+    "canceledAt" timestamp(3) without time zone,
+    "endedAt" timestamp(3) without time zone,
+    "startedAt" timestamp(3) without time zone,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "updatedAt" timestamp(3) without time zone NOT NULL
+);
+
+
+ALTER TABLE "public"."SupporterSubscription" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."TaxProfile" (
@@ -2013,6 +2278,21 @@ ALTER TABLE ONLY "public"."ContactMessage"
 
 
 
+ALTER TABLE ONLY "public"."ConversationMessage"
+    ADD CONSTRAINT "ConversationMessage_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."ConversationReport"
+    ADD CONSTRAINT "ConversationReport_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."Conversation"
+    ADD CONSTRAINT "Conversation_pkey" PRIMARY KEY ("id");
+
+
+
 ALTER TABLE ONLY "public"."DigitalDownload"
     ADD CONSTRAINT "DigitalDownload_pkey" PRIMARY KEY ("id");
 
@@ -2095,6 +2375,11 @@ ALTER TABLE ONLY "public"."Payment"
 
 ALTER TABLE ONLY "public"."PayoutRelease"
     ADD CONSTRAINT "PayoutRelease_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."PhysicalShop"
+    ADD CONSTRAINT "PhysicalShop_pkey" PRIMARY KEY ("id");
 
 
 
@@ -2203,6 +2488,21 @@ ALTER TABLE ONLY "public"."SellerSubscriptionPayment"
 
 
 
+ALTER TABLE ONLY "public"."ServiceRequestContact"
+    ADD CONSTRAINT "ServiceRequestContact_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."ServiceRequest"
+    ADD CONSTRAINT "ServiceRequest_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."SessionBridgeToken"
+    ADD CONSTRAINT "SessionBridgeToken_pkey" PRIMARY KEY ("id");
+
+
+
 ALTER TABLE ONLY "public"."Setting"
     ADD CONSTRAINT "Setting_pkey" PRIMARY KEY ("key");
 
@@ -2210,6 +2510,11 @@ ALTER TABLE ONLY "public"."Setting"
 
 ALTER TABLE ONLY "public"."Shipment"
     ADD CONSTRAINT "Shipment_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."SupporterSubscription"
+    ADD CONSTRAINT "SupporterSubscription_pkey" PRIMARY KEY ("id");
 
 
 
@@ -2318,6 +2623,42 @@ CREATE INDEX "ContactMessage_handled_createdAt_idx" ON "public"."ContactMessage"
 
 
 CREATE INDEX "ContactMessage_reason_idx" ON "public"."ContactMessage" USING "btree" ("reason");
+
+
+
+CREATE INDEX "ConversationMessage_conversationId_createdAt_idx" ON "public"."ConversationMessage" USING "btree" ("conversationId", "createdAt");
+
+
+
+CREATE INDEX "ConversationReport_conversationId_idx" ON "public"."ConversationReport" USING "btree" ("conversationId");
+
+
+
+CREATE INDEX "ConversationReport_resolvedAt_createdAt_idx" ON "public"."ConversationReport" USING "btree" ("resolvedAt", "createdAt");
+
+
+
+CREATE UNIQUE INDEX "Conversation_key_key" ON "public"."Conversation" USING "btree" ("key");
+
+
+
+CREATE INDEX "Conversation_lastMessageAt_idx" ON "public"."Conversation" USING "btree" ("lastMessageAt");
+
+
+
+CREATE INDEX "Conversation_sellerId_lastMessageAt_idx" ON "public"."Conversation" USING "btree" ("sellerId", "lastMessageAt");
+
+
+
+CREATE INDEX "Conversation_sellerUnreadSince_idx" ON "public"."Conversation" USING "btree" ("sellerUnreadSince");
+
+
+
+CREATE INDEX "Conversation_userId_lastMessageAt_idx" ON "public"."Conversation" USING "btree" ("userId", "lastMessageAt");
+
+
+
+CREATE INDEX "Conversation_userUnreadSince_idx" ON "public"."Conversation" USING "btree" ("userUnreadSince");
 
 
 
@@ -2514,6 +2855,18 @@ CREATE INDEX "PayoutRelease_sellerId_idx" ON "public"."PayoutRelease" USING "btr
 
 
 CREATE UNIQUE INDEX "PayoutRelease_unitKey_key" ON "public"."PayoutRelease" USING "btree" ("unitKey");
+
+
+
+CREATE INDEX "PhysicalShop_sellerId_idx" ON "public"."PhysicalShop" USING "btree" ("sellerId");
+
+
+
+CREATE UNIQUE INDEX "PhysicalShop_slug_key" ON "public"."PhysicalShop" USING "btree" ("slug");
+
+
+
+CREATE INDEX "PhysicalShop_status_idx" ON "public"."PhysicalShop" USING "btree" ("status");
 
 
 
@@ -2809,6 +3162,34 @@ CREATE UNIQUE INDEX "SellerSubscriptionPayment_stripeInvoiceId_key" ON "public".
 
 
 
+CREATE INDEX "SellerSubscriptionPayment_supporterUserId_createdAt_idx" ON "public"."SellerSubscriptionPayment" USING "btree" ("supporterUserId", "createdAt");
+
+
+
+CREATE UNIQUE INDEX "ServiceRequestContact_requestId_sellerId_key" ON "public"."ServiceRequestContact" USING "btree" ("requestId", "sellerId");
+
+
+
+CREATE INDEX "ServiceRequestContact_sellerId_createdAt_idx" ON "public"."ServiceRequestContact" USING "btree" ("sellerId", "createdAt");
+
+
+
+CREATE INDEX "ServiceRequest_authorId_status_idx" ON "public"."ServiceRequest" USING "btree" ("authorId", "status");
+
+
+
+CREATE INDEX "ServiceRequest_status_expiresAt_createdAt_idx" ON "public"."ServiceRequest" USING "btree" ("status", "expiresAt", "createdAt");
+
+
+
+CREATE INDEX "SessionBridgeToken_expiresAt_idx" ON "public"."SessionBridgeToken" USING "btree" ("expiresAt");
+
+
+
+CREATE UNIQUE INDEX "SessionBridgeToken_tokenHash_key" ON "public"."SessionBridgeToken" USING "btree" ("tokenHash");
+
+
+
 CREATE UNIQUE INDEX "Shipment_idempotencyKey_key" ON "public"."Shipment" USING "btree" ("idempotencyKey");
 
 
@@ -2822,6 +3203,22 @@ CREATE INDEX "Shipment_sellerId_idx" ON "public"."Shipment" USING "btree" ("sell
 
 
 CREATE INDEX "Shipment_trackingNumber_idx" ON "public"."Shipment" USING "btree" ("trackingNumber");
+
+
+
+CREATE INDEX "SupporterSubscription_status_idx" ON "public"."SupporterSubscription" USING "btree" ("status");
+
+
+
+CREATE UNIQUE INDEX "SupporterSubscription_stripeCustomerId_key" ON "public"."SupporterSubscription" USING "btree" ("stripeCustomerId");
+
+
+
+CREATE UNIQUE INDEX "SupporterSubscription_stripeSubscriptionId_key" ON "public"."SupporterSubscription" USING "btree" ("stripeSubscriptionId");
+
+
+
+CREATE UNIQUE INDEX "SupporterSubscription_userId_key" ON "public"."SupporterSubscription" USING "btree" ("userId");
 
 
 
@@ -2914,6 +3311,36 @@ ALTER TABLE ONLY "public"."Category"
 
 ALTER TABLE ONLY "public"."ConsentRecord"
     ADD CONSTRAINT "ConsentRecord_userId_fkey" FOREIGN KEY ("userId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."ConversationMessage"
+    ADD CONSTRAINT "ConversationMessage_conversationId_fkey" FOREIGN KEY ("conversationId") REFERENCES "public"."Conversation"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."ConversationReport"
+    ADD CONSTRAINT "ConversationReport_conversationId_fkey" FOREIGN KEY ("conversationId") REFERENCES "public"."Conversation"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."Conversation"
+    ADD CONSTRAINT "Conversation_requestId_fkey" FOREIGN KEY ("requestId") REFERENCES "public"."ServiceRequest"("id") ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+
+ALTER TABLE ONLY "public"."Conversation"
+    ADD CONSTRAINT "Conversation_sellerId_fkey" FOREIGN KEY ("sellerId") REFERENCES "public"."SellerProfile"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."Conversation"
+    ADD CONSTRAINT "Conversation_shopId_fkey" FOREIGN KEY ("shopId") REFERENCES "public"."PhysicalShop"("id") ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+
+ALTER TABLE ONLY "public"."Conversation"
+    ADD CONSTRAINT "Conversation_userId_fkey" FOREIGN KEY ("userId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE CASCADE;
 
 
 
@@ -3064,6 +3491,11 @@ ALTER TABLE ONLY "public"."PayoutRelease"
 
 ALTER TABLE ONLY "public"."PayoutRelease"
     ADD CONSTRAINT "PayoutRelease_sellerId_fkey" FOREIGN KEY ("sellerId") REFERENCES "public"."SellerProfile"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."PhysicalShop"
+    ADD CONSTRAINT "PhysicalShop_sellerId_fkey" FOREIGN KEY ("sellerId") REFERENCES "public"."SellerProfile"("id") ON UPDATE CASCADE ON DELETE CASCADE;
 
 
 
@@ -3267,6 +3699,31 @@ ALTER TABLE ONLY "public"."SellerSubscriptionPayment"
 
 
 
+ALTER TABLE ONLY "public"."SellerSubscriptionPayment"
+    ADD CONSTRAINT "SellerSubscriptionPayment_supporterUserId_fkey" FOREIGN KEY ("supporterUserId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+
+ALTER TABLE ONLY "public"."ServiceRequestContact"
+    ADD CONSTRAINT "ServiceRequestContact_requestId_fkey" FOREIGN KEY ("requestId") REFERENCES "public"."ServiceRequest"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."ServiceRequestContact"
+    ADD CONSTRAINT "ServiceRequestContact_sellerId_fkey" FOREIGN KEY ("sellerId") REFERENCES "public"."SellerProfile"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."ServiceRequest"
+    ADD CONSTRAINT "ServiceRequest_authorId_fkey" FOREIGN KEY ("authorId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."SessionBridgeToken"
+    ADD CONSTRAINT "SessionBridgeToken_userId_fkey" FOREIGN KEY ("userId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
 ALTER TABLE ONLY "public"."Shipment"
     ADD CONSTRAINT "Shipment_orderId_fkey" FOREIGN KEY ("orderId") REFERENCES "public"."Order"("id") ON UPDATE CASCADE ON DELETE CASCADE;
 
@@ -3279,6 +3736,11 @@ ALTER TABLE ONLY "public"."Shipment"
 
 ALTER TABLE ONLY "public"."Shipment"
     ADD CONSTRAINT "Shipment_sellerShippingMethodId_fkey" FOREIGN KEY ("sellerShippingMethodId") REFERENCES "public"."SellerShippingMethod"("id") ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+
+ALTER TABLE ONLY "public"."SupporterSubscription"
+    ADD CONSTRAINT "SupporterSubscription_userId_fkey" FOREIGN KEY ("userId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE CASCADE;
 
 
 
