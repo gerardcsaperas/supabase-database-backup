@@ -215,6 +215,27 @@ CREATE TYPE "public"."FulfillmentStatus" AS ENUM (
 ALTER TYPE "public"."FulfillmentStatus" OWNER TO "postgres";
 
 
+CREATE TYPE "public"."InstagramPrivateReplyStatus" AS ENUM (
+    'PENDING',
+    'SENT',
+    'FAILED',
+    'UNKNOWN'
+);
+
+
+ALTER TYPE "public"."InstagramPrivateReplyStatus" OWNER TO "postgres";
+
+
+CREATE TYPE "public"."InstagramReplyBatchStatus" AS ENUM (
+    'QUEUED',
+    'DONE',
+    'CANCELLED'
+);
+
+
+ALTER TYPE "public"."InstagramReplyBatchStatus" OWNER TO "postgres";
+
+
 CREATE TYPE "public"."InvoiceRecipientStatus" AS ENUM (
     'PENDING',
     'FULFILLED',
@@ -1073,6 +1094,48 @@ CREATE TABLE IF NOT EXISTS "public"."ExperienceRedemption" (
 
 
 ALTER TABLE "public"."ExperienceRedemption" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."InstagramPrivateReply" (
+    "id" "text" NOT NULL,
+    "mediaId" "text" NOT NULL,
+    "igUserId" "text" NOT NULL,
+    "username" "text",
+    "commentId" "text" NOT NULL,
+    "status" "public"."InstagramPrivateReplyStatus" DEFAULT 'PENDING'::"public"."InstagramPrivateReplyStatus" NOT NULL,
+    "errorCode" "text",
+    "igMessageId" "text",
+    "batchId" "text",
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "updatedAt" timestamp(3) without time zone NOT NULL,
+    "sentAt" timestamp(3) without time zone
+);
+
+
+ALTER TABLE "public"."InstagramPrivateReply" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."InstagramReplyBatch" (
+    "id" "text" NOT NULL,
+    "mediaId" "text" NOT NULL,
+    "permalink" "text",
+    "text" "text" NOT NULL,
+    "createdById" "text",
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "finishedAt" timestamp(3) without time zone,
+    "sent" integer DEFAULT 0 NOT NULL,
+    "failed" integer DEFAULT 0 NOT NULL,
+    "status" "public"."InstagramReplyBatchStatus" DEFAULT 'QUEUED'::"public"."InstagramReplyBatchStatus" NOT NULL,
+    "pausedUntil" timestamp(3) without time zone,
+    "lockedAt" timestamp(3) without time zone,
+    "throttleCount" integer DEFAULT 0 NOT NULL,
+    "lastThrottleAt" timestamp(3) without time zone,
+    "lastThrottleCode" "text",
+    "lastThrottleDetail" "text"
+);
+
+
+ALTER TABLE "public"."InstagramReplyBatch" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."InvoiceDocument" (
@@ -2308,6 +2371,16 @@ ALTER TABLE ONLY "public"."ExperienceRedemption"
 
 
 
+ALTER TABLE ONLY "public"."InstagramPrivateReply"
+    ADD CONSTRAINT "InstagramPrivateReply_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."InstagramReplyBatch"
+    ADD CONSTRAINT "InstagramReplyBatch_pkey" PRIMARY KEY ("id");
+
+
+
 ALTER TABLE ONLY "public"."InvoiceDocument"
     ADD CONSTRAINT "InvoiceDocument_pkey" PRIMARY KEY ("id");
 
@@ -2699,6 +2772,26 @@ CREATE UNIQUE INDEX "ExperienceRedemption_orderItemId_unitIndex_key" ON "public"
 
 
 CREATE INDEX "ExperienceRedemption_sellerId_status_idx" ON "public"."ExperienceRedemption" USING "btree" ("sellerId", "status");
+
+
+
+CREATE INDEX "InstagramPrivateReply_createdAt_idx" ON "public"."InstagramPrivateReply" USING "btree" ("createdAt");
+
+
+
+CREATE UNIQUE INDEX "InstagramPrivateReply_mediaId_igUserId_key" ON "public"."InstagramPrivateReply" USING "btree" ("mediaId", "igUserId");
+
+
+
+CREATE INDEX "InstagramPrivateReply_status_updatedAt_idx" ON "public"."InstagramPrivateReply" USING "btree" ("status", "updatedAt");
+
+
+
+CREATE INDEX "InstagramReplyBatch_mediaId_createdAt_idx" ON "public"."InstagramReplyBatch" USING "btree" ("mediaId", "createdAt");
+
+
+
+CREATE INDEX "InstagramReplyBatch_status_pausedUntil_idx" ON "public"."InstagramReplyBatch" USING "btree" ("status", "pausedUntil");
 
 
 
@@ -3371,6 +3464,11 @@ ALTER TABLE ONLY "public"."ExperienceRedemption"
 
 ALTER TABLE ONLY "public"."ExperienceRedemption"
     ADD CONSTRAINT "ExperienceRedemption_sellerId_fkey" FOREIGN KEY ("sellerId") REFERENCES "public"."SellerProfile"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."InstagramPrivateReply"
+    ADD CONSTRAINT "InstagramPrivateReply_batchId_fkey" FOREIGN KEY ("batchId") REFERENCES "public"."InstagramReplyBatch"("id") ON UPDATE CASCADE ON DELETE SET NULL;
 
 
 
