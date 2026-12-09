@@ -88,6 +88,55 @@ CREATE TYPE "public"."AccountingEventStatus" AS ENUM (
 ALTER TYPE "public"."AccountingEventStatus" OWNER TO "postgres";
 
 
+CREATE TYPE "public"."BlogCommentReportOutcome" AS ENUM (
+    'HIDDEN',
+    'DISMISSED'
+);
+
+
+ALTER TYPE "public"."BlogCommentReportOutcome" OWNER TO "postgres";
+
+
+CREATE TYPE "public"."BlogCommentStatus" AS ENUM (
+    'VISIBLE',
+    'HIDDEN'
+);
+
+
+ALTER TYPE "public"."BlogCommentStatus" OWNER TO "postgres";
+
+
+CREATE TYPE "public"."BlogMentionKind" AS ENUM (
+    'PRODUCT',
+    'STORE',
+    'PROFESSIONAL',
+    'CATEGORY',
+    'COMARCA'
+);
+
+
+ALTER TYPE "public"."BlogMentionKind" OWNER TO "postgres";
+
+
+CREATE TYPE "public"."BlogPostStatus" AS ENUM (
+    'DRAFT',
+    'PUBLISHED',
+    'ARCHIVED'
+);
+
+
+ALTER TYPE "public"."BlogPostStatus" OWNER TO "postgres";
+
+
+CREATE TYPE "public"."BlogSite" AS ENUM (
+    'CATMERCAT',
+    'SERVEIS'
+);
+
+
+ALTER TYPE "public"."BlogSite" OWNER TO "postgres";
+
+
 CREATE TYPE "public"."BookFormat" AS ENUM (
     'PAPERBACK',
     'HARDCOVER',
@@ -383,7 +432,11 @@ CREATE TYPE "public"."NotificationType" AS ENUM (
     'SELLER_CHAT_UNREAD',
     'CHAT_CLOSED',
     'CHAT_REPORT_DISMISSED',
-    'ADMIN_CHAT_REPORTED'
+    'ADMIN_CHAT_REPORTED',
+    'ADMIN_BLOG_COMMENT',
+    'ADMIN_BLOG_COMMENT_REPORTED',
+    'BLOG_COMMENT_HIDDEN',
+    'BLOG_COMMENT_REPORT_DECIDED'
 );
 
 
@@ -889,6 +942,86 @@ CREATE TABLE IF NOT EXISTS "public"."BillingMandate" (
 
 
 ALTER TABLE "public"."BillingMandate" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."BlogComment" (
+    "id" "text" NOT NULL,
+    "postId" "text" NOT NULL,
+    "authorId" "text" NOT NULL,
+    "body" "text" NOT NULL,
+    "status" "public"."BlogCommentStatus" DEFAULT 'VISIBLE'::"public"."BlogCommentStatus" NOT NULL,
+    "hiddenAt" timestamp(3) without time zone,
+    "hiddenReason" "text",
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
+
+
+ALTER TABLE "public"."BlogComment" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."BlogCommentReport" (
+    "id" "text" NOT NULL,
+    "commentId" "text" NOT NULL,
+    "reporterId" "text" NOT NULL,
+    "reason" "text" NOT NULL,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "resolvedAt" timestamp(3) without time zone,
+    "outcome" "public"."BlogCommentReportOutcome"
+);
+
+
+ALTER TABLE "public"."BlogCommentReport" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."BlogPost" (
+    "id" "text" NOT NULL,
+    "site" "public"."BlogSite" DEFAULT 'CATMERCAT'::"public"."BlogSite" NOT NULL,
+    "slug" "text" NOT NULL,
+    "title" "text" NOT NULL,
+    "description" "text" NOT NULL,
+    "body" "text" NOT NULL,
+    "keyword" "text",
+    "keywords" "text"[] DEFAULT ARRAY[]::"text"[],
+    "categoryId" "text",
+    "comarcaCodes" "text"[] DEFAULT ARRAY[]::"text"[],
+    "status" "public"."BlogPostStatus" DEFAULT 'DRAFT'::"public"."BlogPostStatus" NOT NULL,
+    "publishedAt" timestamp(3) without time zone,
+    "authorId" "text",
+    "reviewedAt" timestamp(3) without time zone,
+    "linkedinUrl" "text",
+    "commentsOpen" boolean DEFAULT true NOT NULL,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "updatedAt" timestamp(3) without time zone NOT NULL
+);
+
+
+ALTER TABLE "public"."BlogPost" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."BlogPostMention" (
+    "id" "text" NOT NULL,
+    "postId" "text" NOT NULL,
+    "kind" "public"."BlogMentionKind" NOT NULL,
+    "productId" "text",
+    "sellerId" "text",
+    "shopId" "text",
+    "categoryId" "text",
+    "comarcaCode" "text"
+);
+
+
+ALTER TABLE "public"."BlogPostMention" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."BlogSlugHistory" (
+    "id" "text" NOT NULL,
+    "slug" "text" NOT NULL,
+    "postId" "text" NOT NULL,
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
+
+
+ALTER TABLE "public"."BlogSlugHistory" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."CartItem" (
@@ -2316,6 +2449,31 @@ ALTER TABLE ONLY "public"."BillingMandate"
 
 
 
+ALTER TABLE ONLY "public"."BlogCommentReport"
+    ADD CONSTRAINT "BlogCommentReport_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."BlogComment"
+    ADD CONSTRAINT "BlogComment_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."BlogPostMention"
+    ADD CONSTRAINT "BlogPostMention_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."BlogPost"
+    ADD CONSTRAINT "BlogPost_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."BlogSlugHistory"
+    ADD CONSTRAINT "BlogSlugHistory_pkey" PRIMARY KEY ("id");
+
+
+
 ALTER TABLE ONLY "public"."CartItem"
     ADD CONSTRAINT "CartItem_pkey" PRIMARY KEY ("id");
 
@@ -2652,6 +2810,62 @@ CREATE INDEX "Address_userId_idx" ON "public"."Address" USING "btree" ("userId")
 
 
 CREATE UNIQUE INDEX "BillingMandate_sellerId_key" ON "public"."BillingMandate" USING "btree" ("sellerId");
+
+
+
+CREATE UNIQUE INDEX "BlogCommentReport_commentId_reporterId_key" ON "public"."BlogCommentReport" USING "btree" ("commentId", "reporterId");
+
+
+
+CREATE INDEX "BlogCommentReport_resolvedAt_createdAt_idx" ON "public"."BlogCommentReport" USING "btree" ("resolvedAt", "createdAt");
+
+
+
+CREATE INDEX "BlogComment_authorId_createdAt_idx" ON "public"."BlogComment" USING "btree" ("authorId", "createdAt");
+
+
+
+CREATE INDEX "BlogComment_postId_status_createdAt_idx" ON "public"."BlogComment" USING "btree" ("postId", "status", "createdAt");
+
+
+
+CREATE INDEX "BlogPostMention_categoryId_idx" ON "public"."BlogPostMention" USING "btree" ("categoryId");
+
+
+
+CREATE INDEX "BlogPostMention_comarcaCode_idx" ON "public"."BlogPostMention" USING "btree" ("comarcaCode");
+
+
+
+CREATE INDEX "BlogPostMention_postId_idx" ON "public"."BlogPostMention" USING "btree" ("postId");
+
+
+
+CREATE INDEX "BlogPostMention_productId_idx" ON "public"."BlogPostMention" USING "btree" ("productId");
+
+
+
+CREATE INDEX "BlogPostMention_sellerId_idx" ON "public"."BlogPostMention" USING "btree" ("sellerId");
+
+
+
+CREATE INDEX "BlogPostMention_shopId_idx" ON "public"."BlogPostMention" USING "btree" ("shopId");
+
+
+
+CREATE INDEX "BlogPost_site_status_publishedAt_idx" ON "public"."BlogPost" USING "btree" ("site", "status", "publishedAt");
+
+
+
+CREATE UNIQUE INDEX "BlogPost_slug_key" ON "public"."BlogPost" USING "btree" ("slug");
+
+
+
+CREATE INDEX "BlogSlugHistory_postId_idx" ON "public"."BlogSlugHistory" USING "btree" ("postId");
+
+
+
+CREATE UNIQUE INDEX "BlogSlugHistory_slug_key" ON "public"."BlogSlugHistory" USING "btree" ("slug");
 
 
 
@@ -3374,6 +3588,66 @@ ALTER TABLE ONLY "public"."Address"
 
 ALTER TABLE ONLY "public"."BillingMandate"
     ADD CONSTRAINT "BillingMandate_sellerId_fkey" FOREIGN KEY ("sellerId") REFERENCES "public"."SellerProfile"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."BlogCommentReport"
+    ADD CONSTRAINT "BlogCommentReport_commentId_fkey" FOREIGN KEY ("commentId") REFERENCES "public"."BlogComment"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."BlogCommentReport"
+    ADD CONSTRAINT "BlogCommentReport_reporterId_fkey" FOREIGN KEY ("reporterId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."BlogComment"
+    ADD CONSTRAINT "BlogComment_authorId_fkey" FOREIGN KEY ("authorId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."BlogComment"
+    ADD CONSTRAINT "BlogComment_postId_fkey" FOREIGN KEY ("postId") REFERENCES "public"."BlogPost"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."BlogPostMention"
+    ADD CONSTRAINT "BlogPostMention_categoryId_fkey" FOREIGN KEY ("categoryId") REFERENCES "public"."Category"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."BlogPostMention"
+    ADD CONSTRAINT "BlogPostMention_postId_fkey" FOREIGN KEY ("postId") REFERENCES "public"."BlogPost"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."BlogPostMention"
+    ADD CONSTRAINT "BlogPostMention_productId_fkey" FOREIGN KEY ("productId") REFERENCES "public"."Product"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."BlogPostMention"
+    ADD CONSTRAINT "BlogPostMention_sellerId_fkey" FOREIGN KEY ("sellerId") REFERENCES "public"."SellerProfile"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."BlogPostMention"
+    ADD CONSTRAINT "BlogPostMention_shopId_fkey" FOREIGN KEY ("shopId") REFERENCES "public"."PhysicalShop"("id") ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."BlogPost"
+    ADD CONSTRAINT "BlogPost_authorId_fkey" FOREIGN KEY ("authorId") REFERENCES "public"."User"("id") ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+
+ALTER TABLE ONLY "public"."BlogPost"
+    ADD CONSTRAINT "BlogPost_categoryId_fkey" FOREIGN KEY ("categoryId") REFERENCES "public"."Category"("id") ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+
+ALTER TABLE ONLY "public"."BlogSlugHistory"
+    ADD CONSTRAINT "BlogSlugHistory_postId_fkey" FOREIGN KEY ("postId") REFERENCES "public"."BlogPost"("id") ON UPDATE CASCADE ON DELETE CASCADE;
 
 
 
