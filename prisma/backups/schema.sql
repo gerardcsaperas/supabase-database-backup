@@ -795,6 +795,16 @@ CREATE TYPE "public"."ServiceRequestStatus" AS ENUM (
 ALTER TYPE "public"."ServiceRequestStatus" OWNER TO "postgres";
 
 
+CREATE TYPE "public"."ServicesConversionKind" AS ENUM (
+    'MEMBER_SIGNUP',
+    'SERVICE_REQUEST',
+    'CONVERSATION'
+);
+
+
+ALTER TYPE "public"."ServicesConversionKind" OWNER TO "postgres";
+
+
 CREATE TYPE "public"."ShippingRateBasis" AS ENUM (
     'FLAT',
     'WEIGHT',
@@ -1229,6 +1239,30 @@ CREATE TABLE IF NOT EXISTS "public"."ExperienceRedemption" (
 ALTER TABLE "public"."ExperienceRedemption" OWNER TO "postgres";
 
 
+CREATE TABLE IF NOT EXISTS "public"."InstagramConversationPeer" (
+    "igUserId" "text" NOT NULL,
+    "lastActivityAt" timestamp(3) without time zone NOT NULL,
+    "updatedAt" timestamp(3) without time zone NOT NULL
+);
+
+
+ALTER TABLE "public"."InstagramConversationPeer" OWNER TO "postgres";
+
+
+CREATE TABLE IF NOT EXISTS "public"."InstagramInboxSync" (
+    "id" "text" NOT NULL,
+    "syncedThrough" timestamp(3) without time zone,
+    "syncedAt" timestamp(3) without time zone,
+    "lockedAt" timestamp(3) without time zone,
+    "resumeAfter" "text",
+    "resumeNewest" timestamp(3) without time zone,
+    "updatedAt" timestamp(3) without time zone NOT NULL
+);
+
+
+ALTER TABLE "public"."InstagramInboxSync" OWNER TO "postgres";
+
+
 CREATE TABLE IF NOT EXISTS "public"."InstagramPrivateReply" (
     "id" "text" NOT NULL,
     "mediaId" "text" NOT NULL,
@@ -1264,7 +1298,11 @@ CREATE TABLE IF NOT EXISTS "public"."InstagramReplyBatch" (
     "throttleCount" integer DEFAULT 0 NOT NULL,
     "lastThrottleAt" timestamp(3) without time zone,
     "lastThrottleCode" "text",
-    "lastThrottleDetail" "text"
+    "lastThrottleDetail" "text",
+    "skipMessaged" boolean DEFAULT false NOT NULL,
+    "skipConversations" boolean DEFAULT false NOT NULL,
+    "skipMembers" boolean DEFAULT false NOT NULL,
+    "skipped" integer DEFAULT 0 NOT NULL
 );
 
 
@@ -2204,6 +2242,18 @@ CREATE TABLE IF NOT EXISTS "public"."ServiceRequestContact" (
 ALTER TABLE "public"."ServiceRequestContact" OWNER TO "postgres";
 
 
+CREATE TABLE IF NOT EXISTS "public"."ServicesConversion" (
+    "day" "date" NOT NULL,
+    "kind" "public"."ServicesConversionKind" NOT NULL,
+    "source" "text" NOT NULL,
+    "locale" "text" NOT NULL,
+    "count" integer DEFAULT 0 NOT NULL
+);
+
+
+ALTER TABLE "public"."ServicesConversion" OWNER TO "postgres";
+
+
 CREATE TABLE IF NOT EXISTS "public"."SessionBridgeToken" (
     "id" "text" NOT NULL,
     "tokenHash" "text" NOT NULL,
@@ -2529,6 +2579,16 @@ ALTER TABLE ONLY "public"."ExperienceRedemption"
 
 
 
+ALTER TABLE ONLY "public"."InstagramConversationPeer"
+    ADD CONSTRAINT "InstagramConversationPeer_pkey" PRIMARY KEY ("igUserId");
+
+
+
+ALTER TABLE ONLY "public"."InstagramInboxSync"
+    ADD CONSTRAINT "InstagramInboxSync_pkey" PRIMARY KEY ("id");
+
+
+
 ALTER TABLE ONLY "public"."InstagramPrivateReply"
     ADD CONSTRAINT "InstagramPrivateReply_pkey" PRIMARY KEY ("id");
 
@@ -2726,6 +2786,11 @@ ALTER TABLE ONLY "public"."ServiceRequestContact"
 
 ALTER TABLE ONLY "public"."ServiceRequest"
     ADD CONSTRAINT "ServiceRequest_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."ServicesConversion"
+    ADD CONSTRAINT "ServicesConversion_pkey" PRIMARY KEY ("day", "kind", "source", "locale");
 
 
 
@@ -2990,6 +3055,10 @@ CREATE INDEX "ExperienceRedemption_sellerId_status_idx" ON "public"."ExperienceR
 
 
 CREATE INDEX "InstagramPrivateReply_createdAt_idx" ON "public"."InstagramPrivateReply" USING "btree" ("createdAt");
+
+
+
+CREATE INDEX "InstagramPrivateReply_igUserId_idx" ON "public"."InstagramPrivateReply" USING "btree" ("igUserId");
 
 
 
