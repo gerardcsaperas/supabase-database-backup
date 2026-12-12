@@ -1212,7 +1212,8 @@ CREATE TABLE IF NOT EXISTS "public"."DsaNotice" (
     "statementOfReasons" "text",
     "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
     "resolvedAt" timestamp(3) without time zone,
-    "reporterLocale" "text"
+    "reporterLocale" "text",
+    "targetImageUrl" "text"
 );
 
 
@@ -1742,7 +1743,8 @@ CREATE TABLE IF NOT EXISTS "public"."Product" (
     "externalUrlBrokenAt" timestamp(3) without time zone,
     "externalUrlCheckedAt" timestamp(3) without time zone,
     "externalUrlFailures" integer DEFAULT 0 NOT NULL,
-    "tags" "text"[] DEFAULT ARRAY[]::"text"[]
+    "tags" "text"[] DEFAULT ARRAY[]::"text"[],
+    "storePosition" integer
 );
 
 
@@ -1754,7 +1756,8 @@ CREATE TABLE IF NOT EXISTS "public"."ProductImage" (
     "productId" "text" NOT NULL,
     "url" "text" NOT NULL,
     "alt" "text" NOT NULL,
-    "sortOrder" integer DEFAULT 0 NOT NULL
+    "sortOrder" integer DEFAULT 0 NOT NULL,
+    "aiGenerated" boolean DEFAULT false NOT NULL
 );
 
 
