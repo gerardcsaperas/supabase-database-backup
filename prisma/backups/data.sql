@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict n5XlIkeiOp7w3fRf53Dgv3YXjvilDvTEmoJMTxDWLL3k5tBobT7XWfmCMTeYqAh
+-- \restrict g9u450cosP7c0cJzmAaehVt2JU8EgjldonOkgrSStE83eNgAzU2qpm0IePk2Ohv
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -234,6 +234,7 @@ COPY "auth"."webauthn_credentials" ("id", "user_id", "credential_id", "public_ke
 --
 
 COPY "public"."AccountingEvent" ("id", "key", "kind", "status", "stripeBalanceTxId", "stripeType", "stripeSourceId", "amount", "fee", "occurredAt", "orderId", "sellerId", "payoutReleaseId", "refundId", "subscriptionPaymentId", "disputeId", "plan", "holdedMovementId", "movementBalance", "holdedEntries", "reason", "lastError", "attempts", "claimedAt", "postedAt", "reconciledAt", "createdAt", "updatedAt") FROM stdin;
+cmxl8kcs2000507jk30fm1ebw	bt:txn_1Um2ZpGrwsKLqRAQhGl6KHdq	FEES	SKIPPED	txn_1Um2ZpGrwsKLqRAQhGl6KHdq	stripe_fee	\N	-0.08	0.00	2026-12-13 02:31:53	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-12"}	\N	0	\N	\N	\N	2026-12-13 02:40:03.506	2026-12-13 02:40:03.506
 cmwsuq3a6000f07lbli69n0bm	bt:txn_1Ueq0rGrwsKLqRAQBwpRj2xs	FEES	SKIPPED	txn_1Ueq0rGrwsKLqRAQBwpRj2xs	stripe_fee	\N	-0.05	0.00	2026-11-23 05:42:01	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-11"}	\N	0	\N	\N	\N	2026-11-23 05:55:03.582	2026-11-23 05:55:03.582
 cmve7zqr1000243t27g233d4v	bt:txn_1ULyyNGrwsKLqRAQ2EQiUHlw	FEES	SKIPPED	txn_1ULyyNGrwsKLqRAQ2EQiUHlw	stripe_fee	\N	-0.10	0.00	2026-10-02 05:25:31	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-10"}	\N	0	\N	\N	\N	2026-10-18 19:30:13.933	2026-10-18 19:30:13.933
 cmwzsykty000k08l5pt3y9jdn	bt:txn_1UgbTcGrwsKLqRAQE5lWVOpd	FEES	SKIPPED	txn_1UgbTcGrwsKLqRAQE5lWVOpd	stripe_fee	\N	-0.20	0.00	2026-11-28 02:35:00	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-11"}	\N	0	\N	\N	\N	2026-11-28 02:40:03.574	2026-11-28 02:40:03.574
@@ -258,6 +259,7 @@ cmxh1gjgy000z08jsiv5icf77	bt:txn_1UkySKGrwsKLqRAQ1BnS9AVy	FEES	SKIPPED	txn_1UkyS
 cmwzze25n000408l6p8rg6zui	bt:txn_1UgeKlGrwsKLqRAQ24YV5538	FEES	SKIPPED	txn_1UgeKlGrwsKLqRAQ24YV5538	stripe_fee	\N	-0.10	0.00	2026-11-28 05:38:03	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-11"}	\N	0	\N	\N	\N	2026-11-28 05:40:03.563	2026-11-28 05:40:03.563
 cmx2tqh2o001907k4qbusayiv	bt:txn_1UhMwcGrwsKLqRAQte97Q9Ef	FEES	SKIPPED	txn_1UhMwcGrwsKLqRAQte97Q9Ef	stripe_fee	\N	-0.15	0.00	2026-11-30 05:16:06	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-11"}	\N	0	\N	\N	\N	2026-11-30 05:25:03.6	2026-11-30 05:25:03.6
 cmx4xadsf000u08iibknsy7zw	bt:txn_3UhtsZGrwsKLqRAQ03HhIlQJ	SUBSCRIPTION_CHARGE	RECONCILED	txn_3UhtsZGrwsKLqRAQ03HhIlQJ	payment	ch_3UhtsZGrwsKLqRAQ03BAoJqo	14.52	0.47	2026-12-01 16:30:02	\N	cmx4wq6r2000308list5rabx5	\N	\N	cmx4wxnre000507js6y1jjx4v	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-12-01", "amount": 14.52, "description": "Stripe ch_3UhtsZGrwsKLqRAQ03BAoJqo · suscripción de Tuga Wear [bt:txn_3UhtsZGrwsKLqRAQ03HhIlQJ]"}, "documents": [{"type": "invoice", "label": "Factura de suscripción", "amount": 14.52, "holdedId": "6b0ef613f874c270e1029ce6"}]}	6b0ef86459d351d5c9043830	259.83	\N	\N	\N	1	\N	2026-12-01 16:40:03.25	2026-12-01 16:40:03.25	2026-12-01 16:40:03.663	2026-12-01 16:40:05.763
+cmxkgp9q3000f08l0a3fwg9vo	bt:txn_3UlqM7GrwsKLqRAQ1vyAGXVY	SUBSCRIPTION_CHARGE	NEEDS_REVIEW	txn_3UlqM7GrwsKLqRAQ1vyAGXVY	charge	ch_3UlqM7GrwsKLqRAQ1IO4yApV	12.00	0.43	2026-12-12 13:29:22	\N	\N	\N	\N	cmxkgbnn3000208l5204nekwq	\N	{"reason": null, "entries": [{"ref": "donation", "lines": [{"debit": 12, "credit": 0, "account": {"kind": "stripe"}, "description": "Donativo ch_3UlqM7GrwsKLqRAQ1IO4yApV"}, {"debit": 0, "credit": 12, "account": {"kind": "account", "number": 74000000}, "description": "Donativo ch_3UlqM7GrwsKLqRAQ1IO4yApV"}], "notes": "Donativo anual [bt:txn_3UlqM7GrwsKLqRAQ1vyAGXVY]", "contactId": null}], "outcome": "ready", "movement": {"date": "2026-12-12", "amount": 12, "description": "Stripe ch_3UlqM7GrwsKLqRAQ1IO4yApV · donativo [bt:txn_3UlqM7GrwsKLqRAQ1vyAGXVY]"}, "documents": []}	6b1d4eb468d2afc23006facc	350.94	[{"ref": "donation", "state": "creating"}]	REPEATED_FAILURE {"attempts":8}	Holded API error 422: {"error":"Accounts not found in chart of accounts","invalid_accounts":[74000000]}	8	\N	\N	\N	2026-12-12 13:40:03.579	2026-12-12 15:25:05.003
 cmwuap8e7000w08jm7zdpg0yj	bt:txn_1UfCkVGrwsKLqRAQSrFJ003T	FEES	SKIPPED	txn_1UfCkVGrwsKLqRAQSrFJ003T	stripe_fee	\N	-0.10	0.00	2026-11-24 05:58:39	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-11"}	\N	0	\N	\N	\N	2026-11-24 06:10:03.583	2026-11-24 06:10:03.583
 cmwf45b0z000c08jvlbyqua0a	bt:txn_3UShaeGrwsKLqRAQ1xpI9GVQ	SELLER_TRANSFER	RECONCILED	txn_3UShaeGrwsKLqRAQ1xpI9GVQ	transfer	tr_3UShaeGrwsKLqRAQ1rV88Aoe	-21.92	0.00	2026-11-13 14:56:34	cmvh090mm000108l0xmtz2soc	cmsfp9jqk000a04lam2x5k8c6	cmwf3nyhx000008i999q498mc	\N	\N	\N	{"reason": null, "entries": [{"ref": "transfer", "lines": [{"debit": 21.92, "credit": 0, "account": {"kind": "seller", "sellerId": "cmsfp9jqk000a04lam2x5k8c6"}, "description": "Transferencia tr_3UShaeGrwsKLqRAQ1rV88Aoe"}, {"debit": 0, "credit": 21.92, "account": {"kind": "stripe"}, "description": "Transferencia tr_3UShaeGrwsKLqRAQ1rV88Aoe"}], "notes": "Pago a Hericamps, pedido CG-20261020-XK0ZRU [bt:txn_3UShaeGrwsKLqRAQ1xpI9GVQ]", "contactId": "6a72d81a0b80b96efa0a3e21"}], "outcome": "ready", "movement": {"date": "2026-11-13", "amount": -21.92, "description": "Stripe tr_3UShaeGrwsKLqRAQ1rV88Aoe · pago a Hericamps, pedido CG-20261020-XK0ZRU [bt:txn_3UShaeGrwsKLqRAQ1xpI9GVQ]"}, "documents": []}	6af7284bb32773dfb90b3b57	53.76	[{"ref": "transfer", "state": "posted", "entryId": "6af7284c92c2d6d560096f8c", "paymentId": "6af7284c92c2d6d560096f8f", "paymentType": "payment"}]	\N	\N	1	\N	2026-11-13 15:10:03.203	2026-11-13 15:10:03.203	2026-11-13 15:10:03.539	2026-11-13 15:10:05.878
 cmx0sv17j000008i7zpidskj4	bt:txn_3Ugr0IGrwsKLqRAQ1yH8rfjR	SUBSCRIPTION_CHARGE	RECONCILED	txn_3Ugr0IGrwsKLqRAQ1yH8rfjR	charge	ch_3Ugr0IGrwsKLqRAQ1cw7ZZQA	14.52	0.66	2026-11-28 19:10:37	\N	cmx0s7b1k000308jp2vaoke4y	\N	\N	cmx0sckmt000c08l6qx4cmnt5	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-11-28", "amount": 14.52, "description": "Stripe ch_3Ugr0IGrwsKLqRAQ1cw7ZZQA · suscripción de Flor de Muntanya [bt:txn_3Ugr0IGrwsKLqRAQ1yH8rfjR]"}, "documents": [{"type": "invoice", "label": "Factura de suscripción", "amount": 14.52, "holdedId": "6b0b27341087ef3a040edd14"}]}	6b0b2a91dbc7afd0860e256d	143.67	\N	\N	\N	1	\N	2026-11-28 19:25:03.497	2026-11-28 19:25:03.497	2026-11-28 19:25:04.351	2026-11-28 19:25:06.412
@@ -705,6 +707,7 @@ cmxiopofy000107l76ealmgch	amgfred@gmai.com	$2b$12$Bi4.HJ9fzqGTlhX9Z7mAM.VGq//cKO
 cmwtjno57000207jks99qdzkv	montesdelquindio@gmail.com	$2b$12$I17CUOV8IIvzllrlHtiUz.k8xGq5QsZpawhIoHq6MDDjDo.PM.3dq	David Pineda Villarraga	SELLER	ca	2026-11-23 17:43:33.811	\N	\N	\N	f	2026-11-23 17:33:01.051	2026-12-11 13:02:50.702	\N	\N	\N	2026-11-23 17:33:01.019	1.0	2	f	\N	\N	\N	\N	\N	2026-11-23 21:48:27.68
 cmxj9bie2000e08k10c80udw0	pverdagu@gmail.com	$2b$12$MYEbrTEMFmupVw.adXqhy.074b3fmNiI4oVa/yGKsNLcyPSUm01FO	patricia verdaguer taran	BUYER	ca	2026-12-11 18:16:47.291	\N	\N	\N	f	2026-12-11 17:25:38.138	2026-12-11 18:16:47.297	\N	\N	\N	2026-12-11 17:25:37.687	1.0	0	f	\N	\N	\N	\N	2026-12-11 17:25:37.687	\N
 cmxk14wwv000008l654keavu7	ymaa1967@gmail.com	$2b$12$Y5RP4EH8D4MdrtwQ/CWeyeW3EbggVlY426gMRsJkcsysBq8UCh80O	Yolanda Anguera Alpert	BUYER	ca	\N	40a54aef5d07396b05720800cdd80535d4c32127efbb39ff3a0999cf436f29b1	\N	\N	f	2026-12-12 06:24:19.615	2026-12-12 06:24:19.615	\N	\N	\N	2026-12-12 06:24:19.205	1.0	0	f	\N	\N	\N	\N	2026-12-12 06:24:19.205	\N
+cmxkg9azm000007jsk57w99l5	dulceria.marian@gmail.com	$2b$12$31y12YCkw1M/FjTtpMMjc.Qujyeo5HHurhH4zleJIb9xU427CS/EG	María Antonia Gabarnet panadero	SELLER	ca	\N	92d23246ad5a15ec0d33bb091075c788cc95aada3e375f1e8329956d9cc0bdcd	\N	\N	f	2026-12-12 13:27:38.722	2026-12-12 13:35:05.107	\N	\N	\N	2026-12-12 13:27:38.295	1.0	0	f	\N	\N	\N	\N	2026-12-12 13:27:38.295	\N
 \.
 
 
@@ -819,6 +822,7 @@ cmwabumzb000c08l5qg9pp7e4	cmwabumwr000608l5dckc42h3	CAFES SOLE S.L	cafes-sole-s-
 cmvf45woi000608i3j2edq9ve	cmvf45wn0000008i3arq49tr0	Mel La Caseta	pau-torner-capellas	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207469/cangerard/stores/member-logo-pau-torner-capellas.png	Avià	APPROVED	\N	10.00	\N	f	f	f	f	2026-10-19 10:46:27.315	2026-10-19 10:30:49.212	2026-11-21 16:17:14.252	Avià	ES	08610	Berguedà	Av. Pau casals 65	Av. Pau Casals 65	\N	Avià	ES	08610	Barcelona	ES	6ad5f71df7ff944c750c27a0	Pau Torner Capellas	\N	77748690L	Jo estic a un iva del 10.5%	GENERAL	638072694	ptornerc@gmail.com	1	CG-77748690L	\N	2026-10-19 10:30:49.187	1.3	\N	\N	f	t	f	f	\N	\N	t	2026-10-19 10:46:28.936	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-19 10:30:49.187	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:14.251	{PRODUCTS}
 cmumzn74i000504l6rajo6gsl	cmumzn73d000004l6npsfmulq	Moodscandles	moodscandles	Espelmes aromatiques,waxmels fets amb sera de soja i coco	Aromas artesanales, wax melts elaborados con cera de soja y coco. También hacemos creamers de cera.	Aromatic spelts, waxmels fets with soy and coconut,	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207469/cangerard/stores/member-logo-moodscandles.png	El vendrell	APPROVED	\N	10.00	acct_1UM3RVGWt6Kg2XM9	t	t	t	t	2026-09-29 18:39:27.088	2026-09-29 18:06:44.905	2026-11-21 16:17:15.342	El vendrell	ES	43700	Baix penedes	Carrer de Cèsar Martinell i Brunet	Cesar martinell i brunet 26 2-1	\N	El vendrell	ES	43700	Tarragona	ES	6abe20a6ca53b128ca08124d	Edgar saperas cuadros	ES · BANCO SANTANDER S.A. ··9214	46410564Z	\N	GENERAL	662581506	info@moodscandles.es	2	CG-46410564Z	\N	2026-11-06 12:21:24.007	1.5	\N	\N	f	f	t	t	2026-09-29 18:11:25.283	cus_VLn2G8UANr6S8b	t	2026-09-29 18:50:04.657	ADMIN	CANCELED	MONTHLY	sub_1UL5TmGrwsKLqRAQ2iDMmLE7	10.00	2026-10-13 18:09:34	2026-10-13 18:09:34	f	2026-09-29 18:50:04	2026-09-29 18:50:44	2026-09-29 18:09:34	1.0	2026-09-30 19:31:30.446	41000004	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:15.342	{PRODUCTS}
 cmuoevn7h000604l6tvjg76ky	cmuoevn64000004l60i9jfj5h	NUR · atelier de velas	nur-atelier-de-velas	NUR · atelier de velas és un projecte d’artesania contemporània nascut a la Segarra, on creo peces de decoració d’autora en ciment, objectes aromàtics treballats a mà i peces úniques de joieria modelades en ciment.	NUR · atelier de velas és un projecte d’artesania contemporània nascut a la Segarra, on creo peces de decoració d’autora en ciment, objectes aromàtics treballats a mà i peces úniques de joieria modelades en ciment.	NUR · atelier de velas és un projecte d’artesania contemporània nascut a la Segarra, on creo peces de decoració d’autora en ciment, objectes aromàtics treballats a mà i peces úniques de joieria modelades en ciment.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1793911484/cangerard/stores/nfnexkp5ffbu0nalkmpi.webp	Cabestany	APPROVED	\N	10.00	acct_1ULScRK2sSRypXnh	t	t	t	t	2026-09-30 18:20:23.747	2026-09-30 18:00:59.404	2026-11-21 16:17:20.185	Cabestany	ES	25217	Lérida	Carrer de l'Església, 1	Carrer de l'Església, 1	\N	Cabestany	ES	25217	Lérida	ES	6abd5a65ae78c7406b0ff886	Núria Forné Izquierdo	ES · CAJA RURAL DE GUISSONA SOCIEDAD COOPERATIVA DE CREDITO ··2800	46057560Z	\N	GENERAL	873615150	nur@nuratelierdevelas.com	1	CG-46057560Z	\N	2026-11-05 11:09:20.824	1.5	\N	\N	f	t	f	f	2026-09-30 18:18:37.988	\N	t	2026-09-30 18:20:30.159	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-09-30 18:00:59.379	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1793911818/cangerard/stores/mfqjenyw96j3fkixxh2x.webp	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:20.185	{PRODUCTS}
+cmxkghiaa000707jsuzhyc54k	cmxkg9azm000007jsk57w99l5	MAGP Salud y Relax	magp-salud-y-relax	\N	\N	\N	\N	Sabadell	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-12 14:20:15.75	2026-12-12 13:34:01.426	2026-12-12 14:59:58.898	Sabadell	ES	08207	Barcelona	Av. de Matadepera, 3 4°2°	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-12 13:34:01.363	2.3	\N	\N	f	t	f	f	\N	cus_VnRKBupPrtlU2m	t	2026-12-12 14:59:58.898	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS,SERVICES}
 \.
 
 
@@ -1026,6 +1030,7 @@ COPY "public"."PhysicalShop" ("id", "sellerId", "slug", "name", "status", "sells
 cmxanoqqa000407kzxvjonlik	cmxanoqpt000307kzmvo9une2	doitwithalba-badalona	Doitwithalba	ACTIVE	f		08915	Badalona	Barcelona	ES	080155	13	41.465351	2.251173	41.465351	2.251173	GEOCODER	\N	{"fri": [{"open": "10:00", "close": "20:00"}], "mon": [{"open": "10:00", "close": "20:00"}], "sat": [{"open": "10:00", "close": "14:00"}], "sun": [{"open": "10:00", "close": "14:00"}], "thu": [{"open": "10:00", "close": "20:00"}], "tue": [{"open": "10:00", "close": "20:00"}], "wed": [{"open": "10:00", "close": "20:00"}]}	\N	34644437019	https://www.doitwithalba.es/	https://www.instagram.com/doitwithalba/	Soc l’Alba, entrenadora personal amb un màster en Entrenament, Nutrició i Salut de la Dona. Acompanyo dones que volen guanyar força, sentir-se més segures entrenant i incorporar hàbits saludables al seu dia a dia. Partim d’on ets ara i adaptem l’entrenament al teu nivell, als teus objectius i al temps que tens.	\N	\N	{}	{}	2026-12-06 09:10:45.861	\N	2026-12-05 16:57:54.448	2026-12-06 09:10:45.902	[]	f	albagasparlopez@gmail.com	PROFESSIONAL	f	f	t	\N	Entrenament de força i salut de la dona	personalTraining	\N	{"entrenament online","entrenament a casa","entrenament al gimnàs","rutina de gimnàs","pla d’entrenament personalitza","entrenament per a principiants","tècnica d’exercicis","guanyar massa muscular",tonificació,"recomposició corporal","entrenament de glutis","entrenament de cames","hàbits alimentaris","cicle menstrual",menopausa}	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796548228/cangerard/stores/xysy9resjuaedlm2fobz.jpg
 cmxajpyr7000102p4pysgshrs	cmxajpyqp000002p4xstrc7ua	negdicat-corro-d-avall	NEGDICAT	ACTIVE	f		08520	Corró d'Avall	Barcelona	ES	080863	41	41.649595	2.312851	41.649595	2.312851	GEOCODER	\N	{"fri": [{"open": "10:00", "close": "19:00"}], "mon": [{"open": "10:00", "close": "19:00"}], "sat": [], "sun": [], "thu": [{"open": "10:00", "close": "19:00"}], "tue": [{"open": "10:00", "close": "19:00"}], "wed": [{"open": "10:00", "close": "19:00"}]}	Horari flexible	34667717567	https://serveis.cat/	https://www.instagram.com/catmercat.cat/	El creador de CATMercat i ServeisCAT no podia faltar al mapa, oi?\n\nFaig eines digitals de tota mena. Si vols saber-ne més, pregunta'm. :-)	\N	\N	{}	{https://res.cloudinary.com/gerardcsaperas/image/upload/v1796487518/cangerard/stores/lrweffgdnf7zq7hc8rre.jpg,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796487509/cangerard/stores/locjlb4efv3al8owmjjr.jpg,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796487511/cangerard/stores/idnys9i1nvvfxpax1pji.jpg,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796487512/cangerard/stores/e9lp9ypqrnshn9l8ozo8.jpg,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796487514/cangerard/stores/soxjxirmnqqmi7apbiv2.jpg,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796487516/cangerard/stores/k0uqqqbeuqrm04vxymxa.jpg}	2026-12-05 15:23:25.321	\N	2026-12-05 15:06:53.089	2026-12-05 16:20:43.134	[]	f	gerard@catmercat.cat	PROFESSIONAL	f	f	t	\N	\N	software	\N	{software,programació,desenvolupament,aplicacions,app,web}	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796487573/cangerard/stores/b8q3nntazhwfr1kp39pv.png
 cmxdel0wb000a08jj2sh8ukep	cmxdel0vw000908jjhz7zky0q	tan-panxus-olot	Tan Panxus	ACTIVE	f	Carrer del Pare Roca, 6, baixos 3	17800	Olot	Girona	ES	171143	19	42.184799	2.486924	42.184799	2.486924	GEOCODER	2026-12-07 16:26:49.175	{"fri": [{"open": "09:00", "close": "13:00"}, {"open": "16:30", "close": "20:00"}], "mon": [{"open": "09:00", "close": "13:00"}, {"open": "16:30", "close": "20:00"}], "sat": [{"open": "10:00", "close": "13:00"}, {"open": "17:00", "close": "20:00"}], "sun": [], "thu": [{"open": "09:00", "close": "13:00"}, {"open": "16:30", "close": "20:00"}], "tue": [{"open": "09:00", "close": "13:00"}, {"open": "16:30", "close": "20:00"}], "wed": [{"open": "09:00", "close": "13:00"}, {"open": "16:30", "close": "20:00"}]}	Obert amb normalitat els festius d'obertura permesa	34619058943	\N	https://www.instagram.com/tanpanxusolot/	Tan Panxus · Cura i benestar animal a Olot 🐾\nA Tan Panxus cuidem els animals amb empatia, respectant el seu ritme, les seves necessitats i la seva manera de comunicar-se. El seu benestar és la nostra prioritat.\n\nQuè oferim?\n✂️ Perruqueria canina empàtica de baix estrès, adaptada a cada gos, amb paciència i respecte.\n🏡 Guarderia canina amb atenció propera i respectuosa.\n🦴 Venda d’alimentació i complements, amb assessorament segons les necessitats del teu animal.\n🐾 Servei informatiu de primera orientació sobre cures auxiliars veterinàries, nutrició i psicologia i comportament caní. T’ajudem a resoldre dubtes quotidians i t’orientem sobre quan acudir a un especialista, sense substituir l’atenció veterinària ni els diagnòstics o tractaments professionals.\n📚 Cursos de perruqueria canina i tallers per a cuidadors, per aprendre a cuidar-los i comprendre’ls millor.\n\nEns agrada escoltar-te i compartir coneixements perquè puguis cuidar el teu company amb més confiança\n📍 Vine a conèixe'ns🐾	\N	\N	{}	{https://res.cloudinary.com/gerardcsaperas/image/upload/v1796667909/cangerard/stores/wqducwzp197ept21kisd.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796667943/cangerard/stores/qxgnuwkaekty3qzhlld8.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796667950/cangerard/stores/zagpymei6i3ycu3jiw0z.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796667962/cangerard/stores/jpqo4udzten1hnsb6yl6.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796667983/cangerard/stores/eo48nxvmexqusyqbehmk.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796668033/cangerard/stores/cwvnwehkvin9cvm4suuw.webp}	2026-12-07 16:26:49.584	\N	2026-12-07 15:06:22.997	2026-12-09 08:02:34.275	[]	f	tanpanxus@gmail.com	PROFESSIONAL	t	t	t	25	Empatia i benestar caní i felí	petGrooming	\N	{"benestar caní","nutrició canina","alimentació canina","guarderia canina","psicologia canina","auxiliar veterinària","curs perruqueria canina","tallers benestar caní"}	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796660658/cangerard/stores/nhrlat75giz8advqsiwx.png
+cmxkghib4000a07jsa8lxfib0	cmxkghiaa000707jsuzhyc54k	magp-salud-y-relax-sabadell	MAGP Salud y Relax	ACTIVE	f	Av. de Matadepera, 3	08207	Sabadell	Barcelona	ES	081878	40	41.563049	2.090802	41.563049	2.090802	GEOCODER	2026-12-12 15:14:38.382	{"fri": [], "mon": [], "sat": [], "sun": [], "thu": [], "tue": [], "wed": []}	Amb cita prèvia	34656364602	\N	https://www.instagram.com/magpsaludyrelax/	MAGP Salud y Relax és un espai de teràpia holística a Sabadell.\n\nT'hi ofereixen sessions de reiki, massatges relaxants i neteges energètiques, pensades per desconnectar i dedicar-te una estona.\n\nLes sessions són amb cita prèvia. Per demanar hora, escriu per WhatsApp o per Instagram.\n\nTambé fan sabons artesans de glicerina, amb el color i la fragància que triïs, per regalar o per a esdeveniments.	MAGP Salud y Relax es un espacio de terapia holística en Sabadell.\n\nOfrece sesiones de reiki, masajes relajantes y limpiezas energéticas, pensadas para desconectar y dedicarte un rato.\n\nLas sesiones son con cita previa. Para pedir hora, escribe por WhatsApp o por Instagram.\n\nTambién elabora jabones artesanos de glicerina, con el color y la fragancia que elijas, para regalar o para eventos.	MAGP Salud y Relax is a holistic therapy space in Sabadell.\n\nIt offers reiki sessions, relaxing massages and energy cleansing, a time to switch off and look after yourself.\n\nSessions are by appointment. To book, send a message on WhatsApp or Instagram.\n\nIt also makes handmade glycerine soaps in the colour and scent you choose, as gifts or for events.	{}	{}	2026-12-12 15:05:27.421	\N	2026-12-12 13:34:01.426	2026-12-12 15:14:38.397	[]	f	\N	PROFESSIONAL	f	t	f	\N	Teràpia holística: reiki, massatges relaxants i neteges energètiques	massage	\N	{reiki,"massatge relaxant","masaje relajante","relaxing massage","teràpia holística","neteja energètica","limpieza energética","terapia alternativa",relaxació,relajación,"sabó artesà","jabón artesano",massatgista,masajista}	https://res.cloudinary.com/gerardcsaperas/image/upload/v1797087926/cangerard/stores/professional-cmxkghiaa000707jsuzhyc54k-logo.png
 cmxg2iaij000908kw3zjbywa9	cmxg2iahs000508kwnoicft3w	la-temptacio-avinyo	La Temptació	ACTIVE	f		08279	Avinyó	Barcelona	ES	080121	07	41.860338	1.976576	41.860338	1.976576	\N	\N	{"fri": [{"open": "17:00", "close": "20:00"}], "mon": [{"open": "17:00", "close": "20:00"}], "sat": [], "sun": [], "thu": [{"open": "17:00", "close": "20:00"}], "tue": [{"open": "17:00", "close": "20:00"}], "wed": [{"open": "17:00", "close": "20:00"}]}	Horari d'encàrrecs per telèfon i WhatsApp. Dissabte i diumenge, només entregues.	34605648138	https://www.latemptacio.cat/	https://www.instagram.com/la.temptacio.pastissos/	Pastisseria creativa per encàrrec a Avinyó (Bages). La Montse Pont fa pastissos personalitzats, cupcakes, galetes, cake pops, pastissos de formatge i postres per a esdeveniments, a mà i a l'obrador.\n\nCada pastís personalitzat es dissenya amb tu sobre paper abans de fer-lo, i tries el sabor: red velvet, xocolata, pastanaga i nous, colibrí, mango i maracujà… Cal encarregar-lo amb 15 a 21 dies d'antelació.\n\nEntrega a domicili gratuïta a Avinyó; fora del poble, pactem un punt d'entrega o fem el lliurament amb transport, amb cost. També el pots recollir a l'obrador amb cita: no és obert al públic.	Pastelería creativa por encargo en Avinyó (Bages). Montse Pont hace tartas personalizadas, cupcakes, galletas, cake pops, tartas de queso y postres para eventos, a mano y en su obrador.\n\nCada tarta personalizada se diseña contigo sobre papel antes de hacerla, y eliges el sabor: red velvet, chocolate, zanahoria y nueces, colibrí, mango y maracuyá… Hay que encargarla con 15 a 21 días de antelación.\n\nEntrega a domicilio gratuita en Avinyó; fuera del pueblo, acordamos un punto de entrega o hacemos el envío con transporte, con coste. También puedes recogerla en el obrador con cita: no está abierto al público.	Creative made-to-order cakes in Avinyó (Bages, Catalonia). Montse Pont makes custom cakes, cupcakes, cookies, cake pops, cheesecakes and desserts for events, by hand in her own kitchen.\n\nEach custom cake is designed with you on paper before it is baked, and you pick the flavour: red velvet, chocolate, carrot and walnut, hummingbird, mango and passion fruit… Order 15 to 21 days ahead.\n\nFree home delivery in Avinyó; elsewhere, an agreed meeting point or delivery at extra cost. Pick-up at the kitchen by appointment: it is not open to the public.	{}	{https://res.cloudinary.com/gerardcsaperas/image/upload/v1796818383/cangerard/products/imports/la-temptacio/pastis-personalitzat-per-encarrec-3ef34cf60b.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796818385/cangerard/products/imports/la-temptacio/pastis-personalitzat-per-encarrec-9eee2ea62d.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796818384/cangerard/products/imports/la-temptacio/pastis-personalitzat-per-encarrec-36be7e7dd6.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796818386/cangerard/products/imports/la-temptacio/cupcakes-capsa-9885b9707a.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796818387/cangerard/products/imports/la-temptacio/galetes-capsa-15-1be6fade78.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796818389/cangerard/products/imports/la-temptacio/cakepops-0f82d1d476.webp}	2026-12-10 09:10:16.72	\N	2026-12-09 11:51:38.577	2026-12-10 09:10:16.72	[]	f	info@latemptacio.cat	PROFESSIONAL	t	f	f	25	Pastissos personalitzats, cupcakes i galetes	pastry	\N	{pastisseria,pastelería,pastissos,tartas,"pastís d'aniversari","tarta de cumpleaños","pastís de casament","tarta de boda",cupcakes,galetes,"cake pops",reposteria,"pastissos personalitzats","postres per a esdeveniments",Bages}	\N
 cmxedu7rk000408jyyj8nwkwv	cmxedu7r6000308jyu7tgu2q5	plana-fisioterapia-osteopatia-granollers	PLANA Fisioteràpia · Osteopatia	ACTIVE	f	Carrer d'Anníbal, 28	08401	Granollers	Barcelona	ES	080961	41	41.60679	2.284394	41.60679	2.284394	GEOCODER	2026-12-08 08:17:42.444	{"fri": [{"open": "09:00", "close": "21:00"}], "mon": [{"open": "09:00", "close": "21:00"}], "sat": [], "sun": [], "thu": [{"open": "09:00", "close": "21:00"}], "tue": [{"open": "09:00", "close": "21:00"}], "wed": [{"open": "09:00", "close": "21:00"}]}	Cita prèvia	34678780159	https://planafisio.com/	https://www.instagram.com/planafisio/	Som un centre de fisioteràpia i osteopatia situat a Granollers, especialitzat en el tractament del dolor i la recuperació de la salut i la mobilitat.\n\nTreballem des d’una visió integral i personalitzada, combinant la teràpia manual, l’exercici terapèutic i la tecnologia més avançada, com les ones de xoc, la radiofreqüència i la magnetoteràpia superinductiva.\n\nTractem dolor crònic, dolor d’esquena i cervical, lumbàlgia, ciàtica, tendinitis, fasciïtis plantar i bruxisme (ATM). També fem punció seca i massatge terapèutic.\n\nApostem per una fisioteràpia de proximitat, rigorosa i humana, amb el català com a llengua habitual d’atenció i comunicació amb els nostres pacients.\n\nEl nostre objectiu és ajudar-te a entendre el teu cos, recuperar el benestar i millorar la teva qualitat de vida.\n\n**Tractaments clars. Resultats consistents.**\n\nwww.planafisio.com	Somos un centro de fisioterapia y osteopatía en Granollers, especializado en el tratamiento del dolor y la recuperación de la salud y la movilidad.\n\nTrabajamos con una visión integral y personalizada que combina terapia manual, ejercicio terapéutico y la tecnología más avanzada: ondas de choque, radiofrecuencia y magnetoterapia superinductiva.\n\nTratamos dolor crónico, dolor de espalda y cervical, lumbalgia, ciática, tendinitis, fascitis plantar y bruxismo (ATM). También hacemos punción seca y masaje terapéutico.\n\nApostamos por una fisioterapia de proximidad, rigurosa y humana, con el catalán como lengua habitual de atención y comunicación con nuestros pacientes.\n\nQueremos ayudarte a entender tu cuerpo, recuperar el bienestar y mejorar tu calidad de vida.\n\n**Tratamientos claros. Resultados consistentes.**\n\nwww.planafisio.com	We are a physiotherapy and osteopathy clinic in Granollers (Barcelona), specialising in pain treatment and in recovering health and mobility.\n\nWe work with a whole-body, personalised approach that combines manual therapy, therapeutic exercise and advanced technology: shockwave therapy, radiofrequency and super-inductive magnetic therapy.\n\nWe treat chronic pain, back and neck pain, low back pain, sciatica, tendinitis, plantar fasciitis and bruxism (TMJ). We also offer dry needling and therapeutic massage.\n\nWe believe in close, rigorous and human physiotherapy, with Catalan as the everyday language we use with our patients.\n\nOur aim is to help you understand your body, feel well again and improve your quality of life.\n\n**Clear treatments. Consistent results.**\n\nwww.planafisio.com	{}	{https://res.cloudinary.com/gerardcsaperas/image/upload/v1796717852/cangerard/stores/rlsfeiaogrvyuv1fgeol.jpg,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796717853/cangerard/stores/qcrzlblnntm4hxnrcckv.jpg,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796717854/cangerard/stores/jilhxy03rw95tcgguvlj.jpg,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796717855/cangerard/stores/wcgihja1wcorerbgrdn6.jpg,https://res.cloudinary.com/gerardcsaperas/image/upload/v1796717857/cangerard/stores/husrzpythkvw5t7reis9.jpg}	2026-12-08 08:17:42.733	\N	2026-12-08 07:33:18.335	2026-12-08 17:12:52.929	[]	f	info@planafisio.com	PROFESSIONAL	f	t	f	\N	Fisioteràpia integrativa avançada	physiotherapy	\N	{"fisioterapeuta i osteòpata","mal d'esquena i lumbago","mal de coll i cervicals","dolor d'espatlla i genoll","epicondilitis i maluc","contractures i sobrecàrregues","tendinopatia i calcificacions","cefalees i migranyes","fibromiàlgia i artrosi","punts gallet i miofascial","diatèrmia tecar magrex","recuperació postoperatòria","rehabilitació de lesions","dolor mandibular","masaje y punción seca"}	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796717752/cangerard/stores/mwf6xbzsbruttu6rxa9m.jpg
 cmxg3an6c000407jkluaturxz	cmxg3an5z000307jkm845n3fj	servei-test-esborrar-granollers	servei test esborrar	DRAFT	f		08401	Granollers	Barcelona	ES	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	{}	{}	\N	\N	2026-12-09 12:13:41.393	2026-12-09 12:13:41.393	[]	f	\N	PROFESSIONAL	f	f	f	\N	\N	\N	\N	{}	\N
@@ -12344,6 +12349,10 @@ cmxj9bif2000i08k1lakdus4y	cmxj9bie2000e08k10c80udw0	MARKETING_EMAIL	t	Vull rebre
 cmxk14wyi000208l66a3yzr8n	cmxk14wwv000008l654keavu7	PRIVACY_NOTICE	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	83.41.101.143	2026-12-12 06:24:19.615
 cmxk14wyi000308l6562kimv8	cmxk14wwv000008l654keavu7	BUYER_TERMS	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	83.41.101.143	2026-12-12 06:24:19.615
 cmxk14wyi000408l60zb6j98f	cmxk14wwv000008l654keavu7	MARKETING_EMAIL	t	Vull rebre per correu les novetats de CATMercat (opcional). Me’n puc donar de baixa quan vulgui.	ca	83.41.101.143	2026-12-12 06:24:19.615
+cmxkg9b10000207jsqvfxx468	cmxkg9azm000007jsk57w99l5	PRIVACY_NOTICE	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	178.57.164.228	2026-12-12 13:27:38.722
+cmxkg9b10000307js3q1i483j	cmxkg9azm000007jsk57w99l5	BUYER_TERMS	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	178.57.164.228	2026-12-12 13:27:38.722
+cmxkg9b10000407js07cv8ym1	cmxkg9azm000007jsk57w99l5	MARKETING_EMAIL	t	Vull rebre per correu les novetats de CATMercat (opcional). Me’n puc donar de baixa quan vulgui.	ca	178.57.164.228	2026-12-12 13:27:38.722
+cmxkghibm000b07jsh3v5uuwf	cmxkg9azm000007jsk57w99l5	SELLER_TERMS	t	Accepto les condicions de venedor i la política de productes prohibits, i declaro que soc un professional donat d'alta i que els meus productes compleixen algun dels criteris de vinculació amb Catalunya. [v2.3]	ca	178.57.164.228	2026-12-12 13:34:01.475
 \.
 
 
@@ -12415,6 +12424,8 @@ cmwygorz9000008jttqkzm1mk	PRESS	Vince	vince@catmercat.cat	Contacta amb CATMercat
 cmx7sngsi000107jncwojehpj	CAREERS	Jake	jake@catmercat.cat	Contacta amb CATMercat · CATMercat	Hello there \r\n\r\nLooking to improve your posture and live a healthier life? Our Medico Postura™ Body Posture Corrector is here to help!\r\n\r\nExperience instant posture improvement with Medico Postura™. This easy-to-use device can be worn anywhere, anytime – at home, work, or even while you sleep.\r\n\r\nMade from lightweight, breathable fabric, it ensures comfort all day long.\r\n\r\nGrab it today at a fantastic 60% OFF: https://medicopostura.com\r\n\r\nPlus, enjoy FREE shipping for today only!\r\n\r\nDon't miss out on this amazing deal. Get yours now and start transforming your posture!\r\n\r\nAll the best, \r\n\r\nJake	ca	\N	f	\N	2026-12-03 16:53:34.531
 cmxclqm3p000008jw483pn7ln	PRESS	Caren	caren.decoteau@msn.com	catmercat.cat on Instagram	Hi,\r\n\r\nI took a quick look at catmercat.cat and thought I’d reach out.\r\n\r\nWe recently built a free Instagram report tool that analyzes account performance and growth potential — feel free to run your page through it if you're curious where you stand.\r\n\r\nIf you like what you see, our team helps businesses organically grow their Instagram presence with real, targeted followers—100% manual work, no bots. We’ve grown over 800 accounts since 2020.\r\n\r\nNot on Instagram yet? We can set up a new profile for you and grow it from the start.\r\n\r\nYou'll find the free report here:\r\nhttps://instagrow.business/\r\n\r\nBest,\r\nCaren\r\n\r\nIf you're not interested, unsubscribe here and we won't contact you again:\r\nhttps://instagrow.business/unsubscribe.php?d=catmercat.cat	ca	\N	f	\N	2026-12-07 01:38:54.949
 cmxfq9eja000008lfjspn846v	GENERAL	Daniel Laguna	comercial@tecneplas.com	consulta	Buenos días, somos una empresa catalana que somos además la única en toda la peninsula que se dedica a la fabricación integra de cruces de farmacia en sus instalaciones. Y quería consultarles si esta pagina que ustedes tienen es gratuita salir, conlleva un coste, como funciona...\r\nGracias.	ca	\N	f	\N	2026-12-09 06:08:48.599
+cmxkgmcuk000107jwb8yks928	SELLER_SUPPORT	MAGP Salud y Relax	dulceria.marian@gmail.com	Suscripció i venda	Acabo de pagar 12 euros, això només és per subscriure's? Per poder vendre he de pagar 12 € més?	ca	cmxkg9azm000007jsk57w99l5	f	\N	2026-12-12 13:37:47.66
+cmxkpunib000007junsr9k5df	GENERAL	Nuria	nuria.quintana@bcninternationalmk.com	Noticia sobre Cangerard en más de 50 periódicos	Buenas, soy Nuria.\r\n\r\nEstamos interesados en publicar una noticia sobre Cangerard en los periódicos digitales con los que trabajamos, son más de 50.\r\n\r\nTe cuento cómo funciona: nuestros periodistas escriben la noticia, tú solo apruebas el texto, y en 3 días está publicada. Y va garantizado.\r\n\r\nTe lo proponemos ahora porque hoy quienes deciden son Google y ChatGPT: cuando alguien busca lo que haces, son ellos los que eligen qué empresas ponen arriba y cuáles recomiendan, y lo eligen leyendo la prensa. Con los periódicos hablando de Cangerard, sales tú: arriba en Google y recomendado por ChatGPT. Y al final eso es lo que cuenta: que te encuentren cuando te buscan, que vean prensa y que te llamen a ti.\r\n\r\nTrabajamos con tarifas desde 99 euros, con garantía de devolución por resultados.\r\n\r\n¿Me pasas un teléfono? Te lo explico en 5 minutos.\r\n\r\nSaludos,\r\nNuria\r\n\r\nPD: si no os interesa, con un «no» me basta y no insisto.	ca	\N	f	\N	2026-12-12 17:56:11.267
 \.
 
 
@@ -12599,17 +12610,12 @@ COPY "public"."ExperienceRedemption" ("id", "code", "orderId", "orderItemId", "p
 
 COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "updatedAt") FROM stdin;
 1726555852146114	2026-12-10 16:47:30	2026-12-10 17:06:05.31
-1780989712984920	2026-12-10 16:47:21	2026-12-10 17:06:05.31
 1821145392333783	2026-12-10 16:44:59	2026-12-10 17:06:05.31
-2216663918887702	2026-12-10 16:44:15	2026-12-10 17:06:05.31
 1177493488109635	2026-12-10 16:43:49	2026-12-10 17:06:05.31
-1155542453984237	2026-12-10 16:43:40	2026-12-10 17:06:05.31
 2821021944983365	2026-12-10 16:43:32	2026-12-10 17:06:05.31
-1520022146646870	2026-12-10 15:56:45	2026-12-10 17:06:05.31
 1141675685518225	2026-12-10 12:28:52	2026-12-10 17:06:05.31
 2780211542435766	2026-12-10 12:20:30	2026-12-10 17:06:05.31
 2401521310667564	2026-12-10 11:24:21	2026-12-10 17:06:05.31
-1513866017093204	2026-12-10 10:44:39	2026-12-10 17:06:05.31
 1554102170105614	2026-12-10 07:51:31	2026-12-10 17:06:05.31
 1582908000550481	2026-12-10 07:45:53	2026-12-10 17:06:05.31
 2635981290233702	2026-12-09 22:17:07	2026-12-10 17:06:05.31
@@ -12627,9 +12633,7 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1670539564615885	2026-12-09 17:37:01	2026-12-10 17:06:05.31
 1063946493398836	2026-12-09 17:27:56	2026-12-10 17:06:05.31
 1638146657636009	2026-12-09 15:47:55	2026-12-10 17:06:05.31
-4810932662564153	2026-12-09 15:28:21	2026-12-10 17:06:05.31
 4611953479061190	2026-12-09 15:27:18	2026-12-10 17:06:05.31
-2431988140958331	2026-12-09 15:21:48	2026-12-10 17:06:05.31
 2162649937687570	2026-12-09 15:14:25	2026-12-10 17:06:05.31
 4267250660075920	2026-12-09 12:27:48	2026-12-10 17:06:05.31
 2440342373375222	2026-12-09 12:27:32	2026-12-10 17:06:05.31
@@ -12716,6 +12720,9 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1721992016296986	2026-12-08 17:35:53	2026-12-10 17:06:11.929
 903263572848478	2026-12-08 17:35:45	2026-12-10 17:06:11.929
 1824625838829408	2026-12-08 17:35:41	2026-12-10 17:06:11.929
+4810932662564153	2026-12-11 18:27:39	2026-12-12 13:18:49.464
+1780989712984920	2026-12-11 13:37:07	2026-12-12 13:18:49.464
+1513866017093204	2026-12-10 18:31:31	2026-12-12 13:18:55.117
 40495599330084800	2026-12-08 17:35:38	2026-12-10 17:06:11.929
 2072647146780167	2026-12-08 17:35:30	2026-12-10 17:06:11.929
 1696417522020267	2026-12-08 17:35:21	2026-12-10 17:06:11.929
@@ -12740,18 +12747,10 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1168250555996613	2026-12-08 17:32:30	2026-12-10 17:06:11.929
 1198699092488865	2026-12-08 17:32:21	2026-12-10 17:06:11.929
 4261079287486326	2026-12-08 17:16:36	2026-12-10 17:06:11.929
-1469758786226220	2026-12-08 17:06:08	2026-12-10 17:06:11.929
-1876869886670420	2026-12-08 17:05:04	2026-12-10 17:06:11.929
-1749537330127639	2026-12-08 17:04:28	2026-12-10 17:06:11.929
 4201682736628706	2026-12-08 16:58:52	2026-12-10 17:06:11.929
 1818364149373808	2026-12-08 16:28:57	2026-12-10 17:06:11.929
 1179836694426457	2026-12-08 15:53:16	2026-12-10 17:06:11.929
-1660211838797395	2026-12-08 09:55:50	2026-12-10 17:06:14.838
 1740348421097292	2026-12-08 09:53:45	2026-12-10 17:06:14.838
-2230726047838520	2026-12-08 09:53:31	2026-12-10 17:06:14.838
-2660889324384148	2026-12-08 09:53:04	2026-12-10 17:06:14.838
-1102030272861595	2026-12-08 09:52:37	2026-12-10 17:06:14.838
-904682852702031	2026-12-08 09:51:57	2026-12-10 17:06:14.838
 1854032319130728	2026-12-08 09:00:02	2026-12-10 17:06:14.838
 1477574053725594	2026-12-08 08:34:13	2026-12-10 17:06:14.838
 1061576333694666	2026-12-08 08:33:27	2026-12-10 17:06:14.838
@@ -12763,7 +12762,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1144111291559129	2026-12-08 08:03:21	2026-12-10 17:06:14.838
 1313247560991470	2026-12-08 08:01:42	2026-12-10 17:06:14.838
 2316643112211270	2026-12-08 08:01:08	2026-12-10 17:06:14.838
-1186899330957078	2026-12-08 08:00:59	2026-12-10 17:06:14.838
 1639618707377413	2026-12-08 08:00:50	2026-12-10 17:06:14.838
 3981728148636220	2026-12-08 07:58:44	2026-12-10 17:06:14.838
 1720267133006588	2026-12-08 07:58:35	2026-12-10 17:06:14.838
@@ -12784,10 +12782,8 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1039866088381832	2026-12-07 11:16:06	2026-12-10 17:06:14.838
 1551808980115505	2026-12-07 11:15:54	2026-12-10 17:06:14.838
 1835491937722448	2026-12-07 11:15:16	2026-12-10 17:06:14.838
-2257070481907665	2026-12-07 11:14:56	2026-12-10 17:06:14.838
 4676372155979344	2026-12-07 11:14:35	2026-12-10 17:06:14.838
 1482599360654304	2026-12-07 11:14:14	2026-12-10 17:06:14.838
-1480340694058031	2026-12-07 11:13:09	2026-12-10 17:06:14.838
 1477464330802651	2026-12-07 10:44:35	2026-12-10 17:06:14.838
 1502271281968369	2026-12-07 10:32:54	2026-12-10 17:06:14.838
 29500708629597028	2026-12-07 10:30:40	2026-12-10 17:06:14.838
@@ -12800,14 +12796,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1476187491386583	2026-12-07 09:40:03	2026-12-10 17:06:17.744
 30230827096518531	2026-12-07 09:39:53	2026-12-10 17:06:17.744
 2258236504729809	2026-12-07 09:39:44	2026-12-10 17:06:17.744
-1888084795773407	2026-12-07 09:27:34	2026-12-10 17:06:17.744
-1376638077796664	2026-12-07 09:27:11	2026-12-10 17:06:17.744
-1182620487498483	2026-12-07 09:15:00	2026-12-10 17:06:17.744
-4577408682527079	2026-12-07 09:14:36	2026-12-10 17:06:17.744
-1036321576195712	2026-12-07 09:13:22	2026-12-10 17:06:17.744
-1147939107842331	2026-12-07 09:11:03	2026-12-10 17:06:17.744
-2139765483347472	2026-12-07 09:10:18	2026-12-10 17:06:17.744
-1138891375592895	2026-12-07 09:09:44	2026-12-10 17:06:17.744
 1118889384247714	2026-12-07 09:08:54	2026-12-10 17:06:17.744
 1098633753211778	2026-12-07 08:00:48	2026-12-10 17:06:17.744
 1883529895982639	2026-12-07 08:00:22	2026-12-10 17:06:17.744
@@ -12818,7 +12806,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1445072567339859	2026-12-07 03:27:00	2026-12-10 17:06:17.744
 1845448396501574	2026-12-06 22:51:15	2026-12-10 17:06:17.744
 1516615436947645	2026-12-06 22:04:18	2026-12-10 17:06:17.744
-1340184501566952	2026-12-06 22:02:36	2026-12-10 17:06:17.744
 1308284741286993	2026-12-06 21:15:09	2026-12-10 17:06:17.744
 1335966184607009	2026-12-06 21:08:32	2026-12-10 17:06:17.744
 1007288832046280	2026-12-06 21:04:02	2026-12-10 17:06:17.744
@@ -12836,11 +12823,16 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1670792481372227	2026-12-06 21:02:38	2026-12-10 17:06:17.744
 1890695965291312	2026-12-06 21:02:35	2026-12-10 17:06:17.744
 1463850689206959	2026-12-06 21:02:00	2026-12-10 17:06:17.744
+1340184501566952	2026-12-10 21:47:00	2026-12-12 13:18:55.117
+1888084795773407	2026-12-10 19:58:14	2026-12-12 13:18:55.117
+4577408682527079	2026-12-10 19:57:21	2026-12-12 13:18:55.117
+1036321576195712	2026-12-10 19:57:02	2026-12-12 13:18:55.117
+1147939107842331	2026-12-10 19:56:43	2026-12-12 13:18:55.117
+1138891375592895	2026-12-10 19:56:05	2026-12-12 13:18:55.117
 1185843343992905	2026-12-06 21:01:51	2026-12-10 17:06:17.744
 968986799425551	2026-12-06 21:01:44	2026-12-10 17:06:17.744
 1968318904134795	2026-12-06 21:01:37	2026-12-10 17:06:17.744
 1166271299699812	2026-12-06 21:01:30	2026-12-10 17:06:17.744
-2042500029772099	2026-12-06 21:01:23	2026-12-10 17:06:17.744
 1157918623759284	2026-12-06 21:01:15	2026-12-10 17:06:17.744
 1150102770895492	2026-12-06 21:01:08	2026-12-10 17:06:17.744
 29474806832140755	2026-12-06 21:00:46	2026-12-10 17:06:17.744
@@ -12884,7 +12876,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 2317893182390468	2026-12-06 19:42:22	2026-12-10 17:06:20.393
 1142198525086252	2026-12-06 19:42:14	2026-12-10 17:06:20.393
 1128852486442648	2026-12-06 19:41:59	2026-12-10 17:06:20.393
-2227217744872326	2026-12-06 19:41:51	2026-12-10 17:06:20.393
 1188131023644797	2026-12-06 19:41:44	2026-12-10 17:06:20.393
 1086669301053431	2026-12-06 19:41:36	2026-12-10 17:06:20.393
 1130471943124588	2026-12-06 19:41:29	2026-12-10 17:06:20.393
@@ -13030,7 +13021,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1497398299001402	2026-12-06 15:47:13	2026-12-10 17:06:29.813
 1575471284587235	2026-12-06 15:47:05	2026-12-10 17:06:29.813
 1430027045876841	2026-12-06 15:46:55	2026-12-10 17:06:29.813
-1294684882835025	2026-12-06 15:46:48	2026-12-10 17:06:29.813
 1867287260948426	2026-12-06 15:46:40	2026-12-10 17:06:29.813
 1152536810846766	2026-12-06 15:46:32	2026-12-10 17:06:29.813
 1874748157034074	2026-12-06 15:46:24	2026-12-10 17:06:29.813
@@ -13093,7 +13083,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1314537454163625	2026-12-06 13:47:27	2026-12-10 17:06:33.564
 1625442618780482	2026-12-06 13:47:12	2026-12-10 17:06:33.564
 1000841355946187	2026-12-06 13:47:08	2026-12-10 17:06:33.564
-1174711425099034	2026-12-06 13:47:00	2026-12-10 17:06:33.564
 1720674222796553	2026-12-06 13:46:53	2026-12-10 17:06:33.564
 29255654190794816	2026-12-06 13:46:45	2026-12-10 17:06:33.564
 29137787582510141	2026-12-06 13:46:36	2026-12-10 17:06:36.738
@@ -13287,7 +13276,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 3866244293518120	2026-12-05 08:29:54	2026-12-10 17:06:45.606
 2096159811098842	2026-12-04 07:46:41	2026-12-10 17:06:45.606
 1160869883327957	2026-12-04 06:55:37	2026-12-10 17:06:45.606
-1214306747927194	2026-12-04 06:52:41	2026-12-10 17:06:45.606
 1663929885461316	2026-12-04 06:52:32	2026-12-10 17:06:45.606
 1463515789279826	2026-12-04 06:52:24	2026-12-10 17:06:45.606
 1469718621325140	2026-12-04 06:51:33	2026-12-10 17:06:45.606
@@ -13301,14 +13289,7 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 3520176818164355	2026-12-03 12:07:28	2026-12-10 17:06:48.768
 1695038662152126	2026-12-03 08:25:57	2026-12-10 17:06:48.768
 2312414492992667	2026-12-03 08:25:48	2026-12-10 17:06:48.768
-1852512612502306	2026-12-03 07:11:31	2026-12-10 17:06:48.768
 1752324449875737	2026-12-03 07:11:21	2026-12-10 17:06:48.768
-1872110067441857	2026-12-03 07:11:00	2026-12-10 17:06:48.768
-2288281055362491	2026-12-03 07:09:18	2026-12-10 17:06:48.768
-1468932314868641	2026-12-03 07:08:56	2026-12-10 17:06:48.768
-1472500350972338	2026-12-03 07:08:46	2026-12-10 17:06:48.768
-1156685933771236	2026-12-03 07:08:35	2026-12-10 17:06:48.768
-2027616384586322	2026-12-03 07:07:47	2026-12-10 17:06:48.768
 1082867591442442	2026-12-03 06:46:42	2026-12-10 17:06:48.768
 1519406853369723	2026-12-02 21:05:04	2026-12-10 17:06:48.768
 1712001437252583	2026-12-02 20:27:48	2026-12-10 17:06:48.768
@@ -13316,6 +13297,7 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1768151415288045	2026-12-02 17:35:25	2026-12-10 17:06:48.768
 4622680871383496	2026-12-02 17:07:24	2026-12-10 17:06:48.768
 1089704050843665	2026-12-02 15:21:51	2026-12-10 17:06:48.768
+1472500350972338	2026-12-10 20:03:28	2026-12-12 13:18:55.117
 2217917949111839	2026-12-02 14:15:21	2026-12-10 17:06:48.768
 1721873452640012	2026-12-02 14:11:45	2026-12-10 17:06:48.768
 1509922747753723	2026-12-02 11:02:27	2026-12-10 17:06:48.768
@@ -13352,7 +13334,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 4104460759691325	2026-12-01 06:23:02	2026-12-10 17:06:51.387
 1854970235846097	2026-11-30 20:46:58	2026-12-10 17:06:51.387
 1423780732899181	2026-11-30 20:37:05	2026-12-10 17:06:51.387
-2398719260881887	2026-11-30 19:43:41	2026-12-10 17:06:51.387
 1058425957286093	2026-11-30 17:34:52	2026-12-10 17:06:51.387
 2030429624319474	2026-11-30 14:52:27	2026-12-10 17:06:51.387
 1001293469370345	2026-11-30 13:04:41	2026-12-10 17:06:51.387
@@ -13407,7 +13388,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 2316167729168028	2026-11-28 16:22:38	2026-12-10 17:06:54.616
 1215700647794685	2026-11-28 16:16:08	2026-12-10 17:06:54.616
 2414646162440985	2026-11-28 16:15:39	2026-12-10 17:06:54.616
-1467144862197469	2026-11-28 16:14:44	2026-12-10 17:06:54.616
 890751904129500	2026-11-28 15:55:52	2026-12-10 17:06:54.616
 1778336033248304	2026-11-28 15:55:25	2026-12-10 17:06:54.616
 1892304165278244	2026-11-28 15:49:08	2026-12-10 17:06:54.616
@@ -13429,7 +13409,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1488153426595119	2026-11-27 13:20:58	2026-12-10 17:06:54.616
 1824771128785581	2026-11-27 08:43:12	2026-12-10 17:06:54.616
 1704707834771948	2026-11-27 08:42:41	2026-12-10 17:06:54.616
-4564887707099512	2026-11-27 08:29:45	2026-12-10 17:06:54.616
 1592335002915266	2026-11-27 08:20:57	2026-12-10 17:06:54.616
 1139076538949270	2026-11-27 08:19:35	2026-12-10 17:06:54.616
 1164600132883588	2026-11-27 07:10:19	2026-12-10 17:06:54.616
@@ -13451,14 +13430,11 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 29655819484055286	2026-11-26 23:26:38	2026-12-10 17:06:57.802
 2226848794908351	2026-11-26 21:29:30	2026-12-10 17:06:57.802
 2222879265108430	2026-11-26 18:53:08	2026-12-10 17:06:57.802
-1514296500802721	2026-11-26 18:30:30	2026-12-10 17:06:57.802
 1446211847501084	2026-11-26 18:15:29	2026-12-10 17:06:57.802
-1645251503292452	2026-11-26 15:30:40	2026-12-10 17:06:57.802
 1882444426202868	2026-11-26 14:25:30	2026-12-10 17:06:57.802
 2042045869800370	2026-11-26 12:08:58	2026-12-10 17:06:57.802
 1152041497742621	2026-11-26 12:08:23	2026-12-10 17:06:57.802
 3044382472568819	2026-11-26 11:54:24	2026-12-10 17:06:57.802
-1200084525708268	2026-11-26 08:59:44	2026-12-10 17:06:57.802
 1679904950494486	2026-11-26 08:49:00	2026-12-10 17:06:57.802
 1012253601430528	2026-11-26 06:59:27	2026-12-10 17:06:57.802
 2349693205598660	2026-11-26 06:58:54	2026-12-10 17:06:57.802
@@ -13509,7 +13485,6 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1538844031430208	2026-11-24 07:07:38	2026-12-10 17:07:01.706
 1028990826276961	2026-11-24 07:07:27	2026-12-10 17:07:01.706
 2642109369637980	2026-11-24 07:07:08	2026-12-10 17:07:01.706
-2508040919606541	2026-11-23 21:12:43	2026-12-10 17:07:01.706
 999769812772607	2026-11-23 19:36:32	2026-12-10 17:07:01.706
 1197861529852173	2026-11-23 19:34:34	2026-12-10 17:07:01.706
 29584137904532278	2026-11-23 11:25:20	2026-12-10 17:07:01.706
@@ -13556,6 +13531,7 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1848003336438183	2026-11-22 07:55:33	2026-12-10 17:07:05.284
 1602810538549107	2026-11-22 07:54:40	2026-12-10 17:07:05.284
 1504919604954911	2026-11-22 07:53:33	2026-12-10 17:07:05.284
+1645251503292452	2026-12-10 20:06:38	2026-12-12 13:18:55.117
 1668294254973987	2026-11-22 07:26:37	2026-12-10 17:07:05.284
 4631968750412479	2026-11-21 16:54:52	2026-12-10 17:07:05.284
 1498251735744094	2026-11-21 13:45:15	2026-12-10 17:07:05.284
@@ -13777,23 +13753,16 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 1484537776331781	2026-06-08 05:07:11	2026-12-10 17:07:21.442
 2393946544516761	2026-06-06 11:42:03	2026-12-10 17:07:21.442
 1864294414890317	2026-06-05 08:04:52	2026-12-10 17:07:21.442
-2245382846863369	2026-12-10 17:13:13	2026-12-10 17:15:37.571
-29138695385801921	2026-12-10 17:11:21	2026-12-10 17:15:37.571
-3023864807981581	2026-12-10 17:11:14	2026-12-10 17:15:37.571
-1977969149846855	2026-12-10 17:11:06	2026-12-10 17:15:37.571
-1183757560834828	2026-12-10 17:10:59	2026-12-10 17:15:37.571
-1156793916932182	2026-12-10 17:10:52	2026-12-10 17:15:37.571
-1672481584372256	2026-12-10 17:10:44	2026-12-10 17:15:37.571
-2214657312593507	2026-12-10 17:10:36	2026-12-10 17:15:37.571
-1695878628867515	2026-12-10 17:10:35	2026-12-10 17:15:37.571
-1188082050423075	2026-12-10 17:10:29	2026-12-10 17:15:37.571
-2737296746686140	2026-12-10 17:10:21	2026-12-10 17:15:37.571
-2219604375291970	2026-12-10 17:10:13	2026-12-10 17:15:37.571
-1915021543212781	2026-12-10 17:10:05	2026-12-10 17:15:37.571
-2101923833858458	2026-12-10 17:09:58	2026-12-10 17:15:37.571
-1474760810783360	2026-12-10 17:09:43	2026-12-10 17:15:37.571
-1143504348293323	2026-12-10 17:09:36	2026-12-10 17:15:37.571
-2617633052065661	2026-12-10 17:09:28	2026-12-10 17:15:37.571
+2617633052065661	2026-12-12 08:44:55	2026-12-12 13:18:49.464
+29138695385801921	2026-12-10 19:24:42	2026-12-12 13:18:55.117
+2214657312593507	2026-12-10 17:10:36	2026-12-12 13:18:59.158
+1695878628867515	2026-12-10 17:10:35	2026-12-12 13:18:59.158
+1188082050423075	2026-12-10 17:10:29	2026-12-12 13:18:59.158
+2219604375291970	2026-12-10 17:10:13	2026-12-12 13:18:59.158
+1915021543212781	2026-12-10 17:10:05	2026-12-12 13:18:59.158
+2101923833858458	2026-12-10 17:09:58	2026-12-12 13:18:59.158
+1474760810783360	2026-12-10 17:09:43	2026-12-12 13:18:59.158
+1143504348293323	2026-12-10 17:09:36	2026-12-12 13:18:59.158
 1103230966084622	2026-10-10 16:18:49	2026-12-10 17:07:15.825
 2547824579046275	2026-10-08 19:55:02	2026-12-10 17:07:15.825
 1823235795628619	2026-10-07 15:38:57	2026-12-10 17:07:15.825
@@ -13844,21 +13813,108 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 2355579048569869	2026-09-16 06:44:23	2026-12-10 17:07:15.825
 2140894059966034	2026-09-16 06:41:23	2026-12-10 17:07:15.825
 1142148615248700	2026-09-16 06:41:05	2026-12-10 17:07:15.825
-1910451789948076	2026-12-10 17:09:21	2026-12-10 17:15:37.571
-2217722582459408	2026-12-10 17:09:18	2026-12-10 17:15:37.571
-1133977639390413	2026-12-10 17:09:13	2026-12-10 17:15:37.571
-2388496918391069	2026-12-10 17:09:05	2026-12-10 17:15:37.571
-1158539499914312	2026-12-10 17:08:57	2026-12-10 17:15:37.571
-1189186120430495	2026-12-10 17:08:49	2026-12-10 17:15:37.571
-1871026347417455	2026-12-10 17:08:41	2026-12-10 17:15:37.571
-2698112224037101	2026-12-10 17:08:33	2026-12-10 17:15:37.571
-1827831101823250	2026-12-10 17:08:26	2026-12-10 17:15:37.571
-1600985188738154	2026-12-10 17:08:18	2026-12-10 17:15:37.571
-1690810569174406	2026-12-10 17:08:11	2026-12-10 17:15:37.571
-2236599660265442	2026-12-10 17:08:03	2026-12-10 17:15:37.571
-2678157435996463	2026-12-10 17:07:55	2026-12-10 17:15:37.571
 1965181791296906	2026-12-10 16:58:50	2026-12-10 17:15:37.571
 962446536799633	2026-12-10 16:50:32	2026-12-10 17:15:37.571
+2263756688358663	2026-12-12 12:25:22	2026-12-12 13:18:49.464
+1675002720778875	2026-12-12 12:08:31	2026-12-12 13:18:49.464
+1169778918789637	2026-12-12 12:07:34	2026-12-12 13:18:49.464
+1842004383670360	2026-12-12 12:07:04	2026-12-12 13:18:49.464
+1497676012325655	2026-12-12 12:06:30	2026-12-12 13:18:49.464
+31046976414889288	2026-12-12 12:05:57	2026-12-12 13:18:49.464
+3732524140243471	2026-12-12 12:03:36	2026-12-12 13:18:49.464
+1465066975790490	2026-12-12 12:02:59	2026-12-12 13:18:49.464
+2947526512281136	2026-12-12 12:02:24	2026-12-12 13:18:49.464
+1225629793368539	2026-12-12 12:01:48	2026-12-12 13:18:49.464
+1467144862197469	2026-12-12 11:57:06	2026-12-12 13:18:49.464
+2139765483347472	2026-12-12 11:56:58	2026-12-12 13:18:49.464
+1186899330957078	2026-12-12 11:56:50	2026-12-12 13:18:49.464
+1214306747927194	2026-12-12 11:56:42	2026-12-12 13:18:49.464
+2257070481907665	2026-12-12 11:56:35	2026-12-12 13:18:49.464
+2042500029772099	2026-12-12 09:01:24	2026-12-12 13:18:49.464
+1294684882835025	2026-12-12 08:04:10	2026-12-12 13:18:49.464
+4564887707099512	2026-12-11 21:41:20	2026-12-12 13:18:49.464
+2227217744872326	2026-12-11 19:23:11	2026-12-12 13:18:49.464
+1182620487498483	2026-12-11 19:12:41	2026-12-12 13:18:49.464
+1603620828189535	2026-12-11 18:18:57	2026-12-12 13:18:49.464
+1902595224503379	2026-12-11 18:18:06	2026-12-12 13:18:49.464
+1758607132564207	2026-12-11 18:16:52	2026-12-12 13:18:49.464
+1638267841387403	2026-12-11 18:15:56	2026-12-12 13:18:49.464
+1185281500699391	2026-12-11 18:14:57	2026-12-12 13:18:49.464
+2113158395993779	2026-12-11 18:13:04	2026-12-12 13:18:49.464
+2387268148795170	2026-12-11 18:12:00	2026-12-12 13:18:49.464
+1376638077796664	2026-12-11 18:11:12	2026-12-12 13:18:49.464
+1175716438263583	2026-12-11 18:10:22	2026-12-12 13:18:49.464
+1480340694058031	2026-12-11 18:09:20	2026-12-12 13:18:49.464
+1143621871911598	2026-12-11 18:08:55	2026-12-12 13:18:49.464
+2230726047838520	2026-12-11 18:05:40	2026-12-12 13:18:49.464
+2660889324384148	2026-12-11 18:05:29	2026-12-12 13:18:49.464
+1660211838797395	2026-12-11 18:05:19	2026-12-12 13:18:49.464
+904682852702031	2026-12-11 18:05:09	2026-12-12 13:18:49.464
+1469758786226220	2026-12-11 18:04:31	2026-12-12 13:18:49.464
+1876869886670420	2026-12-11 18:04:20	2026-12-12 13:18:49.464
+1102030272861595	2026-12-11 18:04:10	2026-12-12 13:18:49.464
+1749537330127639	2026-12-11 18:03:59	2026-12-12 13:18:49.464
+1200084525708268	2026-12-11 18:00:34	2026-12-12 13:18:49.464
+924258047443443	2026-12-11 18:00:15	2026-12-12 13:18:49.464
+2398719260881887	2026-12-11 16:43:19	2026-12-12 13:18:49.464
+1520022146646870	2026-12-11 12:42:40	2026-12-12 13:18:49.464
+2216663918887702	2026-12-11 08:01:24	2026-12-12 13:18:49.464
+1155542453984237	2026-12-11 07:55:24	2026-12-12 13:18:49.464
+2431988140958331	2026-12-11 06:24:33	2026-12-12 13:18:49.464
+1174711425099034	2026-12-10 20:44:47	2026-12-12 13:18:55.117
+2679803092486552	2026-12-10 20:36:16	2026-12-12 13:18:55.117
+1514296500802721	2026-12-10 20:06:02	2026-12-12 13:18:55.117
+1156685933771236	2026-12-10 20:03:00	2026-12-12 13:18:55.117
+2027616384586322	2026-12-10 20:02:39	2026-12-12 13:18:55.117
+1852512612502306	2026-12-10 20:02:19	2026-12-12 13:18:55.117
+1872110067441857	2026-12-10 20:01:57	2026-12-12 13:18:55.117
+2288281055362491	2026-12-10 20:01:33	2026-12-12 13:18:55.117
+1512136630822859	2026-12-12 13:18:34	2026-12-12 13:21:44.811
+1468932314868641	2026-12-10 20:01:13	2026-12-12 13:18:55.117
+2660942994378490	2026-12-10 19:48:08	2026-12-12 13:18:55.117
+2114463892536464	2026-12-10 19:47:24	2026-12-12 13:18:55.117
+4673355859562701	2026-12-10 19:46:37	2026-12-12 13:18:55.117
+1634899441742082	2026-12-10 19:45:57	2026-12-12 13:18:55.117
+1647195813755624	2026-12-10 19:44:41	2026-12-12 13:18:55.117
+1901772254592678	2026-12-10 19:44:07	2026-12-12 13:18:55.117
+2049719615692320	2026-12-10 19:43:31	2026-12-12 13:18:55.117
+1141207568725373	2026-12-10 19:42:58	2026-12-12 13:18:55.117
+1182074247620404	2026-12-10 19:42:14	2026-12-12 13:18:55.117
+2737296746686140	2026-12-10 18:03:54	2026-12-12 13:18:55.117
+2508040919606541	2026-12-10 17:36:39	2026-12-12 13:18:55.117
+2252901298972483	2026-12-10 17:17:33	2026-12-12 13:18:55.117
+2503881607047736	2026-12-10 17:17:26	2026-12-12 13:18:55.117
+1093833413669587	2026-12-10 17:17:18	2026-12-12 13:18:55.117
+1713422120292333	2026-12-10 17:17:11	2026-12-12 13:18:55.117
+1101796906223000	2026-12-10 17:17:03	2026-12-12 13:18:55.117
+1154732340883834	2026-12-10 17:17:01	2026-12-12 13:18:55.117
+1473696698207510	2026-12-10 17:16:55	2026-12-12 13:18:55.117
+2226727764722111	2026-12-10 17:16:48	2026-12-12 13:18:55.117
+2061482407855412	2026-12-10 17:16:40	2026-12-12 13:18:55.117
+1746949837139400	2026-12-10 17:16:32	2026-12-12 13:18:55.117
+1902341287570816	2026-12-10 17:16:17	2026-12-12 13:18:55.117
+1159809386413788	2026-12-10 17:16:10	2026-12-12 13:18:55.117
+2440155220063808	2026-12-10 17:16:03	2026-12-12 13:18:55.117
+1516865757029383	2026-12-10 17:15:55	2026-12-12 13:18:55.117
+2245382846863369	2026-12-10 17:13:13	2026-12-12 13:18:55.117
+3023864807981581	2026-12-10 17:11:14	2026-12-12 13:18:55.117
+1977969149846855	2026-12-10 17:11:06	2026-12-12 13:18:55.117
+1183757560834828	2026-12-10 17:10:59	2026-12-12 13:18:55.117
+1156793916932182	2026-12-10 17:10:52	2026-12-12 13:18:55.117
+1672481584372256	2026-12-10 17:10:44	2026-12-12 13:18:55.117
+1910451789948076	2026-12-10 17:09:21	2026-12-12 13:18:59.158
+2217722582459408	2026-12-10 17:09:18	2026-12-12 13:18:59.158
+1133977639390413	2026-12-10 17:09:13	2026-12-12 13:18:59.158
+2388496918391069	2026-12-10 17:09:05	2026-12-12 13:18:59.158
+1158539499914312	2026-12-10 17:08:57	2026-12-12 13:18:59.158
+1189186120430495	2026-12-10 17:08:49	2026-12-12 13:18:59.158
+1871026347417455	2026-12-10 17:08:41	2026-12-12 13:18:59.158
+2698112224037101	2026-12-10 17:08:33	2026-12-12 13:18:59.158
+1827831101823250	2026-12-10 17:08:26	2026-12-12 13:18:59.158
+1600985188738154	2026-12-10 17:08:18	2026-12-12 13:18:59.158
+1690810569174406	2026-12-10 17:08:11	2026-12-12 13:18:59.158
+2236599660265442	2026-12-10 17:08:03	2026-12-12 13:18:59.158
+2678157435996463	2026-12-10 17:07:55	2026-12-12 13:18:59.158
 \.
 
 
@@ -13867,7 +13923,7 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 --
 
 COPY "public"."InstagramInboxSync" ("id", "syncedThrough", "syncedAt", "lockedAt", "resumeAfter", "resumeNewest", "updatedAt") FROM stdin;
-inbox	2026-12-10 17:13:13	2026-12-10 17:15:37.637	\N	\N	\N	2026-12-10 17:15:37.643
+inbox	2026-12-12 13:18:34	2026-12-12 13:21:44.834	\N	\N	\N	2026-12-12 13:21:44.839
 \.
 
 
@@ -13881,6 +13937,7 @@ cmxbpovd0000002qe9v5gx44i	17911823628329940	https://www.instagram.com/reel/DgaoI
 cmxez8hqa000008jyi5kygq0o	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-08 17:32:16.45	2026-12-08 17:41:32.788	39	0	DONE	\N	\N	0	\N	\N	\N	f	f	f	0
 cmxczc0d9000007l80ogcy8lu	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-07 07:59:28.221	2026-12-07 08:00:23.367	6	0	DONE	\N	\N	0	\N	\N	\N	f	f	f	0
 cmxbt5m2c000008l56c67csu9	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-06 12:18:45.876	2026-12-06 21:04:02.615	363	0	DONE	\N	\N	0	2026-12-06 20:25:45.88	4	(#4) Application request limit reached	f	f	f	0
+cmxkg1lg1000008jj5plwjl30	18156425869553281	https://www.instagram.com/p/DgxtCM4IKHb/	Moltes gràcies per comentar a la publicació d'Encerats!\n\nSi encara no ho heu fet, ajudaria moltíssim al projecte que us registréssiu com a usuaris a https://www.catmercat.cat/ca. És totalment gratuït.\n\nUna abraçada,\nGerard	cmpu7a2oe0000l8t232dsj2jq	2026-12-12 13:21:39.025	2026-12-12 13:21:58.554	2	0	DONE	\N	\N	0	\N	\N	\N	t	t	t	2
 cmxht82hz000008jtwbk1i6gr	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-10 17:07:17.543	2026-12-10 17:17:34.219	44	0	DONE	\N	\N	0	\N	\N	\N	t	t	t	0
 \.
 
@@ -14435,6 +14492,8 @@ cmxhtk96o000c08l6fhq63ill	17911823628329940	2226727764722111	emma.corominass	180
 cmxhtkeyu000d08l67o68t1p2	17911823628329940	1473696698207510	chantalsanss	17887363785527450	SENT	\N	bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQyNjAwNTc0NzYzMTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjA3MjkyMTEzNTg4NTc3MzU6MzMxNDczNzg5ODM2MjA3MDQ3NjI1NDkyOTg0NjExNDcxMzYZD	cmxht82hz000008jtwbk1i6gr	2026-12-10 17:16:53.574	2026-12-10 17:16:55.576	2026-12-10 17:16:55.576
 cmxhtkkem000e08l6bb0918jj	17911823628329940	1101796906223000	titonbc	18135156928702376	SENT	\N	bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQyNjAwNTc0NzYzMTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTkzMzE4MjM4MzQzNjcxMzQ6MzMxNDczNzkxMzU3OTU1MzM1Nzg2MjU5MDU0OTU5MDAxNjAZD	cmxht82hz000008jtwbk1i6gr	2026-12-10 17:17:00.622	2026-12-10 17:17:03.869	2026-12-10 17:17:03.869
 cmxhtjx17000a08l6n2jw7kji	17911823628329940	1746949837139400	baretroserferrer	18462732817121906	SENT	\N	bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQyNjAwNTc0NzYzMTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAwMjgxMjI4NjY0MjExNTc6MzMxNDczNzg1NTg2MTUzMjEzNjI4Mzk1OTc1NjM3NzI5MjgZD	cmxht82hz000008jtwbk1i6gr	2026-12-10 17:16:30.331	2026-12-10 17:16:32.535	2026-12-10 17:16:32.535
+cmxkg1qqe000108jj6shhf17g	18156425869553281	29978520895106682	murilloroura	18142077406727543	SENT	\N	bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQyNjAwNTc0NzYzMTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAwODk5OTgwNTM2ODQwMjc6MzMxNTAzMDYzNzU5ODE2OTIxNTQxNDEyOTg1ODgxMjMxMzYZD	cmxkg1lg1000008jj5plwjl30	2026-12-12 13:21:45.878	2026-12-12 13:21:50.025	2026-12-12 13:21:50.023
+cmxkg1xts000208jj24knxllp	18156425869553281	1692455379018764	magpsaludyrelax	18083607251729999	SENT	\N	bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQyNjAwNTc0NzYzMTozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4OTYyNzQ0Nzk3OTU4Njk6MzMxNTAzMDY1MzIxNDA0NDU4NDEwNzI4ODM3NzU4MzIwNjQZD	cmxkg1lg1000008jj5plwjl30	2026-12-12 13:21:55.072	2026-12-12 13:21:58.536	2026-12-12 13:21:58.535
 \.
 
 
@@ -14502,6 +14561,7 @@ cmxg1t94z000007le9imquq64	capaquel@hotmail.com	ca	FOOTER	c08c9f260d73f379afd76c4
 cmxj6osh4000408k1bdgg5ay7	magofi.feina@gmail.com	ca	FOOTER	4d5a4b8a64f705a63ac0408534fd2438cca319356d9092b582c1df7c9ae9d6a9	Les novetats de la setmana, al teu correu Responsable: NEGOCIS DIGITALS CANGERARD, S.L. Fem servir el teu correu només per enviar-te les novetats de CATMercat, amb el teu consentiment. Te’n pots donar de baixa des de qualsevol correu. Més informació a la política de privacitat.	37.14.96.224	2026-12-11 16:11:58.884	\N	\N	2026-12-11 16:11:58.889
 cmxj99ga5000008kzpozo97dk	pverdagu@gmail.com	ca	FOOTER	891a82881be0370042b4431ba13e2e00bd6d7e32c904f4b0ab3de80af636460a	Les novetats de la setmana, al teu correu Responsable: NEGOCIS DIGITALS CANGERARD, S.L. Fem servir el teu correu només per enviar-te les novetats de CATMercat, amb el teu consentiment. Te’n pots donar de baixa des de qualsevol correu. Més informació a la política de privacitat.	83.43.60.81	2026-12-11 17:24:02.087	\N	\N	2026-12-11 17:24:02.094
 cmxjra5sz000008i4ir21bez4	runnersquirrelv3008@hotmail.com	ca	FOOTER	6c320bc8be5187501a76d44fcaca50b26503fd9b407543f90af7e7ceab54bec1	Les novetats de la setmana, al teu correu Responsable: NEGOCIS DIGITALS CANGERARD, S.L. Fem servir el teu correu només per enviar-te les novetats de CATMercat, amb el teu consentiment. Te’n pots donar de baixa des de qualsevol correu. Més informació a la política de privacitat.	188.214.39.150	2026-12-12 01:48:28.252	\N	\N	2026-12-12 01:48:28.259
+cmxlfvonz000007jykclvph3i	gperelloc@gmail.com	ca	FOOTER	c4ba012b2f6c8ce018c54bce4974e42012ec279dbd968f3d1341a477aaeba058	Les novetats de la setmana, al teu correu Responsable: NEGOCIS DIGITALS CANGERARD, S.L. Fem servir el teu correu només per enviar-te les novetats de CATMercat, amb el teu consentiment. Te’n pots donar de baixa des de qualsevol correu. Més informació a la política de privacitat.	176.84.165.4	2026-12-13 06:04:49.431	\N	\N	2026-12-13 06:04:49.439
 \.
 
 
@@ -15478,8 +15538,8 @@ cmu5dnj2t000504l2m4ke5n6p	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeNam
 cmrouu7zj000404i6j60jon63	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Àngel Pérez Beroy", "email": "aperezberoy@gmail.com"}	2026-08-01 01:37:25.704	\N	2026-07-17 11:28:39.919
 cmu5du9rq000504i38lfpc82b	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "VIBRA by MAGENTA", "productTitle": "Esprai aura vibracional groc"}	2026-09-30 12:16:44.305	2026-09-17 10:24:18.42	2026-09-17 10:24:18.422
 cmxclqmaf000108jw7elad0gh	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Hi,\\r\\n\\r\\nI took a quick look at catmercat.cat and thought I’d reach out.\\r\\n\\r\\nWe recently built a free Instagram report tool that analyzes account performance and growth potential — feel free to run your page through it if you're curious where you stand.\\r\\n\\r\\nIf you like what you see, our team helps businesses organically grow their Instagram presence with real, targeted followers—100% manual work, no bots. We’ve grown over 800 accounts since 2020.\\r\\n\\r\\nNot on Instagram yet? We can set up a new profile for you and grow it from the start.\\r\\n\\r\\nYou'll find the free report here:\\r\\nhttps://instagrow.business/\\r\\n\\r\\nBest,\\r\\nCaren\\r\\n\\r\\nIf you're not interested, unsubscribe here and we won't contact you again:\\r\\nhttps://instagrow.business/unsubscribe.php?d=catmercat.cat", "name": "Caren", "excerpt": "Hi,\\r\\n\\r\\nI took a quick look at catmercat.cat and thought I’d reach out.\\r\\n\\r\\nWe recently built a free Instagram report tool that analyzes account performance and growth potential — feel free to run your page through it if you're curious where you stand.\\r\\n\\r\\nIf you like what you see,…", "subject": "catmercat.cat on Instagram", "fromEmail": "caren.decoteau@msn.com"}	2026-12-07 07:55:55.012	2026-12-07 01:38:55.188	2026-12-07 01:38:55.191
-cmxk14x06000508l6p2ldxphn	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Yolanda Anguera Alpert", "email": "ymaa1967@gmail.com"}	\N	\N	2026-12-12 06:24:19.734
 cmuo7ifar000704jt7w0ay2lf	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Meritela"}	2026-09-30 14:56:10.787	2026-09-30 14:34:45.361	2026-09-30 14:34:45.363
+cmxk14x06000508l6p2ldxphn	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Yolanda Anguera Alpert", "email": "ymaa1967@gmail.com"}	2026-12-12 15:13:27.658	\N	2026-12-12 06:24:19.734
 cmsf3l968000404k05fh34loy	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Adrià Rod", "email": "adriaromi1@gmail.com"}	2026-08-05 00:37:57.247	\N	2026-08-04 20:15:38.672
 cmvkzzwht000408l0fzhchrgu	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Trufats", "productTitle": "Espelma de mantega noisette amb tòfona negra 60gr"}	2026-10-23 13:43:54.197	2026-10-23 13:20:47.679	2026-10-23 13:20:47.681
 cmshfd6bo000104jp3l6hib5c	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Bon dia Gerard.\\r\\nPrimer de tot felicitar-te per la teva iniciativa. \\r\\nEl Cert es que m'encantaria formari part, tot i que et diré que si no encaixa el meu perfil segur que seré una futura clienta.\\r\\n\\r\\nBe, jo actualment fa 10 anys que treballo en el departament comercial d'automoció i provinc d'empresa catalana i familiar ,per tant entenc força tant l'empresari com el treballador.\\r\\nVull fer un canvi laboral amb un nou projecte conciènt ,on pugui aportar tota la meva experiència ,aptiuds i actitut.\\r\\nEt deixo el meu perfil de linkedin.\\r\\nhttps://www.linkedin.com/in/carol-a-53a9094b\\r\\n\\r\\nQualsevol dubte serà un plaer contactar.\\r\\n\\r\\nGràcies i fins aviat.\\r\\nCarol", "name": "Carol Adell Ribas", "excerpt": "Bon dia Gerard.\\r\\nPrimer de tot felicitar-te per la teva iniciativa. \\r\\nEl Cert es que m'encantaria formari part, tot i que et diré que si no encaixa el meu perfil segur que seré una futura clienta.\\r\\n\\r\\nBe, jo actualment fa 10 anys que treballo en el departament comercial d'automoc…", "subject": "Gestió comercial, administració i compres", "fromEmail": "carol2921@gmail.com"}	2026-08-07 01:59:01.057	2026-08-06 11:20:49.458	2026-08-06 11:20:49.476
@@ -15509,6 +15569,10 @@ cmshgiqdk000404jrys9u2le8	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Lou
 cmuobkvuh000604l3ye0jp8bk	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Tierra y Tinta", "productTitle": "Pack regal «Dualidad Salvaje»"}	2026-09-30 17:37:14.783	2026-09-30 16:28:38.583	2026-09-30 16:28:38.586
 cmspwk7dj000404k321q1jqi2	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Jesús del Rio Mateu", "email": "saltdelseco@gmail.com"}	2026-08-12 23:26:49.003	\N	2026-08-12 09:44:20.311
 cmxd1u5ot000508levlv8owbx	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Dolores Jara", "email": "dolorsjaram@hotmail.com"}	2026-12-08 08:47:52.305	\N	2026-12-07 09:09:34.157
+cmxkgbnw9000408l5rhpdy5oj	cmxkg9azm000007jsk57w99l5	SUPPORTER_SUBSCRIPTION_STARTED	{"total": 12, "renewsOn": "2027-12-12T13:28:54.000Z"}	\N	2026-12-12 13:29:28.759	2026-12-12 13:29:28.761
+cmxkgbnx5000608l5p3h2sol8	cmxkg9azm000007jsk57w99l5	SUPPORTER_SUBSCRIPTION_RECEIPT	{"total": 12, "paidAt": "2026-12-12T13:29:22.000Z", "paymentId": "cmxkgbnn3000208l5204nekwq"}	\N	2026-12-12 13:29:28.791	2026-12-12 13:29:28.793
+cmxkg9b3b000507js7j47woi0	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "María Antonia Gabarnet panadero", "email": "dulceria.marian@gmail.com"}	2026-12-12 15:13:27.658	\N	2026-12-12 13:27:38.855
+cmxkghih8000c07jsqeo4116y	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "MAGP Salud y Relax"}	2026-12-12 15:13:27.658	2026-12-12 13:34:01.675	2026-12-12 13:34:01.677
 cmsxemsa5000404ihxsfjf8lm	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Robert Pibernat i Busquets", "email": "robertpibernat@yahoo.es"}	2026-08-31 06:10:41.643	\N	2026-08-17 15:44:37.037
 cmt5pgm70000404jvjnnuvbf6	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Paqui Lara Castaño", "email": "minutsmagics@hotmail.com"}	2026-08-31 06:10:41.643	\N	2026-08-23 11:09:54.396
 cmta3d490000904jut8t9gvmi	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "ÀCre, d'Àrea Creativa", "productTitle": "Moneder/targeter lona ratlles"}	2026-08-31 06:10:41.643	\N	2026-08-26 12:50:10.5
@@ -15527,6 +15591,7 @@ cmrv706iy000404l41oocsbru	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Fra
 cmxdbasqm000407ik490nl12j	cmxdb5ema000008i4xj57j04i	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12}	\N	2026-12-07 13:34:27.069	2026-12-07 13:34:27.07
 cmxdbavcu000507ikwbpocajb	cmxdb5ema000008i4xj57j04i	SELLER_SUBSCRIPTION_INVOICE	{"plan": "YEARLY", "total": 14.52, "invoiceNumber": "F260043"}	\N	2026-12-07 13:34:30.46	2026-12-07 13:34:30.462
 cmxdb5eur000708i4zk19wz5w	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "BUST Café"}	2026-12-08 08:47:49.636	2026-12-07 13:30:15.792	2026-12-07 13:30:15.795
+cmxkgmczy000207jw2yxwplyv	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Acabo de pagar 12 euros, això només és per subscriure's? Per poder vendre he de pagar 12 € més?", "name": "MAGP Salud y Relax", "excerpt": "Acabo de pagar 12 euros, això només és per subscriure's? Per poder vendre he de pagar 12 € més?", "subject": "Suscripció i venda", "fromEmail": "dulceria.marian@gmail.com"}	2026-12-12 15:13:27.658	2026-12-12 13:37:47.852	2026-12-12 13:37:47.854
 cmsf6qv8x00020akklr8aif01	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "iamassa"}	2026-08-05 04:55:38.623	\N	2026-08-04 21:43:59.409
 cmshq0ag1000404i2oxynfkns	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Sonia Manzanares Bosch", "email": "soniamanbo@gmail.com"}	2026-08-07 01:59:01.057	\N	2026-08-06 16:18:44.065
 cmsq2qfj3000704jobx6czdk2	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Aplom sl"}	2026-08-12 23:26:49.003	\N	2026-08-12 12:37:08.511
@@ -15547,6 +15612,7 @@ cmutts3b1000105ln291a60no	cmutrxynv000404jpecmq8cof	SELLER_STATUS_CHANGED	{"stat
 cmuttsbrg000205lnbrd0my2d	cmutrxynv000404jpecmq8cof	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Zabart creaciones vidrieras"}	\N	2026-10-04 12:57:09.77	2026-10-04 12:57:09.772
 cmuttrzdr000005lnqgduqq0a	cmutnkcgo000004l3j9e55tuy	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	2026-10-04 14:05:06.088	2026-10-04 12:56:53.718	2026-10-04 12:56:53.728
 cmxdcwpc8000508jjlcyaxsj0	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Núria Bertran Ortuño", "email": "setze-04@hotmail.com"}	2026-12-08 08:47:47.7	\N	2026-12-07 14:19:28.713
+cmxki4z48000307jwu0n9sess	cmxkg9azm000007jsk57w99l5	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-12 14:20:15.943	2026-12-12 14:20:15.944
 cmsf7vrcg000404l7msqph1az	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Carlos Parés Congost", "email": "cparesc@gmail.com"}	2026-08-05 00:37:59.43	\N	2026-08-04 22:15:47.248
 cmshu9c9z000404l5zmpz79lo	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Antoni Fabre Rossell", "email": "tontisoc@hotmail.com"}	2026-08-07 01:59:01.057	\N	2026-08-06 18:17:44.807
 cmumwiby500000agmwpwez5l9	cmufpbpdm000004jvs1hd5r8y	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Espelmes Suni"}	\N	2026-09-29 16:38:59.06	2026-09-29 16:38:59.069
@@ -15632,6 +15698,7 @@ cmu2xqutk000104lakyvzm5mr	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body
 cmu06589n000b04lamh0ykaz2	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Brau Snacks", "productTitle": "Pack Gos Mitjà: un mes de snacks naturals per a gossos de 10 a 25 kg"}	2026-09-30 12:16:44.305	2026-09-13 18:50:01.883	2026-09-13 18:50:01.883
 cmxdh8f2q000008l71lvxnek1	cmxdel0ut000608jjybvbdaiq	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-07 16:20:33.742	2026-12-07 16:20:33.746
 cmxdh8m24000008l7c4n1hm8m	cmxdb5ema000008i4xj57j04i	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-07 16:20:42.79	2026-12-07 16:20:42.796
+cmxkpunoe000107jujhcz8yj8	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Buenas, soy Nuria.\\r\\n\\r\\nEstamos interesados en publicar una noticia sobre Cangerard en los periódicos digitales con los que trabajamos, son más de 50.\\r\\n\\r\\nTe cuento cómo funciona: nuestros periodistas escriben la noticia, tú solo apruebas el texto, y en 3 días está publicada. Y va garantizado.\\r\\n\\r\\nTe lo proponemos ahora porque hoy quienes deciden son Google y ChatGPT: cuando alguien busca lo que haces, son ellos los que eligen qué empresas ponen arriba y cuáles recomiendan, y lo eligen leyendo la prensa. Con los periódicos hablando de Cangerard, sales tú: arriba en Google y recomendado por ChatGPT. Y al final eso es lo que cuenta: que te encuentren cuando te buscan, que vean prensa y que te llamen a ti.\\r\\n\\r\\nTrabajamos con tarifas desde 99 euros, con garantía de devolución por resultados.\\r\\n\\r\\n¿Me pasas un teléfono? Te lo explico en 5 minutos.\\r\\n\\r\\nSaludos,\\r\\nNuria\\r\\n\\r\\nPD: si no os interesa, con un «no» me basta y no insisto.", "name": "Nuria", "excerpt": "Buenas, soy Nuria.\\r\\n\\r\\nEstamos interesados en publicar una noticia sobre Cangerard en los periódicos digitales con los que trabajamos, son más de 50.\\r\\n\\r\\nTe cuento cómo funciona: nuestros periodistas escriben la noticia, tú solo apruebas el texto, y en 3 días está publicada. Y va…", "subject": "Noticia sobre Cangerard en más de 50 periódicos", "fromEmail": "nuria.quintana@bcninternationalmk.com"}	2026-12-12 18:02:30.912	2026-12-12 17:56:11.483	2026-12-12 17:56:11.486
 cmsfhvsfc000404jrg3s1pj7d	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "guillem duran enrique", "email": "guillemduran6@gmail.com"}	2026-08-05 04:55:31.636	\N	2026-08-05 02:55:44.808
 cmuofklzs000004lefnabxtdr	cmuoevn64000004l60i9jfj5h	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	2026-09-30 18:50:15.485	2026-09-30 18:20:24.275	2026-09-30 18:20:24.281
 cmuofkqst00000agmtth9nrhn	cmuoevn64000004l60i9jfj5h	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "NUR · atelier de velas"}	2026-09-30 18:50:22.42	2026-09-30 18:20:30.495	2026-09-30 18:20:30.509
@@ -29458,6 +29525,10 @@ cmx6dpg8x000307jwusovinyp	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:07:26
 cmx6dpguz000407jwrlqu3qwk	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:07:27.515
 cmx6dq84w000507jwk24dgdku	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:08:02.864
 cmx6dqg0c000607jwsmrq8qj8	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:08:13.068
+cmxkt5byz000a08iaokod43j5	Vi	vi	ca	44	\N	2026-12-12 19:28:28.379
+cmxkt6w45000108jhihh31sfn	Ratafia	ratafia	ca	0	\N	2026-12-12 19:29:41.141
+cmxkt71ty000208jhp2n1eqrq	Ratafia	ratafia	ca	0	\N	2026-12-12 19:29:48.55
+cmxlpq9t8000008jvey7j38nh	Alqvimia	alqvimia	ca	0	\N	2026-12-13 10:40:33.068
 cmx6dqikz000707jwjdsbfzp4	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:08:16.403
 cmx6euscm000807jwcwuzvef9	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:39:35.302
 cmx6fvqnm000008lbva7p7erl	Vi	vi	ca	44	\N	2026-12-02 18:08:19.378
@@ -29644,6 +29715,9 @@ cmxd3ca0e000508lbdet03h39	tassa	tassa	ca	80	\N	2026-12-07 09:51:39.182
 cmxd3cafe000608lbmizksskz	tassa	tassa	ca	80	\N	2026-12-07 09:51:39.722
 cmxd3cbvc000908lby217k38a	taller	taller	ca	216	\N	2026-12-07 09:51:41.592
 cmxd3ccei000a08lbk5sehyj3	taller	taller	ca	216	\N	2026-12-07 09:51:42.282
+cmxkt63yp000007l86n9r8uh5	Vi	vi	ca	44	\N	2026-12-12 19:29:04.657
+cmxktaup2000207l8mkphdk08	Ratafia	ratafia	ca	0	\N	2026-12-12 19:32:45.926
+cmxlpri6h000007l8hf7amlt0	Alqvimia	alqvimia	ca	0	\N	2026-12-13 10:41:30.569
 cmxd3br8j000008l34rl2z2ew	sabó	sabo	ca	157	\N	2026-12-07 09:51:14.852
 cmxd3bths000508l3gb27q7is	bàlsam	balsam	ca	5	\N	2026-12-07 09:51:17.776
 cmxd3btwp000608l3pzklx065	desodorant natural	desodorant natural	ca	2	\N	2026-12-07 09:51:18.313
@@ -29660,6 +29734,8 @@ cmxd3c8k6001908l28vx6xzzo	amigurumi	amigurumi	ca	130	\N	2026-12-07 09:51:37.302
 cmxd3c9ix000408lb2sh8ocew	mitjons	mitjons	ca	61	\N	2026-12-07 09:51:38.553
 cmxd3cauz000708lb6f3v4v1b	experiència	experiencia	ca	31	\N	2026-12-07 09:51:40.283
 cmxd3cbb9000808lb9nktdp28	experiència	experiencia	ca	31	\N	2026-12-07 09:51:40.869
+cmxkt7pkc000b08iaw4oyfaa3	Ratafia	ratafia	ca	0	\N	2026-12-12 19:30:19.308
+cmxktauea000107l8izno2ull	Ratafia	ratafia	ca	0	\N	2026-12-12 19:32:45.538
 cmxd3brs8000108l39bw56n3p	sabó	sabo	ca	157	\N	2026-12-07 09:51:15.56
 cmxd3bs8e000208l3i51t728l	crema facial	crema facial	ca	10	\N	2026-12-07 09:51:16.142
 cmxd3bsod000308l34v4etgeu	crema facial	crema facial	ca	10	\N	2026-12-07 09:51:16.717
@@ -29747,6 +29823,7 @@ cmxgl6q4w000208l7ibpf57h3	Huevos	huevos	ca	4	\N	2026-12-09 20:34:31.76
 cmxgl6qsg000308l7xw1z45vb	Huevos	huevos	ca	4	\N	2026-12-09 20:34:32.608
 cmxgl6r17000408l7jdwtsswq	Huevos	huevos	ca	4	\N	2026-12-09 20:34:32.924
 cmxgl6r9u000508l7ntz1rvxr	Huevos	huevos	ca	4	\N	2026-12-09 20:34:33.234
+cmxku7d82000c08iauzgpqj6a	Bo	bo	ca	4	\N	2026-12-12 19:58:02.93
 cmxgl6rh6000608l7ufdaqxh9	Huevos	huevos	ca	4	\N	2026-12-09 20:34:33.498
 cmxgnsoc3000008jnnpiorkad	Lot Nadal	lot nadal	ca	12	\N	2026-12-09 21:47:35.091
 cmxgnvshj000008l3s5n9ug8v	Agenda 2027	agenda 2027	ca	1	\N	2026-12-09 21:50:00.439
@@ -29824,6 +29901,9 @@ cmxi3w8da000508ign83qx1mg	salseoh	salseoh	en	0	\N	2026-12-10 22:06:01.054
 cmxi3wcaz000608ig2owy32bv	salseoh	salseoh	en	0	\N	2026-12-10 22:06:06.155
 cmxi3wvz5000708igkg0usms8	mel	mel	ca	82	\N	2026-12-10 22:06:31.649
 cmxi534rp000208kyc0kj0tww	La paissa	la paissa	ca	0	\N	2026-12-10 22:39:22.597
+cmxku81bm000d08iaeg0u961z	Acr	acr	ca	0	\N	2026-12-12 19:58:34.162
+cmxkuidal000f08iar35mfd5n	Bos	bos	ca	3	\N	2026-12-12 20:06:36.237
+cmxkuk2j6000108l3wsoziief	Àcre	acre	ca	49	\N	2026-12-12 20:07:55.602
 cmxi53b1g000308kyefg0ka4a	La païssa	la paissa	ca	0	\N	2026-12-10 22:39:30.724
 cmxi5sd6k000008jyfml82x0d	Urbanauta	urbanauta	en	0	\N	2026-12-10 22:58:59.9
 cmxi5smaj000108jyljnuuzql	Backpack	backpack	en	122	\N	2026-12-10 22:59:11.707
@@ -29922,6 +30002,8 @@ cmxjc14n6000y08l2u727b42e	joc	joc	ca	113	\N	2026-12-11 18:41:32.61
 cmxjc151i000z08l2lb79orhv	puzle	puzle	ca	0	\N	2026-12-11 18:41:33.126
 cmxjc16rz001308l2efa3z5hg	cava	cava	ca	7	\N	2026-12-11 18:41:35.375
 cmxjd7kxn001908l2e2acz04d	Estovalles	estovalles	ca	12	\N	2026-12-11 19:14:33.275
+cmxkui5y6000e08ial3vuab4v	Bo	bo	ca	4	\N	2026-12-12 20:06:26.718
+cmxkuj8u0000008l38dld8yr7	Àcre	acre	ca	49	\N	2026-12-12 20:07:17.112
 cmxjc12a2000t08l26i85i171	bombons	bombons	ca	5	\N	2026-12-11 18:41:29.546
 cmxjc15ia001008l2zamrums5	titella	titella	ca	0	\N	2026-12-11 18:41:33.73
 cmxjc15xx001108l2q91addsr	peluix	peluix	ca	62	\N	2026-12-11 18:41:34.293
@@ -29929,6 +30011,7 @@ cmxjc16cz001208l24q0pqvc1	melmelada	melmelada	ca	0	\N	2026-12-11 18:41:34.835
 cmxjc176r001408l25nozv01l	vi dolç	vi dolc	ca	1	\N	2026-12-11 18:41:35.907
 cmxjcdx2g001808l2go0p0c2z	tecneplas	tecneplas	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-12-11 18:51:29.32
 cmxjdj25d000008l5hwx2nuz5	kuru kuru	kuru kuru	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-12-11 19:23:28.801
+cmxkuitqs000g08ia1icrhofs	Àcre	acre	ca	49	\N	2026-12-12 20:06:57.556
 cmxjc17my001508l2h704ejgf	figues	figues	ca	16	\N	2026-12-11 18:41:36.49
 cmxjc182a001608l20sohisbh	neula	neula	ca	0	\N	2026-12-11 18:41:37.042
 cmxjc18h2001708l2los3pllx	galeta	galeta	ca	1	\N	2026-12-11 18:41:37.574
@@ -29953,6 +30036,26 @@ cmxk24cth000507jz8b8lsod4	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:53.189
 cmxk24yp2000608l6wheeq6tc	Tovallo	tovallo	ca	77	\N	2026-12-12 06:52:21.542
 cmxk5sukr000008l7t8n93svc	Llenya	llenya	ca	3	\N	2026-12-12 08:34:54.795
 cmxkca8bo000008l5tdxb8rbk	cafe	cafe	ca	1758	\N	2026-12-12 11:36:23.46
+cmxkfnaj1000007jwt0jjfevy	cafes sole	cafes sole	ca	26	cmpu7a2oe0000l8t232dsj2jq	2026-12-12 13:10:31.693
+cmxklojd4000007jlo6oshpnd	slipons	slipons	en	0	\N	2026-12-12 15:59:27.496
+cmxklomp3000008jrpd9c8ie4	pantuflas	pantuflas	en	0	\N	2026-12-12 15:59:31.815
+cmxklopxw000108jrpe5y7yl1	zapatillas	zapatillas	en	3	\N	2026-12-12 15:59:36.02
+cmxkpfd2i000007ifcdrepk8d	Nadal	nadal	ca	43	\N	2026-12-12 17:44:17.898
+cmxkpgfm6000107ifpopbdfmc	Nadal	nadal	ca	43	\N	2026-12-12 17:45:07.854
+cmxkpj4d7000008l379s6sbup	Lots	lots	ca	55	\N	2026-12-12 17:47:13.243
+cmxkt37qw000008jhlgk0ykxx	Ratafies	ratafies	ca	0	\N	2026-12-12 19:26:49.593
+cmxkt3eq0000008ia5y6nhraz	Ratafia	ratafia	ca	0	\N	2026-12-12 19:26:58.632
+cmxkt3u4k000108ia2rf69ybz	Ratafia	ratafia	ca	0	\N	2026-12-12 19:27:18.596
+cmxkt409r000208ia3ge41dpk	Ratafia	ratafia	ca	0	\N	2026-12-12 19:27:26.559
+cmxkt43lj000308iasvl3l1jz	Ratafia	ratafia	ca	0	\N	2026-12-12 19:27:30.871
+cmxkt48qm000408iaigyg0edp	Ratafia	ratafia	ca	0	\N	2026-12-12 19:27:37.534
+cmxkt4cw5000508ia2ahe343f	Ratafia	ratafia	ca	0	\N	2026-12-12 19:27:42.917
+cmxkt4noj000608ia1euu4km4	Ratafia	ratafia	ca	0	\N	2026-12-12 19:27:56.9
+cmxkt4y9h000708ia1hn09ane	Ratafia	ratafia	ca	0	\N	2026-12-12 19:28:10.613
+cmxkt51cx000808iayviejio6	Ratafia	ratafia	ca	0	\N	2026-12-12 19:28:14.625
+cmxkt53bb000908iagev259mc	Ratafia	ratafia	ca	0	\N	2026-12-12 19:28:17.159
+cmxlnmdzr000008l9l6jhu7h9	Cervesa	cervesa	ca	29	\N	2026-12-13 09:41:32.631
+cmxlnng41000108l9vy0rm0p2	Cervesa sense alcohol amb llimona natural	cervesa sense alcohol amb llimona natural	ca	1	\N	2026-12-13 09:42:22.033
 \.
 
 
@@ -33665,6 +33768,7 @@ cmxiu20bb000208l8uyuv6jh0	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	DIRECT	en	20
 cmxiu2d3g000308l8xqqf01cg	cmx4wq6r2000308list5rabx5	PURCHASE_CLICK	WEBSITE	DIRECT	en	2026-12-11 10:18:37.132	cmx5891r4jvli3qa17mjakgke
 cmxiv01cn000408l81secq9ju	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-11 10:44:48.215	cmwbq0inw74op3z4dfomb2nra
 cmxix6ny8000508l8tx25makl	cmwyqhrwi000307jpxky3q1ug	VIEW	\N	INTERNAL	en	2026-12-11 11:45:56.672	\N
+cmxkxhanp000808k15ro4oxhc	cmwabumzb000c08l5qg9pp7e4	VIEW	\N	INTERNAL	es	2026-12-12 21:29:45.013	\N
 cmxix6tk2000608l8bkqkmtg0	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-11 11:46:03.938	cmwys7e44klvw205v31a7lsxm
 cmxix6xh6000708l86eq0vipy	cmwyqhrwi000307jpxky3q1ug	VIEW	\N	INTERNAL	en	2026-12-11 11:46:09.018	\N
 cmxixml29000808l8up4noqcc	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-11 11:58:19.425	cmwbpv5zv71u53yvt0is5isu6
@@ -33763,6 +33867,86 @@ cmxkcaavh000007jvamyz8lmm	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmxkcabvj000107jvwdfh29wm	cmvdeurhk000608jw49r1an3u	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-12 11:36:28.063	cmvedo3ln436y1q4nkx7m04qg
 cmxkdj6k9000207jv2xrza8hh	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 12:11:20.697	cmwbpul8q71je27uby5pg6ofv
 cmxkentu5000307jvhlxwp8yh	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 12:42:57.101	cmwbpst8070m42zg2mpj1jng5
+cmxkf5zpm000008kzikauuuv8	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 12:57:04.522	cmto3x3pp000104l0x1i5m9sm
+cmxkf7adr000008l5ihli7md6	cmx1wbo25000308jn6keh9xza	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 12:58:05.007	cmx20dygdkody0jym7hsw7abi
+cmxkfzam0000108l5j9slxuq5	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-12 13:19:51.672	cmwbpz7f173zw5g4rgi29kv2a
+cmxkgvjwf000708l56mz3n0cu	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 13:44:56.703	cmvedodfr43bl2q7rzo9lzvhi
+cmxki5c5o000808l54sssprz0	cmufpbpez000504jvim1xuoet	PRODUCT_VIEW	\N	DIRECT	es	2026-12-12 14:20:32.844	cmulg8yh0000004jphaqijwag
+cmxkijfzl000908l5s5xau4bz	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 14:31:30.993	cmur5xvv6000006p49b875hhh
+cmxkjmu53000007lextawiv63	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-12 15:02:08.919	cmvfikzsx000008l58so8wsgn
+cmxkjoq2u000107lefgsr7clq	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-12 15:03:36.966	cmt7jc9x1000004l27shdv64g
+cmxkjpvl2000207lejtnnjqkx	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 15:04:30.758	cmx5u5hoisfvp130obdoy3070
+cmxkjq580000307leejvidp0g	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 15:04:43.248	cmt7jc9x1000004l27shdv64g
+cmxkjq712000407le4q7ray3r	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 15:04:45.59	cmx5u5nqrsfyg56y9owmxp1lp
+cmxkjsak1000507leiwu7mjs9	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 15:06:23.473	cmx5u55nmsfpi35d1h5m534nw
+cmxkjst0j000607lersshytm0	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 15:06:47.396	cmvetawfnfwfi07aimiup3gts
+cmxkjtjii000707lefzal5ol2	cmu5df56z000504jsvxlxuzav	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-12 15:07:21.738	cmucnug8b000j04jtkk18wlkb
+cmxkjubb1000807leyxybhteu	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 15:07:57.757	cmt7iosd7000c04l211qrolwb
+cmxkjumlj000907leh7mkf111	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-12 15:08:12.391	cmt7iosd7000c04l211qrolwb
+cmxkjvj2q000a07levylrefon	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 15:08:54.482	cmx5u5550sfp84rhx1eza4yzo
+cmxkjwjpp000b07legfdapa9l	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-12 15:09:41.965	cmx5u5550sfp84rhx1eza4yzo
+cmxkjy3ok000c07leru638ven	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-12 15:10:54.5	cmumlnw3q000004jqaasq70ye
+cmxklpvis000008l5uib1d2xi	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-12 16:00:29.908	cmwbq09vc74ka02tyts2a1se0
+cmxklu3ge000108l519jt2xyl	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	DIRECT	es	2026-12-12 16:03:46.814	cmvkzzw8c000008l0lb9bshbj
+cmxkm287m000208l5qfy7ud77	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-12 16:10:06.226	cmwbq09vc74ka02tyts2a1se0
+cmxkm9ong000308l530b22o6o	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 16:15:54.124	cmvetban4fwlx504d6rj5v6k2
+cmxkpa3wa000007le71kt9mib	cmu5df56z000504jsvxlxuzav	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 17:40:12.746	cmucoqhyg000004k1zphkt81e
+cmxkpccef000107leu2wskjli	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 17:41:57.063	cmumyezdy000104l2marvn9s4
+cmxkpe75l000207lewpps2wk4	cmwi73gfs000f07gt0ofk54p6	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 17:43:23.577	cmwj4qvkxjvhj2ibyf0l2knxd
+cmxkpgzn7000307leatzv8wzq	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 17:45:33.811	cmx589420jvmq1knudw47a880
+cmxkph4ym000407lemcgkpxon	cmx4wq6r2000308list5rabx5	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-12 17:45:40.702	cmx589420jvmq1knudw47a880
+cmxkrn6ce000507lemy72jhct	cmwi73gfs000f07gt0ofk54p6	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-12 18:46:21.662	cmwj4qvkxjvhj2ibyf0l2knxd
+cmxktsmel000008jnipyr44rx	cmtuipd97000504ih65dt77q5	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 19:46:34.989	cmtujbp2a000304ibtjkod05j
+cmxku6dm3000108jngmwbte9h	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 19:57:16.779	cmwbpz75u73zr1qrbgj3uyt5v
+cmxku70uy000208jn0801sk58	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 19:57:46.906	cmwbpvok872480d3y6hqfoc6j
+cmxku8wvi000308jnejbslmuj	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 19:59:15.054	cmwbpz75u73zr1qrbgj3uyt5v
+cmxkujqe6000008k1e5z1u8od	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 20:07:39.87	cmvgtwx2q000008ldbct0je8z
+cmxkvzg7f000108k1ktjwfhsk	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	DIRECT	en	2026-12-12 20:47:52.779	cmur5zr5s001b04jwx5u4gjm7
+cmxkvzlxd000208k19yztifxh	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	DIRECT	en	2026-12-12 20:48:00.193	cmur52i82000104jwae1ab9fs
+cmxkwdx51000308k14ltswche	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-12 20:59:07.909	cmwbpqzru6zo137yzxg8w2bwv
+cmxkwq8nn000408k15e0pqysa	cmutnkcio000604l30ke9ahad	VIEW	\N	OTHER	ca	2026-12-12 21:08:42.707	\N
+cmxkwqeqg000508k1v6bte1d7	cmutnkcio000604l30ke9ahad	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 21:08:50.584	cmuu457ar000004le3k5whfw8
+cmxkwqi0d000608k1wp2qiogx	cmutnkcio000604l30ke9ahad	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-12 21:08:54.829	cmuu457ar000004le3k5whfw8
+cmxkxgdhu000708k1jdw2kyid	cmu400wnd000804l46nzu9ujl	VIEW	\N	INTERNAL	es	2026-12-12 21:29:02.034	\N
+cmxkxu3cg000908k1oeo28vfm	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	DIRECT	es	2026-12-12 21:39:42.064	cmx589m4rjvy31p0g7kg5a2u0
+cmxkzcopz000008l06h14xpj1	cmxdb5eo3000308i4ljs0c1bl	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 22:22:09.191	cmxeglg1i5v3x2t7eh36z24cn
+cmxl19u0e000108l0rylkeup1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 23:15:55.31	cmwbpwhel72j92kszs3eksno6
+cmxl1be1z000208l057oucfm6	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-12 23:17:07.943	cmspbwr37000004lf4tfuu756
+cmxl2pfw2000308l0tfismgl9	cmqmvftzu000504jxy963ldl9	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 23:56:03.122	cmqqbtklb000004ky2qtzxnhw
+cmxl2pjig000408l001pmckhc	cmqmvftzu000504jxy963ldl9	VIEW	\N	INTERNAL	ca	2026-12-12 23:56:07.816	\N
+cmxl2qlpl000508l01gfwqyfd	cmqmvftzu000504jxy963ldl9	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 23:56:57.321	cmqqbtklb000004ky2qtzxnhw
+cmxl3jxhb000007l52di9y745	cmx33aqbf000408lbw4oufmim	PRODUCT_VIEW	\N	OTHER	en	2026-12-13 00:19:45.599	cmx38rvage11m0afm862r6bce
+cmxl5mcgk000008jtdsk420fd	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-13 01:17:37.556	cmwbpp0ox6yp00zilgocgjv2w
+cmxl5wbnk000108jtg7z8z7ur	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-13 01:25:23.072	cmwbppciv6yuo2ks1gvnhqsm9
+cmxl7jreb000208jtgkscqye5	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-13 02:11:36.179	cmvgci6905t9f3uq627vokunv
+cmxlfx69q000008l336umw8q0	cmssm8wtj000504jqj714t0qy	VIEW	\N	INTERNAL	ca	2026-12-13 06:05:58.91	\N
+cmxlhnymk000108l3bkos2bcx	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-13 06:54:48.332	cmwbpwi9m72jq5ehnzp9al0vl
+cmxlhv8zc000208l3shmmb1tq	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-13 07:00:28.344	cmvetb6b7fwk62f6iaztwr35w
+cmxlhvcow000308l3ov50snhb	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-13 07:00:33.152	cmu5p655i000004jm07z1m5nl
+cmxli8dyi000408l36upgy4sb	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	SEARCH	es	2026-12-13 07:10:41.322	cmx5u5302sfny02czybi5z9lx
+cmxlkm521000007jt3ll3068g	cmtuipd97000504ih65dt77q5	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-13 08:17:22.201	cmtujbp2a000304ibtjkod05j
+cmxlknisl000107jt98v2kv7p	cmvf45woi000608i3j2edq9ve	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-13 08:18:26.661	cmvf74g4osc4600o1w9jm8mt6
+cmxlko6we000207jtfuyk339m	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-13 08:18:57.902	cmvgci4py5t8t50pj4p0f7th5
+cmxlkp2i4000307jtljuwpv1r	cmtuipd97000504ih65dt77q5	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-13 08:19:38.86	cmu0t8xci000e04l2hk4dz6ep
+cmxllvpvb000407jtdwb8a3q0	cmw2eb3h2000808l4gduephaq	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-13 08:52:48.695	cmwb8goi82dfn3qmni59ewvsx
+cmxllw9h6000507jtuwsuw9yc	cmw2eb3h2000808l4gduephaq	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-13 08:53:14.106	cmwb8goi82dfn3qmni59ewvsx
+cmxllxbpj000607jtugn7q796	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-13 08:54:03.655	cmtqz95nq000004l4um3vqwi7
+cmxllxh72000707jthhk70c8k	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-13 08:54:10.766	cmwbpz8zx740r4liubg0rmun7
+cmxllxpxd000807jtvx5pgp3a	cmtmtvvcf000504l2a133x04p	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-13 08:54:22.081	cmtqz95nq000004l4um3vqwi7
+cmxlm1sfn000907jtbfpnl4ye	cmwabumzb000c08l5qg9pp7e4	VIEW	\N	INTERNAL	es	2026-12-13 08:57:31.955	\N
+cmxlm8uc9000a07jtdx0abmvs	cmwabumzb000c08l5qg9pp7e4	VIEW	\N	INTERNAL	es	2026-12-13 09:03:01.017	\N
+cmxln5zmm000007kxht55kuth	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-13 09:28:47.518	cmwbpt0n570q45ckondw2f9ex
+cmxlnm0wq000107kxwctk8wmy	cmqmvftzu000504jxy963ldl9	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-13 09:41:15.674	cmqqahlif000004js5haz1b2q
+cmxlnnnap000207kx5vigcdzz	cmqmvftzu000504jxy963ldl9	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-13 09:42:31.345	cmqqahlif000004js5haz1b2q
+cmxlnnqx8000307kxi5la641u	cmqmvftzu000504jxy963ldl9	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-13 09:42:36.044	cmqqahlif000004js5haz1b2q
+cmxlo82dl000407kxj327rilj	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-13 09:58:24.009	cmwbpx8ju72y01zuo1ndk5361
+cmxlo8d49000507kxtkhzmpu8	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-13 09:58:37.929	cmwbq0dpp74md3lyjv1p94t6l
+cmxlp5jtg000607kx3hs4wx8p	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	SEARCH	es	2026-12-13 10:24:26.26	cmx5u5302sfny02czybi5z9lx
+cmxlpnbfo000707kx527077ij	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-13 10:38:15.204	cmwbpul8q71je27uby5pg6ofv
+cmxlpq2pl000807kx2nunmga1	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	DIRECT	es	2026-12-13 10:40:23.865	cmvetb72sfwkm1jfi76qvqzkv
+cmxlpr2h1000907kxchet2cz8	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-13 10:41:10.213	cmvednwu2433p514iat5l9von
+cmxlps8zx000a07kxktvdjqib	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-13 10:42:05.325	cmx30y3i5cl7b24jv9iq4p4sm
+cmxlpucew000b07kx5y23njtz	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-13 10:43:43.064	cmx30y3i5cl7b24jv9iq4p4sm
 \.
 
 
@@ -33903,6 +34087,8 @@ cmxgrh60q000507l08lv3mewg	cmxgrh609000307l0jbad91q6	WHATSAPP	https://wa.me/34699
 cmxgrh60q000607l0jxjbn4c3	cmxgrh609000307l0jbad91q6	INSTAGRAM	https://www.instagram.com/rawly.es/	2026-12-09 23:30:36.512	2026-12-09 23:30:36.512	\N	\N	0
 cmxhclu9y000408jnygp664d8	cmxhclu9h000308jngmxxlh8b	WEBSITE	https://tecneplas.com/	2026-12-10 09:22:06.503	2026-12-10 12:31:35.132	\N	\N	0
 cmxhclu9y000508jnkaj4j8z2	cmxhclu9h000308jngmxxlh8b	WHATSAPP	https://wa.me/34932325512	2026-12-10 09:22:06.503	2026-12-10 12:31:35.137	\N	\N	0
+cmxkghiax000807js7wtn77n1	cmxkghiaa000707jsuzhyc54k	WHATSAPP	https://wa.me/34656364602	2026-12-12 13:34:01.426	2026-12-12 13:34:01.426	\N	\N	0
+cmxkghiax000907jsl28yl7yp	cmxkghiaa000707jsuzhyc54k	INSTAGRAM	https://www.instagram.com/magpsaludyrelax/	2026-12-12 13:34:01.426	2026-12-12 13:34:01.426	\N	\N	0
 \.
 
 
@@ -33937,6 +34123,7 @@ cmxdsr2yg000008l0bkv6fs31	cmxbnh2tq000307kzeck1hhx8	in_1Uk9f9GrwsKLqRAQ5D0PgvXz	
 cmxenpqwf000308l9apj27wph	cmxedu7r6000308jyu7tgu2q5	in_1UkNCvGrwsKLqRAQQokdpoax	sub_1UkNDFGrwsKLqRAQEIBP85gT	YEARLY	PAID	12.00	2.52	14.52	EUR	2026-12-08 12:09:20	2027-12-08 12:09:20	2026-12-08 12:09:37	https://invoice.stripe.com/i/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WbHYzSm53MTJwMHE0ZVFPU3A5YzJXMDV0elNmUkNYLDE4NzI3MjU4NQ0200RSXc7ur2?s=ap	https://pay.stripe.com/invoice/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WbHYzSm53MTJwMHE0ZVFPU3A5YzJXMDV0elNmUkNYLDE4NzI3MjU4NQ0200RSXc7ur2/pdf?s=ap	cmxenpqyt000408l96c2swlfg	\N	2026-12-08 12:09:46.095	2026-12-08 12:09:50.113	\N	\N	\N
 cmxg3jj4f000308l7rfjz2zb9	cmxg2iahs000508kwnoicft3w	in_1UkjqgGrwsKLqRAQcAXxvsEK	sub_1UkjrHGrwsKLqRAQqCvDLOGT	YEARLY	PAID	12.00	2.52	14.52	EUR	2026-12-09 12:19:54	2027-12-09 12:19:54	2026-12-09 12:20:30	https://invoice.stripe.com/i/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WbUlTdWlwN1AzU0ZaMFpvRW5kUHJCYWw2Z1lqeVZOLDE4NzM1OTYzNQ0200bPtSWQMz?s=ap	https://pay.stripe.com/invoice/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WbUlTdWlwN1AzU0ZaMFpvRW5kUHJCYWw2Z1lqeVZOLDE4NzM1OTYzNQ0200bPtSWQMz/pdf?s=ap	cmxg3jj5s000408l7zjmea1mf	\N	2026-12-09 12:20:36.111	2026-12-09 12:20:41.647	\N	\N	\N
 cmxgrlv4w000307ie13f0dt8r	cmxgrh609000307l0jbad91q6	in_1UkuNCGrwsKLqRAQhGg5y4R3	sub_1UkuNEGrwsKLqRAQp96pDrab	YEARLY	PAID	12.00	2.52	14.52	EUR	2026-12-09 23:34:10	2027-12-09 23:34:10	2026-12-09 23:34:11	https://invoice.stripe.com/i/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WbVRKWXZTeGdQeTBIWWZFVjlEUk9tbndWcTg2Q1Q4LDE4NzQwMDA1NA02000PWS9Ojz?s=ap	https://pay.stripe.com/invoice/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WbVRKWXZTeGdQeTBIWWZFVjlEUk9tbndWcTg2Q1Q4LDE4NzQwMDA1NA02000PWS9Ojz/pdf?s=ap	cmxgrlv6j000407ie9tki2jb8	\N	2026-12-09 23:34:15.776	2026-12-09 23:34:19.553	\N	\N	\N
+cmxkgbnn3000208l5204nekwq	\N	in_1UlqM6GrwsKLqRAQuv3lHmkr	sub_1UlqMaGrwsKLqRAQPrpKCOUS	YEARLY	PAID	12.00	0.00	12.00	EUR	2026-12-12 13:28:54	2027-12-12 13:28:54	2026-12-12 13:29:22	https://invoice.stripe.com/i/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WblJGanBSVWV2Mldna01QcEx5cW44UXRXVDdWNDhrLDE4NzYyMjk2Nw0200zNs3x7jR?s=ap	https://pay.stripe.com/invoice/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WblJGanBSVWV2Mldna01QcEx5cW44UXRXVDdWNDhrLDE4NzYyMjk2Nw0200zNs3x7jR/pdf?s=ap	\N	\N	2026-12-12 13:29:28.431	2026-12-12 13:29:28.524	\N	2026-12-12 13:29:28.469	cmxkg9azm000007jsk57w99l5
 \.
 
 
@@ -33991,8 +34178,9 @@ support.stripe.productId.live	prod_Vkowgzpq9TEknT	2026-12-05 13:46:59.969
 accounting.clearingTreasuryId	6af4b13727323916c001779a	2026-11-11 18:17:27.292
 accounting.clearingAccount	55500001	2026-11-11 18:17:28.191
 accounting.clearingBalance	0	2026-11-11 18:17:30.265
-accounting.lockedAt		2026-12-12 12:55:05.006
-accounting.treasuryBalance	338.94	2026-12-09 23:40:04.458
+seo.noIndexDistributed	["cafes-sole-s-l"]	2026-12-12 13:10:47.086
+accounting.treasuryBalance	350.94	2026-12-12 13:40:04.484
+accounting.lockedAt		2026-12-13 10:40:03.625
 subscriptions.plans	{"monthly":{"enabled":false,"priceNet":10},"yearly":{"enabled":true,"priceNet":12},"trialDays":0}	2026-11-20 16:38:53.761
 \.
 
@@ -34003,6 +34191,7 @@ subscriptions.plans	{"monthly":{"enabled":false,"priceNet":10},"yearly":{"enable
 
 COPY "public"."SupporterSubscription" ("id", "userId", "stripeCustomerId", "stripeSubscriptionId", "status", "amountTotal", "currentPeriodEnd", "cancelAtPeriodEnd", "canceledAt", "endedAt", "startedAt", "createdAt", "updatedAt") FROM stdin;
 cmxagv88p000008jvhbu09l1y	cmpvchf4w0004yjt2isrskbox	cus_VkowYiGHMEiCgQ	\N	NONE	\N	\N	f	\N	\N	\N	2026-12-05 13:46:59.833	2026-12-05 13:46:59.833
+cmxkg9u4x000008lkyjdbhzoz	cmxkg9azm000007jsk57w99l5	cus_VnRDU6Aeu5iCKg	sub_1UlqMaGrwsKLqRAQPrpKCOUS	ACTIVE	12.00	2027-12-12 13:28:54	f	\N	\N	2026-12-12 13:29:28.463	2026-12-12 13:28:03.537	2026-12-12 13:29:33.213
 \.
 
 
@@ -34391,6 +34580,7 @@ cmxi0qpbr000208l01c2bzfs3	cmxi0qpbc000108l0rckgb4dn	2026-12-10 20:37:44.232
 cmxiopogp000207l7wyz5ymox	cmxiopofy000107l76ealmgch	2026-12-11 07:48:47.23
 cmxj9bied000f08k13fkfk3r5	cmxj9bie2000e08k10c80udw0	2026-12-11 17:25:38.138
 cmxk14wxh000108l60d2uwvn1	cmxk14wwv000008l654keavu7	2026-12-12 06:24:19.615
+cmxkg9b0a000107jsl4pxe7ji	cmxkg9azm000007jsk57w99l5	2026-12-12 13:27:38.722
 \.
 
 
@@ -34658,6 +34848,6 @@ SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 1, false);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict n5XlIkeiOp7w3fRf53Dgv3YXjvilDvTEmoJMTxDWLL3k5tBobT7XWfmCMTeYqAh
+-- \unrestrict g9u450cosP7c0cJzmAaehVt2JU8EgjldonOkgrSStE83eNgAzU2qpm0IePk2Ohv
 
 RESET ALL;
