@@ -436,7 +436,9 @@ CREATE TYPE "public"."NotificationType" AS ENUM (
     'ADMIN_BLOG_COMMENT',
     'ADMIN_BLOG_COMMENT_REPORTED',
     'BLOG_COMMENT_HIDDEN',
-    'BLOG_COMMENT_REPORT_DECIDED'
+    'BLOG_COMMENT_REPORT_DECIDED',
+    'ADMIN_SUBSCRIPTION_STARTED',
+    'ADMIN_SUPPORTER_SUBSCRIPTION_STARTED'
 );
 
 
@@ -1744,7 +1746,8 @@ CREATE TABLE IF NOT EXISTS "public"."Product" (
     "externalUrlCheckedAt" timestamp(3) without time zone,
     "externalUrlFailures" integer DEFAULT 0 NOT NULL,
     "tags" "text"[] DEFAULT ARRAY[]::"text"[],
-    "storePosition" integer
+    "storePosition" integer,
+    "priceOnRequest" boolean DEFAULT false NOT NULL
 );
 
 
