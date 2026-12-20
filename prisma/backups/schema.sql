@@ -438,7 +438,8 @@ CREATE TYPE "public"."NotificationType" AS ENUM (
     'BLOG_COMMENT_HIDDEN',
     'BLOG_COMMENT_REPORT_DECIDED',
     'ADMIN_SUBSCRIPTION_STARTED',
-    'ADMIN_SUPPORTER_SUBSCRIPTION_STARTED'
+    'ADMIN_SUPPORTER_SUBSCRIPTION_STARTED',
+    'SELLER_SUBSCRIPTION_REMINDER'
 );
 
 
@@ -1628,7 +1629,8 @@ CREATE TABLE IF NOT EXISTS "public"."PhysicalShop" (
     "trade" "text",
     "tradeOther" "text",
     "tags" "text"[] DEFAULT ARRAY[]::"text"[] NOT NULL,
-    "logoUrl" "text"
+    "logoUrl" "text",
+    "servesAllCatalonia" boolean DEFAULT false NOT NULL
 );
 
 
@@ -2028,7 +2030,8 @@ CREATE TABLE IF NOT EXISTS "public"."SellerProfile" (
     "internationalScope" "public"."SellerInternationalScope",
     "saleMode" "public"."SellerSaleMode" DEFAULT 'SHOWCASE'::"public"."SellerSaleMode" NOT NULL,
     "verifiedAt" timestamp(3) without time zone,
-    "offerings" "public"."SellerOffering"[] DEFAULT ARRAY[]::"public"."SellerOffering"[] NOT NULL
+    "offerings" "public"."SellerOffering"[] DEFAULT ARRAY[]::"public"."SellerOffering"[] NOT NULL,
+    "subscriptionReminderAt" timestamp(3) without time zone
 );
 
 
