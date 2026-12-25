@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict xpBtwKSm9Zk14KPbbpj6y0afTrshb1dOjArU0XPVnqss4OhsvrJejIfyefS3c8J
+-- \restrict 8ZtYepJZTfAqhJPKpr6rGp4XrWcY68gprseR5whW5npWpGrvhnTuz5yISMdDI8a
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -279,6 +279,7 @@ cmww9ytkh001607k06bbwf0n1	bt:txn_3UfhxYGrwsKLqRAQ02DJtakF	SUBSCRIPTION_CHARGE	RE
 cmx19h0fw000z08kthmtbnbld	bt:txn_1UgyIWGrwsKLqRAQA3PQDEzz	FEES	SKIPPED	txn_1UgyIWGrwsKLqRAQA3PQDEzz	stripe_fee	\N	-0.10	0.00	2026-11-29 02:57:04	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-11"}	\N	0	\N	\N	\N	2026-11-29 03:10:03.644	2026-11-29 03:10:03.644
 cmy0xvgtb000008kxbh7996gv	bt:txn_1Uq1V9GrwsKLqRAQ9sI1lWuD	FEES	SKIPPED	txn_1Uq1V9GrwsKLqRAQ9sI1lWuD	stripe_fee	\N	-0.20	0.00	2026-12-24 02:11:31	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-12"}	\N	0	\N	\N	\N	2026-12-24 02:25:04.992	2026-12-24 02:25:04.992
 cmvjco6jv000c08jp7ptqpxwa	bt:txn_3ULfYVGrwsKLqRAQ1KG6m1zS	SELLER_TRANSFER	RECONCILED	txn_3ULfYVGrwsKLqRAQ1KG6m1zS	transfer	tr_3ULfYVGrwsKLqRAQ1mffR94O	-21.54	0.00	2026-10-22 09:30:01	cmupac0nz000206lrgx2hghu9	cmtmtvvcf000504l2a133x04p	cmvjcb9r7000008l3xtnuhhgc	\N	\N	\N	{"reason": null, "entries": [{"ref": "transfer", "lines": [{"debit": 21.54, "credit": 0, "account": {"kind": "seller", "sellerId": "cmtmtvvcf000504l2a133x04p"}, "description": "Transferencia tr_3ULfYVGrwsKLqRAQ1mffR94O"}, {"debit": 0, "credit": 21.54, "account": {"kind": "stripe"}, "description": "Transferencia tr_3ULfYVGrwsKLqRAQ1mffR94O"}], "notes": "Pago a Agrícola i SC La Ginesta SCCL, pedido CG-20261001-OXTB7O [bt:txn_3ULfYVGrwsKLqRAQ1KG6m1zS]", "contactId": "6abcf4091a015b7f650df2d5"}], "outcome": "ready", "movement": {"date": "2026-10-22", "amount": -21.54, "description": "Stripe tr_3ULfYVGrwsKLqRAQ1mffR94O · pago a Agrícola i SC La Ginesta SCCL, pedido CG-20261001-OXTB7O [bt:txn_3ULfYVGrwsKLqRAQ1KG6m1zS]"}, "documents": []}	6ad9d9f342d2b7831b032f5c	153.67	[{"ref": "transfer", "state": "posted", "entryId": "6ad9d9f48bcc67928b0936fc", "paymentId": "6ad9d9f48bcc67928b0936ff", "paymentType": "payment"}]	\N	\N	1	\N	2026-10-22 09:40:03.177	2026-10-22 09:40:03.177	2026-10-22 09:40:03.5	2026-10-22 09:40:05.579
+cmy2fgg46000o07jjuyxkc7co	bt:txn_1UqOy8GrwsKLqRAQFi6P64pg	FEES	SKIPPED	txn_1UqOy8GrwsKLqRAQFi6P64pg	stripe_fee	\N	-0.10	0.00	2026-12-25 03:15:00	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-12"}	\N	0	\N	\N	\N	2026-12-25 03:25:03.51	2026-12-25 03:25:03.51
 cmwqltb3f000008jqn4xvf6rw	bt:txn_3UeGdOGrwsKLqRAQ1cTV3JwS	SUBSCRIPTION_CHARGE	RECONCILED	txn_3UeGdOGrwsKLqRAQ1cTV3JwS	charge	ch_3UeGdOGrwsKLqRAQ1e5ooI6S	14.52	0.47	2026-11-21 15:55:59	\N	cmwql4hkn000308l8lcd344lz	\N	\N	cmwqlbb18000107js39cqyke4	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-11-21", "amount": 14.52, "description": "Stripe ch_3UeGdOGrwsKLqRAQ1e5ooI6S · suscripción de El Llimonet de Can Planet [bt:txn_3UeGdOGrwsKLqRAQ1cTV3JwS]"}, "documents": [{"type": "invoice", "label": "Factura de suscripción", "amount": 14.52, "holdedId": "6b01bf166d00018adc00e658"}]}	6b01c25d27412f434f00ba98	44.55	\N	\N	\N	1	\N	2026-11-21 16:10:03.736	2026-11-21 16:10:03.736	2026-11-21 16:10:04.779	2026-11-21 16:10:08.339
 cmx318jbi001108k40lm4setn	bt:txn_3UhQJTGrwsKLqRAQ1MNViyel	SUBSCRIPTION_CHARGE	RECONCILED	txn_3UhQJTGrwsKLqRAQ1MNViyel	charge	ch_3UhQJTGrwsKLqRAQ1ITZTX58	14.52	0.47	2026-11-30 08:52:48	\N	cmx30zmfq000307kz2rtzvk7d	\N	\N	cmx315r1v000308i61mfdkng5	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-11-30", "amount": 14.52, "description": "Stripe ch_3UhQJTGrwsKLqRAQ1ITZTX58 · suscripción de LES PUNTADES DE LA MAR [bt:txn_3UhQJTGrwsKLqRAQ1MNViyel]"}, "documents": [{"type": "invoice", "label": "Factura de suscripción", "amount": 14.52, "holdedId": "6b0d396744839b0021025673"}]}	6b0d39e871753df4740e1154	216.27	\N	\N	\N	1	\N	2026-11-30 08:55:03.268	2026-11-30 08:55:03.268	2026-11-30 08:55:03.63	2026-11-30 08:55:05.869
 cmx5lxq7p001k07k48d67hmve	bt:txn_1Ui4lHGrwsKLqRAQLUj9d07H	FEES	SKIPPED	txn_1Ui4lHGrwsKLqRAQLUj9d07H	stripe_fee	\N	-0.20	0.00	2026-12-02 04:03:18	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-12"}	\N	0	\N	\N	\N	2026-12-02 04:10:03.638	2026-12-02 04:10:03.638
@@ -337,6 +338,7 @@ cmxu9a6eb000007la8b440fv5	bt:txn_3UoKOVGrwsKLqRAQ1sWL8ZTN	SUBSCRIPTION_CHARGE	RE
 cmxwzc9j7000i08l319ccghzt	bt:txn_3Up1HYGrwsKLqRAQ0K8HeWO7	SUBSCRIPTION_CHARGE	RECONCILED	txn_3Up1HYGrwsKLqRAQ0K8HeWO7	payment	ch_3Up1HYGrwsKLqRAQ0vssKXLc	14.52	0.47	2026-12-21 07:45:45	\N	cmxwcqjnv000308lbd3tjogmv	\N	\N	cmxwz0gcz000g07l8s455l6sl	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-12-21", "amount": 14.52, "description": "Stripe ch_3Up1HYGrwsKLqRAQ0vssKXLc · suscripción de Weimaraner [bt:txn_3Up1HYGrwsKLqRAQ0K8HeWO7]"}, "documents": [{"type": "invoice", "label": "Factura de suscripción", "amount": 14.52, "holdedId": "6b28d931ae7a24de9a031aaf"}]}	6b28db58bb81fb825a06dcb3	452.58	\N	\N	\N	1	\N	2026-12-21 07:55:03.208	2026-12-21 07:55:03.208	2026-12-21 07:55:03.619	2026-12-21 07:55:05.632
 cmy029bth000l07iagi449c7a	bt:txn_3UpnkhGrwsKLqRAQ0YqVhFFJ	SUBSCRIPTION_CHARGE	RECONCILED	txn_3UpnkhGrwsKLqRAQ0YqVhFFJ	charge	ch_3UpnkhGrwsKLqRAQ0gNEziXI	14.52	0.66	2026-12-23 11:31:00	\N	cmy01qmid000307k0df3wjpx2	\N	\N	cmy01xsjk000208kzp4zo8ohy	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-12-23", "amount": 14.52, "description": "Stripe ch_3UpnkhGrwsKLqRAQ0gNEziXI · suscripción de ASSESSORIA FISCAL CATALUNYA [bt:txn_3UpnkhGrwsKLqRAQ0YqVhFFJ]"}, "documents": [{"type": "invoice", "label": "Factura de suscripción", "amount": 14.52, "holdedId": "6b2bb0fa3ebdddd6a6019f0b"}]}	6b2bb314221be0702b03ec0f	467.10	\N	\N	\N	1	\N	2026-12-23 11:40:03.403	2026-12-23 11:40:03.403	2026-12-23 11:40:03.989	2026-12-23 11:40:06.48
 cmy0hsqcp000a08k2yyysovov	bt:txn_3UpudwGrwsKLqRAQ0s3y1WWX	SUBSCRIPTION_CHARGE	RECONCILED	txn_3UpudwGrwsKLqRAQ0s3y1WWX	payment	ch_3UpudwGrwsKLqRAQ0Wl84lfk	14.52	0.66	2026-12-23 18:54:24	\N	cmy0hkyjg000308l85skdnvwe	\N	\N	cmy0hs1g9000e08ld06u2hexv	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-12-23", "amount": 14.52, "description": "Stripe ch_3UpudwGrwsKLqRAQ0Wl84lfk · suscripción de El Torrent Set [bt:txn_3UpudwGrwsKLqRAQ0s3y1WWX]"}, "documents": [{"type": "invoice", "label": "Factura de suscripción", "amount": 14.52, "holdedId": "6b2c18e81e4d3e20dd098b96"}]}	6b2c19089098b156da0fd300	481.62	\N	\N	\N	1	\N	2026-12-23 18:55:03.139	2026-12-23 18:55:03.139	2026-12-23 18:55:03.529	2026-12-23 18:55:05.199
+cmy1f0q0t000408l7czgrr0pj	bt:txn_3Uq9BmGrwsKLqRAQ1lzL93FI	SUBSCRIPTION_CHARGE	RECONCILED	txn_3Uq9BmGrwsKLqRAQ1lzL93FI	charge	ch_3Uq9BmGrwsKLqRAQ1voH368g	14.52	0.47	2026-12-24 10:24:18	\N	cmy1evb8s000408jjwqfgtl03	\N	\N	cmy1ezwwr000008l6so47yv7p	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-12-24", "amount": 14.52, "description": "Stripe ch_3Uq9BmGrwsKLqRAQ1voH368g · suscripción de 2.17 ARQUITECTURA [bt:txn_3Uq9BmGrwsKLqRAQ1lzL93FI]"}, "documents": [{"type": "invoice", "label": "Factura de suscripción", "amount": 14.52, "holdedId": "6b2cf2dbcacc24c69e018542"}]}	6b2cf3003f5163565e064e71	496.14	\N	\N	\N	1	\N	2026-12-24 10:25:03.347	2026-12-24 10:25:03.347	2026-12-24 10:25:03.677	2026-12-24 10:25:05.397
 \.
 
 
@@ -352,6 +354,7 @@ cmuo5p17w000504jstqi6ryuc	sara.castrelo.saperas@gmail.com	$2b$12$IQ8PhgZj8pg./4f
 cmq8er2lj000004jumh7n0q0j	janimarti@gmail.com	$2b$12$FRW3vMW2Q7oJP8S78HErpOmyZyFAP8YmjogRZxc6P0Xcc6NJZJtHO	Èlia Casanovas Hernàndez	BUYER	ca	2026-06-10 18:35:15.715	\N	\N	\N	f	2026-06-10 18:34:17.959	2026-06-10 18:36:01.927	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
 cmszywj2d000004k34uij63g2	areacreativa.kits@gmail.com	$2b$12$Oyy9.xonJHqZcKFXR6VGF.YxCY1rKB.uCcMa3j1rO00e.h1NUK27e	Lourdes Xivillé Solé	SELLER	ca	2026-08-19 10:49:38.389	\N	\N	\N	f	2026-08-19 10:47:36.325	2026-08-19 10:49:38.391	\N	1971-08-10 00:00:00	\N	2026-08-19 10:47:36.294	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmt5pgm4v000004jv5083is87	minutsmagics@hotmail.com	$2b$12$hb7raiC4x8EoF.w9Eklxee8QrcgDmYH.KQO87D48g4usf00MLd6f2	Paqui Lara Castaño	BUYER	ca	\N	d8b28873fbbbe6544f1227e5f13399b8375fce08f365a4f2b29f5c1abffff560	\N	\N	f	2026-08-23 11:09:54.319	2026-08-23 11:09:54.319	\N	1969-04-02 00:00:00	\N	2026-08-23 11:09:54.291	1.0	0	f	\N	\N	\N	\N	\N	\N
+cmpy87vzd000004l1nekjm03g	gerardrosell@quotavita.com	$2b$12$i2X16BkjpXZHqCOymN1ScO/YaisfOewHJgKDS2qYNoHlnP7RchIoK	Gerard Rosell	SELLER	ca	\N	bf3a4d6c5d63d30082921a876480deb92c60be3a0bbe9ca59c9ed0393495428e	\N	\N	f	2026-06-03 15:33:43.465	2026-12-24 07:59:12.022	\N	1993-07-10 00:00:00	\N	2026-12-24 07:59:12.012	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmpu7a51x000vl8t233b55u1x	jordi@example.com	$2b$12$Ty4Cdu9WbvFSTw1p90Xwj.I/ynrno3Ih/jwmk59X0V0XdKlsPQFbm	Jordi Soler	BUYER	ca	2026-05-31 19:56:24.172	\N	\N	\N	f	2026-05-31 19:56:24.213	2026-05-31 19:56:24.213	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
 cmpu7a4vf000tl8t2u8t7462k	marta@example.com	$2b$12$Ty4Cdu9WbvFSTw1p90Xwj.I/ynrno3Ih/jwmk59X0V0XdKlsPQFbm	Marta Puig	BUYER	ca	2026-05-31 19:56:23.934	\N	\N	\N	f	2026-05-31 19:56:23.984	2026-05-31 19:56:23.984	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
 cmpu7a58c000xl8t2htaj0e0v	laia@example.com	$2b$12$Ty4Cdu9WbvFSTw1p90Xwj.I/ynrno3Ih/jwmk59X0V0XdKlsPQFbm	Laia Ferrer	BUYER	ca	2026-05-31 19:56:24.375	\N	\N	\N	f	2026-05-31 19:56:24.444	2026-05-31 19:56:24.444	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
@@ -361,7 +364,6 @@ cmpu7a5qq0013l8t23hutiwoy	marc@example.com	$2b$12$Ty4Cdu9WbvFSTw1p90Xwj.I/ynrno3
 cmpvp44yn0000l0t23ohg1rsd	gerard@recomposicioncorporal.es	$2b$12$fujMhnYWmA98nVohWXYYp.uOXYG1faiOvDarknojS5sVjKsMElhPi	Gerard Castrelo Saperas	BUYER	ca	2026-06-01 21:04:06.05	\N	\N	\N	f	2026-06-01 21:03:23.423	2026-06-01 21:05:03.684	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
 cmpxq12g7000004la5bg7k22q	josep.f@lamant.cat	$2b$12$stB62CAHFQ6smlPaiMhdI.e31tkRFml7YLE/pzZhCfNeu03/s5ngW	Josep Fortunet	BUYER	ca	\N	538e1a62f2a67e0560fd90f271ddae2587ba9f74941fd3b903589be2864b8eb7	\N	\N	f	2026-06-03 07:04:32.167	2026-06-03 07:04:32.167	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
 cmpy85uvo000004jojvlenfsq	hi@quotavita.com	$2b$12$mzc1pMXCuvQUeehigbcp4OLDZjaFL1Jkjs.1ilTUgrhV9S.93qzWy	Gerard Rosell	BUYER	ca	\N	40f84f6d214d2b374cfec01c6f1ec2efb91d63c3236a33fbe8dbb5a0160d5bfe	\N	\N	f	2026-06-03 15:32:08.724	2026-06-03 15:32:08.724	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
-cmpy87vzd000004l1nekjm03g	gerardrosell@quotavita.com	$2b$12$i2X16BkjpXZHqCOymN1ScO/YaisfOewHJgKDS2qYNoHlnP7RchIoK	Gerard Rosell	SELLER	ca	\N	bf3a4d6c5d63d30082921a876480deb92c60be3a0bbe9ca59c9ed0393495428e	\N	\N	f	2026-06-03 15:33:43.465	2026-06-03 15:33:43.465	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
 cmpyick4e000004jlpb1optdv	esteveayma@gmail.com	$2b$12$F7hOyyG.cNL0xLRD8mDGV.wlB9xUrFXzFYW8uFHz6LxWwQauMl0Sq	Esteve Aymà Tintó	BUYER	ca	\N	6b21deb0994b12d9eb6a725fbe0f9cee6a8fbe2887f7cd3f6195ba5b1cc23bac	\N	\N	f	2026-06-03 20:17:17.534	2026-06-03 20:17:17.534	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
 cmq0mzkv4000104jrs8isx6ym	alejandrapbanca@gmail.com	$2b$12$kW2MF5wqJbp0Y5l.F2boIus.ki0T.Da/o2E0YL2zFsWhT9SgCfxV.	Alejandra Banca	BUYER	ca	2026-06-05 08:32:40.023	\N	\N	\N	f	2026-06-05 08:02:42.4	2026-06-05 08:32:40.03	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
 cmq0qwn5n000004l1b0zd7m8o	verorio85@gmail.com	$2b$12$2I9Mcmz6uVG0M96V6G312em.Qj8cKoHEA8FSfDnr6xap4pmTNsfC6	Verónica Rio	BUYER	ca	2026-06-05 10:25:02.872	\N	\N	\N	f	2026-06-05 09:52:23.867	2026-06-05 10:25:02.881	\N	1993-07-10 00:00:00	\N	\N	\N	0	f	\N	\N	\N	\N	\N	\N
@@ -745,7 +747,6 @@ cmxwcqjlc000008lbenv21qud	arantxagc@hotmail.com	$2b$12$SBp.HBB6BCuJPDFRmDNYyuxqO
 cmxwf9rln000008l36e7wk2sj	admin@neudecoto.com	$2b$12$etVMdhJg4Mpk8vpBK8YlzOlbbjJCSPfXwmBE1Ku2Vvhi6.bdlqR06	Clothing pyrenees scp - Josep Estany Peguera	SELLER	ca	\N	bbccecdfd9de71184564c198d1121161a9f52048a05ac1e9a929f0a3f3860957	\N	\N	f	2026-12-20 22:33:14.747	2026-12-20 22:33:14.747	\N	\N	\N	2026-12-20 22:33:14.71	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmy0hkyia000008l8z1wuc22c	adm@eltorrentset.cat	$2b$12$SpNR2x1vXmiPzdzCgS6UWuxLHW46diO05jO0DIBPmCo91Kb8ZNDSe	Òscar Guerrero Pérez	SELLER	ca	2026-12-23 18:56:13.373	\N	\N	\N	f	2026-12-23 18:49:00.85	2026-12-23 18:58:25.128	\N	\N	\N	2026-12-23 18:49:00.8	1.0	0	f	\N	\N	\N	\N	2026-12-23 18:58:25.117	\N
 cmxz9dhdq000008jyj7mtnqhv	restaurantsiurana@gmail.com	$2b$12$fsQ3REhNgaymVLUKbRS54.N7sarqKyM4v0FC7sxvqFRS9mWZUwSem	Andreu Bartolomé Regué	SELLER	ca	2026-12-22 22:13:54.644	\N	\N	\N	f	2026-12-22 22:11:28.958	2026-12-22 22:13:54.661	\N	\N	\N	2026-12-22 22:11:28.91	1.0	0	f	\N	\N	\N	\N	\N	\N
-cmpu7a2oe0000l8t232dsj2jq	gerard@cangerard.cat	$2b$12$zYjDulOm5Sx1Er1IEZPpPOxxK0ZVjy/hFkTbp2qk8BI25j8.gk/L6	Gerard	ADMIN	ca	2026-05-31 19:56:21.074	\N	\N	\N	f	2026-05-31 19:56:21.134	2026-12-23 07:07:11.954	\N	1993-07-10 00:00:00	\N	2026-07-08 23:42:23.652	1.0	0	t	v1:xDIdZVOZ2FSqOTxK:FEU2AoZtKZM9c+mtWQBg7w==:5eKIpjzs6cAO6mTaBZCHt9xNb6BexPWsXfQBKooG0Aw=	\N	2026-12-15 07:25:52.469	59933654	2026-12-15 07:26:21.142	\N
 cmxztfrjh000007l2foc8vp4n	info@bcnfotomaton.com	$2b$12$aMP77kCKTKPPH2CjdWsWO.zqmIlTunWp/Za3f59uUuY.oPnX0De0e	Marta Jimenez Aguilella	SELLER	ca	2026-12-23 07:50:32.975	\N	\N	\N	f	2026-12-23 07:33:07.757	2026-12-23 07:50:32.981	\N	\N	\N	2026-12-23 07:33:07.694	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmxzuav3t000008l8mj0mhbdg	tossuts@hotmail.com	$2b$12$SNTSm029DnAzTVTe/M/JLOfMAd/fghl2O5.fMt/KARYaJJA2mK3NC	salvador castellvi	SELLER	ca	\N	731a5166b467ad7391789d17d2786dde18634548d3897b6609ee791fdfa58af4	\N	\N	f	2026-12-23 07:57:18.713	2026-12-23 07:57:18.713	\N	\N	\N	2026-12-23 07:57:18.662	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmxzuj1ef000g07l24135azp5	joanmaria@gruplarasa.cat	$2b$12$RiTqIKf1aS.Wibt4JFimuOAZwpK8N2TLfNCqY.GFVkvB3We4edg..	joan maria vidal mateu	SELLER	ca	2026-12-23 08:18:37.829	\N	\N	\N	f	2026-12-23 08:03:40.119	2026-12-23 08:18:37.831	\N	\N	\N	2026-12-23 08:03:40.097	1.0	0	f	\N	\N	\N	\N	\N	\N
@@ -753,6 +754,10 @@ cmxzaxzy6000008jskzmch53i	info@tresoreriadigital.com	$2b$12$Ez6hhFXnQW5QE3TQBqOg
 cmxw1qkrc000008jw16a2slzw	albaserrot@hotmail.com	$2b$12$5HA5uxi4yyjndnZ1M7mGDu/hKSMYjCTf8i8PqvZ28eQGm107paqc.	Leonor Martín Torres	BUYER	ca	2026-12-23 09:54:32.64	\N	\N	\N	f	2026-12-20 16:14:24.408	2026-12-23 09:54:32.647	\N	\N	\N	2026-12-20 16:14:24.002	1.0	0	f	\N	\N	\N	\N	2026-12-20 16:14:24.002	\N
 cmy01qmfx000007k0timd5v81	jordi@fiscalcat.cat	$2b$12$a7MOIKHsyCT6zir/Sil3pO0YKYiasIfCDNPkVFCMGJMvIRig67M1K	JORDI CAROL GORDO	SELLER	ca	2026-12-23 11:27:57.424	\N	\N	\N	f	2026-12-23 11:25:31.293	2026-12-23 11:27:57.427	\N	\N	\N	2026-12-23 11:25:31.222	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmy0j8bon000008jmes86ycy0	antoni.garcia.bautista@gmail.com	$2b$12$11VcgZiDfPSN9yXsbbhml.R96KkuVHCcjhwU7ZApaWwgNZ6GCLHXG	Antoni García Bautista	BUYER	ca	\N	4b4881b180083430ab566dd52bbeb1e2233f8112c129dcd80d848c72af756d9f	\N	\N	f	2026-12-23 19:35:10.631	2026-12-23 19:35:30.845	\N	\N	\N	2026-12-23 19:35:10.215	1.0	0	f	\N	\N	\N	\N	2026-12-23 19:35:30.83	\N
+cmpu7a2oe0000l8t232dsj2jq	gerard@cangerard.cat	$2b$12$zYjDulOm5Sx1Er1IEZPpPOxxK0ZVjy/hFkTbp2qk8BI25j8.gk/L6	Gerard	ADMIN	ca	2026-05-31 19:56:21.074	\N	\N	\N	f	2026-05-31 19:56:21.134	2026-12-24 07:41:06.539	\N	1993-07-10 00:00:00	\N	2026-07-08 23:42:23.652	1.0	0	t	v1:xDIdZVOZ2FSqOTxK:FEU2AoZtKZM9c+mtWQBg7w==:5eKIpjzs6cAO6mTaBZCHt9xNb6BexPWsXfQBKooG0Aw=	\N	2026-12-15 07:25:52.469	59936602	2026-12-15 07:26:21.142	\N
+cmy1bzl2q000008jyqsndxqij	aurora.mateu@gmail.com	$2b$12$5XhAHnjsHgM3iE9gpbQJ..Ja01M0OukF.7wB9dnGE6lTkWFF/iBe2	Miquel Gonzalez Huidobro	SELLER	ca	\N	18c1815b55d1e3990a9d51c9967412480e67a71bdb932cda56f04c1b760c9527	\N	\N	f	2026-12-24 09:00:11.762	2026-12-24 09:00:20.157	\N	\N	\N	2026-12-24 09:00:11.687	1.0	0	f	\N	\N	\N	\N	\N	\N
+cmy1d5p8z000008leshxibi7w	llibreria@libelista.com	$2b$12$RtHbUDeIb.H2pnABdgKpVOoGEkUv3ocAedCyzbIPGfS8uXdUjgMM2	Roser	SELLER	ca	2026-12-24 09:57:27.295	\N	\N	\N	f	2026-12-24 09:32:56.723	2026-12-24 09:57:27.299	\N	\N	\N	2026-12-24 09:32:56.648	1.0	0	f	\N	\N	\N	\N	\N	\N
+cmy1evb7n000108jjovnm9nx9	info@217arquitectura.com	$2b$12$BvLgXvx53dxMjlk1Yy5WVet6ldrazOXUs0iROAmoiszYEludOxdv.	Toni Ferré	SELLER	ca	2026-12-24 10:22:00.74	\N	\N	\N	f	2026-12-24 10:20:51.204	2026-12-24 10:22:00.746	\N	\N	\N	2026-12-24 10:20:51.169	1.0	0	f	\N	\N	\N	\N	\N	\N
 \.
 
 
@@ -781,13 +786,13 @@ cmw2eg6dr000c08l45zh31zy5	cmw2e05b5000008lb31o10dr0	Jordi Garriga i Puig	Carrer 
 --
 
 COPY "public"."SellerProfile" ("id", "userId", "storeName", "slug", "bioCa", "bioEs", "bioEn", "logoUrl", "region", "status", "rejectionReason", "commissionRate", "stripeAccountId", "stripeChargesEnabled", "stripePayoutsEnabled", "stripeDetailsSubmitted", "stripeOnboardingComplete", "approvedAt", "createdAt", "updatedAt", "originCity", "originCountry", "originPostalCode", "originProvince", "originStreet", "fiscalAddressLine1", "fiscalAddressLine2", "fiscalCity", "fiscalCountry", "fiscalPostalCode", "fiscalProvince", "fiscalResidenceCountry", "holdedContactId", "legalName", "payoutIban", "taxId", "vatExemptionLegalBasis", "vatRegime", "phone", "fiscalEmail", "saleInvoiceNextNumber", "saleInvoiceSeriesPrefix", "rgseaa", "sellerTermsAcceptedAt", "sellerTermsVersion", "vacationFrom", "vacationUntil", "ownShippingOnly", "shipStandardEnabled", "shipInpostEnabled", "shipCorreosEnabled", "shippingConfiguredAt", "stripeCustomerId", "lifetimeFree", "lifetimeFreeAt", "lifetimeFreeSource", "subscriptionStatus", "subscriptionPlan", "stripeSubscriptionId", "subscriptionPriceNet", "subscriptionTrialEndsAt", "subscriptionCurrentPeriodEnd", "subscriptionCancelAtPeriodEnd", "subscriptionCanceledAt", "subscriptionEndedAt", "subscriptionTrialUsedAt", "traderCertificationVersion", "traderCertifiedAt", "holdedCreditorAccount", "bannerUrl", "primaryPurchaseLink", "deliveryComarques", "deliveryScope", "internationalCountries", "internationalScope", "saleMode", "verifiedAt", "offerings", "subscriptionReminderAt") FROM stdin;
-cmpy87w4o000204l1twrbo7ye	cmpy87vzd000004l1nekjm03g	Quota Vita	quota-vita	Whey protein amb gustos locals de crema catalana i orxata	Whey protein amb gustos locals de crema catalana i orxata	Whey protein amb gustos locals de crema catalana i orxata	\N	Premià de Mar	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-06-03 15:33:43.465	2026-12-22 08:00:10.237	\N	ES	\N	\N	\N	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	683338038	\N	1	\N	\N	\N	\N	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
+cmuh5f3lz000504l0be1w892k	cmuh59kyc000004l0sk4mode2	SOK KI SOK-Servei	sok-ki-sok-servei	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798146039/cangerard/stores/aentahxzuew55qqf4jhn.jpg	Barcelona	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-09-25 16:01:47.783	2026-12-24 21:07:04.004	Barcelona	ES	08012	Barcelona	Carrer Vardi 94	Carrer dels Caponata, 3	2-1	Barcelona	ES	08034	Barcelona	ES	\N	Clara Darder Gimenez-Zadaba-Lisson	\N	46132577M	D’acord amb el que estableix l’article 20, apartat un, número 9 de la Llei 37/1992, aquesta activitat està exempta d’IVA.	GENERAL	+34620507634	clararadio@gmail.com	1	CG-46132577M	\N	2026-12-24 20:58:09.351	2.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798146025/cangerard/stores/yzedc6tqwswd4hhvag4o.jpg	WEBSITE	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
 cmsjhakh9000504lcfpa38wei	cmsjhakg8000004lca4y2lv2i	OPTIMIZARTE 3.0 S.L.U.	optimizarte-3-0-s-l-u	Som una agència d'assegurances i podríem oferir la cobertura de Responsabilitat Civil de Comerç on-line pels venedors de CanGerard.cat, a banda de la resta de necessitats asseguradores que puguin tenir, (privades, personals, locals, salut.. )\r\n\r\nTenim capacitat de negociació amb companyies per dissenyar productes a mida amb cobertures especifiques per col·lectius. \r\n\r\nSi encaixa dins de la filosofia de cangerard.cat estarem encantats de formar-ne part. \r\n\r\nSalut i Felicitats per l'iniciativa.	Som una agència d'assegurances i podríem oferir la cobertura de Responsabilitat Civil de Comerç on-line pels venedors de CanGerard.cat, a banda de la resta de necessitats asseguradores que puguin tenir, (privades, personals, locals, salut.. )\r\n\r\nTenim capacitat de negociació amb companyies per dissenyar productes a mida amb cobertures especifiques per col·lectius. \r\n\r\nSi encaixa dins de la filosofia de cangerard.cat estarem encantats de formar-ne part. \r\n\r\nSalut i Felicitats per l'iniciativa.	Som una agència d'assegurances i podríem oferir la cobertura de Responsabilitat Civil de Comerç on-line pels venedors de CanGerard.cat, a banda de la resta de necessitats asseguradores que puguin tenir, (privades, personals, locals, salut.. )\r\n\r\nTenim capacitat de negociació amb companyies per dissenyar productes a mida amb cobertures especifiques per col·lectius. \r\n\r\nSi encaixa dins de la filosofia de cangerard.cat estarem encantats de formar-ne part. \r\n\r\nSalut i Felicitats per l'iniciativa.	\N	ALT EMPORDA	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-08-07 21:50:19.4	2026-12-22 08:00:10.824	Figueres	ES	17600	Girona	Caamaño 1	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	972426665	\N	1	\N	\N	2026-08-07 21:50:19.374	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
 cmsyujcl4000504l69d8d3lva	cmsyujck1000004l6s097kgc6	Carla Andreu estètica	carla-andreu-estetica	Centre d’estètica amb el que tenim el propi producte, donant valor al parlar del territori. Cada producte Porta el nom d’alguna paraula de l’Empordà i que tingui relació me’n el producte de cosmètica.	Centre d’estètica amb el que tenim el propi producte, donant valor al parlar del territori. Cada producte Porta el nom d’alguna paraula de l’Empordà i que tingui relació me’n el producte de cosmètica.	Centre d’estètica amb el que tenim el propi producte, donant valor al parlar del territori. Cada producte Porta el nom d’alguna paraula de l’Empordà i que tingui relació me’n el producte de cosmètica.	\N	Figueres	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-21 06:02:27.232	2026-08-18 15:57:36.722	2026-12-22 08:00:10.979	Figueres	ES	17600	Girona	Sant Llàtzer 13	Marinada 15	Sant pere pescador	Sant pere pescador	ES	17470	Girona	ES	\N	Carla Andreu Pujadas	\N	41558431F	\N	GENERAL	+34608521861	andreucarla96@hotmail.com	1	CG-41558431F	\N	2026-08-18 15:57:36.67	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
 cmxajpyqp000002p4xstrc7ua	cmpvchf4w0004yjt2isrskbox	NEGDICAT	negdicat	\N	\N	\N	\N	Corró d'Avall	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-05 15:14:30.73	2026-12-05 15:06:53.089	2026-12-05 15:14:43.135	Corró d'Avall	ES	08520	Barcelona	c/ Serra, 46 1-3	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-05 15:06:52.913	2.2	\N	\N	t	t	f	f	\N	\N	t	2026-12-05 15:14:43.126	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-05 15:14:41.139	{SERVICES}	\N
 cmu08q83y000504lbb7gqsrfi	cmu08q82o000004lbsvv8htxc	Brilla despacio	brilla-despacio	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	\N	Blanes	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-14 05:28:54.103	2026-09-13 20:02:20.64	2026-12-22 08:00:11.852	Blanes	ES	17300	Girona	Carrer s'Auguer 72	Carrer sauguer	72	Blanes	ES	17300	Girona	ES	\N	Carmen Mata Caro	\N	39436291P	\N	GENERAL	603801661	cmata838@gmail.com	1	CG-39436291P	\N	2026-09-13 20:02:20.609	1.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
+cmpy87w4o000204l1twrbo7ye	cmpy87vzd000004l1nekjm03g	Quota Vita	quota-vita	Whey protein amb gustos locals de crema catalana i orxata	Whey protein amb gustos locals de crema catalana i orxata	Whey protein amb gustos locals de crema catalana i orxata	\N	Premià de Mar	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-06-03 15:33:43.465	2026-12-24 07:59:12.054	\N	ES	\N	\N	\N	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	683338038	\N	1	\N	\N	2026-12-24 07:59:12.012	2.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
 cmxhclu9h000308jngmxxlh8b	cmxhclu7b000008jnd0ptur0o	ROTULOS TECNEPLAS, S.L.	rotulos-tecneplas-s-l	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796906879/cangerard/stores/member-logo-rotulos-tecneplas-s-l.png	BARCELONA	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-10 12:30:57.001	2026-12-10 09:22:06.503	2026-12-14 09:13:34.466	BARCELONA	ES	08030	Barcelona	COSTA BRAVA, 25  LOCAL 1	\N	\N	\N	ES	\N	\N	ES	6b1fadedafc1aa0114003ddc	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-10 09:22:06.471	2.2	\N	\N	f	t	f	f	\N	cus_Vmco7c4Yd5i7ec	f	\N	\N	ACTIVE	YEARLY	sub_1UmUy5GrwsKLqRAQAaqMpsEF	12.00	\N	2027-12-14 08:49:37	f	\N	\N	\N	\N	\N	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-12-14 09:13:34.458	{PRODUCTS}	\N
-cmuh5f3lz000504l0be1w892k	cmuh59kyc000004l0sk4mode2	SOK KI SOK-Servei	sok-ki-sok-servei	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	\N	Barcelona	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-09-25 16:01:47.783	2026-12-22 08:00:12.34	Barcelona	ES	08034	Barcelona	Carrer dels Caponata, 3, 2-1	Carrer dels Caponata, 3	2-1	Barcelona	ES	08034	Barcelona	ES	\N	Clara Darder Gimenez-Zadaba-Lisson	\N	46132577M	D’acord amb el que estableix l’article 20, apartat un, número 9 de la Llei 37/1992, aquesta activitat està exempta d’IVA.	GENERAL	+34620507634	clararadio@gmail.com	1	CG-46132577M	\N	2026-09-25 16:01:47.717	1.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
 cmxmxijyy000308l9tk9iooax	cmxmxijwp000008l9a4gz9nqe	Genoher - Taller de Fusteria s.l.	genoher-taller-de-fusteria-s-l	\N	\N	\N	\N	Vilanna	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-14 07:48:20.903	2026-12-14 07:06:16.01	2026-12-22 08:00:13.385	Vilanna	ES	17162	Girona	Ctra.N-141e km 104	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-14 07:06:15.963	2.3	\N	\N	f	t	f	f	\N	cus_Vo5ef1MkR3kWMb	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-14 07:48:22.148	{SERVICES}	2026-12-22 08:00:10.176
 cmsf6qv7e00000akk4khdsled	cmsevmhnf000004juxs39ww7f	iamassa	iamassa	\N	\N	\N	\N	Barcelona	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-08-04 21:43:59.354	2026-12-22 08:00:10.667	Barcelona	ES	08009	Barcelona	Carrer de Girona 120	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	+34692614446	\N	1	\N	\N	2026-08-04 21:43:59.316	1.0	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
 cmxz9dhev000308jyao8mu934	cmxz9dhdq000008jyj7mtnqhv	Restaurant Siurana	restaurant-siurana	\N	\N	\N	\N	siurana	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 07:50:01.708	2026-12-22 22:11:28.958	2026-12-23 07:50:01.711	siurana	ES	43362	Tarragona	c/cornudella s/n	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-22 22:11:28.92	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
@@ -820,17 +825,20 @@ cmun1w1c8000304jyitxai684	cmu0w8aj600000bgm658h1sni	Irregular stone	irregular-st
 cmxdel0vw000908jjhz7zky0q	cmxdel0ut000608jjybvbdaiq	Tan Panxus	tan-panxus	\N	\N	\N	\N	Olot	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-07 16:20:33.533	2026-12-07 15:06:22.997	2026-12-07 16:20:37.895	Olot	ES	17800	Girona	Pare roca 6 baixos 3	\N	\N	\N	ES	\N	\N	ES	6b16cc7dc5ca1cbf0e0112af	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-07 15:06:22.979	2.2	\N	\N	f	t	f	f	\N	cus_VlahjptopiBBGB	f	\N	\N	ACTIVE	YEARLY	sub_1Uk3YvGrwsKLqRAQb5duV7qd	12.00	\N	2027-12-07 15:09:56	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-07 16:20:37.892	{SERVICES}	\N
 cmy01qmid000307k0df3wjpx2	cmy01qmfx000007k0timd5v81	ASSESSORIA FISCAL CATALUNYA	assessoria-fiscal-catalunya	\N	\N	\N	\N	BARCELONA	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 12:31:23.157	2026-12-23 11:25:31.293	2026-12-23 12:31:23.163	BARCELONA	ES	08021	Barcelona	TRAVESSERA DE GRACIA 18, 2-1	TRAVESSERA DE GRACIA 18, 2-1	TRAVESSERA DE GRACIA 18, 2-1	BARCELONA	ES	08021	BARCELONA	ES	6b2bb072d6215c887e01e6da	ASSESSORIA FISCAL CATALUNYA	\N	B23960404	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 11:25:31.242	2.3	\N	\N	f	t	f	f	\N	cus_VrWnX7kh9UMZnG	f	\N	\N	ACTIVE	YEARLY	sub_1Upnl3GrwsKLqRAQ7kTLNrDZ	12.00	\N	2027-12-23 11:30:39	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
 cmxbnh2tq000307kzeck1hhx8	cmxbnh2sj000007kzptlm2aeg	Pitaia Alcanar	pitaia-alcanar	La pitaia d'Alcanar aposta per una agricultura de proximitat i de qualitat, amb fruita fresca que va del camp a la taula. Una fruita de temporada, cultivada al nostre territori i que es pot gaudir entre els mesos de juny i novembre/desembre.	La pitaya de Alcanar apuesta por una agricultura de proximidad y de calidad, con fruta fresca que va del campo a la mesa. Una fruta de temporada, cultivada en nuestro territorio y que se puede disfrutar entre los meses de junio y noviembre/diciembre.	Alcanar dragon fruit champions high-quality, locally sourced produce, bringing fresh fruit straight from the field to the table. It is a seasonal fruit, grown in our own region, which can be enjoyed between the months of June and November/December.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796680896/cangerard/stores/fxfocj2vrad2iaf7ncbz.jpg	Alcanar	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-06 10:06:14.052	2026-12-06 09:39:43.075	2026-12-15 07:24:57.761	Alcanar	ES	43530	Tarragona	Alcalde Sanmartí 67	\N	\N	\N	ES	\N	\N	ES	6b17286464b7568b0e0bb067	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-06 09:39:43.043	2.2	\N	\N	t	t	f	f	\N	cus_Vlh1I5wjrljuBm	f	\N	\N	ACTIVE	YEARLY	sub_1Uk9gQGrwsKLqRAQMjnH9SWb	12.00	\N	2027-12-07 21:41:35	f	\N	\N	\N	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796680876/cangerard/stores/qvyqwwdepaagfvq6evpf.jpg	INSTAGRAM	{}	\N	{}	\N	SHOWCASE	2026-12-06 10:06:19.595	{PRODUCTS,SERVICES}	\N
-cmy0hkyjg000308l85skdnvwe	cmy0hkyia000008l8z1wuc22c	El Torrent Set	el-torrent-set	\N	\N	\N	\N	Mataró	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-12-23 18:49:00.85	2026-12-23 18:54:33.929	Mataró	ES	08302	Barcelona	El Torrent, 7	\N	\N	\N	ES	\N	\N	ES	6b2c18e781ab5d3bd601014f	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 18:49:00.808	2.3	\N	\N	f	t	f	f	\N	cus_VrdtrESfOHjMt4	f	\N	\N	ACTIVE	YEARLY	sub_1UpugBGrwsKLqRAQXQQhcNj7	12.00	\N	2027-12-23 18:52:07	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
+cmy0hkyjg000308l85skdnvwe	cmy0hkyia000008l8z1wuc22c	El Torrent Set	el-torrent-set	\N	\N	\N	\N	Mataró	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-24 07:41:16.989	2026-12-23 18:49:00.85	2026-12-24 07:41:25.587	Mataró	ES	08302	Barcelona	El Torrent, 7	\N	\N	\N	ES	\N	\N	ES	6b2c18e781ab5d3bd601014f	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 18:49:00.808	2.3	\N	\N	f	t	f	f	\N	cus_VrdtrESfOHjMt4	f	\N	\N	ACTIVE	YEARLY	sub_1UpugBGrwsKLqRAQXQQhcNj7	12.00	\N	2027-12-23 18:52:07	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-24 07:41:25.583	{SERVICES}	\N
 cmx30zmfq000307kz2rtzvk7d	cmx30zmf6000007kz0gqt9nau	LES PUNTADES DE LA MAR	les-puntades-de-la-mar	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796030566/cangerard/stores/member-logo-les-puntades-de-la-mar.png	caldes de Montbui	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-30 09:16:54.025	2026-11-30 08:48:07.746	2026-11-30 09:22:47.516	caldes de Montbui	ES	08140	Barcelona	carrer Santiago rusiñol 14	\N	\N	\N	ES	\N	\N	ES	6b0d3966da12e15fc20b64d9	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-30 08:48:07.706	2.0	\N	\N	t	t	f	f	\N	cus_Vis0EndtFk66bK	f	\N	\N	ACTIVE	YEARLY	sub_1UhQKMGrwsKLqRAQqERQ0hrp	12.00	\N	2027-11-30 08:51:54	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-30 09:17:06.181	{PRODUCTS}	\N
+cmy1bzl49000308jy3o2ma9tj	cmy1bzl2q000008jyqsndxqij	Farmàcia Nova,73	farmacia-nova-73	\N	\N	\N	\N	La Garriga	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-24 09:37:01.388	2026-12-24 09:00:11.762	2026-12-24 09:37:01.388	La Garriga	ES	08530	Barcelona	Carretera Nova,73	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-24 09:00:11.697	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
 cmxedu7r6000308jyu7tgu2q5	cmxedu7pb000008jybko3m6ob	PLANA Fisioteràpia · Osteopatia	plana-fisioterapia-osteopatia	\N	\N	\N	\N	GRANOLLERS	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-08 08:03:04.641	2026-12-08 07:33:18.335	2026-12-08 17:12:52.929	Granollers	ES	08401	Barcelona	Carrer d'Anníbal, 28	\N	\N	\N	ES	\N	\N	ES	6b17f38aaad2e4b57607ea9d	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-08 07:33:18.293	2.2	\N	\N	f	t	f	f	\N	cus_VlrEjTmMeEnq3R	f	\N	\N	ACTIVE	YEARLY	sub_1UkNDFGrwsKLqRAQEIBP85gT	12.00	\N	2027-12-08 12:09:20	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-08 08:03:19.506	{SERVICES}	\N
 cmxr97jur000308jww9jhbl8i	cmxr97jts000008jwt8etj4z6	Agroduran sl	agroduran-sl-1	\N	\N	\N	\N	Llofriu	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-17 07:56:28.252	2026-12-17 07:44:42.785	2026-12-17 07:56:57.068	Llofriu	ES	17124	Girona	Paratge de molló s/n	\N	\N	\N	ES	\N	\N	ES	6b239581b0ad99494109a116	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-17 07:44:42.748	2.3	\N	\N	f	t	f	f	\N	cus_VpDoTW4rwKxwUr	f	\N	\N	ACTIVE	YEARLY	sub_1UnZXLGrwsKLqRAQRhA1vqFq	12.00	\N	2027-12-17 07:54:13	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-17 07:56:38.788	{SERVICES}	\N
 cmsq9vcg3000504ii72boaqr9	cmsq9vcen000004ii6z56qxvd	Nonna Margot	nonna-margot	Artesania en cera, espelmes i derivats fets amb ceres naturals.	Artesania en cera, espelmes i derivats fets amb ceres naturals.	Artesania en cera, espelmes i derivats fets amb ceres naturals.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207471/cangerard/stores/member-logo-nonna-margot.png	Vilobí d'Onyar	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-16 15:04:45.697	2026-08-12 15:56:55.055	2026-11-22 11:23:37.756	Vilobí d'Onyar	ES	17185	Girona	Carrer Tramuntana, 21, Urbanització Can Terrer	Tramuntana, 21	\N	Vilobí d'Onyar	ES	17185	Girona	ES	6a819101e2cfc121970f45cb	Eva Juarez Guerra	\N	33949477M	\N	GENERAL	618124586	nonnettamargot@gmail.com	1	NM	\N	2026-11-22 11:23:37.746	2.0	\N	\N	f	t	f	f	2026-09-21 21:44:32.68	\N	t	2026-10-01 04:06:49.494	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-09-30 17:50:23.632	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:18.725	{PRODUCTS}	\N
 cmtlpip0b000504l8ymo3zzbx	cmtlpioz3000004l807h01wjs	Pixel Penedès	pixel-penedes	Clauers, figures 3D, pòsters metàl·lics, tallers creació videojocs i impressió 3D	Clauers, figures 3D, pòsters metàl·lics, tallers creació videojocs i impressió 3D	Clauers, figures 3D, pòsters metàl·lics, tallers creació videojocs i impressió 3D	\N	Vilafranca del Penedès	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-04 07:41:11.411	2026-09-03 15:55:50.127	2026-12-22 08:00:11.705	Vilafranca del Penedès	ES	08720	Barcelona	Carrer Puigmoltó, 5	Carrer del Nord, 37	\N	Vilafranca del Penedès	ES	08720	Barcelona	ES	\N	Gloria Gany Cruz Paredes	\N	49768223H	\N	GENERAL	633454159	mikelteru@gmail.com	1	CG-49768223H	\N	2026-09-03 15:55:50.085	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
 cmunnnxao000504l96g5cp2bk	cmunnnx96000004l91ospmwze	Boisans	boisans	Productes alimentaris ecològics i de proximitat.	Productes alimentaris ecològics i de proximitat.	Productes alimentaris ecològics i de proximitat.	\N	Bigues i Riells del Fai	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-30 06:18:52.806	2026-09-30 05:19:09.594	2026-12-22 08:00:12.628	Bigues i Riells	ES	08415	Vallès Oriental/Barcelona	Anna Mogas, 41	Anna Mogas,41	\N	Bigues i Riells	ES	08415	Barcelona	ES	\N	Xavier Julian	\N	47792334J	\N	GENERAL	676974553	info@boisans.cat	1	CG-47792334J	\N	2026-09-30 05:19:09.571	1.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	INSTAGRAM	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
+cmy1d5paj000308lehiyf4mz5	cmy1d5p8z000008leshxibi7w	Espai Libelista de Calonge	espai-libelista-de-calonge	\N	\N	\N	\N	Calonge	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-24 09:36:58.691	2026-12-24 09:32:56.723	2026-12-24 09:36:58.7	Calonge	ES	17251	Girona	Plaça Major, 4	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-24 09:32:56.663	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
 cmxg2iahs000508kwnoicft3w	cmxg2iafl000208kwna48d5t3	La Temptació	la-temptacio	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796892843/cangerard/stores/member-logo-la-temptacio.png	Avinyó	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-09 11:57:23.632	2026-12-09 11:51:38.577	2026-12-10 08:54:04.047	Avinyó	ES	08279	Barcelona	Masia Les Planes	\N	\N	\N	ES	\N	\N	ES	6b1947956c308b4c4603825c	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-09 11:51:38.496	2.2	\N	\N	f	t	f	f	\N	cus_VmI1PdxXQGam2y	f	\N	\N	ACTIVE	YEARLY	sub_1UkjrHGrwsKLqRAQqCvDLOGT	12.00	\N	2027-12-09 12:19:54	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-09 11:57:34.835	{PRODUCTS,SERVICES}	\N
 cmxre4lsy000308l8mmar4a1n	cmxre4lqv000008l8gs9eb58g	Botanic & Fruits	botanic-fruits	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1797505881/cangerard/stores/member-logo-botanic-fruits.png	vic	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-17 10:21:23.704	2026-12-17 10:02:23.383	2026-12-17 11:11:21.855	vic	ES	08500	Barcelona	C/ Santiago Ramón y Cajal 93	\N	\N	\N	ES	\N	\N	ES	6b23b3fef401e5dd570e886b	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-17 10:02:23.349	2.3	\N	\N	f	t	f	f	\N	cus_VpG2T9ObD4vFjW	f	\N	\N	ACTIVE	YEARLY	sub_1UnbZFGrwsKLqRAQRKG86qm9	12.00	\N	2027-12-17 10:05:08	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-17 10:21:29.417	{PRODUCTS}	\N
 cmx1r9g6n000408jm229l1ost	cmx1r9g4m000108jmx7u3yhfz	Encerats	encerats	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795965088/cangerard/stores/member-logo-encerats.png	Vic	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-29 14:47:05.791	2026-11-29 11:28:03.814	2026-11-29 15:11:29.06	Vic	ES	08500	Barcelona	Passeig Generalitat n. 35	\N	\N	\N	ES	\N	\N	ES	6b0c0d1f92c33d45e504fb25	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-29 11:28:03.79	2.0	\N	\N	t	t	f	f	\N	cus_ViXMPAgQyjBp0C	f	\N	\N	ACTIVE	YEARLY	sub_1Uh6KMGrwsKLqRAQghQNqR0h	12.00	\N	2027-11-29 11:30:23	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-29 14:47:12.891	{PRODUCTS}	\N
 cmsfp9jqk000a04lam2x5k8c6	cmsfp9jpr000504la2pkuvnqf	Hericamps	hericamps	Hericamps, elaborem vins i oove, neix arran de la il·lusió d’emprendre un projecte que uneixi la tradició i la qualitat. Tradició, per què són les terres que han treballat any rere any els nostres avis, besavis i avantpassats. I qualitat, que reflecteix la nostra dedicació completa al llarg de les darreres dècades. Creiem que la sostenibilitat és l’únic camí possible cap al futur, cada dia intentem millorar i ser més sostenibles.	Hericamps, elaborem vins i Oove, neix arran de la il·lusió d’emprendre un projecte que uneixi la tradició i la qualitat. Tradició, per què són les terres que han treballat any rere any els nostres avis, besavis i avantpassats. I qualitat, que reflecteix la nostra dedicació completa al llarg de les darreres dècades. Creiem que la sostenibilitat és l’únic camí possible cap al futur, cada dia intentem millorar i ser més sostenibles.	Hericamps, elaborem vins i Oove, neix arran de la il·lusió d’emprendre un projecte que uneixi la tradició i la qualitat. Tradició, per què són les terres que han treballat any rere any els nostres avis, besavis i avantpassats. I qualitat, que reflecteix la nostra dedicació completa al llarg de les darreres dècades. Creiem que la sostenibilitat és l’únic camí possible cap al futur, cada dia intentem millorar i ser més sostenibles.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207467/cangerard/stores/member-logo-hericamps.png	La Figuera	APPROVED	\N	10.00	acct_1UShnWGpTzMNnIMV	t	t	t	t	2026-08-05 06:58:51.011	2026-08-05 06:22:24.015	2026-12-15 07:24:50.885	La Figuera	ES	43736	PRIORAT	Camí de les planes 1	Camí de les planes 1	\N	La Figuera	ES	43736	Tarragona	ES	6a72d81a0b80b96efa0a3e21	Heribert Cubells	ES · CAIXA DE CREDIT DELS. ENGINYERS-CAJA DE CREDITO DE LOS INGENIEROS SOCIEDAD COOPERATIVA DE CREDIT ··0520	45834264W	\N	GENERAL	684129357	heribert@hericamps.cat	4	CG-45834264W	30.09597/T	2026-09-27 20:25:39.18	1.3	\N	\N	f	f	t	t	2026-09-27 20:27:12.433	\N	t	2026-09-27 20:13:45.835	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-09-30 18:52:31.607	41000003	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:09.368	{PRODUCTS,SERVICES}	\N
+cmy1evb8s000408jjwqfgtl03	cmy1evb7n000108jjovnm9nx9	2.17 ARQUITECTURA	2-17-arquitectura	\N	\N	\N	\N	Tarragona	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-24 12:26:37.328	2026-12-24 10:20:51.204	2026-12-24 13:11:50.755	Tarragona	ES	43001	Tarragona	C/Martí d'Ardenya 6B	\N	\N	\N	ES	\N	\N	ES	6b2cf2dac517a8d3f008bc3c	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-24 10:20:51.177	2.3	\N	\N	f	t	f	f	\N	cus_Vrswe4EXDtiCZC	f	\N	\N	ACTIVE	YEARLY	sub_1Uq9C4GrwsKLqRAQ6wQ8ajG4	12.00	\N	2027-12-24 10:24:02	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-24 13:11:50.752	{SERVICES}	\N
 cmxrxr6y7000308l7dmfuz22m	cmxrxr6xb000008l7uerom9vx	Manau Fotògrafs	manau-fotografs	\N	\N	\N	\N	Arenys de Mar	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-17 22:58:59.844	2026-12-17 19:11:49.967	2026-12-22 08:00:13.826	Arenys de Mar	ES	08350	Barcelona	carrer d'avall, 14	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-17 19:11:49.909	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-17 22:59:05.62	{SERVICES}	2026-12-22 08:00:10.176
 cmv14u3pv000604juyxk38678	cmv14u3nt000004ju5lfepd6b	ISOKISI ORIGINAL SOCKS	isokisi-original-socks	Mitjons dissenyats per artistes	Mitjons dissenyats per artistes	Mitjons dissenyats per artistes	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795279277/cangerard/stores/member-logo-isokisi-original-socks.png	Maresme	APPROVED	\N	10.00	\N	f	f	f	f	2026-10-09 16:25:39.42	2026-10-09 15:40:51.593	2026-11-21 16:44:55.152	El Masnou	ES	08320	BARCELONA	Josep Anselm Clavé 7	Josep Anselm Clavé 7	\N	El Masnou	ES	08320	BARCELONA	ES	\N	THE BIG BOX Priduccions sl	\N	B65698086	\N	GENERAL	627950355	jordi@thebigbox.cat	1	CG-B65698086	\N	2026-10-09 15:40:51.555	1.3	\N	\N	f	t	f	f	\N	cus_VPUwiL8KABfI9X	t	2026-10-09 20:55:09.656	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-09 15:40:51.555	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:19:32.563	{PRODUCTS}	\N
 cmutrxyp4000a04jphgg3inl9	cmutrxynv000404jpecmq8cof	Zabart creaciones vidrieras	zabart-creaciones-vidrieras	Creaciones de cristal elaboradas à manos con la técnica Tiffany.	Creaciones de cristal elaboradas à manos con la técnica Tiffany.	Creaciones de cristal elaboradas à manos con la técnica Tiffany.	\N	Sitges	APPROVED	\N	10.00	\N	f	f	f	f	2026-10-04 12:56:58.614	2026-10-04 12:05:33.5	2026-12-02 07:46:45.988	Sitges	ES	08870	Barcelona	Carrer creu roja 14	Carrer ceeu roja 14	\N	Sitges	ES	08870	Barcelona	ES	\N	Elisabeth Levavasseur	\N	X4208455F	\N	GENERAL	647 23 62 70	Zabart.world@gmail.com	1	CG-X4208455F	\N	2026-10-04 12:05:33.466	1.3	\N	\N	f	t	f	f	\N	\N	t	2026-10-04 12:57:09.576	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-04 12:05:33.466	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:19:34.314	{PRODUCTS}	\N
@@ -1127,6 +1135,9 @@ cmxzuav5k000408l85y1h9om3	cmxzuav54000308l8ii7kblvd	hotel-cani-tossuts-riudoms	H
 cmxzuj1gb000n07l2wowrz1p4	cmxzuj1fo000j07l2oyy9uem0	garden-gaia-altafulla	Garden Gaià	DRAFT	f		43893	Altafulla	Tarragona	ES	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	{}	{}	\N	\N	2026-12-23 08:03:40.119	2026-12-23 08:03:40.119	[]	f	\N	PROFESSIONAL	f	f	f	\N	\N	\N	\N	{}	\N	f
 cmy01qmj1000407k0ttzyx83y	cmy01qmid000307k0df3wjpx2	assessoria-fiscal-catalunya-barcelona	Assessoria Fiscal Catalunya	ACTIVE	f	Travessera de Gràcia, 18, 2n 1a	08021	Barcelona	Barcelona	ES	080193	13	41.394117	2.146594	41.394117	2.146594	GEOCODER	2026-12-23 13:16:18.765	{"fri": [{"open": "09:00", "close": "14:00"}], "mon": [{"open": "09:00", "close": "14:00"}, {"open": "16:00", "close": "19:00"}], "sat": [], "sun": [], "thu": [{"open": "09:00", "close": "14:00"}, {"open": "16:00", "close": "19:00"}], "tue": [{"open": "09:00", "close": "14:00"}, {"open": "16:00", "close": "19:00"}], "wed": [{"open": "09:00", "close": "14:00"}, {"open": "16:00", "close": "19:00"}]}	Si et va millor una altra hora, truca'ns o escriu-nos	34698518025	\N	\N	Som una gestoria i assessoria fiscal, comptable i laboral de Barcelona, i treballem amb clients de tot el país.\n\nObrim empreses per a emprenedors catalans i, a partir d'aquí, els portem tota la gestió fiscal, comptable, laboral i mercantil. També portem autònoms i ajudem clients que volen obrir empresa a Dubai o als Estats Units.\n\nEl servei mensual inclou la comptabilitat, la presentació d'impostos, l'assessorament i les comunicacions amb Hisenda.\n\nEl tracte és proper: quan truques parles directament amb en Jordi Carol, soci del despatx, sense passar per cap centraleta. Ens pots venir a veure a la Travessera de Gràcia o fer la consulta en línia.	Somos una gestoría y asesoría fiscal, contable y laboral de Barcelona, y trabajamos con clientes de todo el país.\n\nAbrimos empresas para emprendedores catalanes y, a partir de ahí, llevamos toda su gestión fiscal, contable, laboral y mercantil. También trabajamos con autónomos y ayudamos a clientes que quieren abrir empresa en Dubái o en Estados Unidos.\n\nEl servicio mensual incluye la contabilidad, la presentación de impuestos, el asesoramiento y las comunicaciones con Hacienda.\n\nEl trato es cercano: cuando llamas hablas directamente con Jordi Carol, socio del despacho, sin pasar por ninguna centralita. Puedes venir a vernos a Travessera de Gràcia o hacer la consulta en línea.	We are a tax, accounting and payroll firm in Barcelona, working with clients all over the country.\n\nWe set up companies for Catalan entrepreneurs and then look after all their tax, accounting, payroll and company-law paperwork. We also work with the self-employed and help clients who want to open a company in Dubai or the United States.\n\nThe monthly service covers bookkeeping, tax returns, advice and dealing with the tax office.\n\nWe keep it personal: when you call, you speak directly to Jordi Carol, a partner in the firm, with no switchboard in between. Visit us at Travessera de Gràcia or have your consultation online.	{}	{}	2026-12-23 13:16:19.384	\N	2026-12-23 11:25:31.293	2026-12-23 13:16:19.384	[]	f	jordi@fiscalcat.cat	PROFESSIONAL	f	t	t	\N	Obertura d'empreses i gestió fiscal, comptable, laboral i mercantil	accounting	\N	{fiscalcat,gestoria,"assessor fiscal","asesoría fiscal",comptable,contable,"crear empresa","constituir sl",autònoms,autónomos,"declaració renda",iva,nòmines,"tax advisor"}	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798029532/cangerard/stores/professional-cmy01qmid000307k0df3wjpx2-logo.png	f
 cmy0hkyjw000408l804vbxbdv	cmy0hkyjg000308l85skdnvwe	el-torrent-set-mataro	El Torrent Set	ACTIVE	f	El Torrent, 7	08302	Mataró	Barcelona	ES	081213	21	41.540077	2.440707	41.540246	2.440594	MANUAL	2026-12-23 19:12:39.479	{"fri": [], "mon": [], "sat": [], "sun": [], "thu": [], "tue": [], "wed": []}	\N	34930278398	https://eltorrentset.cat/ca/	https://www.instagram.com/eltorrentset/	A El Torrent Set preferim treballar amb menys propietats, «abastar menys i estrènyer més». Això es tradueix en un millor tracte personal i ha estat, fins avui en dia, la nostra millor carta de presentació i motiu de recomanació entre els nostres clients. Per aquesta manera de treballar ens hem fet un nom important a la ciutat i volem que ho sàpigues.	\N	\N	{}	{https://res.cloudinary.com/gerardcsaperas/image/upload/v1798053078/cangerard/stores/w9d0umw2khghugiq7g2l.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798053133/cangerard/stores/juxexzjdvi4ryq5plans.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798053138/cangerard/stores/gur16cpdf0w1gwoxvpqp.webp}	2026-12-23 19:12:39.645	\N	2026-12-23 18:49:00.85	2026-12-23 19:12:48.052	[]	f	hola@eltorrentset.cat	PROFESSIONAL	f	t	t	\N	Servei personal	realEstate	\N	{immobiliària,assegurances,occident,eltorrent,agencia,venda,lloguer,"comprar pis","vendre pis"}	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798053030/cangerard/stores/kfhq4grvg6yl9znuzwzk.webp	f
+cmy1bzl5h000408jy4wn3lmvx	cmy1bzl49000308jy3o2ma9tj	farmacia-nova-73-la-garriga	Farmàcia Nova,73	DRAFT	f		08530	La Garriga	Barcelona	ES	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	{}	{}	\N	\N	2026-12-24 09:00:11.762	2026-12-24 09:00:11.762	[]	f	\N	PROFESSIONAL	f	f	f	\N	\N	\N	\N	{}	\N	f
+cmy1d5pb0000408lexqvmhyce	cmy1d5paj000308lehiyf4mz5	espai-libelista-de-calonge-calonge	Espai Libelista de Calonge	DRAFT	f		17251	Calonge	Girona	ES	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	{}	{}	\N	\N	2026-12-24 09:32:56.723	2026-12-24 09:32:56.723	[]	f	\N	PROFESSIONAL	f	f	f	\N	\N	\N	\N	{}	\N	f
+cmy1evb9a000508jju42owocd	cmy1evb8s000408jjwqfgtl03	2-17-arquitectura-tarragona	2.17 Arquitectura	ACTIVE	f	Carrer de Martí d'Ardenya, 6B, baixos	43001	Tarragona	Tarragona	ES	431482	36	41.113661	1.251564	41.113661	1.251564	GEOCODER	2026-12-24 12:29:51.056	{"fri": [{"open": "08:00", "close": "14:00"}, {"open": "16:00", "close": "18:00"}], "mon": [{"open": "08:00", "close": "14:00"}, {"open": "16:00", "close": "18:00"}], "sat": [], "sun": [], "thu": [{"open": "08:00", "close": "14:00"}, {"open": "16:00", "close": "18:00"}], "tue": [{"open": "08:00", "close": "14:00"}, {"open": "16:00", "close": "18:00"}], "wed": [{"open": "08:00", "close": "14:00"}, {"open": "16:00", "close": "18:00"}]}	\N	34645953413	https://www.217arquitectura.com/	https://www.instagram.com/2.17arq/	2.17 Arquitectura és un estudi d'arquitectura de Tarragona, dirigit pels arquitectes Ivan Fernández i Toni Ferré. Projecten habitatges unifamiliars d'obra nova, reformes integrals, ampliacions i rehabilitacions, i també locals comercials, oficines i equipaments.\n\nNo parteixen d'un estil fix: estudien què necessita cada client i cada encàrrec, amb atenció als materials, als sistemes d'energia i al medi ambient.\n\nEntre els seus projectes hi ha cases a Tarragona, el Catllar, Cambrils i Vilanova d'Escornalbou, la reforma d'una antiga fàbrica de 1876 convertida en habitatge al centre de Tarragona, la rehabilitació d'un edifici catalogat com a residència d'estudiants i el Centre d'Interpretació de la Pesca de la Confraria de Pescadors de Cambrils.\n\nPer explicar-los el teu projecte, pots trucar-los, escriure'ls o visitar-los al despatx. També pots trucar a Toni Ferré: 605 83 61 63.	2.17 Arquitectura es un estudio de arquitectura de Tarragona, dirigido por los arquitectos Ivan Fernández y Toni Ferré. Proyectan viviendas unifamiliares de obra nueva, reformas integrales, ampliaciones y rehabilitaciones, además de locales comerciales, oficinas y equipamientos.\n\nNo parten de un estilo fijo: estudian qué necesita cada cliente y cada encargo, con atención a los materiales, los sistemas de energía y el medio ambiente.\n\nEntre sus proyectos hay casas en Tarragona, El Catllar, Cambrils y Vilanova d'Escornalbou, la reforma de una antigua fábrica de 1876 convertida en vivienda en el centro de Tarragona, la rehabilitación de un edificio catalogado como residencia de estudiantes y el Centro de Interpretación de la Pesca de la Cofradía de Pescadores de Cambrils.\n\nPara contarles tu proyecto, puedes llamarles, escribirles o visitarles en el despacho. También puedes llamar a Toni Ferré: 605 83 61 63.	2.17 Arquitectura is an architecture studio in Tarragona led by architects Ivan Fernández and Toni Ferré. They design new detached houses, full renovations, extensions and refurbishments, as well as shops, offices and public facilities.\n\nThey don't start from a fixed style: they look at what each client and each project needs, paying attention to materials, energy systems and the environment.\n\nTheir projects include houses in Tarragona, El Catllar, Cambrils and Vilanova d'Escornalbou, a former factory from 1876 turned into a home in the centre of Tarragona, the refurbishment of a listed building as a student residence, and the Fishing Interpretation Centre of the Cambrils fishermen's guild.\n\nTo tell them about your project, you can call, write or visit the studio. You can also call Toni Ferré on 605 83 61 63.	{}	{https://res.cloudinary.com/gerardcsaperas/image/upload/v1798115392/cangerard/stores/professional-cmy1evb8s000408jjwqfgtl03-1.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798115393/cangerard/stores/professional-cmy1evb8s000408jjwqfgtl03-2.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798115394/cangerard/stores/professional-cmy1evb8s000408jjwqfgtl03-3.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798115396/cangerard/stores/professional-cmy1evb8s000408jjwqfgtl03-4.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798115396/cangerard/stores/professional-cmy1evb8s000408jjwqfgtl03-5.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798115397/cangerard/stores/professional-cmy1evb8s000408jjwqfgtl03-6.webp}	2026-12-24 12:29:59.072	\N	2026-12-24 10:20:51.204	2026-12-24 13:11:36.844	[]	f	info@217arquitectura.com	PROFESSIONAL	f	t	f	\N	Habitatge, reformes integrals i rehabilitació	architecture	\N	{arquitecte,arquitecto,architect,"arquitectes tarragona","estudi d'arquitectura","casa nova","obra nova","obra nueva","reforma de pis","reforma de casa","ampliació de casa","projecte d'obra","camp de tarragona","costa daurada"}	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798115398/cangerard/stores/professional-cmy1evb8s000408jjwqfgtl03-logo.png	f
 \.
 
 
@@ -12915,6 +12926,15 @@ cmy0hx1wu000608l8wv2e9qll	cmy0hkyia000008l8z1wuc22c	MARKETING_EMAIL	t	Vull rebre
 cmy0j8bpl000208jmidajxd65	cmy0j8bon000008jmes86ycy0	PRIVACY_NOTICE	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	31.221.205.243	2026-12-23 19:35:10.631
 cmy0j8bpl000308jm7xh8uhbv	cmy0j8bon000008jmes86ycy0	BUYER_TERMS	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	31.221.205.243	2026-12-23 19:35:10.631
 cmy0j8rah000008jmfulro6c7	cmy0j8bon000008jmes86ycy0	MARKETING_EMAIL	t	Les novetats de la setmana, al teu correu Responsable: NEGOCIS DIGITALS CANGERARD, S.L. Fem servir el teu correu només per enviar-te les novetats de CATMercat, amb el teu consentiment. Te’n pots donar de baixa des de qualsevol correu. Més informació a la política de privacitat.	ca	31.221.205.243	2026-12-23 19:35:30.857
+cmy19t57n000407jz0086o8ui	cmpy87vzd000004l1nekjm03g	PRIVACY_NOTICE	t	He llegit la política de privacitat.	ca	2.140.218.102	2026-12-24 07:59:12.035
+cmy19t58d000507jzfrz24vkx	cmpy87vzd000004l1nekjm03g	SELLER_TERMS	t	Accepto les condicions de venedor i la política de productes prohibits, i declaro que soc un professional donat d'alta i que els meus productes compleixen algun dels criteris de vinculació amb Catalunya. [v2.2]	ca	2.140.218.102	2026-12-24 07:59:12.061
+cmy1bzl3e000108jya5p6ay9a	cmy1bzl2q000008jyqsndxqij	PRIVACY_NOTICE	t	He llegit la política de privacitat.	ca	83.44.217.102	2026-12-24 09:00:11.762
+cmy1bzl3e000208jy6iny8qjr	cmy1bzl2q000008jyqsndxqij	SELLER_TERMS	t	Accepto les condicions de venedor i la política de productes prohibits, i declaro que soc un professional donat d'alta. [v2.3]	ca	83.44.217.102	2026-12-24 09:00:11.762
+cmy1d5p9k000108le9a3kr3u2	cmy1d5p8z000008leshxibi7w	PRIVACY_NOTICE	t	He llegit la política de privacitat.	ca	109.232.118.77	2026-12-24 09:32:56.723
+cmy1d5p9k000208lep23lpb65	cmy1d5p8z000008leshxibi7w	SELLER_TERMS	t	Accepto les condicions de venedor i la política de productes prohibits, i declaro que soc un professional donat d'alta. [v2.3]	ca	109.232.118.77	2026-12-24 09:32:56.723
+cmy1evb83000208jjeo99w0jf	cmy1evb7n000108jjovnm9nx9	PRIVACY_NOTICE	t	He llegit la política de privacitat.	ca	92.177.40.208	2026-12-24 10:20:51.204
+cmy1evb83000308jjzsgclgbd	cmy1evb7n000108jjovnm9nx9	SELLER_TERMS	t	Accepto les condicions de venedor i la política de productes prohibits, i declaro que soc un professional donat d'alta. [v2.3]	ca	92.177.40.208	2026-12-24 10:20:51.204
+cmy21mvzu000007jmo6p2n59i	cmuh59kyc000004l0sk4mode2	SELLER_TERMS	t	Accepto les condicions de venedor i la política de productes prohibits, i declaro que soc un professional donat d'alta i que els meus productes compleixen algun dels criteris de vinculació amb Catalunya. [v2.2]	ca	89.128.92.226	2026-12-24 20:58:09.402
 \.
 
 
@@ -14725,7 +14745,7 @@ COPY "public"."InstagramConversationPeer" ("igUserId", "lastActivityAt", "update
 --
 
 COPY "public"."InstagramInboxSync" ("id", "syncedThrough", "syncedAt", "lockedAt", "resumeAfter", "resumeNewest", "updatedAt") FROM stdin;
-inbox	2026-12-15 08:47:46	2026-12-15 08:50:37.761	\N	\N	\N	2026-12-24 04:00:35.47
+inbox	2026-12-15 08:47:46	2026-12-15 08:50:37.761	\N	\N	\N	2026-12-25 03:45:35.654
 \.
 
 
@@ -14736,18 +14756,18 @@ inbox	2026-12-15 08:47:46	2026-12-15 08:50:37.761	\N	\N	\N	2026-12-24 04:00:35.4
 COPY "public"."InstagramReplyBatch" ("id", "mediaId", "permalink", "text", "createdById", "createdAt", "finishedAt", "sent", "failed", "status", "pausedUntil", "lockedAt", "throttleCount", "lastThrottleAt", "lastThrottleCode", "lastThrottleDetail", "skipMessaged", "skipConversations", "skipMembers", "skipped") FROM stdin;
 cmxbnwf08000002nqu48dzqme	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-06 09:51:38.744	2026-12-06 09:53:48.126	45	0	DONE	\N	\N	0	\N	\N	\N	f	f	f	0
 cmxbpovd0000002qe9v5gx44i	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-06 10:41:45.924	2026-12-06 11:51:38.155	48	0	CANCELLED	2026-12-06 11:56:09.344	\N	1	2026-12-06 11:41:09.344	4	(#4) Application request limit reached	f	f	f	0
+cmxyx0q45000007l23duqoeld	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per comentar el reel!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-22 16:25:38.357	\N	0	0	QUEUED	2026-12-25 03:50:34.676	\N	0	\N	\N	\N	t	t	t	1
+cmxyx2p6o000107l2k23zmgmf	18180357886454585	https://www.instagram.com/reel/Dgsp9WoBP2f/	Hola! Moltes gràcies per comentar el reel!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-22 16:27:10.464	\N	0	0	QUEUED	2026-12-25 03:50:34.995	\N	0	\N	\N	\N	t	t	t	1
+cmxyx2txj000307l24uc4evx6	18101007488664010	https://www.instagram.com/reel/Dg-rbweMkHd/	Hola! Moltes gràcies per comentar el reel!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-22 16:27:16.615	\N	0	0	QUEUED	2026-12-25 03:50:35.667	\N	0	\N	\N	\N	t	t	t	42
 cmxez8hqa000008jyi5kygq0o	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-08 17:32:16.45	2026-12-08 17:41:32.788	39	0	DONE	\N	\N	0	\N	\N	\N	f	f	f	0
-cmxyx0q45000007l23duqoeld	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per comentar el reel!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-22 16:25:38.357	\N	0	0	QUEUED	2026-12-24 04:05:34.555	\N	0	\N	\N	\N	t	t	t	1
 cmxczc0d9000007l80ogcy8lu	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-07 07:59:28.221	2026-12-07 08:00:23.367	6	0	DONE	\N	\N	0	\N	\N	\N	f	f	f	0
 cmxbt5m2c000008l56c67csu9	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-06 12:18:45.876	2026-12-06 21:04:02.615	363	0	DONE	\N	\N	0	2026-12-06 20:25:45.88	4	(#4) Application request limit reached	f	f	f	0
-cmxyx2p6o000107l2k23zmgmf	18180357886454585	https://www.instagram.com/reel/Dgsp9WoBP2f/	Hola! Moltes gràcies per comentar el reel!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-22 16:27:10.464	\N	0	0	QUEUED	2026-12-24 04:05:34.872	\N	0	\N	\N	\N	t	t	t	1
-cmxyx2txj000307l24uc4evx6	18101007488664010	https://www.instagram.com/reel/Dg-rbweMkHd/	Hola! Moltes gràcies per comentar el reel!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-22 16:27:16.615	\N	0	0	QUEUED	2026-12-24 04:05:35.484	\N	0	\N	\N	\N	t	t	t	42
 cmxkg1lg1000008jj5plwjl30	18156425869553281	https://www.instagram.com/p/DgxtCM4IKHb/	Moltes gràcies per comentar a la publicació d'Encerats!\n\nSi encara no ho heu fet, ajudaria moltíssim al projecte que us registréssiu com a usuaris a https://www.catmercat.cat/ca. És totalment gratuït.\n\nUna abraçada,\nGerard	cmpu7a2oe0000l8t232dsj2jq	2026-12-12 13:21:39.025	2026-12-12 13:21:58.554	2	0	DONE	\N	\N	0	\N	\N	\N	t	t	t	2
 cmxht82hz000008jtwbk1i6gr	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-10 17:07:17.543	2026-12-10 17:17:34.219	44	0	DONE	\N	\N	0	\N	\N	\N	t	t	t	0
 cmxm5yjst000008kx9moymx9o	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-13 18:14:53.117	2026-12-13 20:17:29.77	39	0	DONE	\N	\N	0	2026-12-13 19:10:52.364	4	(#4) Application request limit reached	t	t	t	1
 cmxm60p1x000b08kxaufbst6b	18180357886454585	https://www.instagram.com/reel/Dgsp9WoBP2f/	Hola! Moltes gràcies per participar al joc de Camprodon (efectivament, la resposta correcta és "Camprodon", hehe). Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productes catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-13 18:16:33.238	2026-12-14 00:27:46.695	106	0	DONE	\N	\N	0	2026-12-13 23:20:39.565	4	(#4) Application request limit reached	t	t	t	32
 cmxodq7kv000008jv6ohairlb	17911823628329940	https://www.instagram.com/reel/DgaoIMsh8gV/	Hola! Moltes gràcies per participar al sorteig de la panera. Ens ha fet moltíssima il·lusió veure tanta gent!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:27:53.311	2026-12-15 08:51:41.881	59	0	DONE	\N	\N	0	2026-12-15 08:32:14.889	4	(#4) Application request limit reached	t	t	t	3
-cmxyx2r1f000207l247y296bm	18404172199167231	https://www.instagram.com/reel/DhIyv6QuqYB/	Hola! Moltes gràcies per comentar el reel!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-22 16:27:12.867	\N	0	0	QUEUED	2026-12-24 04:05:35.169	\N	0	\N	\N	\N	t	t	t	20
+cmxyx2r1f000207l247y296bm	18404172199167231	https://www.instagram.com/reel/DhIyv6QuqYB/	Hola! Moltes gràcies per comentar el reel!\n\nSi encara no ho has fet, crea't un compte gratuït a CATMercat: www.catmercat.cat/ca/register. Hi trobaràs productors catalans de tot el territori i ens ajudaràs a fer créixer el projecte.\n\nGràcies de nou i bona setmana!	cmpu7a2oe0000l8t232dsj2jq	2026-12-22 16:27:12.867	\N	0	0	QUEUED	2026-12-25 03:50:35.315	\N	0	\N	\N	\N	t	t	t	20
 \.
 
 
@@ -15552,6 +15572,7 @@ cmwqml7sr000208jwv22gmy1a	CanGerard ara es diu CATMercat	Hola {name},\n\nT'escri
 cmws33l4d000407l51xrwe868	La teva quota continua a 0 €	Hola {name},\n\nAhir et vam enviar un correu sobre la rebaixa de la quota anual de CATMercat a 12 € l’any, i alguns ens heu preguntat si us afecta. No us afecta: aquell correu era només informatiu.\n\n{storeName} és membre gratuït de per vida i ho continua sent. La teva quota és i serà de 0 €, tal com et vam dir. No has de fer res, no et cobrarem res i no et demanarem cap dada de pagament.\n\nT’ho vam enviar perquè sàpigues quin és el preu actual per als nous membres i el tinguis present quan parlis de CATMercat amb altres productors. Ara, formar-ne part costa 12 € l’any.\n\nPerdona la confusió, i gràcies per ser-hi des del principi.\n\nUna abraçada,\nGerard	{"group": "SELLERS", "emails": [], "locale": "ANY", "buyerOrders": "ANY", "registeredTo": "", "sellerAccess": "LIFETIME_FREE", "sellerStatus": "APPROVED", "verifiedOnly": false, "registeredFrom": "", "sellerChannels": "ANY", "sellerActiveProducts": "ANY"}	SENT	2026-11-22 17:01:43.958	2026-11-22 17:01:44.053	2026-11-22 17:01:49.502	38	38	0	\N	cmpu7a2oe0000l8t232dsj2jq	2026-11-22 17:01:43.981	2026-11-22 17:01:49.503
 cmx60r56r000007lcxz8dmn25	Col·laboració Reel Instagram: Sorteig panera nadal	Hola {name},\n\nT'escric perquè ahir vam publicar un reel a Instagram sortejant una panera de Nadal en col·laboració amb Tuga Wear i la resposta dels usuaris ha estat molt positiva.\n\nPots veure el reel actual aquí: https://www.instagram.com/p/DgaoIMsh8gV/\n\nLa col·laboració inclou dues mencions al reel, una amb fotos d'alguns dels vostres productes i una altra al final, amb el logo de la vostra marca.\n\nSi hi ha prou venedors interessats en col·laborar, farem un reel sortejant una segona panera. Les dates del sorteig seran del 17 de desembre al 29 de desembre.\n\nGravaré el reel abans, així que necessitaria saber els interessats i els productes que hi voleu posar abans del 15 de desembre.\n\nSi des de {storeName} hi voleu col·laborar, em pots respondre a aquest correu amb el producte que hi posaràs. El producte l'hauràs d'enviar a: Carrer de la Serra, 46, 1-3, 08520 Corró d'Avall, Barcelona.\n\nUna abraçada,\nGerard	{"group": "SELLERS", "emails": [], "locale": "ANY", "buyerOrders": "ANY", "registeredTo": "", "sellerAccess": "ANY", "sellerStatus": "APPROVED", "verifiedOnly": false, "registeredFrom": "", "sellerChannels": "ANY", "sellerActiveProducts": "WITH"}	SENT	2026-12-02 11:04:50.664	2026-12-02 11:04:50.835	2026-12-02 11:04:58.796	54	54	0	\N	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 11:04:50.691	2026-12-02 11:04:58.799
 cmxin1jhv000108l8lv1nlffs	CATMercat: revisió de les imatges dels vostres productes	Hola,\n\nArran de la normativa europea sobre intel·ligència artificial i amb l'objectiu de garantir la transparència i la confiança dels consumidors, us demanem que reviseu les imatges dels productes que teniu publicats a CATMercat.\n\nL'ús d'intel·ligència artificial per crear o retocar imatges està permès, però cal tenir en compte els punts següents:\n\n- **Fotografies originals:** no cal que feu res.\n- **Fotografies amb petits retocs d'IA:** si només heu millorat la il·luminació, els colors, la resolució o heu canviat el fons sense alterar el producte, en general no cal etiquetar-les.\n- **Imatges generades amb IA:** si heu generat íntegrament una imatge del producte amb IA o n'heu modificat substancialment l'aparença, caldrà identificar-la com a tal.\n- **Imatges que no representen fidelment el producte:** cal substituir-les o retirar-les, encara que estiguin identificades com a generades amb IA.\n\nUs demanem que reviseu tots els productes que teniu publicats actualment i que feu les modificacions necessàries. Si necessiteu identificar una imatge com a generada o modificada amb IA i encara no disposeu d'aquesta opció al vostre panell, poseu-vos en contacte amb nosaltres.\n\nDes de CATMercat volem continuar fomentant l'ús de noves tecnologies sense renunciar a la transparència, l'autenticitat i la confiança dels consumidors.\n\nSi teniu qualsevol dubte, podeu respondre directament a aquest correu.\n\nMoltes gràcies per la vostra col·laboració!\n\nGerard\nCATMercat.cat	{"group": "SELLERS", "emails": [], "locale": "ANY", "registeredTo": "", "sellerAccess": "ANY", "sellerStatus": "APPROVED", "verifiedOnly": false, "registeredFrom": "", "sellerChannels": "ANY", "sellerActiveProducts": "WITH"}	SENT	2026-12-11 07:02:01.446	2026-12-11 07:02:01.54	2026-12-11 07:02:09.705	58	58	0	\N	cmpu7a2oe0000l8t232dsj2jq	2026-12-11 07:02:01.459	2026-12-11 07:02:09.707
+cmy19qdoj000308jkxjv79tue	Bon Nadal i bon any nou de part de CATMercat	Hola {name},\n\nAbans que s'acabi l'any, et vull desitjar un molt bon Nadal i donar-te les gràcies per ser a CATMercat.\n\nAquest any el projecte ha començat a caminar, i ho ha fet gràcies a la gent que hi ha confiat: botigues, artesans, professionals i persones que volen tenir més a prop el que es fa a Catalunya i en català.\n\nEspero que aquests dies puguis descansar, menjar bé i passar temps amb la gent que estimes. I si et toca treballar, que sigui amb bona companyia i que també trobis una estona per a tu.\n\nQue el 2027 et porti salut, alegria i bons projectes. Ens hi trobem!\n\nBones festes,\n\nGerard\nCATMercat i ServeisCAT	{"group": "ALL", "emails": [], "locale": "ANY", "registeredTo": "", "sellerAccess": "ANY", "sellerStatus": "ANY", "verifiedOnly": false, "registeredFrom": "", "sellerChannels": "ANY", "sellerActiveProducts": "ANY"}	SENT	2026-12-24 07:57:03.01	2026-12-24 07:57:03.12	2026-12-24 08:05:44.262	407	401	6	\N	cmpu7a2oe0000l8t232dsj2jq	2026-12-24 07:57:03.043	2026-12-24 08:05:44.263
 \.
 
 
@@ -15578,6 +15599,7 @@ cmxlfvonz000007jykclvph3i	gperelloc@gmail.com	ca	FOOTER	c4ba012b2f6c8ce018c54bce
 cmxmbt78e000008jl13h3gcq7	gonzalescherylp148@outlook.com	es	FOOTER	d1f00825dd25aa7169f35a4a0aa2ab05c6334b63e5ac48f936926fb271bebef5	Las novedades de la semana, en tu correo Responsable: NEGOCIS DIGITALS CANGERARD, S.L. Usamos tu correo solo para enviarte las novedades de CATMercat, con tu consentimiento. Puedes darte de baja desde cualquier correo. Más información en la política de privacidad.	64.176.78.149	2026-12-13 20:58:41.238	\N	\N	2026-12-13 20:58:41.246
 cmxqw2mqm000008kwlc470h39	miroslavamcenteeykk29@hotmail.com	ca	FOOTER	7baf976a5cda84d910cc9d8bbc0de496b1b9082791b0f0d4ac257237b7eb16b2	Les novetats de la setmana, al teu correu Responsable: NEGOCIS DIGITALS CANGERARD, S.L. Fem servir el teu correu només per enviar-te les novetats de CATMercat, amb el teu consentiment. Te’n pots donar de baixa des de qualsevol correu. Més informació a la política de privacitat.	65.20.117.139	2026-12-17 01:36:58.263	\N	\N	2026-12-17 01:36:58.27
 cmy01xiw3000607k0gw6qgjm1	igavalda@yahoo.es	ca	SERVEIS	a10af2f41dea5f6c972a002f9e67c20c583d0e1c0a0292efdedad21242913400	Deixa’ns el correu i t’avisarem de les novetats de ServeisCAT i CATMercat. Responsable: NEGOCIS DIGITALS CANGERARD, S.L. Fem servir el teu correu per enviar-te les novetats de CATMercat i ServeisCAT, amb el teu consentiment. Te’n pots donar de baixa des de qualsevol correu. Més informació a la política de privacitat.	31.221.218.10	2026-12-23 11:30:53.28	\N	\N	2026-12-23 11:30:53.283
+cmy18le03000408jz8cvgddm2	vilanova.maite@gmail.com	ca	FOOTER	bcc364e1f0dfa770ce9c7e601e108b08a69bed10b31dcce9be89548a6f695da1	Les novetats de la setmana, al teu correu Responsable: NEGOCIS DIGITALS CANGERARD, S.L. Fem servir el teu correu només per enviar-te les novetats de CATMercat, amb el teu consentiment. Te’n pots donar de baixa des de qualsevol correu. Més informació a la política de privacitat.	94.176.141.73	2026-12-24 07:25:10.559	\N	\N	2026-12-24 07:25:10.563
 \.
 
 
@@ -15591,6 +15613,8 @@ cmuk97253000104lf4fix3e6d	cmuk971zk000004lfgo711nmw	cmqmvftz6000304jxm441kpeg	in
 cmup4n6e0002k06q8wbwc19j9	cmup4n66y000006q8lofdtbh1	cmqk5plq5000004l044h0kz47	ecofamilysensetoxics@gmail.com	ca	SENT	2026-10-01 06:02:31.116	\N	\N	\N
 cmup4n6e1003s06q82fbk01my	cmup4n66y000006q8lofdtbh1	cmsn4kiwp000004l7tf848mpg	gabinscat@gmail.com	ca	SENT	2026-10-01 06:02:38.926	\N	\N	\N
 cmulmkt51000104jtta66gqx8	cmulmkt2d000004jtlkqzf70b	cmt76tztq000004jw5yct5po2	magenta@magenta-terapies.cat	ca	SENT	2026-09-28 19:13:12.379	\N	\N	\N
+cmy19qdvw004o08jkxiz2cq6p	cmy19qdoj000308jkxjv79tue	cmt1njyo0000c04jptu9m63fp	info@mysistercandles.com	ca	SENT	2026-12-24 08:00:31.459	\N	\N	\N
+cmy19qdvw004u08jk52aybgtz	cmy19qdoj000308jkxjv79tue	cmt9rh577000004jrdeuaqtr6	mon.durich@hotmail.com	ca	SENT	2026-12-24 08:00:32.333	\N	\N	\N
 cmulmpnr9000404jtc08h08zy	cmulmpnor000304jt5lbgu2cx	cmtmtvvbf000004l2sry7757s	coopginestar@gmail.com	ca	SENT	2026-09-28 19:16:58.657	\N	\N	\N
 cmulmpnr9000504jt5tjyeyse	cmulmpnor000304jt5lbgu2cx	cmu3ryyim000004l52dgivdic	info@halcyon-home.com	ca	SENT	2026-09-28 19:16:59.273	\N	\N	\N
 cmulmpnr9000604jtl0udclpf	cmulmpnor000304jt5lbgu2cx	cmschno1p000004i9bggg2mhw	info@closdebasella.com	ca	SENT	2026-09-28 19:16:59.561	\N	\N	\N
@@ -15641,6 +15665,7 @@ cmup4n6e0002g06q8rw1s3p0w	cmup4n66y000006q8lofdtbh1	cmqs1v7bb000004l7v88rjmi6	nu
 cmup4n6e0002h06q87uq1uz58	cmup4n66y000006q8lofdtbh1	cmqs34pik000004l6xr2zdtun	lgarciamar@gmail.com	ca	SENT	2026-10-01 06:02:30.58	\N	\N	\N
 cmup4n6e0002i06q83ylywzap	cmup4n66y000006q8lofdtbh1	cmqv6665j000004lboby109pp	andreugiralto@gmail.com	ca	SENT	2026-10-01 06:02:30.756	\N	\N	\N
 cmup4n6e0002j06q88jevxq3a	cmup4n66y000006q8lofdtbh1	cmqwaq13n000004l8t83lg89h	ogargallo@protonmail.com	ca	SENT	2026-10-01 06:02:30.947	\N	\N	\N
+cmy19qdvw005208jkyuzg30e3	cmy19qdoj000308jkxjv79tue	cmtj93us4000004ldebq4lzp8	peter.swinkels@me.com	en	SENT	2026-12-24 08:00:33.436	\N	\N	\N
 cmup4n6e0000z06q8ap6593qw	cmup4n66y000006q8lofdtbh1	cmqj6ikde000004jsva6b3jbs	laiaalsina3@gmail.com	ca	SENT	2026-10-01 06:02:20.725	\N	\N	\N
 cmup4n6e0001006q8j6e4p7ic	cmup4n66y000006q8lofdtbh1	cmqj5qomq000004jy2848o1zt	laurabsu@gmail.com	ca	SENT	2026-10-01 06:02:20.911	\N	\N	\N
 cmup4n6e0001106q8t8x3o3e4	cmup4n66y000006q8lofdtbh1	cmrrryzjq000004l2z0ky2qhc	jordi.salvadop@gmail.com	ca	SENT	2026-10-01 06:02:21.077	\N	\N	\N
@@ -15686,6 +15711,8 @@ cmup4n6e0002706q8o1gkdhd8	cmup4n66y000006q8lofdtbh1	cmrtww1kr000004jiveky4s35	pa
 cmup4n6e0002806q822o4bbao	cmup4n66y000006q8lofdtbh1	cmqmxx8r8000004lgn5feflb6	raulescamot@gmail.com	ca	SENT	2026-10-01 06:02:28.914	\N	\N	\N
 cmup4n6e0002906q8pfy1erca	cmup4n66y000006q8lofdtbh1	cmqij6psc000004l7tk29jibo	degomedinasoto12@gmail.com	ca	SENT	2026-10-01 06:02:29.098	\N	\N	\N
 cmuqjxyp1000106jzo297dwd2	cmuqjxyil000006jzg3z63esr	cmu74ekqi000004jzuoqaiw43	dalmases@damune.com	es	SENT	2026-10-02 05:58:18.123	\N	\N	\N
+cmy19qdvw005f08jk5lxugem8	cmy19qdoj000308jkxjv79tue	cmwxz29vn000007lccwkhxsdi	s_valls@hot.mail.com	ca	SENT	2026-12-24 08:00:35.235	\N	\N	\N
+cmy19qdvx007w08jkv9cqxl3d	cmy19qdoj000308jkxjv79tue	cmwql4hiv000008l8f6ng7zv6	elllimonetdecanplanet@gmail.com	ca	SENT	2026-12-24 08:00:47.635	\N	\N	\N
 cmup4n6e0002l06q80xov2qcn	cmup4n66y000006q8lofdtbh1	cmr0beygz000004jj1sog8v2m	astrid.rp@gmail.com	ca	SENT	2026-10-01 06:02:31.28	\N	\N	\N
 cmup4n6e0002m06q84e8mif62	cmup4n66y000006q8lofdtbh1	cmqva0ozl000004kyjv3tsj4n	jordireiki@me.com	ca	SENT	2026-10-01 06:02:31.447	\N	\N	\N
 cmup4n6e0002n06q89f6ij4om	cmup4n66y000006q8lofdtbh1	cmramsdlv000005jrre991r6z	erarde1921@gmail.com	ca	SENT	2026-10-01 06:02:31.616	\N	\N	\N
@@ -15736,6 +15763,7 @@ cmup4n6e1004106q83r3eaue1	cmup4n66y000006q8lofdtbh1	cmspo6562000004l8mjl0ptnb	vi
 cmup4n6e1004206q8brqd9mwe	cmup4n66y000006q8lofdtbh1	cmsqiyb3w000004l5asimdm8b	angueraribal@gmail.com	ca	SENT	2026-10-01 06:02:40.712	\N	\N	\N
 cmup4n6e1004306q8f4qnq90h	cmup4n66y000006q8lofdtbh1	cmsrwk8ot000004l0pbd21e3y	ramon.royt@gmail.com	ca	SENT	2026-10-01 06:02:40.879	\N	\N	\N
 cmup4n6e1004406q8wwthw9ev	cmup4n66y000006q8lofdtbh1	cmss2c4la000004l66h82c0l2	cesaryustegil@gmail.com	ca	SENT	2026-10-01 06:02:41.119	\N	\N	\N
+cmy19qdvx005s08jkie67y99k	cmy19qdoj000308jkxjv79tue	cmu17ltv4000004l1amj70xoa	brucartjoies@gmail.com	ca	SENT	2026-12-24 08:00:37.063	\N	\N	\N
 cmup4n6e1004706q8329r0o4t	cmup4n66y000006q8lofdtbh1	cmsvg5u2m00000ajitkq5h2zm	didac.alvarez@yahoo.com	ca	SENT	2026-10-01 06:05:31.241	\N	\N	\N
 cmup4n6e1004806q81qb6yyws	cmup4n66y000006q8lofdtbh1	cmsuvpr0w000004k72vdzzoc4	llamas.montse@gmail.com	ca	SENT	2026-10-01 06:05:31.52	\N	\N	\N
 cmup4n6e1004906q8wy7tz7zg	cmup4n66y000006q8lofdtbh1	cmsw2a6rj000004jikemtlf5t	climahonsl@gmail.com	ca	SENT	2026-10-01 06:05:31.721	\N	\N	\N
@@ -15788,7 +15816,9 @@ cmup4n6e1005o06q8lf97jali	cmup4n66y000006q8lofdtbh1	cmtxyh372000004l75jom041f	cr
 cmup4n6e1005p06q8o1ppahov	cmup4n66y000006q8lofdtbh1	cmu08q82o000004lbsvv8htxc	cmata838@gmail.com	ca	SENT	2026-10-01 06:05:40.827	\N	\N	\N
 cmup4n6e1005q06q83gqfa9vq	cmup4n66y000006q8lofdtbh1	cmu1699oy000004l7v489uxej	ferrerferrerarnau@gmail.com	ca	SENT	2026-10-01 06:05:40.99	\N	\N	\N
 cmup4n6e1005r06q8dtbbworw	cmup4n66y000006q8lofdtbh1	cmu17ltv4000004l1amj70xoa	brucartjoies@gmail.com	ca	SENT	2026-10-01 06:05:41.15	\N	\N	\N
+cmy19qdvx006508jk0f9h1ss7	cmy19qdoj000308jkxjv79tue	cmucpwqoa000004kz5p73vi2k	info@lamineriaartesana.net	ca	SENT	2026-12-24 08:00:38.861	\N	\N	\N
 cmuv3n97a000104l7hf4t1l0o	cmuv3n8zd000004l777f4lt2p	cmu3zvuoo000404jmp0tk5c9h	sales@cafesbofarull.com	ca	SENT	2026-10-05 10:20:55.632	\N	\N	\N
+cmy19qdvx006d08jkb1u3h00x	cmy19qdoj000308jkxjv79tue	cmuoevn64000004l60i9jfj5h	nur@nuratelierdevelas.com	ca	SENT	2026-12-24 08:00:39.976	\N	\N	\N
 cmup4n6e0000y06q89ja47lc7	cmup4n66y000006q8lofdtbh1	cmq8cnzjc000004l8utnoryka	albaauledasc@gmail.com	ca	SENT	2026-10-01 06:02:20.549	\N	\N	\N
 cmup4n6e0001906q8ztovxmcu	cmup4n66y000006q8lofdtbh1	cmqjgfuxy000804jl2m66wf36	montseka2@gmail.com	ca	SENT	2026-10-01 06:02:22.552	\N	\N	\N
 cmup4n6e0001l06q8sxbzulzs	cmup4n66y000006q8lofdtbh1	cmqjrdhpd000004jv6cgs9aw9	mteresa.cufi@gmail.com	ca	SENT	2026-10-01 06:02:24.713	\N	\N	\N
@@ -15840,6 +15870,7 @@ cmw36m7z0000g08jzhq4rklqq	cmw36m7v2000008jz8h9jsin7	cmsq2qfg1000004jo7010ocrx	ap
 cmw36m7z0000h08jzqltcda5t	cmw36m7v2000008jz8h9jsin7	cmt76tztq000004jw5yct5po2	magenta@magenta-terapies.cat	ca	SENT	2026-11-05 06:46:00.691	\N	\N	\N
 cmw36m7z0000i08jz9og724o0	cmw36m7v2000008jz8h9jsin7	cmtjw77cw000004lhs9ec5r0g	aartearual@gmail.com	ca	SENT	2026-11-05 06:46:00.896	\N	\N	\N
 cmw36m7z0000k08jzlvom8x86	cmw36m7v2000008jz8h9jsin7	cmtkewixl000004jz2e7qwpti	gfdaude@gmail.com	ca	SENT	2026-11-05 06:46:01.294	\N	\N	\N
+cmy19qdvx006l08jk0gflunz1	cmy19qdoj000308jkxjv79tue	cmuvt6oz6000004jspbo831sj	luciendounasonrisa@gmail.com	es	SENT	2026-12-24 08:00:41.054	\N	\N	\N
 cmw36m7yz000908jz7akf6eeu	cmw36m7v2000008jz8h9jsin7	cmsiutxhk000004jodggt83b3	aymaboard@gmail.com	ca	SENT	2026-11-05 06:45:59.322	\N	\N	\N
 cmw36m7z0000l08jzntln2hy4	cmw36m7v2000008jz8h9jsin7	cmtlpioz3000004l807h01wjs	mikelteru@gmail.com	ca	SENT	2026-11-05 06:46:01.528	\N	\N	\N
 cmw36m7z0000m08jz3pefwck8	cmw36m7v2000008jz8h9jsin7	cmtmtvvbf000004l2sry7757s	coopginestar@gmail.com	ca	SENT	2026-11-05 06:46:01.696	\N	\N	\N
@@ -15886,6 +15917,8 @@ cmwqml7zq000e08jwi3n3ex66	cmwqml7sr000208jwv22gmy1a	cmpu7a58c000xl8t2htaj0e0v	la
 cmwqml7zq000f08jwusaaspvn	cmwqml7sr000208jwv22gmy1a	cmpu7a5e1000zl8t2wn4lmvys	pol@example.com	ca	FAILED	2026-11-21 16:31:49.037	Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.	\N	\N
 cmwqml7zq000g08jwbl7650lu	cmwqml7sr000208jwv22gmy1a	cmpu7a5kk0011l8t2mjyz3q0t	carla@example.com	ca	FAILED	2026-11-21 16:31:49.162	Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.	\N	\N
 cmwqml7zq000h08jw8dicdl5u	cmwqml7sr000208jwv22gmy1a	cmpu7a5qq0013l8t23hutiwoy	marc@example.com	ca	FAILED	2026-11-21 16:31:49.326	Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.	\N	\N
+cmy19qdvx006z08jk0nv2t4lz	cmy19qdoj000308jkxjv79tue	cmvxffbih000007l85j7vp4rx	guaitalesflors@gmail.com	ca	SENT	2026-12-24 08:00:43.121	\N	\N	\N
+cmy19qdvx007d08jkdf722aon	cmy19qdoj000308jkxjv79tue	cmw7f5ojd000208l6kghjc4zj	helenarubioorti7@gmail.com	ca	SENT	2026-12-24 08:00:45.045	\N	\N	\N
 cmwqml7zq000j08jw9vqoj05f	cmwqml7sr000208jwv22gmy1a	cmpxq12g7000004la5bg7k22q	josep.f@lamant.cat	ca	SENT	2026-11-21 16:31:49.582	\N	\N	\N
 cmwqml7zq000k08jw3ar6h8a7	cmwqml7sr000208jwv22gmy1a	cmpy85uvo000004jojvlenfsq	hi@quotavita.com	ca	SENT	2026-11-21 16:31:49.722	\N	\N	\N
 cmwqml7zq000l08jw3yfnrqa8	cmwqml7sr000208jwv22gmy1a	cmpy87vzd000004l1nekjm03g	gerardrosell@quotavita.com	ca	SENT	2026-11-21 16:31:49.864	\N	\N	\N
@@ -15935,6 +15968,7 @@ cmwqml7zq001x08jwzyyhmaqd	cmwqml7sr000208jwv22gmy1a	cmt0hoto0000004jr92lvmtfx	jj
 cmwqml7zq001y08jw37g1ed26	cmwqml7sr000208jwv22gmy1a	cmqkcgnkq000004l1732k7k1h	oriolpita@gmail.com	ca	SENT	2026-11-21 16:31:56.724	\N	\N	\N
 cmwqml7zq001z08jwpa514z92	cmwqml7sr000208jwv22gmy1a	cmqjg5cry000404jlna8wgvc7	pradesmteresa561@gmail.com	ca	SENT	2026-11-21 16:31:56.873	\N	\N	\N
 cmwqml7zq002008jwmjbssg92	cmwqml7sr000208jwv22gmy1a	cmqkyoh0u000004l1w2wnx1fq	ngrane61@gmail.com	ca	SENT	2026-11-21 16:31:57.007	\N	\N	\N
+cmy19qdvx007p08jkcp2c2qs2	cmy19qdoj000308jkxjv79tue	cmw9k6rhh000807jvejakl81z	hajibsuari@gmail.com	ca	SENT	2026-12-24 08:00:46.699	\N	\N	\N
 cmwqml7zq002208jwdntolsys	cmwqml7sr000208jwv22gmy1a	cmqmvftz6000304jxm441kpeg	info@cervesalovilot.com	ca	SENT	2026-11-21 16:31:57.312	\N	\N	\N
 cmwqml7zq002308jwj5zeezmi	cmwqml7sr000208jwv22gmy1a	cmqkraagz000004l1vp6a90nk	antoniolle02@gmail.com	ca	SENT	2026-11-21 16:31:57.443	\N	\N	\N
 cmwqml7zq002408jwdwjvoon9	cmwqml7sr000208jwv22gmy1a	cmql3clua000404lb17o23afm	jordivilavila@movistar.es	ca	SENT	2026-11-21 16:31:57.575	\N	\N	\N
@@ -15984,6 +16018,7 @@ cmwqml7zq003g08jw9gx5bhtv	cmwqml7sr000208jwv22gmy1a	cmsgel5vv000004ihwq17bhnr	an
 cmwqml7zq003h08jwyheynqdy	cmwqml7sr000208jwv22gmy1a	cmsg2r0aa000004jtr9zwwwct	nuria.moncu@yahoo.es	ca	SENT	2026-11-21 16:32:04.611	\N	\N	\N
 cmwqml7zq003i08jwto0w3xog	cmwqml7sr000208jwv22gmy1a	cmshgiqbq000004jr3zjk8fs0	lojupe.27@gmail.com	ca	SENT	2026-11-21 16:32:04.771	\N	\N	\N
 cmwqml7zq003j08jwdvvu5dvo	cmwqml7sr000208jwv22gmy1a	cmshq0ae4000004i2bbg11f95	soniamanbo@gmail.com	ca	SENT	2026-11-21 16:32:04.914	\N	\N	\N
+cmy19qdvx008608jkopsehm28	cmy19qdoj000308jkxjv79tue	cmx1wbo0c000008jnym5znmm0	calc69@gmail.com	ca	SENT	2026-12-24 08:00:49.061	\N	\N	\N
 cmwqml7zq004a08jw8emjxaq5	cmwqml7sr000208jwv22gmy1a	cmsuvpr0w000004k72vdzzoc4	llamas.montse@gmail.com	ca	SENT	2026-11-21 16:34:14.735	\N	\N	\N
 cmwqml7zq004b08jwvtdsqm8e	cmwqml7sr000208jwv22gmy1a	cmsw2a6rj000004jikemtlf5t	climahonsl@gmail.com	ca	SENT	2026-11-21 16:34:14.882	\N	\N	\N
 cmwqml7zq004c08jwc9zrgxyj	cmwqml7sr000208jwv22gmy1a	cmsxems80000004ihllrk03y1	robertpibernat@yahoo.es	ca	SENT	2026-11-21 16:34:15.018	\N	\N	\N
@@ -16033,6 +16068,9 @@ cmwqml7zr004z08jw5uvuvigy	cmwqml7sr000208jwv22gmy1a	cmth0zam4000004jloiqbyyln	mo
 cmwqml7zr005008jwxmy8zj2v	cmwqml7sr000208jwv22gmy1a	cmti9qcqy000004l4cxftgtul	estany1900@gmail.com	ca	SENT	2026-11-21 16:34:18.519	\N	\N	\N
 cmwqml7zr005108jwdc91s6na	cmwqml7sr000208jwv22gmy1a	cmtj93us4000004ldebq4lzp8	peter.swinkels@me.com	en	SENT	2026-11-21 16:34:18.653	\N	\N	\N
 cmwqml7zr005208jwj1bjbvtp	cmwqml7sr000208jwv22gmy1a	cmtk8ghv0000009kr8uog91fo	snizhana.kerr@gmail.com	en	SENT	2026-11-21 16:34:18.81	\N	\N	\N
+cmy19qdvy008i08jknenawaig	cmy19qdoj000308jkxjv79tue	cmxbnh2sj000007kzptlm2aeg	rosalsancho@hotmail.com	ca	SENT	2026-12-24 08:05:29.886	\N	\N	\N
+cmy19qdvy008w08jkr2hytg2e	cmy19qdoj000308jkxjv79tue	cmxc5q4nu000008jpm238i4lr	montsemontoya45@gmail.com	ca	SENT	2026-12-24 08:05:31.837	\N	\N	\N
+cmy19qdwq009f08jkq89dmwf1	cmy19qdoj000308jkxjv79tue	cmxcc1a7h000708i54pcu4jtj	jmripolles@hotmail.com	ca	SENT	2026-12-24 08:05:34.467	\N	\N	\N
 cmwqml7zr005508jwg62i6xl9	cmwqml7sr000208jwv22gmy1a	cmtkd7opt000004lek7q4ch6b	undercovertrom@gmail.com	ca	SENT	2026-11-21 16:34:19.232	\N	\N	\N
 cmwqml7zr005608jwcmbk16vi	cmwqml7sr000208jwv22gmy1a	cmtkewixl000004jz2e7qwpti	gfdaude@gmail.com	ca	SENT	2026-11-21 16:34:19.369	\N	\N	\N
 cmwqml7zr005708jw1e4avb6o	cmwqml7sr000208jwv22gmy1a	cmtkb63oa000004l5rw91hws2	neli00@hotmail.com	ca	SENT	2026-11-21 16:34:19.507	\N	\N	\N
@@ -16081,6 +16119,7 @@ cmwqml7zr006i08jwi6i1optn	cmwqml7sr000208jwv22gmy1a	cmt62zvus000004jspb4a1mad	fi
 cmwqml7zr006j08jw4s2jgg7f	cmwqml7sr000208jwv22gmy1a	cmupymrse000306p098t51ynp	n_brixedo@hotmail.com	ca	SENT	2026-11-21 16:34:26.248	\N	\N	\N
 cmwqml7zr006k08jwsc7tj2m9	cmwqml7sr000208jwv22gmy1a	cmurd9yo6000005p55lihgqy6	miguel.galeon@hotmail.com	ca	SENT	2026-11-21 16:34:26.383	\N	\N	\N
 cmwqml7zr006l08jwgoo3rjzl	cmwqml7sr000208jwv22gmy1a	cmutnkcgo000004l3j9e55tuy	tobarra11@gmail.com	es	SENT	2026-11-21 16:34:26.525	\N	\N	\N
+cmy19qdwq009808jkp1sj5qvn	cmy19qdoj000308jkxjv79tue	cmxbvihgm000008lhwqrsm6oz	criscullare@yahoo.es	ca	SENT	2026-12-24 08:05:33.495	\N	\N	\N
 cmwqml7zq000i08jwwd7zromq	cmwqml7sr000208jwv22gmy1a	cmpvp44yn0000l0t23ohg1rsd	gerard@recomposicioncorporal.es	ca	SENT	2026-11-21 16:31:49.451	\N	\N	\N
 cmwqml7zq000q08jw8lykatk1	cmwqml7sr000208jwv22gmy1a	cmq24otby000004kzyfgzs554	aaxeel93@hotmail.com	ca	SENT	2026-11-21 16:31:50.594	\N	\N	\N
 cmwqml7zq001408jwq8v4k99a	cmwqml7sr000208jwv22gmy1a	cmrrryzjq000004l2z0ky2qhc	jordi.salvadop@gmail.com	ca	SENT	2026-11-21 16:31:52.534	\N	\N	\N
@@ -16136,6 +16175,10 @@ cmwqml7zq002108jwzp25b4nk	cmwqml7sr000208jwv22gmy1a	cmql0skeh000004l1uy8ngvre	eu
 cmwqml7zq002908jwnlj25il0	cmwqml7sr000208jwv22gmy1a	cmrtww1kr000004jiveky4s35	pantocrator1123@gmail.com	ca	SENT	2026-11-21 16:31:58.302	\N	\N	\N
 cmwqml7zq002l08jwwual1lp4	cmwqml7sr000208jwv22gmy1a	cmqv6665j000004lboby109pp	andreugiralto@gmail.com	ca	SENT	2026-11-21 16:31:59.975	\N	\N	\N
 cmwqml7zq002y08jwauqbb40u	cmwqml7sr000208jwv22gmy1a	cmschno1p000004i9bggg2mhw	info@closdebasella.com	ca	SENT	2026-11-21 16:32:01.972	\N	\N	\N
+cmy19qdwq009j08jko3kya2y3	cmy19qdoj000308jkxjv79tue	cmxdcwp8o000008jjnndd7f4a	setze-04@hotmail.com	ca	SENT	2026-12-24 08:05:34.993	\N	\N	\N
+cmy19qdwq009v08jklzswbvh8	cmy19qdoj000308jkxjv79tue	cmxf10w9h000u08lc7l7gq78w	mariapilar.mitjans@gmail.com	ca	SENT	2026-12-24 08:05:36.603	\N	\N	\N
+cmy19qdwr00a908jkukeyaclw	cmy19qdoj000308jkxjv79tue	cmxi0qpbc000108l0rckgb4dn	estherroura@yahoo.com	ca	SENT	2026-12-24 08:05:38.446	\N	\N	\N
+cmy19qdwr00am08jksz0wks3e	cmy19qdoj000308jkxjv79tue	cmxmifxy7000007l2doo7k9ff	monscoms2@hotmail.com	ca	SENT	2026-12-24 08:05:40.331	\N	\N	\N
 cmwqmodnk000707jq8enapurd	cmwqmodhb000007jqwo2jya42	cmqmvftz6000304jxm441kpeg	info@cervesalovilot.com	ca	SENT	2026-11-21 16:34:34.844	\N	\N	\N
 cmwqmodnk000907jq3ko1dm7u	cmwqmodhb000007jqwo2jya42	cmschno1p000004i9bggg2mhw	info@closdebasella.com	ca	SENT	2026-11-21 16:34:35.116	\N	\N	\N
 cmwqmodnk000a07jqtmjc7uen	cmwqmodhb000007jqwo2jya42	cmsevmhnf000004juxs39ww7f	info@iamassa.com	ca	SENT	2026-11-21 16:34:35.252	\N	\N	\N
@@ -16356,6 +16399,392 @@ cmxin1jlq001k08l8llkpu655	cmxin1jhv000108l8lv1nlffs	cmxb1637l000008jzoeaoeo0x	li
 cmxin1jlq001l08l84v6pzp3b	cmxin1jhv000108l8lv1nlffs	cmxbnh2sj000007kzptlm2aeg	rosalsancho@hotmail.com	ca	SENT	2026-12-11 07:02:09.272	\N	\N	\N
 cmxin1jlq001m08l8mr8g9k6v	cmxin1jhv000108l8lv1nlffs	cmxdb5ema000008i4xj57j04i	cafesintonterias@gmail.com	es	SENT	2026-12-11 07:02:09.409	\N	\N	\N
 cmxin1jlq001n08l8glzgt6u9	cmxin1jhv000108l8lv1nlffs	cmxgrh5y8000007l0i10g0s0r	info@rawly.es	ca	SENT	2026-12-11 07:02:09.535	\N	\N	\N
+cmy19qdvu000508jkmse4fq49	cmy19qdoj000308jkxjv79tue	cmumzn73d000004l6npsfmulq	info@moodscandles.es	ca	SENT	2026-12-24 07:57:03.773	\N	\N	\N
+cmy19qdvu000608jkw7zdfwn9	cmy19qdoj000308jkxjv79tue	cmunnnx96000004l91ospmwze	info@boisans.cat	ca	SENT	2026-12-24 07:57:03.917	\N	\N	\N
+cmy19qdvu000708jk2yhdzy7d	cmy19qdoj000308jkxjv79tue	cmuo5p17w000504jstqi6ryuc	sara.castrelo.saperas@gmail.com	ca	SENT	2026-12-24 07:57:04.051	\N	\N	\N
+cmy19qdvu000808jkn0huw5t7	cmy19qdoj000308jkxjv79tue	cmq8er2lj000004jumh7n0q0j	janimarti@gmail.com	ca	SENT	2026-12-24 07:57:04.19	\N	\N	\N
+cmy19qdvu000a08jk3r56hkoc	cmy19qdoj000308jkxjv79tue	cmt5pgm4v000004jv5083is87	minutsmagics@hotmail.com	ca	SENT	2026-12-24 07:57:04.459	\N	\N	\N
+cmy19qdvu000c08jka7eymbkh	cmy19qdoj000308jkxjv79tue	cmpu7a4vf000tl8t2u8t7462k	marta@example.com	ca	FAILED	2026-12-24 07:57:04.729	Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.	\N	\N
+cmy19qdvu000e08jk7jherwd8	cmy19qdoj000308jkxjv79tue	cmpu7a5e1000zl8t2wn4lmvys	pol@example.com	ca	FAILED	2026-12-24 07:57:04.985	Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.	\N	\N
+cmy19qdvu000g08jkgugcfvp1	cmy19qdoj000308jkxjv79tue	cmpu7a5qq0013l8t23hutiwoy	marc@example.com	ca	FAILED	2026-12-24 07:57:05.24	Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.	\N	\N
+cmy19qdvu000i08jk3iwi2ll9	cmy19qdoj000308jkxjv79tue	cmpxq12g7000004la5bg7k22q	josep.f@lamant.cat	ca	SENT	2026-12-24 07:57:05.505	\N	\N	\N
+cmy19qdvu000j08jks28bxpgm	cmy19qdoj000308jkxjv79tue	cmpy85uvo000004jojvlenfsq	hi@quotavita.com	ca	SENT	2026-12-24 07:57:05.641	\N	\N	\N
+cmy19qdvu000k08jkx53dbboc	cmy19qdoj000308jkxjv79tue	cmpy87vzd000004l1nekjm03g	gerardrosell@quotavita.com	ca	SENT	2026-12-24 07:57:05.777	\N	\N	\N
+cmy19qdvu000l08jk528yo3aq	cmy19qdoj000308jkxjv79tue	cmpyick4e000004jlpb1optdv	esteveayma@gmail.com	ca	SENT	2026-12-24 07:57:05.912	\N	\N	\N
+cmy19qdvu000m08jk9qi4ch0a	cmy19qdoj000308jkxjv79tue	cmq0mzkv4000104jrs8isx6ym	alejandrapbanca@gmail.com	ca	SENT	2026-12-24 07:57:06.049	\N	\N	\N
+cmy19qdvu000n08jk7vj4mtrj	cmy19qdoj000308jkxjv79tue	cmq0qwn5n000004l1b0zd7m8o	verorio85@gmail.com	ca	SENT	2026-12-24 07:57:06.18	\N	\N	\N
+cmy19qdvu000o08jkg2hr1ts5	cmy19qdoj000308jkxjv79tue	cmqhlgdbx000004l4rclvdurj	planasc6@gmail.com	ca	SENT	2026-12-24 07:57:06.315	\N	\N	\N
+cmy19qdvu000p08jk0fh8n81c	cmy19qdoj000308jkxjv79tue	cmpvchf4w0004yjt2isrskbox	gcsaperas@gmail.com	ca	SENT	2026-12-24 07:57:06.453	\N	\N	\N
+cmy19qdvu000q08jkhun4a0a0	cmy19qdoj000308jkxjv79tue	cmq24otby000004kzyfgzs554	aaxeel93@hotmail.com	ca	SENT	2026-12-24 07:57:06.592	\N	\N	\N
+cmy19qdvu000r08jkd3gxh3vi	cmy19qdoj000308jkxjv79tue	cmq709p73000004l7e26w0dst	david121cc@proton.me	ca	SENT	2026-12-24 07:57:06.729	\N	\N	\N
+cmy19qdvu000s08jkh0gnt2gi	cmy19qdoj000308jkxjv79tue	cmq723oae000004joi3yp01p0	jordi@racodepensar.com	ca	SENT	2026-12-24 07:57:06.869	\N	\N	\N
+cmy19qdvu000t08jk4wc6bsho	cmy19qdoj000308jkxjv79tue	cmq7pl9hy000004jz8jufbmlo	gonzalezjodarlaura@gmail.com	ca	SENT	2026-12-24 07:57:07.006	\N	\N	\N
+cmy19qdvu000u08jkaoucm62w	cmy19qdoj000308jkxjv79tue	cmqijdsre000404l7qh6x0ynm	mareyfofana@gmail.com	ca	SENT	2026-12-24 07:57:07.14	\N	\N	\N
+cmy19qdvu000w08jkba8tngyf	cmy19qdoj000308jkxjv79tue	cmqin06q0000004jpgyabnte8	lauragogi7@gmail.com	ca	SENT	2026-12-24 07:57:07.408	\N	\N	\N
+cmy19qdvv000x08jkyt39fu5q	cmy19qdoj000308jkxjv79tue	cmqj30ixm000004l8n61y9hs3	mireia.manya@gmail.com	ca	SENT	2026-12-24 07:57:07.544	\N	\N	\N
+cmy19qdvv000y08jkmqa4yyyn	cmy19qdoj000308jkxjv79tue	cmqj3idbs000004kyityoqw50	gloria.maspoch@gmail.com	ca	SENT	2026-12-24 07:57:07.677	\N	\N	\N
+cmy19qdvv000z08jkw3u1w8q0	cmy19qdoj000308jkxjv79tue	cmqj3pxtw000404kyi6uwc4i3	valerotax@hotmail.com	ca	SENT	2026-12-24 07:57:07.811	\N	\N	\N
+cmy19qdvv001008jk9wfobpg3	cmy19qdoj000308jkxjv79tue	cmq8cnzjc000004l8utnoryka	albaauledasc@gmail.com	ca	SENT	2026-12-24 07:57:07.951	\N	\N	\N
+cmy19qdvv001108jkb6xbmynn	cmy19qdoj000308jkxjv79tue	cmqj6ikde000004jsva6b3jbs	laiaalsina3@gmail.com	ca	SENT	2026-12-24 07:57:08.084	\N	\N	\N
+cmy19qdvv001208jkunfa51tl	cmy19qdoj000308jkxjv79tue	cmqj5qomq000004jy2848o1zt	laurabsu@gmail.com	ca	SENT	2026-12-24 07:57:08.215	\N	\N	\N
+cmy19qdvv001308jkpo2buke4	cmy19qdoj000308jkxjv79tue	cmrrryzjq000004l2z0ky2qhc	jordi.salvadop@gmail.com	ca	SENT	2026-12-24 07:57:08.352	\N	\N	\N
+cmy19qdvv001408jks7npyarz	cmy19qdoj000308jkxjv79tue	cmqj83ml3000104ilciuo697p	frankie.1962.8@gmail.com	ca	SENT	2026-12-24 07:57:08.485	\N	\N	\N
+cmy19qdvv001508jkgg8oogl5	cmy19qdoj000308jkxjv79tue	cmveackqg000208jw5rq9abbv	komorebiartesanal@gmail.com	ca	SENT	2026-12-24 07:57:08.625	\N	\N	\N
+cmy19qdvv001608jkwui18k9g	cmy19qdoj000308jkxjv79tue	cmqj91p6i000504ilstx49t1o	salvador@cardus.cat	ca	SENT	2026-12-24 07:57:08.762	\N	\N	\N
+cmy19qdvv001708jkdpi8haur	cmy19qdoj000308jkxjv79tue	cmqjazpe4000004kz4d22drzp	embla77@hotmail.com	ca	SENT	2026-12-24 07:57:08.899	\N	\N	\N
+cmy19qdvv001908jk0ujktxhe	cmy19qdoj000308jkxjv79tue	cmqjdtsco000004l78t08zf7l	chicovip@me.com	ca	SENT	2026-12-24 07:57:09.169	\N	\N	\N
+cmy19qdvv001a08jk757opuej	cmy19qdoj000308jkxjv79tue	cmrta0w7d000004lb31bbwzt9	alienaberga@hotmail.com	ca	SENT	2026-12-24 07:57:09.306	\N	\N	\N
+cmy19qdvv001b08jkvqgdy1vp	cmy19qdoj000308jkxjv79tue	cmqjg62po000004jxmzn6rskx	fracasopolar@gmail.com	ca	SENT	2026-12-24 07:57:09.439	\N	\N	\N
+cmy19qdvv001c08jkqnfebov6	cmy19qdoj000308jkxjv79tue	cmqjgfuxy000804jl2m66wf36	montseka2@gmail.com	ca	SENT	2026-12-24 07:57:09.578	\N	\N	\N
+cmy19qdvv001d08jkuu92upm8	cmy19qdoj000308jkxjv79tue	cmqjh2bty000004jvr8cham0u	francescbalcellsaleu@gmail.com	ca	SENT	2026-12-24 07:57:09.718	\N	\N	\N
+cmy19qdvv001e08jkpcqvpqxu	cmy19qdoj000308jkxjv79tue	cmqjhbbgi000004lb371296dq	estrellayluna5@hotmail.es	ca	SENT	2026-12-24 07:57:09.853	\N	\N	\N
+cmy19qdvv001f08jkyr69bz24	cmy19qdoj000308jkxjv79tue	cmqjjkqza000004l1z6ddmz1w	plopezpr11@gmail.com	ca	SENT	2026-12-24 07:57:09.988	\N	\N	\N
+cmy19qdvv001g08jk02j94q44	cmy19qdoj000308jkxjv79tue	cmqjf6xyq000004jl4zdta7ss	martastmary@gmail.com	ca	SENT	2026-12-24 07:57:10.131	\N	\N	\N
+cmy19qdvv001h08jkhmwc9wpm	cmy19qdoj000308jkxjv79tue	cmqjkjjom000004jrztfykx5l	esanuyriera@gmail.com	ca	SENT	2026-12-24 07:57:10.271	\N	\N	\N
+cmy19qdvv001i08jkidix0p0a	cmy19qdoj000308jkxjv79tue	cmqjlj63u000004l4xr2w5bko	weskins@gmail.com	ca	SENT	2026-12-24 07:57:10.405	\N	\N	\N
+cmy19qdvv001j08jk36yldpjh	cmy19qdoj000308jkxjv79tue	cmqjlqvqj000004jpj2qde3xm	nadalfarmacia2@gmail.com	ca	SENT	2026-12-24 07:57:10.618	\N	\N	\N
+cmy19qdvv001k08jkl7la2qv9	cmy19qdoj000308jkxjv79tue	cmqjlvezk000404jpi582pjka	noctilucass@gmail.com	ca	SENT	2026-12-24 07:57:10.845	\N	\N	\N
+cmy19qdvv001m08jkggzxzd4u	cmy19qdoj000308jkxjv79tue	cmqjo4ppb000004l7jzqlb2o1	joan.j.tortosa@gmail.com	ca	SENT	2026-12-24 07:57:11.12	\N	\N	\N
+cmy19qdvv001n08jkmjju8obn	cmy19qdoj000308jkxjv79tue	cmqjply8e000004js8i5o3mhw	nilmas.nm@gmail.com	ca	SENT	2026-12-24 07:57:11.256	\N	\N	\N
+cmy19qdvv001o08jkej7n4bj2	cmy19qdoj000308jkxjv79tue	cmqjrdhpd000004jv6cgs9aw9	mteresa.cufi@gmail.com	ca	SENT	2026-12-24 07:57:11.39	\N	\N	\N
+cmy19qdvv001p08jk1fwz8kwk	cmy19qdoj000308jkxjv79tue	cmqjrvg7k000004i5sxnpv9r2	casrosjo@gmail.com	ca	SENT	2026-12-24 07:57:11.582	\N	\N	\N
+cmy19qdvv001q08jkjcg5nc69	cmy19qdoj000308jkxjv79tue	cmqjwpk16000004kydtgd3hxq	jollsu.jls@gmail.com	ca	SENT	2026-12-24 07:57:11.713	\N	\N	\N
+cmy19qdvv001r08jk1uqw7j0m	cmy19qdoj000308jkxjv79tue	cmqjzntrx000404jjp08l8xyb	nuria.1967@hotmail.com	ca	SENT	2026-12-24 07:57:11.858	\N	\N	\N
+cmy19qdvv001t08jkag8nmalu	cmy19qdoj000308jkxjv79tue	cmqk0s2f8000004l5ibsuitun	edelweis68@hotmail.com	ca	SENT	2026-12-24 07:57:12.129	\N	\N	\N
+cmy19qdvv001u08jke8k6l1si	cmy19qdoj000308jkxjv79tue	cmqjmz0ba000004l4133jkklx	annabelengs@gmail.com	ca	SENT	2026-12-24 07:57:12.267	\N	\N	\N
+cmy19qdvv001v08jk2ze3epaz	cmy19qdoj000308jkxjv79tue	cmqjxwvlq000404kybs366h86	jsgxaume@gmail.com	ca	SENT	2026-12-24 07:57:12.404	\N	\N	\N
+cmy19qdvv001w08jklxjfwbmq	cmy19qdoj000308jkxjv79tue	cmqjhardd000004ihc5hi51rr	raul.sa.me@icloud.com	ca	SENT	2026-12-24 07:57:12.542	\N	\N	\N
+cmy19qdvv001x08jke22ttc6h	cmy19qdoj000308jkxjv79tue	cmt0hoto0000004jr92lvmtfx	jjpuig00@gmail.com	ca	SENT	2026-12-24 07:57:12.678	\N	\N	\N
+cmy19qdvv001y08jkoro6tcu0	cmy19qdoj000308jkxjv79tue	cmqkcgnkq000004l1732k7k1h	oriolpita@gmail.com	ca	SENT	2026-12-24 07:57:12.816	\N	\N	\N
+cmy19qdvv001z08jkh4bwtjzy	cmy19qdoj000308jkxjv79tue	cmqjg5cry000404jlna8wgvc7	pradesmteresa561@gmail.com	ca	SENT	2026-12-24 07:57:12.956	\N	\N	\N
+cmy19qdvv002008jk202x77nn	cmy19qdoj000308jkxjv79tue	cmqkyoh0u000004l1w2wnx1fq	ngrane61@gmail.com	ca	SENT	2026-12-24 07:57:13.088	\N	\N	\N
+cmy19qdvv002208jkvsjt5pkk	cmy19qdoj000308jkxjv79tue	cmqmvftz6000304jxm441kpeg	info@cervesalovilot.com	ca	SENT	2026-12-24 07:57:13.36	\N	\N	\N
+cmy19qdvv002308jklhgsqy72	cmy19qdoj000308jkxjv79tue	cmqkraagz000004l1vp6a90nk	antoniolle02@gmail.com	ca	SENT	2026-12-24 07:57:13.496	\N	\N	\N
+cmy19qdvv002408jkeihe4awq	cmy19qdoj000308jkxjv79tue	cmql3clua000404lb17o23afm	jordivilavila@movistar.es	ca	SENT	2026-12-24 07:57:13.628	\N	\N	\N
+cmy19qdvv002508jkpd51g1nz	cmy19qdoj000308jkxjv79tue	cmun3zvhx000004jtiradnyvf	mvecianat@gmail.com	ca	SENT	2026-12-24 07:57:13.765	\N	\N	\N
+cmy19qdvv002608jk8scjwl03	cmy19qdoj000308jkxjv79tue	cmql8fxqj000004lbpnll7hbv	carles@merino.cat	ca	SENT	2026-12-24 07:57:13.899	\N	\N	\N
+cmy19qdvv002708jk0aolwgon	cmy19qdoj000308jkxjv79tue	cmql303bs000004lby838azbl	joanriba@msn.com	ca	SENT	2026-12-24 07:57:14.035	\N	\N	\N
+cmy19qdvv002808jkf679rmjr	cmy19qdoj000308jkxjv79tue	cmrtww1kr000004jiveky4s35	pantocrator1123@gmail.com	ca	SENT	2026-12-24 07:57:14.17	\N	\N	\N
+cmy19qdvv002908jkv707cixa	cmy19qdoj000308jkxjv79tue	cmrt5wha6000004kw2kh0yztp	rierabrugalla@gmail.com	ca	SENT	2026-12-24 07:57:14.308	\N	\N	\N
+cmy19qdvv002a08jkkc6ck7g9	cmy19qdoj000308jkxjv79tue	cmqmxx8r8000004lgn5feflb6	raulescamot@gmail.com	ca	SENT	2026-12-24 07:57:14.441	\N	\N	\N
+cmy19qdvv002b08jkl49knbgj	cmy19qdoj000308jkxjv79tue	cmqlce6df000004l8z67gbcvj	espetri64@hotmail.com	ca	SENT	2026-12-24 07:57:14.576	\N	\N	\N
+cmy19qdvv002c08jk5x27ctdg	cmy19qdoj000308jkxjv79tue	cmqnkd6fu000004jvb313k6kh	pilartrubat@hotmail.com	ca	SENT	2026-12-24 07:57:14.709	\N	\N	\N
+cmy19qdvv002d08jk2e8ljvxu	cmy19qdoj000308jkxjv79tue	cmwyu0vog000407jn111wivcu	hola@lulujoies.com	ca	SENT	2026-12-24 07:57:14.844	\N	\N	\N
+cmy19qdvv002f08jk9i2wqlqw	cmy19qdoj000308jkxjv79tue	cmqpmawzl000004jmlne1m13l	sergisegarra2@gmail.com	ca	SENT	2026-12-24 07:57:15.116	\N	\N	\N
+cmy19qdvv002g08jklzx9iy00	cmy19qdoj000308jkxjv79tue	cmqmf61lt000004ju3al1fnzd	rodriguezgine@hotmail.com	ca	SENT	2026-12-24 07:57:15.25	\N	\N	\N
+cmy19qdvv002h08jkh86puide	cmy19qdoj000308jkxjv79tue	cmqna76iv000004jxqktkxab5	mcarmegirart@gmail.com	ca	SENT	2026-12-24 07:57:15.386	\N	\N	\N
+cmy19qdvv002i08jkhftbgsqj	cmy19qdoj000308jkxjv79tue	cmqs1v7bb000004l7v88rjmi6	nuveca@gmail.com	ca	SENT	2026-12-24 07:57:15.524	\N	\N	\N
+cmy19qdvv002j08jkz4d07pmj	cmy19qdoj000308jkxjv79tue	cmqij6psc000004l7tk29jibo	degomedinasoto12@gmail.com	ca	SENT	2026-12-24 07:57:15.66	\N	\N	\N
+cmy19qdvv002k08jkhnjkr174	cmy19qdoj000308jkxjv79tue	cmqs34pik000004l6xr2zdtun	lgarciamar@gmail.com	ca	SENT	2026-12-24 07:57:15.797	\N	\N	\N
+cmy19qdvv002l08jkoy41z26r	cmy19qdoj000308jkxjv79tue	cmqjz8y60000004jjtacmeyo2	peremr264@proton.me	ca	SENT	2026-12-24 07:57:15.932	\N	\N	\N
+cmy19qdvv002m08jk9zsq4m1v	cmy19qdoj000308jkxjv79tue	cmqv6665j000004lboby109pp	andreugiralto@gmail.com	ca	SENT	2026-12-24 07:57:16.067	\N	\N	\N
+cmy19qdvv002n08jk68yp5r2x	cmy19qdoj000308jkxjv79tue	cmqwaq13n000004l8t83lg89h	ogargallo@protonmail.com	ca	SENT	2026-12-24 07:57:16.202	\N	\N	\N
+cmy19qdvv002o08jkihaucrom	cmy19qdoj000308jkxjv79tue	cmqk5plq5000004l044h0kz47	ecofamilysensetoxics@gmail.com	ca	SENT	2026-12-24 07:57:16.342	\N	\N	\N
+cmy19qdvv002p08jkce7t08p5	cmy19qdoj000308jkxjv79tue	cmr0beygz000004jj1sog8v2m	astrid.rp@gmail.com	ca	SENT	2026-12-24 07:57:16.474	\N	\N	\N
+cmy19qdvv002q08jkjejlg4f4	cmy19qdoj000308jkxjv79tue	cmqva0ozl000004kyjv3tsj4n	jordireiki@me.com	ca	SENT	2026-12-24 07:57:16.607	\N	\N	\N
+cmy19qdvv002s08jk08wfn14v	cmy19qdoj000308jkxjv79tue	cmqnojisi000004l4vyamzrfz	isidre.sala@gmail.com	ca	SENT	2026-12-24 07:57:16.876	\N	\N	\N
+cmy19qdvv002t08jkh9wfom8o	cmy19qdoj000308jkxjv79tue	cmrouu7x9000004i6jw2h6icl	aperezberoy@gmail.com	ca	SENT	2026-12-24 07:57:17.01	\N	\N	\N
+cmy19qdvv002u08jkjd964wsa	cmy19qdoj000308jkxjv79tue	cmwjt7t1f000008l39v43tsrn	david_homs11@hotmail.com	ca	SENT	2026-12-24 07:57:17.141	\N	\N	\N
+cmy19qdvv002v08jkfcayi8my	cmy19qdoj000308jkxjv79tue	cmru7e92e000004l42gq30su7	colombarbeta@hotmail.com	ca	SENT	2026-12-24 07:57:17.278	\N	\N	\N
+cmy19qdvv002w08jk438tnnw9	cmy19qdoj000308jkxjv79tue	cmsiutxhk000004jodggt83b3	aymaboard@gmail.com	ca	SENT	2026-12-24 07:57:17.411	\N	\N	\N
+cmy19qdvv002x08jkkkqjvtn8	cmy19qdoj000308jkxjv79tue	cmrw5vhvz000004l1dzhih7si	marccugat@gmail.com	ca	SENT	2026-12-24 07:57:17.549	\N	\N	\N
+cmy19qdvv002y08jk09vy7m64	cmy19qdoj000308jkxjv79tue	cmt7baslu000004lalt3ci30a	axelpt86@gmail.com	en	SENT	2026-12-24 07:57:17.685	\N	\N	\N
+cmy19qdvv002z08jkxev38u8n	cmy19qdoj000308jkxjv79tue	cmschno1p000004i9bggg2mhw	info@closdebasella.com	ca	SENT	2026-12-24 07:57:17.821	\N	\N	\N
+cmy19qdvv003008jk5actgtkd	cmy19qdoj000308jkxjv79tue	cms8zj6bc000004ld3tpkaa6u	jordi.pc@outlook.com	ca	SENT	2026-12-24 07:57:17.953	\N	\N	\N
+cmy19qdvv003108jknjig7t66	cmy19qdoj000308jkxjv79tue	cms1co4mh000004ijpv0oaelw	esthercat1966@gmail.com	ca	SENT	2026-12-24 07:57:18.087	\N	\N	\N
+cmy19qdvv003208jkkw3k6724	cmy19qdoj000308jkxjv79tue	cms1xsg7i000004l66um0cqe0	ventubegue@hotmail.com	ca	SENT	2026-12-24 07:57:18.223	\N	\N	\N
+cmy19qdvv003408jkdyukns4p	cmy19qdoj000308jkxjv79tue	cmrv706ge000004l4za8gkvs3	cesca-torras@hotmail.com	ca	SENT	2026-12-24 07:57:18.496	\N	\N	\N
+cmy19qdvv003508jkgnwzczbs	cmy19qdoj000308jkxjv79tue	cmser5tye000004lbk3yl25h9	patriciavilla88@hotmail.com	ca	SENT	2026-12-24 07:57:18.632	\N	\N	\N
+cmy19qdvv003608jkpdpez0t4	cmy19qdoj000308jkxjv79tue	cmsf3l94c000004k0fd6958sp	adriaromi1@gmail.com	ca	SENT	2026-12-24 07:57:18.779	\N	\N	\N
+cmy19qdvv003708jkr30qw7fe	cmy19qdoj000308jkxjv79tue	cmsf6owkb000004ji8bghr5ag	jmillastre@hotmail.com	ca	SENT	2026-12-24 07:57:18.918	\N	\N	\N
+cmy19qdvv003808jkok8apq75	cmy19qdoj000308jkxjv79tue	cmsevmhnf000004juxs39ww7f	info@iamassa.com	ca	SENT	2026-12-24 07:57:19.057	\N	\N	\N
+cmy19qdvv003908jkognjee9i	cmy19qdoj000308jkxjv79tue	cmsf7vrb2000004l75s8p0osz	cparesc@gmail.com	ca	SENT	2026-12-24 07:57:19.196	\N	\N	\N
+cmy19qdvv003a08jkpblty8bv	cmy19qdoj000308jkxjv79tue	cmsf9y5sf000004l8weo9v0ny	mesetas-fibra.3x@icloud.com	ca	SENT	2026-12-24 07:57:19.328	\N	\N	\N
+cmy19qdvw004a08jk2g3centj	cmy19qdoj000308jkxjv79tue	cmsuvpr0w000004k72vdzzoc4	llamas.montse@gmail.com	ca	SENT	2026-12-24 08:00:29.478	\N	\N	\N
+cmy19qdvw004b08jktzdbcg41	cmy19qdoj000308jkxjv79tue	cmsw2a6rj000004jikemtlf5t	climahonsl@gmail.com	ca	SENT	2026-12-24 08:00:29.663	\N	\N	\N
+cmy19qdvw004c08jkvv8pomh3	cmy19qdoj000308jkxjv79tue	cmsxems80000004ihllrk03y1	robertpibernat@yahoo.es	ca	SENT	2026-12-24 08:00:29.802	\N	\N	\N
+cmy19qdvw004d08jk40h9xt9d	cmy19qdoj000308jkxjv79tue	cmsxfhvt7000004li104hhnrx	martospascual@gmail.com	ca	SENT	2026-12-24 08:00:29.933	\N	\N	\N
+cmy19qdvw004e08jk2mn1um2z	cmy19qdoj000308jkxjv79tue	cmsy9p7ku000004jp9iptcacm	serrano.roser@gmail.com	ca	SENT	2026-12-24 08:00:30.086	\N	\N	\N
+cmy19qdvw004f08jk7fx2kty7	cmy19qdoj000308jkxjv79tue	cmsynqmtb000004l2lcea8g8s	margaritasole@icloud.com	ca	SENT	2026-12-24 08:00:30.222	\N	\N	\N
+cmy19qdvw004g08jk75xd6gn2	cmy19qdoj000308jkxjv79tue	cmsyujck1000004l6s097kgc6	andreucarla96@hormail.com	ca	SENT	2026-12-24 08:00:30.358	\N	\N	\N
+cmy19qdvw004h08jk73xci7ll	cmy19qdoj000308jkxjv79tue	cmsyw4ybz000004jmum7b9cce	mysistercandles@gmail.com	ca	SENT	2026-12-24 08:00:30.495	\N	\N	\N
+cmy19qdvw004i08jkuoysngda	cmy19qdoj000308jkxjv79tue	cmun4wamd000004jtvnc4pcun	gestio@xarodist.com	ca	SENT	2026-12-24 08:00:30.638	\N	\N	\N
+cmy19qdvw004j08jk25qlqcxw	cmy19qdoj000308jkxjv79tue	cmsz4btgb000004joiaegtpw4	info@bendhora.com	ca	SENT	2026-12-24 08:00:30.777	\N	\N	\N
+cmy19qdvw004k08jkhpxst9v6	cmy19qdoj000308jkxjv79tue	cmsz4mdso000004jlo1h1l8i6	evahillrovira@gmail.com	ca	SENT	2026-12-24 08:00:30.913	\N	\N	\N
+cmy19qdvw004l08jkzgqtbmws	cmy19qdoj000308jkxjv79tue	cmwkwyscp000008jnilm977kd	isabanera@gmail.com	es	SENT	2026-12-24 08:00:31.055	\N	\N	\N
+cmy19qdvw004m08jkbt9lpua0	cmy19qdoj000308jkxjv79tue	cmt6sk2un000004iisfyxbhqx	elenaborge17@gmail.com	ca	SENT	2026-12-24 08:00:31.19	\N	\N	\N
+cmy19qdvw004n08jkm0jw81s2	cmy19qdoj000308jkxjv79tue	cmsq2qfg1000004jo7010ocrx	aplom@aplom.es	ca	SENT	2026-12-24 08:00:31.326	\N	\N	\N
+cmy19qdvw004p08jko5duw1xj	cmy19qdoj000308jkxjv79tue	cmt79tfek000004jsg63dg5j9	orevisus81@gmail.com	ca	SENT	2026-12-24 08:00:31.597	\N	\N	\N
+cmy19qdvw004q08jk6vlthmz3	cmy19qdoj000308jkxjv79tue	cmtjw77cw000004lhs9ec5r0g	aartearual@gmail.com	ca	SENT	2026-12-24 08:00:31.732	\N	\N	\N
+cmy19qdvw004r08jkcfz01fa2	cmy19qdoj000308jkxjv79tue	cmt76tztq000004jw5yct5po2	magenta@magenta-terapies.cat	ca	SENT	2026-12-24 08:00:31.873	\N	\N	\N
+cmy19qdvw004s08jkinw1gitj	cmy19qdoj000308jkxjv79tue	cmqmi6ra1000004l2mw67823n	franqui1014@gmail.com	ca	SENT	2026-12-24 08:00:32.051	\N	\N	\N
+cmy19qdvw004t08jk7esvdcux	cmy19qdoj000308jkxjv79tue	cmww3xj5u000008jv5tbva4pn	pol97@hotmail.es	ca	SENT	2026-12-24 08:00:32.193	\N	\N	\N
+cmy19qdvv003c08jk58pwfuax	cmy19qdoj000308jkxjv79tue	cmsfnwz5a000004lafws8cvz0	jordipou1@gmail.com	ca	SENT	2026-12-24 07:57:19.605	\N	\N	\N
+cmy19qdvv003d08jkr30qdz6h	cmy19qdoj000308jkxjv79tue	cmsfp7lrk000004l1khb7422o	mpilibb@hotmail.com	ca	SENT	2026-12-24 07:57:19.738	\N	\N	\N
+cmy19qdvw003e08jk6rtvkemi	cmy19qdoj000308jkxjv79tue	cmsfp9jpr000504la2pkuvnqf	heribert@hericamps.cat	ca	SENT	2026-12-24 07:57:19.87	\N	\N	\N
+cmy19qdvw003f08jktml0fbh8	cmy19qdoj000308jkxjv79tue	cmsfv7v8x000004jyfrnjo4dp	jmrius.cat@gmail.com	ca	SENT	2026-12-24 07:57:20.002	\N	\N	\N
+cmy19qdvw003g08jk0159oh4q	cmy19qdoj000308jkxjv79tue	cmsg20wbf000004ladb72c9l4	pauserra@gmail.com	ca	SENT	2026-12-24 07:57:20.135	\N	\N	\N
+cmy19qdvw003i08jkfv4exh5o	cmy19qdoj000308jkxjv79tue	cmsg2r0aa000004jtr9zwwwct	nuria.moncu@yahoo.es	ca	SENT	2026-12-24 07:57:20.49	\N	\N	\N
+cmy19qdvw003j08jked9z2zyu	cmy19qdoj000308jkxjv79tue	cmshgiqbq000004jr3zjk8fs0	lojupe.27@gmail.com	ca	SENT	2026-12-24 07:57:20.623	\N	\N	\N
+cmy19qdvw003k08jk52jj7jgn	cmy19qdoj000308jkxjv79tue	cmshq0ae4000004i2bbg11f95	soniamanbo@gmail.com	ca	SENT	2026-12-24 07:57:20.757	\N	\N	\N
+cmy19qdvw003l08jknys2ez55	cmy19qdoj000308jkxjv79tue	cmsisu9mi000004lg3o362s4k	aryaju360@gmail.com	ca	SENT	2026-12-24 07:57:20.897	\N	\N	\N
+cmy19qdvw003m08jk0g7tgpwh	cmy19qdoj000308jkxjv79tue	cmshu9c88000004l5wtt3lbgf	tontisoc@hotmail.com	ca	SENT	2026-12-24 07:57:21.045	\N	\N	\N
+cmy19qdvw003n08jkytfmio7c	cmy19qdoj000308jkxjv79tue	cmsjcf8ve00000aj4a3g7euub	jordi.carrera67@gmail.com	ca	SENT	2026-12-24 07:57:21.183	\N	\N	\N
+cmy19qdvw003o08jk2dm30v0r	cmy19qdoj000308jkxjv79tue	cmsjhakg8000004lca4y2lv2i	dany@occident.com	ca	SENT	2026-12-24 07:57:21.322	\N	\N	\N
+cmy19qdvw003p08jkuieq9x0q	cmy19qdoj000308jkxjv79tue	cmt1fyiry000004jotto8fxwa	malenasanchezmartin@gmail.com	ca	SENT	2026-12-24 07:57:21.459	\N	\N	\N
+cmy19qdvw003q08jkqb0nzwb8	cmy19qdoj000308jkxjv79tue	cmsmqz1xv000004kygloip9bw	annamportell@gmail.com	ca	SENT	2026-12-24 07:57:21.6	\N	\N	\N
+cmy19qdvw003r08jk0myd34yd	cmy19qdoj000308jkxjv79tue	cmsmzqfzr000004jt4954nvn3	monicaalal@hotmail.com	ca	SENT	2026-12-24 07:57:21.733	\N	\N	\N
+cmy19qdvw003s08jkuaikqfyy	cmy19qdoj000308jkxjv79tue	cmwrmjt4g000008l8hdpulrjn	mercecasbas@gmail.com	ca	SENT	2026-12-24 07:57:21.866	\N	\N	\N
+cmy19qdvw003u08jkrp9uvhgk	cmy19qdoj000308jkxjv79tue	cmsn5jlo2000004l10kqb6ich	gsantafeporta@gmail.com	ca	SENT	2026-12-24 07:57:22.142	\N	\N	\N
+cmy19qdvw003v08jkl98v39c2	cmy19qdoj000308jkxjv79tue	cmslq8hsp000004jrxi4af35x	albertperezarrabado@gmail.com	ca	SENT	2026-12-24 07:57:22.273	\N	\N	\N
+cmy19qdvw003w08jkzha3ov13	cmy19qdoj000308jkxjv79tue	cmsn4kiwp000004l7tf848mpg	gabinscat@gmail.com	ca	SENT	2026-12-24 07:57:22.411	\N	\N	\N
+cmy19qdvw003x08jklq81g1ya	cmy19qdoj000308jkxjv79tue	cmspdq0wr000004l7lqhwb1q9	tonicuminal@gmail.com	ca	SENT	2026-12-24 07:57:22.548	\N	\N	\N
+cmy19qdvw003y08jkphkrnmjb	cmy19qdoj000308jkxjv79tue	cmspsq598000004jv9c2did79	nmolano@investa.es	ca	SENT	2026-12-24 07:57:22.687	\N	\N	\N
+cmy19qdvw003z08jkyh8fykoe	cmy19qdoj000308jkxjv79tue	cmsptenuu000004k2e5d2jyvn	mapapla@yahoo.es	ca	SENT	2026-12-24 07:57:22.825	\N	\N	\N
+cmy19qdvw004008jkumbn28xl	cmy19qdoj000308jkxjv79tue	cmspwk7b6000004k37hcmlpv7	saltdelseco@gmail.com	ca	SENT	2026-12-24 07:57:22.957	\N	\N	\N
+cmy19qdvw004108jkyqoysbhj	cmy19qdoj000308jkxjv79tue	cmspsk7xe000004l5vf1ua2nm	domvidalechauri@gmail.com	ca	SENT	2026-12-24 07:57:23.095	\N	\N	\N
+cmy19qdvw004208jk37i1rbd1	cmy19qdoj000308jkxjv79tue	cmsqmh73q000004jwqo02ghp4	ferzambon@gmail.com	ca	SENT	2026-12-24 07:57:23.231	\N	\N	\N
+cmy19qdvw004308jk1dpgvfjk	cmy19qdoj000308jkxjv79tue	cmspo6562000004l8mjl0ptnb	victor.perez.alemany84@gmail.com	ca	SENT	2026-12-24 07:57:23.367	\N	\N	\N
+cmy19qdvw004408jkhi7ogyrs	cmy19qdoj000308jkxjv79tue	cmsqiyb3w000004l5asimdm8b	angueraribal@gmail.com	ca	SENT	2026-12-24 07:57:23.498	\N	\N	\N
+cmy19qdvw004508jk1aemeslp	cmy19qdoj000308jkxjv79tue	cmsrwk8ot000004l0pbd21e3y	ramon.royt@gmail.com	ca	SENT	2026-12-24 07:57:23.634	\N	\N	\N
+cmy19qdvw004708jkeaevuu1v	cmy19qdoj000308jkxjv79tue	cmssm8wse000004jq70hkfvom	melelremei@gmail.com	ca	SENT	2026-12-24 07:57:23.901	\N	\N	\N
+cmy19qdvw004808jkc33ijpag	cmy19qdoj000308jkxjv79tue	cmssvk1se000004jn337zkax3	eloibatea@gmail.com	ca	SENT	2026-12-24 07:57:24.034	\N	\N	\N
+cmy19qdvw004908jkeire0hz7	cmy19qdoj000308jkxjv79tue	cmsvg5u2m00000ajitkq5h2zm	didac.alvarez@yahoo.com	ca	SENT	2026-12-24 07:57:24.167	\N	\N	\N
+cmy19qdvw004v08jkzg8woosz	cmy19qdoj000308jkxjv79tue	cmx0s7az2000008jpuwjt8p5c	flordemuntanya@gmail.com	ca	SENT	2026-12-24 08:00:32.468	\N	\N	\N
+cmy19qdvw004w08jkwodrxfo4	cmy19qdoj000308jkxjv79tue	cmtbmxwl4000004jo8tzqoita	valetteiribera@gmail.com	ca	SENT	2026-12-24 08:00:32.606	\N	\N	\N
+cmy19qdvw004x08jkh6fv6k13	cmy19qdoj000308jkxjv79tue	cmtfnjzwj000004l2k1x0bhg9	vela.sheila@gmail.com	ca	SENT	2026-12-24 08:00:32.741	\N	\N	\N
+cmy19qdvw004y08jksngyi4rg	cmy19qdoj000308jkxjv79tue	cmtgxb6zj000004l1ijon0dg1	quitoxx@gmail.com	ca	SENT	2026-12-24 08:00:32.88	\N	\N	\N
+cmy19qdvw004z08jku6gifq4z	cmy19qdoj000308jkxjv79tue	cmtgzzwuw000004l4dnp28vpb	fauchs@hotmail.com	ca	SENT	2026-12-24 08:00:33.017	\N	\N	\N
+cmy19qdvw005008jk812nunri	cmy19qdoj000308jkxjv79tue	cmth0zam4000004jloiqbyyln	moubpu19@gmail.com	ca	SENT	2026-12-24 08:00:33.159	\N	\N	\N
+cmy19qdvw005108jk9oqll97o	cmy19qdoj000308jkxjv79tue	cmti9qcqy000004l4cxftgtul	estany1900@gmail.com	ca	SENT	2026-12-24 08:00:33.295	\N	\N	\N
+cmy19qdvw005308jkw08j5012	cmy19qdoj000308jkxjv79tue	cmtk8ghv0000009kr8uog91fo	snizhana.kerr@gmail.com	en	SENT	2026-12-24 08:00:33.576	\N	\N	\N
+cmy19qdvw005408jks35qry76	cmy19qdoj000308jkxjv79tue	cmtkabpft000004jxcbxpq407	flamaire.nj@gmail.com	ca	SENT	2026-12-24 08:00:33.707	\N	\N	\N
+cmy19qdvw005508jkn2cs2x7h	cmy19qdoj000308jkxjv79tue	cmtkd7opt000004lek7q4ch6b	undercovertrom@gmail.com	ca	SENT	2026-12-24 08:00:33.843	\N	\N	\N
+cmy19qdvw005608jkwl2or85j	cmy19qdoj000308jkxjv79tue	cmtkewixl000004jz2e7qwpti	gfdaude@gmail.com	ca	SENT	2026-12-24 08:00:33.987	\N	\N	\N
+cmy19qdvw005708jkdtqtannh	cmy19qdoj000308jkxjv79tue	cmtkb63oa000004l5rw91hws2	neli00@hotmail.com	ca	SENT	2026-12-24 08:00:34.118	\N	\N	\N
+cmy19qdvw005808jkcz61koo4	cmy19qdoj000308jkxjv79tue	cmtljzppe000004jrmbep2bdo	pixelpenedes@gmail.com	ca	SENT	2026-12-24 08:00:34.254	\N	\N	\N
+cmy19qdvw005908jk45i276rx	cmy19qdoj000308jkxjv79tue	cmtlpioz3000004l807h01wjs	mikelteru@gmail.com	ca	SENT	2026-12-24 08:00:34.393	\N	\N	\N
+cmy19qdvw005a08jkbu5p3kkw	cmy19qdoj000308jkxjv79tue	cmqjyvzcd000804kyqmjycah7	marcmarull@gmail.com	ca	SENT	2026-12-24 08:00:34.529	\N	\N	\N
+cmy19qdvw005b08jk2jl7xnu8	cmy19qdoj000308jkxjv79tue	cmtmtvvbf000004l2sry7757s	coopginestar@gmail.com	ca	SENT	2026-12-24 08:00:34.668	\N	\N	\N
+cmy19qdvw005c08jkouqvppjt	cmy19qdoj000308jkxjv79tue	cmtn7rbws000004l4vr27z7jf	lfranco@tinet.cat	ca	SENT	2026-12-24 08:00:34.807	\N	\N	\N
+cmy19qdvw005d08jka1f82wo3	cmy19qdoj000308jkxjv79tue	cmtnaysbo000004jtqante5gh	teresauro@hotmail.com	ca	SENT	2026-12-24 08:00:34.967	\N	\N	\N
+cmy19qdvw005e08jkxv3pkbe8	cmy19qdoj000308jkxjv79tue	cmto8tc4y000004kvwtnjevd9	albertestarriola@gmail.com	ca	SENT	2026-12-24 08:00:35.106	\N	\N	\N
+cmy19qdvw005g08jk21l0xy0p	cmy19qdoj000308jkxjv79tue	cmtq07ye2000004jsmg4xw77e	sanchezjuancamilo0@gmail.com	ca	SENT	2026-12-24 08:00:35.392	\N	\N	\N
+cmy19qdvw005h08jknuf93rsi	cmy19qdoj000308jkxjv79tue	cmtpskp76000004i826i2hqua	jordimata@hotmail.com	ca	SENT	2026-12-24 08:00:35.524	\N	\N	\N
+cmy19qdvw005i08jkjl0fvtss	cmy19qdoj000308jkxjv79tue	cmtpx7wq0000004js6zx8ywvl	moreno.didac@gmail.com	ca	SENT	2026-12-24 08:00:35.667	\N	\N	\N
+cmy19qdvw005j08jkkquaynoj	cmy19qdoj000308jkxjv79tue	cmtrtf5lf000004l47dbgj5m6	juditda@gmail.com	ca	SENT	2026-12-24 08:00:35.805	\N	\N	\N
+cmy19qdvw005k08jkdakfrr43	cmy19qdoj000308jkxjv79tue	cmtt5e5m4000004jp9o3k38sj	alasdemariposa.costura@gmail.com	ca	SENT	2026-12-24 08:00:35.943	\N	\N	\N
+cmy19qdvw005l08jk5lyt6w5n	cmy19qdoj000308jkxjv79tue	cmtttwq06000004jobkoxhya1	info@aromik.cat	ca	SENT	2026-12-24 08:00:36.084	\N	\N	\N
+cmy19qdvw005m08jk9s8jpuiq	cmy19qdoj000308jkxjv79tue	cmtuipd7j000004iha92xkfut	tplancina@gmail.com	ca	SENT	2026-12-24 08:00:36.237	\N	\N	\N
+cmy19qdvw005n08jkzmikhp1d	cmy19qdoj000308jkxjv79tue	cmtu01l6f000004k0z1e0omvm	itobella@gmail.com	ca	SENT	2026-12-24 08:00:36.367	\N	\N	\N
+cmy19qdvw005o08jkqhp2tqtz	cmy19qdoj000308jkxjv79tue	cmtwud4ok000004jxm9gkupi7	cdigiorgio2008@gmail.com	ca	SENT	2026-12-24 08:00:36.508	\N	\N	\N
+cmy19qdvw005p08jko629nbs0	cmy19qdoj000308jkxjv79tue	cmtxyh372000004l75jom041f	cristinamurciaroig@hotmail.com	ca	SENT	2026-12-24 08:00:36.645	\N	\N	\N
+cmy19qdvx005q08jkwbmcn1bu	cmy19qdoj000308jkxjv79tue	cmu08q82o000004lbsvv8htxc	cmata838@gmail.com	ca	SENT	2026-12-24 08:00:36.796	\N	\N	\N
+cmy19qdvx005r08jkhrx6psoa	cmy19qdoj000308jkxjv79tue	cmu1699oy000004l7v489uxej	ferrerferrerarnau@gmail.com	ca	SENT	2026-12-24 08:00:36.929	\N	\N	\N
+cmy19qdvx005t08jkjv9lulsk	cmy19qdoj000308jkxjv79tue	cmu2lnng2000004l5e3h5nm5n	cgumbertj@gmail.com	ca	SENT	2026-12-24 08:00:37.2	\N	\N	\N
+cmy19qdvx005u08jkie8m3kxy	cmy19qdoj000308jkxjv79tue	cmu3ryyim000004l52dgivdic	info@halcyon-home.com	ca	SENT	2026-12-24 08:00:37.341	\N	\N	\N
+cmy19qdvx005v08jkum45kn9q	cmy19qdoj000308jkxjv79tue	cmu3wvp5000000agmt1bxw8r1	enriefac@gmail.com	ca	SENT	2026-12-24 08:00:37.474	\N	\N	\N
+cmy19qdvx005w08jkam5bj6gg	cmy19qdoj000308jkxjv79tue	cmu3zvuoo000404jmp0tk5c9h	sales@cafesbofarull.com	ca	SENT	2026-12-24 08:00:37.613	\N	\N	\N
+cmy19qdvx005x08jkxbwf58hq	cmy19qdoj000308jkxjv79tue	cmu48zg0a000304labnrvves6	onix87@gmail.com	ca	SENT	2026-12-24 08:00:37.765	\N	\N	\N
+cmy19qdvx005y08jk32hrn203	cmy19qdoj000308jkxjv79tue	cmu5517jw000004jmpv4t4bnk	fusartstyle@gmail.com	ca	SENT	2026-12-24 08:00:37.901	\N	\N	\N
+cmy19qdvx005z08jkqt2gzf9q	cmy19qdoj000308jkxjv79tue	cmu618k0g000004jxb82yw91l	eliberge@gmail.com	ca	SENT	2026-12-24 08:00:38.04	\N	\N	\N
+cmy19qdvx006008jk0yzxyyah	cmy19qdoj000308jkxjv79tue	cmu5zgd5u000004l2hro9db0h	annagarrellberenguer@gmail.com	ca	SENT	2026-12-24 08:00:38.178	\N	\N	\N
+cmy19qdvx006108jkgw7o32no	cmy19qdoj000308jkxjv79tue	cmu6o0b8b000004jpijkw0vj0	19esme70@gmail.com	ca	SENT	2026-12-24 08:00:38.316	\N	\N	\N
+cmy19qdvx006208jkmhmvihtk	cmy19qdoj000308jkxjv79tue	cmu6qna59000004leq1txx0sa	samuel.andreo@gmail.com	ca	SENT	2026-12-24 08:00:38.453	\N	\N	\N
+cmy19qdvx006308jk4d8cdi8f	cmy19qdoj000308jkxjv79tue	cmu6v772j000004ib9q436ofn	evaribasteixido@gmail.com	ca	SENT	2026-12-24 08:00:38.591	\N	\N	\N
+cmy19qdvx006408jkmb5zreow	cmy19qdoj000308jkxjv79tue	cmu74ekqi000004jzuoqaiw43	dalmases@damune.com	es	SENT	2026-12-24 08:00:38.729	\N	\N	\N
+cmy19qdvx006608jku2mmcyuu	cmy19qdoj000308jkxjv79tue	cmta0ytv5000004jo4lot3rgr	tairongocoffee@gmail.com	ca	SENT	2026-12-24 08:00:38.996	\N	\N	\N
+cmy19qdvx006708jkkzf2t7kg	cmy19qdoj000308jkxjv79tue	cmufpbpdm000004jvs1hd5r8y	espelmessuni@gmail.com	ca	SENT	2026-12-24 08:00:39.131	\N	\N	\N
+cmy19qdvx006808jkinn9xcxs	cmy19qdoj000308jkxjv79tue	cmun8rctc000004jjfp4eskxc	gemabalaguergibaja@gmail.com	ca	SENT	2026-12-24 08:00:39.27	\N	\N	\N
+cmy19qdvx006908jkyh413ipc	cmy19qdoj000308jkxjv79tue	cmuh59kyc000004l0sk4mode2	clararadio@gmail.com	ca	SENT	2026-12-24 08:00:39.398	\N	\N	\N
+cmy19qdvx006a08jktwlyw7zi	cmy19qdoj000308jkxjv79tue	cmuo0xl9k000104l6exl0kwcj	pau.saperas@gmail.com	ca	SENT	2026-12-24 08:00:39.538	\N	\N	\N
+cmy19qdvx006b08jk0eth5s68	cmy19qdoj000308jkxjv79tue	cmuizg9tn000004kzn8m4jijc	mjuliariera@gmail.com	ca	SENT	2026-12-24 08:00:39.668	\N	\N	\N
+cmy19qdvx006c08jkbh8z6bmo	cmy19qdoj000308jkxjv79tue	cmvb37nk5000006k0tab1hw85	aboschpalomino@hotmail.com	ca	SENT	2026-12-24 08:00:39.804	\N	\N	\N
+cmy19qdvx006e08jk6n0qe0y6	cmy19qdoj000308jkxjv79tue	cmuo8uos8000004jny7tdpgz0	jordigayat@gmail.com	ca	SENT	2026-12-24 08:00:40.111	\N	\N	\N
+cmy19qdvx006f08jk3525qasu	cmy19qdoj000308jkxjv79tue	cmutrxynv000404jpecmq8cof	zabart.world@gmail.com	ca	SENT	2026-12-24 08:00:40.245	\N	\N	\N
+cmy19qdvx006g08jkuqbh7bs7	cmy19qdoj000308jkxjv79tue	cmuqnsrgt000006rqxef7l6c0	enrick1993@gmail.com	ca	SENT	2026-12-24 08:00:40.38	\N	\N	\N
+cmy19qdvx006h08jkwnegu7iz	cmy19qdoj000308jkxjv79tue	cmt62zvus000004jspb4a1mad	finaboix@hotmail.es	ca	SENT	2026-12-24 08:00:40.519	\N	\N	\N
+cmy19qdvx006i08jkvb622zuu	cmy19qdoj000308jkxjv79tue	cmupymrse000306p098t51ynp	n_brixedo@hotmail.com	ca	SENT	2026-12-24 08:00:40.656	\N	\N	\N
+cmy19qdvx006j08jkep49woa0	cmy19qdoj000308jkxjv79tue	cmurd9yo6000005p55lihgqy6	miguel.galeon@hotmail.com	ca	SENT	2026-12-24 08:00:40.785	\N	\N	\N
+cmy19qdvx006k08jkbx4hdndc	cmy19qdoj000308jkxjv79tue	cmutnkcgo000004l3j9e55tuy	tobarra11@gmail.com	es	SENT	2026-12-24 08:00:40.917	\N	\N	\N
+cmy19qdvx006m08jkdxgajzg5	cmy19qdoj000308jkxjv79tue	cmv14u3nt000004ju5lfepd6b	jordi@thebigbox.cat	ca	SENT	2026-12-24 08:00:41.191	\N	\N	\N
+cmy19qdvx006n08jkbbtdrr7f	cmy19qdoj000308jkxjv79tue	cmv50q2x8000004jwq6zq1905	samaterra@samaterra.cat	ca	SENT	2026-12-24 08:00:41.329	\N	\N	\N
+cmy19qdvx006o08jkrws68g6p	cmy19qdoj000308jkxjv79tue	cmvdeurfu000008jw80l5kir4	info@talabotstudio.com	ca	SENT	2026-12-24 08:00:41.467	\N	\N	\N
+cmy19qdvx006p08jk6iav145s	cmy19qdoj000308jkxjv79tue	cmvf45wn0000008i3arq49tr0	ptornerc@gmail.com	ca	SENT	2026-12-24 08:00:41.607	\N	\N	\N
+cmy19qdvx006q08jkhvvkqnac	cmy19qdoj000308jkxjv79tue	cmu5df55n000004jss16v4a68	pao.ciani@gmail.com	ca	SENT	2026-12-24 08:00:41.746	\N	\N	\N
+cmy19qdvx006r08jks107byz0	cmy19qdoj000308jkxjv79tue	cmvjevflg000007jktox18oc9	amc@mosaicsmarti.com	ca	SENT	2026-12-24 08:00:41.885	\N	\N	\N
+cmy19qdvx006s08jkfe4u8e4p	cmy19qdoj000308jkxjv79tue	cmvs1c26o000007l5f81bu617	joanacamprubi@hotmail.com	ca	SENT	2026-12-24 08:00:42.094	\N	\N	\N
+cmy19qdvx006t08jke4fntvyi	cmy19qdoj000308jkxjv79tue	cmvu2h56p000008lbwi7tva12	manel.largo@yahoo.es	ca	SENT	2026-12-24 08:00:42.228	\N	\N	\N
+cmy19qdvx006u08jkycpritlj	cmy19qdoj000308jkxjv79tue	cmvuluf9t000008lejrla4qkj	latorreta89@gmail.com	es	SENT	2026-12-24 08:00:42.366	\N	\N	\N
+cmy19qdvx006v08jkmm5ja2rz	cmy19qdoj000308jkxjv79tue	cmvulnret000008k17hxc0hmi	sendralaia@gmail.com	ca	SENT	2026-12-24 08:00:42.494	\N	\N	\N
+cmy19qdvx006w08jkndo8ni9d	cmy19qdoj000308jkxjv79tue	cmvuwx72f000008jkrubv2j1q	adejorge@hotmail.com	ca	SENT	2026-12-24 08:00:42.629	\N	\N	\N
+cmy19qdvx006x08jkx5anabw0	cmy19qdoj000308jkxjv79tue	cmvuxbmd3000008lhtg7red3h	anna.vallug@gmail.com	ca	SENT	2026-12-24 08:00:42.769	\N	\N	\N
+cmy19qdvx006y08jkur7h5nts	cmy19qdoj000308jkxjv79tue	cmvwlhext000008lanikbo3ks	pilar.recerca@gmail.com	ca	SENT	2026-12-24 08:00:42.984	\N	\N	\N
+cmy19qdvx007008jk2hojmsqp	cmy19qdoj000308jkxjv79tue	cmw2e05b5000008lb31o10dr0	jordigarriga1965@gmail.com	ca	SENT	2026-12-24 08:00:43.262	\N	\N	\N
+cmy19qdvx007108jkytwk2mpi	cmy19qdoj000308jkxjv79tue	cmw2eb3gl000208l4g8hoxdwe	mserraco@gmail.com	ca	SENT	2026-12-24 08:00:43.392	\N	\N	\N
+cmy19qdvx007208jkxnwj4h7x	cmy19qdoj000308jkxjv79tue	cmw2gmdcn000608kukf7y8uqg	neus.casademont@gmail.com	ca	SENT	2026-12-24 08:00:43.527	\N	\N	\N
+cmy19qdvx007308jk838cet6j	cmy19qdoj000308jkxjv79tue	cmw3x22qh000108jkrk459nf1	emili.pe.ub@gmail.com	ca	SENT	2026-12-24 08:00:43.664	\N	\N	\N
+cmy19qdvx007408jknxxg8aw1	cmy19qdoj000308jkxjv79tue	cmw4w4f4n000a08lbya6zy2wg	mvila120@gmail.com	ca	SENT	2026-12-24 08:00:43.8	\N	\N	\N
+cmy19qdvx007508jkduu4sd79	cmy19qdoj000308jkxjv79tue	cmw50jcf5000007l3va2vivxq	ngrabulo@gmail.com	ca	SENT	2026-12-24 08:00:43.934	\N	\N	\N
+cmy19qdvx007608jkgxjbbbed	cmy19qdoj000308jkxjv79tue	cmw569wr0000108ic7whh47my	665454963.jc@gmail.com	ca	SENT	2026-12-24 08:00:44.072	\N	\N	\N
+cmy19qdvx007708jkfu8024nz	cmy19qdoj000308jkxjv79tue	cmw57ltnx000608icokjo63df	maitebortbcn@gmail.com	ca	SENT	2026-12-24 08:00:44.208	\N	\N	\N
+cmy19qdvx007808jkar3tp84i	cmy19qdoj000308jkxjv79tue	cmw5fzbv0000008l5eu1e87kb	doctoraolgamas@gmail.com	ca	SENT	2026-12-24 08:00:44.363	\N	\N	\N
+cmy19qdvx007908jkcru414lc	cmy19qdoj000308jkxjv79tue	cmw619yvs000208jnsqbvasci	damiaclotacolom@gmail.com	ca	SENT	2026-12-24 08:00:44.499	\N	\N	\N
+cmy19qdvx007a08jkvvmkkrza	cmy19qdoj000308jkxjv79tue	cmw6fube7000708jjufq7gbdv	aguilar@mediterrani.club	ca	SENT	2026-12-24 08:00:44.641	\N	\N	\N
+cmy19qdvx007b08jku9c4x76i	cmy19qdoj000308jkxjv79tue	cmw6j5x4f000308jqhi0yn2ml	nievesnaval@yahoo.es	ca	SENT	2026-12-24 08:00:44.769	\N	\N	\N
+cmy19qdvx007c08jkehm47ji7	cmy19qdoj000308jkxjv79tue	cmw6zxcub000407jtztsh6ivz	mosomir3@gmail.com	ca	SENT	2026-12-24 08:00:44.907	\N	\N	\N
+cmy19qdvx007e08jk25r2fq6b	cmy19qdoj000308jkxjv79tue	cmw7prfvo000108l7rul8eou0	xan.munne1965@gmail.com	ca	SENT	2026-12-24 08:00:45.212	\N	\N	\N
+cmy19qdvx007f08jk5mynqdky	cmy19qdoj000308jkxjv79tue	cmw6kl3wp000b08jqz9weyx14	ferratorplub@gmail.com	ca	SENT	2026-12-24 08:00:45.343	\N	\N	\N
+cmy19qdvx007g08jk4f66ojpy	cmy19qdoj000308jkxjv79tue	cmw7u5ohv000108l39w5r0ucv	gemmorillo@hotmail.com	ca	SENT	2026-12-24 08:00:45.484	\N	\N	\N
+cmy19qdvx007h08jkufpn09i8	cmy19qdoj000308jkxjv79tue	cmw7za1xf000d08jpztb5qnzc	agatareal@coac.net	ca	SENT	2026-12-24 08:00:45.621	\N	\N	\N
+cmy19qdvx007i08jkbkrkupjt	cmy19qdoj000308jkxjv79tue	cmw84qmhk000207jn2iflbcvo	mvelero1@gmail.com	ca	SENT	2026-12-24 08:00:45.756	\N	\N	\N
+cmy19qdvx007j08jkn3mzpdf0	cmy19qdoj000308jkxjv79tue	cmw8bime2000108l9bvx4z6dj	axunan3@gmail.com	ca	SENT	2026-12-24 08:00:45.895	\N	\N	\N
+cmy19qdvx007k08jkxii8grwq	cmy19qdoj000308jkxjv79tue	cmw8zm62y000507l5m0wevc73	anabela@movistar.es	ca	SENT	2026-12-24 08:00:46.032	\N	\N	\N
+cmy19qdvx007l08jkgid1p6by	cmy19qdoj000308jkxjv79tue	cmw977xg3000008jprr41r1ae	isabel.gascon@calmacrem.com	ca	SENT	2026-12-24 08:00:46.17	\N	\N	\N
+cmy19qdvx007m08jke9tfz2cb	cmy19qdoj000308jkxjv79tue	cmw9if6kc000208l0sngr7g50	vilaro_ruiz@hotmail.com	ca	SENT	2026-12-24 08:00:46.299	\N	\N	\N
+cmy19qdvx007n08jknux7vl1a	cmy19qdoj000308jkxjv79tue	cmw9jvlhg000307jvj2ns84ez	info@colpet.es	es	SENT	2026-12-24 08:00:46.435	\N	\N	\N
+cmy19qdvx007o08jkqw6np8bk	cmy19qdoj000308jkxjv79tue	cmwabumwr000608l5dckc42h3	comercial@cafessole.com	es	SENT	2026-12-24 08:00:46.569	\N	\N	\N
+cmy19qdvx007q08jkalbn1m38	cmy19qdoj000308jkxjv79tue	cmwaelwai000608jmrbijce8d	alba.colobran@gmail.com	ca	SENT	2026-12-24 08:00:46.837	\N	\N	\N
+cmy19qdvx007r08jkc7ambu2s	cmy19qdoj000308jkxjv79tue	cmwbc3wd0000608l510bhl9bl	es.ga2@hotmail.com	ca	SENT	2026-12-24 08:00:46.964	\N	\N	\N
+cmy19qdvx007s08jk5su27lsn	cmy19qdoj000308jkxjv79tue	cmwb4vh73000408jymkues6x2	aliscosturetes@gmail.com	ca	SENT	2026-12-24 08:00:47.093	\N	\N	\N
+cmy19qdvx007t08jk9fd2u6ym	cmy19qdoj000308jkxjv79tue	cmwc02f5o000008lc8bwp3gja	esthercelmafe@gmail.com	ca	SENT	2026-12-24 08:00:47.221	\N	\N	\N
+cmy19qdvx007u08jkskgt1qb8	cmy19qdoj000308jkxjv79tue	cmwcgbbdu000308jwd9bh8is7	mb.interiorista@gmail.com	ca	SENT	2026-12-24 08:00:47.359	\N	\N	\N
+cmy19qdvx007v08jkugetz07w	cmy19qdoj000308jkxjv79tue	cmwi73gex000c07gtqk67205c	estherbadiap@gmail.com	ca	SENT	2026-12-24 08:00:47.499	\N	\N	\N
+cmy19qdvx007x08jk4fg6x99v	cmy19qdoj000308jkxjv79tue	cmwf1ju2p000a08kzl5beuugl	jordirota@hotmail.com	ca	SENT	2026-12-24 08:00:47.77	\N	\N	\N
+cmy19qdvx007y08jkxa3wlcqa	cmy19qdoj000308jkxjv79tue	cmt7oks2a000004k1k3279vzc	albertauselle@gmail.com	ca	SENT	2026-12-24 08:00:47.907	\N	\N	\N
+cmy19qdvx007z08jkz7yrdxbe	cmy19qdoj000308jkxjv79tue	cmwi4mica000208jpzn3q2icw	pblancom1965@gmail.com	ca	SENT	2026-12-24 08:00:48.108	\N	\N	\N
+cmy19qdvx008008jkpm2xs95b	cmy19qdoj000308jkxjv79tue	cmsq9vcen000004ii6z56qxvd	nonnettamargot@gmail.com	ca	SENT	2026-12-24 08:00:48.248	\N	\N	\N
+cmy19qdvx008108jk8xchphbd	cmy19qdoj000308jkxjv79tue	cmu0w8aj600000bgm658h1sni	irregularstone@gmail.com	ca	SENT	2026-12-24 08:00:48.39	\N	\N	\N
+cmy19qdvx008208jkuhwjftav	cmy19qdoj000308jkxjv79tue	cmwyqhrvq000007jp9t51poef	info@quinspebrots.cat	ca	SENT	2026-12-24 08:00:48.522	\N	\N	\N
+cmy19qdvx008308jkxsoter3p	cmy19qdoj000308jkxjv79tue	cmx1r9g4m000108jmx7u3yhfz	salcaraz2@hotmail.com	ca	SENT	2026-12-24 08:00:48.657	\N	\N	\N
+cmy19qdvx008408jk1gumn0vg	cmy19qdoj000308jkxjv79tue	cmx23qh27000008ju10yte7he	zeljko.velickovic@gmail.com	en	SENT	2026-12-24 08:00:48.795	\N	\N	\N
+cmy19qdvx008508jkl2ldqsih	cmy19qdoj000308jkxjv79tue	cmx2avrjs000007l0zs14o80m	annab1377@gmail.com	ca	SENT	2026-12-24 08:00:48.932	\N	\N	\N
+cmy19qdvx008708jkqez19ioh	cmy19qdoj000308jkxjv79tue	cmx30zmf6000007kz0gqt9nau	lespuntadesdelamar@gmail.com	ca	SENT	2026-12-24 08:00:49.195	\N	\N	\N
+cmy19qdvx008808jkfff3ilrg	cmy19qdoj000308jkxjv79tue	cmx33aqa2000108lbkxxhwobj	lilithjoies@gmail.com	ca	SENT	2026-12-24 08:00:49.333	\N	\N	\N
+cmy19qdvx008908jk70acjpyv	cmy19qdoj000308jkxjv79tue	cmx3gfpup000008jvx0fvro4u	ja.suberbiola@gmail.com	ca	SENT	2026-12-24 08:00:49.525	\N	\N	\N
+cmy19qdvx008a08jk2tm02i8j	cmy19qdoj000308jkxjv79tue	cmx3hu0or000207l8zdob0fvn	hola@kurukuru.es	ca	SENT	2026-12-24 08:00:49.661	\N	\N	\N
+cmy19qdvx008b08jkk6luiyhp	cmy19qdoj000308jkxjv79tue	cmx4ejfat000008l1llz0rsbd	jmorao@uoc.edu	ca	SENT	2026-12-24 08:00:49.799	\N	\N	\N
+cmy19qdvx008c08jkbs7lfuy1	cmy19qdoj000308jkxjv79tue	cmx2a88y2000208l8vyju60lz	nurianoguerasabari@gmail.com	ca	SENT	2026-12-24 08:00:49.935	\N	\N	\N
+cmy19qdvy008d08jkyeblkw3c	cmy19qdoj000308jkxjv79tue	cmx4wq6ow000008lir7wotiwp	arnau@tugawear.com	ca	SENT	2026-12-24 08:00:50.065	\N	\N	\N
+cmy19qdvy008e08jk97a82x26	cmy19qdoj000308jkxjv79tue	cmx561mhq000007jyxenktgnc	infoelmeutaller@gmail.com	ca	SENT	2026-12-24 08:00:50.201	\N	\N	\N
+cmy19qdvy008f08jk1c1icp15	cmy19qdoj000308jkxjv79tue	cmx58vjol000008l9zhvxrl4z	melifera06@gmail.com	ca	SENT	2026-12-24 08:00:50.34	\N	\N	\N
+cmy19qdvy008g08jkh669daop	cmy19qdoj000308jkxjv79tue	cmx7hhfi9000007jsyxuabj2e	jaumecardonavilanova@gmail.com	ca	SENT	2026-12-24 08:05:29.576	\N	\N	\N
+cmy19qdvy008h08jkhm4zw0e5	cmy19qdoj000308jkxjv79tue	cmxb1637l000008jzoeaoeo0x	licorstraguinyol@gmail.com	ca	SENT	2026-12-24 08:05:29.748	\N	\N	\N
+cmy19qdvy008j08jk8tneqbm0	cmy19qdoj000308jkxjv79tue	cmxbo910k000707kzqnxdn6jl	mchiva@icab.cat	ca	SENT	2026-12-24 08:05:30.023	\N	\N	\N
+cmy19qdvy008k08jklgsudvhk	cmy19qdoj000308jkxjv79tue	cmxbpag5a000908l5xa7u11l4	nataliacusine@gmail.com	ca	SENT	2026-12-24 08:05:30.161	\N	\N	\N
+cmy19qdvy008l08jkiy86uel9	cmy19qdoj000308jkxjv79tue	cmxbr5bkr000008jr3bis3r64	monlercam11@gmail.com	ca	SENT	2026-12-24 08:05:30.298	\N	\N	\N
+cmy19qdvy008m08jk4u30tbas	cmy19qdoj000308jkxjv79tue	cmxbt8zlw000007lgkog2zdzi	laiasauleda@gmail.com	ca	SENT	2026-12-24 08:05:30.432	\N	\N	\N
+cmy19qdvy008n08jkvzxf30du	cmy19qdoj000308jkxjv79tue	cmxanoqog000007kzdq7xgj5e	albagasparlopez@gmail.com	ca	SENT	2026-12-24 08:05:30.566	\N	\N	\N
+cmy19qdvy008o08jkblnnthpd	cmy19qdoj000308jkxjv79tue	cmxbtas18000108ia0vtzz4a4	carme.vall.llosera@gmail.com	ca	SENT	2026-12-24 08:05:30.703	\N	\N	\N
+cmy19qdvy008p08jk414p72s5	cmy19qdoj000308jkxjv79tue	cmxbvm7lz000d08iat3k5mvhh	roserm@gmail.com	ca	SENT	2026-12-24 08:05:30.86	\N	\N	\N
+cmy19qdvy008q08jkpkaenrll	cmy19qdoj000308jkxjv79tue	cmxbx8763000007kzo42lqjze	carogu18@hotmail.com	ca	SENT	2026-12-24 08:05:30.999	\N	\N	\N
+cmy19qdvy008r08jkzzrt1pmm	cmy19qdoj000308jkxjv79tue	cmxbyiynl000008l82mxvsny0	irenevc05@gmail.com	ca	SENT	2026-12-24 08:05:31.139	\N	\N	\N
+cmy19qdvy008s08jkvzpy9kcp	cmy19qdoj000308jkxjv79tue	cmxc0iqm8000108l6ubf1shua	emanteca28@gmail.com	ca	SENT	2026-12-24 08:05:31.278	\N	\N	\N
+cmy19qdvy008t08jkdlm2ws3j	cmy19qdoj000308jkxjv79tue	cmxc0zpxt000008jqzalvs5ml	nurpaib@gmail.com	ca	SENT	2026-12-24 08:05:31.421	\N	\N	\N
+cmy19qdvy008u08jkeqy1lmib	cmy19qdoj000308jkxjv79tue	cmxbvl4x9000708iavufnj0ch	dani.frediani63@gmail.com	ca	SENT	2026-12-24 08:05:31.561	\N	\N	\N
+cmy19qdvy008v08jkjhgxbw7g	cmy19qdoj000308jkxjv79tue	cmxc4e1cg000008jn1nm9pt8a	libra48@yahoo.com	ca	SENT	2026-12-24 08:05:31.699	\N	\N	\N
+cmy19qdvy008x08jkk4kc5o6s	cmy19qdoj000308jkxjv79tue	cmxc6dlye000708l5gv4f512t	arifj8@hotmail.com	ca	SENT	2026-12-24 08:05:31.976	\N	\N	\N
+cmy19qdvy008y08jkjvfwws73	cmy19qdoj000308jkxjv79tue	cmxc6gv9i000008igy0yisjs8	josemaytejoel@gmail.com	ca	SENT	2026-12-24 08:05:32.114	\N	\N	\N
+cmy19qdvy008z08jkhpj4aupm	cmy19qdoj000308jkxjv79tue	cmxc73odw000508igivatb35n	roser_35@hotmail.com	ca	SENT	2026-12-24 08:05:32.252	\N	\N	\N
+cmy19qdvy009008jk2yqe9m7u	cmy19qdoj000308jkxjv79tue	cmxc7b0i7000b08jp8mnprxdn	begsues@hotmail.com	ca	SENT	2026-12-24 08:05:32.389	\N	\N	\N
+cmy19qdvy009108jk921dexcq	cmy19qdoj000308jkxjv79tue	cmxc5n360000108l59vsapmxj	ncererols@gmail.com	ca	SENT	2026-12-24 08:05:32.526	\N	\N	\N
+cmy19qdvy009208jk2qmdfnlf	cmy19qdoj000308jkxjv79tue	cmxc7llmo000008lb6d2hmwro	maryjoesoto@hotmail.com	ca	SENT	2026-12-24 08:05:32.667	\N	\N	\N
+cmy19qdvy009308jk4rx48j9u	cmy19qdoj000308jkxjv79tue	cmxc6o38e000008kzdx4ezsgc	mcampaba@gmail.com	ca	SENT	2026-12-24 08:05:32.803	\N	\N	\N
+cmy19qdvy009408jk54s003bh	cmy19qdoj000308jkxjv79tue	cmxca23f3000007jsfth4zqla	ncalpe11@gmail.com	ca	SENT	2026-12-24 08:05:32.942	\N	\N	\N
+cmy19qdvy009508jkiosn1wri	cmy19qdoj000308jkxjv79tue	cmxcalv42000007kzi48ket8x	rnacher@xtec.cat	ca	SENT	2026-12-24 08:05:33.079	\N	\N	\N
+cmy19qdvy009608jkbfcc465f	cmy19qdoj000308jkxjv79tue	cmxca3iux000008i5ui4xq2il	montserovira74@gmail.com	ca	SENT	2026-12-24 08:05:33.221	\N	\N	\N
+cmy19qdvy009708jkcs158x1m	cmy19qdoj000308jkxjv79tue	cmxcbyvfd000807kzak1e1oco	mont23@hotmail.es	ca	SENT	2026-12-24 08:05:33.361	\N	\N	\N
+cmy19qdwq009908jkzida91ga	cmy19qdoj000308jkxjv79tue	cmxcds7rt000008jp7trbab2y	annafontvi@gmail.com	ca	SENT	2026-12-24 08:05:33.635	\N	\N	\N
+cmy19qdwq009a08jkabzhst9l	cmy19qdoj000308jkxjv79tue	cmxcf7ojn000008i71hf9q9fl	qkmartos@hotmail.com	ca	SENT	2026-12-24 08:05:33.767	\N	\N	\N
+cmy19qdwq009b08jk3u6p4l21	cmy19qdoj000308jkxjv79tue	cmxc5wp7d000608jp1jupziwq	yoli1980@gmail.com	ca	SENT	2026-12-24 08:05:33.905	\N	\N	\N
+cmy19qdwq009c08jk910ff3th	cmy19qdoj000308jkxjv79tue	cmxd1u5m2000008leh50wepib	dolorsjaram@hotmail.com	ca	SENT	2026-12-24 08:05:34.042	\N	\N	\N
+cmy19qdwq009d08jkunnqdggb	cmy19qdoj000308jkxjv79tue	cmxd22svv000008jttyrrc657	vpmellado@gmail.com	ca	SENT	2026-12-24 08:05:34.178	\N	\N	\N
+cmy19qdwq009e08jkbghpozng	cmy19qdoj000308jkxjv79tue	cmxbyj3fd000008l1ds5jjorp	manup72@hotmail.es	ca	SENT	2026-12-24 08:05:34.336	\N	\N	\N
+cmy19qdwq009g08jkn2fwhdrx	cmy19qdoj000308jkxjv79tue	cmxbyls85000608l1i4bpehop	nuria.nuriagarcia@gmail.com	ca	SENT	2026-12-24 08:05:34.599	\N	\N	\N
+cmy19qdwq009h08jk87beqvzs	cmy19qdoj000308jkxjv79tue	cmxbykjcj000508l8nfqxbyk9	queraltsilvia@gmail.com	ca	SENT	2026-12-24 08:05:34.728	\N	\N	\N
+cmy19qdwq009i08jkxptm8tmu	cmy19qdoj000308jkxjv79tue	cmxdb5ema000008i4xj57j04i	cafesintonterias@gmail.com	es	SENT	2026-12-24 08:05:34.86	\N	\N	\N
+cmy19qdwq009k08jkjpliaihb	cmy19qdoj000308jkxjv79tue	cmxdel0ut000608jjybvbdaiq	tanpanxus@gmail.com	ca	SENT	2026-12-24 08:05:35.124	\N	\N	\N
+cmy19qdwq009l08jk2hx1ze00	cmy19qdoj000308jkxjv79tue	cmxedu7pb000008jybko3m6ob	aplana.fisioterapia@gmail.com	ca	SENT	2026-12-24 08:05:35.256	\N	\N	\N
+cmy19qdwq009m08jkkd7p9x4g	cmy19qdoj000308jkxjv79tue	cmxenlh3r000008jvj09x3zal	j3susmtzz@gmail.com	ca	SENT	2026-12-24 08:05:35.388	\N	\N	\N
+cmy19qdwq009n08jknpn0d2ou	cmy19qdoj000308jkxjv79tue	cmxezk4s6000008l3uvgucgje	alicecorcoba@gmail.com	ca	SENT	2026-12-24 08:05:35.519	\N	\N	\N
+cmy19qdwq009o08jk4nma33ym	cmy19qdoj000308jkxjv79tue	cmxf3gv89000007lax5fzrzal	mroig45@gmail.com	ca	SENT	2026-12-24 08:05:35.647	\N	\N	\N
+cmy19qdwq009p08jku22var13	cmy19qdoj000308jkxjv79tue	cmxf86l4o000008jnjztdpivu	jennygbarrio@gmail.com	ca	SENT	2026-12-24 08:05:35.781	\N	\N	\N
+cmy19qdwq009q08jkuoxokuvn	cmy19qdoj000308jkxjv79tue	cmxf9z46k000307jvabwa3c97	parnalda@hotmail.com	ca	SENT	2026-12-24 08:05:35.912	\N	\N	\N
+cmy19qdwq009r08jkay9ekuuu	cmy19qdoj000308jkxjv79tue	cmxfmudww000008l204aqq264	arantxa_rd@hotmail.com	ca	SENT	2026-12-24 08:05:36.04	\N	\N	\N
+cmy19qdwq009s08jk5cvfk0im	cmy19qdoj000308jkxjv79tue	cmxfo2cp1000308le3gcovx72	richi_bcn31@hotmail.com	es	SENT	2026-12-24 08:05:36.207	\N	\N	\N
+cmy19qdwq009t08jkdrmul1oc	cmy19qdoj000308jkxjv79tue	cmxf2rb3n000008lfi9z8gsrx	aimazgarcia@gmail.com	ca	SENT	2026-12-24 08:05:36.344	\N	\N	\N
+cmy19qdwq009u08jk87uu769x	cmy19qdoj000308jkxjv79tue	cmxfuywme000108levp8vg3ue	vilagiralt@gmail.com	ca	SENT	2026-12-24 08:05:36.474	\N	\N	\N
+cmy19qdwq009w08jk95vmikqz	cmy19qdoj000308jkxjv79tue	cmxfz3i4v000208l54r03722r	marcnavaniu@gmail.com	ca	SENT	2026-12-24 08:05:36.738	\N	\N	\N
+cmy19qdwq009x08jkvg8uxlol	cmy19qdoj000308jkxjv79tue	cmxg0otxs000107kulhzr3x4g	juanmartincarles@gmail.com	ca	SENT	2026-12-24 08:05:36.869	\N	\N	\N
+cmy19qdwq009y08jkkkd7pdrp	cmy19qdoj000308jkxjv79tue	cmxg2iafl000208kwna48d5t3	latemptacio@hotmail.com	ca	SENT	2026-12-24 08:05:37.001	\N	\N	\N
+cmy19qdwq009z08jkj1xkvlrw	cmy19qdoj000308jkxjv79tue	cmxgbyrkb000308l8suub4diw	nadiaparicio@hotmail.com	es	SENT	2026-12-24 08:05:37.135	\N	\N	\N
+cmy19qdwq00a008jk27ou8i0k	cmy19qdoj000308jkxjv79tue	cmxgdqpbc000007jwnq974j7e	nataliag0574@hotmail.com	ca	SENT	2026-12-24 08:05:37.272	\N	\N	\N
+cmy19qdwq00a108jkodj185v2	cmy19qdoj000308jkxjv79tue	cmxgfp0fd000108lcpqvppm8e	paularomeroortega@gmail.com	es	SENT	2026-12-24 08:05:37.404	\N	\N	\N
+cmy19qdwq00a208jkcm1ukrvn	cmy19qdoj000308jkxjv79tue	cmxg8uvtk000008jugcvv0crm	ibarniol@xtec.cat	ca	SENT	2026-12-24 08:05:37.53	\N	\N	\N
+cmy19qdwq00a308jkawcj9voy	cmy19qdoj000308jkxjv79tue	cmxgrh5y8000007l0i10g0s0r	info@rawly.es	ca	SENT	2026-12-24 08:05:37.658	\N	\N	\N
+cmy19qdwq00a408jk4hz7l7pf	cmy19qdoj000308jkxjv79tue	cmxh604lx000207jezwivqe2s	ana.m.escarre@gmail.com	ca	SENT	2026-12-24 08:05:37.79	\N	\N	\N
+cmy19qdwq00a508jkl76vpgic	cmy19qdoj000308jkxjv79tue	cmxhclu7b000008jnd0ptur0o	comercial@tecneplas.com	es	SENT	2026-12-24 08:05:37.922	\N	\N	\N
+cmy19qdwr00a608jkhsrd9f3c	cmy19qdoj000308jkxjv79tue	cmxhtdvfn000108icthnhxcpq	ntricart68@gmail.com	ca	SENT	2026-12-24 08:05:38.053	\N	\N	\N
+cmy19qdwr00a708jkiqanqiow	cmy19qdoj000308jkxjv79tue	cmxhxs801000008l8e3ovq5k6	gmirpuig@hotmail.com	es	SENT	2026-12-24 08:05:38.186	\N	\N	\N
+cmy19qdwr00a808jk265sbwb6	cmy19qdoj000308jkxjv79tue	cmxhgi12q000108kxxwpd7859	maricasado11@gmail.com	es	SENT	2026-12-24 08:05:38.313	\N	\N	\N
+cmy19qdwr00aa08jkgnfjjz4r	cmy19qdoj000308jkxjv79tue	cmxi5yxci000308jyyg51jyqq	hola@doctorjordi.com	ca	SENT	2026-12-24 08:05:38.617	\N	\N	\N
+cmy19qdwr00ab08jk9l6svidr	cmy19qdoj000308jkxjv79tue	cmxiopofy000107l76ealmgch	amgfred@gmai.com	es	SENT	2026-12-24 08:05:38.753	\N	\N	\N
+cmy19qdwr00ac08jkcjyou0fi	cmy19qdoj000308jkxjv79tue	cmwtjno57000207jks99qdzkv	montesdelquindio@gmail.com	ca	SENT	2026-12-24 08:05:38.886	\N	\N	\N
+cmy19qdwr00ad08jkhsikgkip	cmy19qdoj000308jkxjv79tue	cmxj9bie2000e08k10c80udw0	pverdagu@gmail.com	ca	SENT	2026-12-24 08:05:39.113	\N	\N	\N
+cmy19qdwr00ae08jkqutrrakv	cmy19qdoj000308jkxjv79tue	cmxk14wwv000008l654keavu7	ymaa1967@gmail.com	ca	SENT	2026-12-24 08:05:39.241	\N	\N	\N
+cmy19qdwr00af08jk09koxvwx	cmy19qdoj000308jkxjv79tue	cmxkg9azm000007jsk57w99l5	dulceria.marian@gmail.com	ca	SENT	2026-12-24 08:05:39.372	\N	\N	\N
+cmy19qdwr00ag08jk788l7sjx	cmy19qdoj000308jkxjv79tue	cmxlxa63u000108jpeh7822kv	carmengaricano@gmail.com	es	SENT	2026-12-24 08:05:39.506	\N	\N	\N
+cmy19qdwr00ah08jk2vgep0m3	cmy19qdoj000308jkxjv79tue	cmxm6wu4u000008jmz2rck5qm	cristinapsalvador3@gmail.com	ca	SENT	2026-12-24 08:05:39.648	\N	\N	\N
+cmy19qdwr00ai08jkwktp84dm	cmy19qdoj000308jkxjv79tue	cmxm8z0ba000607l8pac1zta3	rcastella63@gmail.com	es	SENT	2026-12-24 08:05:39.781	\N	\N	\N
+cmy19qdwr00aj08jkdfi075kz	cmy19qdoj000308jkxjv79tue	cmxmbgnx3000007l9h2gdhnir	newop15@gmail.com	ca	SENT	2026-12-24 08:05:39.914	\N	\N	\N
+cmy19qdwr00ak08jkyi7b8v9k	cmy19qdoj000308jkxjv79tue	cmqii08xh000004ihicxy4c9l	txellguardiola@gmail.com	ca	SENT	2026-12-24 08:05:40.046	\N	\N	\N
+cmy19qdwr00al08jk43baqciu	cmy19qdoj000308jkxjv79tue	cmxmflgd8000008kxqdylmew4	marti.xalabarder@gmail.com	ca	SENT	2026-12-24 08:05:40.178	\N	\N	\N
+cmy19qdwr00an08jkhs0xtqcm	cmy19qdoj000308jkxjv79tue	cmxmxijwp000008l9a4gz9nqe	genoher@tallerdefusteria.cat	ca	SENT	2026-12-24 08:05:40.464	\N	\N	\N
+cmy19qdwr00ao08jk9f39d6yi	cmy19qdoj000308jkxjv79tue	cmxn2msv0000107jsm3rc680n	cristbva@hotmail.com	ca	SENT	2026-12-24 08:05:40.611	\N	\N	\N
+cmy19qdwr00ap08jku48t33rc	cmy19qdoj000308jkxjv79tue	cmxmx5pyk000008l5552zdyi0	mofetu@gmail.com	ca	SENT	2026-12-24 08:05:40.744	\N	\N	\N
+cmy19qdwr00aq08jkwhoayugz	cmy19qdoj000308jkxjv79tue	cmxm8ss8p000007l8r3lp7ipz	emmaesther31@gmail.com	ca	SENT	2026-12-24 08:05:40.874	\N	\N	\N
+cmy19qdwr00ar08jk4h6eo8yj	cmy19qdoj000308jkxjv79tue	cmxni3f4v000108l20zd0u0dj	smerelinv@gmail.com	ca	SENT	2026-12-24 08:05:41.002	\N	\N	\N
+cmy19qdwr00as08jkvjxb4pv8	cmy19qdoj000308jkxjv79tue	cmxno6ulx000008l8a3us0pnf	gemdicandles@gmail.com	ca	SENT	2026-12-24 08:05:41.128	\N	\N	\N
+cmy19qdwr00at08jkqxdm4wjc	cmy19qdoj000308jkxjv79tue	cmxnwze8d000008l2ccd9xrl4	mar.vng73@gmail.com	ca	SENT	2026-12-24 08:05:41.262	\N	\N	\N
+cmy19qdwr00au08jk53bfugih	cmy19qdoj000308jkxjv79tue	cmxoh1fv9000007l3a2vouale	onclick.reform@gmail.com	ca	SENT	2026-12-24 08:05:41.391	\N	\N	\N
+cmy19qdwr00av08jk06aa6mm3	cmy19qdoj000308jkxjv79tue	cmxpttci5000008l2s5lw13hu	info@martagombaufotografia.com	ca	SENT	2026-12-24 08:05:41.519	\N	\N	\N
+cmy19qdwr00aw08jkxage8nsk	cmy19qdoj000308jkxjv79tue	cmxm80st6000008jptaxke0ni	dave_7of9@live.co.uk	en	SENT	2026-12-24 08:05:41.654	\N	\N	\N
+cmy19qdwr00ax08jkzr1ow63w	cmy19qdoj000308jkxjv79tue	cmxqk9jjc000008l0cp5mjs69	cmasfont1968@gmail.com	ca	SENT	2026-12-24 08:05:41.79	\N	\N	\N
+cmy19qdvu000408jk7mql7ucv	cmy19qdoj000308jkxjv79tue	cmwjpoa6f000008l5etiedppk	beafergo0508@gmail.com	es	SENT	2026-12-24 07:57:03.571	\N	\N	\N
+cmy19qdvu000908jk8p917i2f	cmy19qdoj000308jkxjv79tue	cmszywj2d000004k34uij63g2	areacreativa.kits@gmail.com	ca	SENT	2026-12-24 07:57:04.323	\N	\N	\N
+cmy19qdvu000b08jkw51i8035	cmy19qdoj000308jkxjv79tue	cmpu7a51x000vl8t233b55u1x	jordi@example.com	ca	FAILED	2026-12-24 07:57:04.595	Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.	\N	\N
+cmy19qdvu000d08jkwbzwya43	cmy19qdoj000308jkxjv79tue	cmpu7a58c000xl8t2htaj0e0v	laia@example.com	ca	FAILED	2026-12-24 07:57:04.856	Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.	\N	\N
+cmy19qdvu000f08jkzuipeiae	cmy19qdoj000308jkxjv79tue	cmpu7a5kk0011l8t2mjyz3q0t	carla@example.com	ca	FAILED	2026-12-24 07:57:05.112	Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.	\N	\N
+cmy19qdvu000h08jk0t4b7yv8	cmy19qdoj000308jkxjv79tue	cmpvp44yn0000l0t23ohg1rsd	gerard@recomposicioncorporal.es	ca	SENT	2026-12-24 07:57:05.368	\N	\N	\N
+cmy19qdvu000v08jkjt3enc43	cmy19qdoj000308jkxjv79tue	cmqijf9r0000004jrses2kfx5	mariona.alau@gmail.com	ca	SENT	2026-12-24 07:57:07.272	\N	\N	\N
+cmy19qdvv001808jk51frh4kt	cmy19qdoj000308jkxjv79tue	cmqj9hwcj000004jvioj091n6	santiago.alias@gmail.com	ca	SENT	2026-12-24 07:57:09.034	\N	\N	\N
+cmy19qdvv001l08jk9ybvbb66	cmy19qdoj000308jkxjv79tue	cmqjpf8x1000004jv5mfwi8ci	lcg1975.lcg@gmail.com	ca	SENT	2026-12-24 07:57:10.983	\N	\N	\N
+cmy19qdvv001s08jkbnsbnr0b	cmy19qdoj000308jkxjv79tue	cmqjzr34s000004jpt47ocl2p	jordimedi@protonmail.com	ca	SENT	2026-12-24 07:57:11.995	\N	\N	\N
+cmy19qdvv002108jkt30y0euz	cmy19qdoj000308jkxjv79tue	cmql0skeh000004l1uy8ngvre	eugenia.revilla@gmail.com	ca	SENT	2026-12-24 07:57:13.221	\N	\N	\N
+cmy19qdvv002e08jk8l45vyin	cmy19qdoj000308jkxjv79tue	cmqo0vd2p000004l4gh8c8yxn	lauragine@gmail.com	ca	SENT	2026-12-24 07:57:14.98	\N	\N	\N
+cmy19qdvv002r08jk6m05dw3b	cmy19qdoj000308jkxjv79tue	cmramsdlv000005jrre991r6z	erarde1921@gmail.com	ca	SENT	2026-12-24 07:57:16.743	\N	\N	\N
+cmy19qdvv003308jk2y904v4y	cmy19qdoj000308jkxjv79tue	cms7rucme000004juq6k316uy	evavadecompras33@gmail.com	ca	SENT	2026-12-24 07:57:18.361	\N	\N	\N
+cmy19qdvv003b08jkfj38g9xg	cmy19qdoj000308jkxjv79tue	cmsfhvsdk000004jri4gy7rq4	guillemduran6@gmail.com	ca	SENT	2026-12-24 07:57:19.465	\N	\N	\N
+cmy19qdvw003h08jkiw4jbg9h	cmy19qdoj000308jkxjv79tue	cmsgel5vv000004ihwq17bhnr	anabel.martinezg@gmail.com	ca	SENT	2026-12-24 07:57:20.275	\N	\N	\N
+cmy19qdvw003t08jkxjmjccnp	cmy19qdoj000308jkxjv79tue	cmwqpuax0000008l6vmda0v0n	graumata1984@gmail.com	ca	SENT	2026-12-24 07:57:22.004	\N	\N	\N
+cmy19qdvw004608jkk3hdbl3p	cmy19qdoj000308jkxjv79tue	cmss2c4la000004l66h82c0l2	cesaryustegil@gmail.com	ca	SENT	2026-12-24 07:57:23.769	\N	\N	\N
+cmy19qdwr00ay08jkcb2otxyc	cmy19qdoj000308jkxjv79tue	cmxr97jts000008jwt8etj4z6	agroduranllofriu@gmail.com	ca	SENT	2026-12-24 08:05:41.965	\N	\N	\N
+cmy19qdwr00az08jkjauq15xu	cmy19qdoj000308jkxjv79tue	cmxre4lqv000008l8gs9eb58g	erirosell@gmail.com	ca	SENT	2026-12-24 08:05:42.095	\N	\N	\N
+cmy19qdwr00b008jklz1cpx23	cmy19qdoj000308jkxjv79tue	cmxrxr6xb000008l7uerom9vx	manaufotografs@gmail.com	ca	SENT	2026-12-24 08:05:42.227	\N	\N	\N
+cmy19qdwr00b108jkb56ivjnk	cmy19qdoj000308jkxjv79tue	cmxu80adr000008l385csembe	info@xevivilaregut.com	ca	SENT	2026-12-24 08:05:42.359	\N	\N	\N
+cmy19qdwr00b208jk0a5snura	cmy19qdoj000308jkxjv79tue	cmxubygzp000008l8047xwjch	lali_latorre@hotmail.com	ca	SENT	2026-12-24 08:05:42.492	\N	\N	\N
+cmy19qdwr00b308jkdqdcklqp	cmy19qdoj000308jkxjv79tue	cmxwcqjlc000008lbenv21qud	arantxagc@hotmail.com	ca	SENT	2026-12-24 08:05:42.628	\N	\N	\N
+cmy19qdwr00b408jkc8dxppxi	cmy19qdoj000308jkxjv79tue	cmxwf9rln000008l36e7wk2sj	admin@neudecoto.com	ca	SENT	2026-12-24 08:05:42.761	\N	\N	\N
+cmy19qdwr00b508jkxl3td47z	cmy19qdoj000308jkxjv79tue	cmy0hkyia000008l8z1wuc22c	adm@eltorrentset.cat	ca	SENT	2026-12-24 08:05:42.895	\N	\N	\N
+cmy19qdwr00b608jkqgr1xfkx	cmy19qdoj000308jkxjv79tue	cmxz9dhdq000008jyj7mtnqhv	restaurantsiurana@gmail.com	ca	SENT	2026-12-24 08:05:43.026	\N	\N	\N
+cmy19qdwr00b708jkmdym7c4t	cmy19qdoj000308jkxjv79tue	cmxztfrjh000007l2foc8vp4n	info@bcnfotomaton.com	ca	SENT	2026-12-24 08:05:43.164	\N	\N	\N
+cmy19qdwr00b808jk82bw2aza	cmy19qdoj000308jkxjv79tue	cmxzuav3t000008l8mj0mhbdg	tossuts@hotmail.com	ca	SENT	2026-12-24 08:05:43.295	\N	\N	\N
+cmy19qdwr00b908jk9fo7cfuh	cmy19qdoj000308jkxjv79tue	cmxzuj1ef000g07l24135azp5	joanmaria@gruplarasa.cat	ca	SENT	2026-12-24 08:05:43.423	\N	\N	\N
+cmy19qdwr00ba08jk0b0yfady	cmy19qdoj000308jkxjv79tue	cmxzaxzy6000008jskzmch53i	info@tresoreriadigital.com	ca	SENT	2026-12-24 08:05:43.553	\N	\N	\N
+cmy19qdwr00bb08jkznyfgcab	cmy19qdoj000308jkxjv79tue	cmxw1qkrc000008jw16a2slzw	albaserrot@hotmail.com	ca	SENT	2026-12-24 08:05:43.684	\N	\N	\N
+cmy19qdwr00bc08jkomj06emd	cmy19qdoj000308jkxjv79tue	cmy01qmfx000007k0timd5v81	jordi@fiscalcat.cat	ca	SENT	2026-12-24 08:05:43.813	\N	\N	\N
+cmy19qdwr00bd08jkmto6wvxa	cmy19qdoj000308jkxjv79tue	cmy0j8bon000008jmes86ycy0	antoni.garcia.bautista@gmail.com	ca	SENT	2026-12-24 08:05:43.949	\N	\N	\N
+cmy19qdwr00be08jk1jq6iksl	cmy19qdoj000308jkxjv79tue	cmpu7a2oe0000l8t232dsj2jq	gerard@cangerard.cat	ca	SENT	2026-12-24 08:05:44.083	\N	\N	\N
 \.
 
 
@@ -17217,7 +17646,7 @@ cmvj5gxsp000108l2eq739smx	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body
 cmxfo2csa000808lehklu8n9o	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Ricart Aguilera vila", "email": "richi_bcn31@hotmail.com"}	2026-12-09 15:30:08.605	\N	2026-12-09 05:07:20.506
 cmvs1c291000407l5l1h1vg8s	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Joana Camprubí Farreras", "email": "joanacamprubi@hotmail.com"}	2026-10-28 16:08:01.124	\N	2026-10-28 11:32:37.861
 cmxno6ut9000508l8cosa4hre	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Gemdi Candles"}	2026-12-15 06:42:10.124	2026-12-14 19:32:59.899	2026-12-14 19:32:59.901
-cmy0hkypg000508l84yj5knco	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "El Torrent Set"}	\N	2026-12-23 18:49:01.106	2026-12-23 18:49:01.108
+cmy0hkypg000508l84yj5knco	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "El Torrent Set"}	2026-12-24 07:42:06.98	2026-12-23 18:49:01.106	2026-12-23 18:49:01.108
 cmvyxw2xm000408l8rlntb5id	cmsiutxhk000004jodggt83b3	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 1, "productTitles": "Làmpada Bauhaus"}	\N	2026-11-02 07:30:36.633	2026-11-02 07:30:36.634
 cmvyxw4g4000f08l8j58a65p3	cmvf45wn0000008i3arq49tr0	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 12, "productTitles": "Mel en bresca, Caramels de mel, Caramels de mel i llimona, Lot de tast de mel de romaní, milflors i pol·len, Espelma de cera d'abella cilíndrica petita en espiral, Pol·len d'abella del Berguedà, Lot de mel de romaní, milflors i pol·len (3 pots), Lot de mel de romaní i milflors (2 × 125 g), +4"}	\N	2026-11-02 07:30:38.596	2026-11-02 07:30:38.596
 cmvyxw2sr000308l89lfp5unh	cmqmvftz6000304jxm441kpeg	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 3, "productTitles": "Cervesa Super Suck Comet, Cervesa Super Suck Vista, Cervesa Cassis"}	2026-11-02 09:48:40.306	2026-11-02 07:30:36.458	2026-11-02 07:30:36.459
@@ -17229,8 +17658,8 @@ cmutsq8c5000104l2kjbhho83	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body
 cmxfq9eow000108lfjbvh77q8	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Buenos días, somos una empresa catalana que somos además la única en toda la peninsula que se dedica a la fabricación integra de cruces de farmacia en sus instalaciones. Y quería consultarles si esta pagina que ustedes tienen es gratuita salir, conlleva un coste, como funciona...\\r\\nGracias.", "name": "Daniel Laguna", "excerpt": "Buenos días, somos una empresa catalana que somos además la única en toda la peninsula que se dedica a la fabricación integra de cruces de farmacia en sus instalaciones. Y quería consultarles si esta pagina que ustedes tienen es gratuita salir, conlleva un coste, como funciona..…", "subject": "consulta", "fromEmail": "comercial@tecneplas.com"}	2026-12-09 15:30:08.605	2026-12-09 06:08:48.798	2026-12-09 06:08:48.8
 cmxnqa59m000008julwrz3pzc	cmxno6ulx000008l8a3us0pnf	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-14 20:31:32.645	2026-12-14 20:31:32.65
 cmy0hs1mz000g08ld9l7iorv8	cmy0hkyia000008l8z1wuc22c	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12}	\N	2026-12-23 18:54:31.498	2026-12-23 18:54:31.499
-cmy0hs1ro000h08ldp2t2fand	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12, "sellerId": "cmy0hkyjg000308l85skdnvwe", "storeName": "El Torrent Set"}	\N	2026-12-23 18:54:31.667	2026-12-23 18:54:31.668
 cmy0hs4bh000i08ld58q1cjcv	cmy0hkyia000008l8z1wuc22c	SELLER_SUBSCRIPTION_INVOICE	{"plan": "YEARLY", "total": 14.52, "invoiceNumber": "F260057"}	\N	2026-12-23 18:54:34.971	2026-12-23 18:54:34.973
+cmy0hs1ro000h08ldp2t2fand	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12, "sellerId": "cmy0hkyjg000308l85skdnvwe", "storeName": "El Torrent Set"}	2026-12-24 07:42:06.98	2026-12-23 18:54:31.667	2026-12-23 18:54:31.668
 cmvu2h58q000408lbo93rrvue	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Manel", "email": "manel.largo@yahoo.es"}	2026-10-31 07:02:04.903	\N	2026-10-29 21:40:06.986
 cmvyxw32o000508l8q1zjpwa4	cmsq2qfg1000004jo7010ocrx	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 11, "productTitles": "Plats de Dutxa, Grup 4, Plats de Dutxa, Grup 3, Plats de Dutxa, Grup 2, Plats de Dutxa, Grup 1, Plats de Dutxa, Grup 0, Piques de Lavabo, Grup 4, Piques de Lavabo, Grup 3, Piques de lavabo grup 2, +3"}	\N	2026-11-02 07:30:36.815	2026-11-02 07:30:36.816
 cmvyxw388000608l8myvy1gte	cmsq9vcen000004ii6z56qxvd	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 71, "productTitles": "Safata Bombolles, Sotagot floral, Portaespelmes Flor de Lotus, Estrella de mar decorativa, Safata ovalada Lavanda, Safata ovalada Papallones, Safata ovalada petita, Cor decoratiu, +63"}	\N	2026-11-02 07:30:37.016	2026-11-02 07:30:37.016
@@ -17243,7 +17672,7 @@ cmxfuywp0000608le75otj8pk	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "ANT
 cmvjf0lhy000007lc5skbhd39	cmvjevflg000007jktox18oc9	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 60, "trialEndsAt": "2026-11-05T10:45:04.000Z"}	2026-10-22 10:45:55.181	2026-10-22 10:45:41.97	2026-10-22 10:45:41.974
 cmvjevftw000807jkcfbin26i	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Mosaics Martí"}	2026-10-22 11:03:24.276	2026-10-22 10:41:41.344	2026-10-22 10:41:41.348
 cmxnwzeb8000408l2es1s3f34	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Mar Caballero Palazón", "email": "mar.vng73@gmail.com"}	2026-12-15 06:42:10.966	\N	2026-12-14 23:39:08.468
-cmy0ifdfc000708l8l59sx09z	cmpu7a2oe0000l8t232dsj2jq	ADMIN_PHYSICAL_SHOP_ACTIVATED	{"city": "Mataró", "kind": "PROFESSIONAL", "sellerId": "cmy0hkyjg000308l85skdnvwe", "shopName": "El Torrent Set", "storeName": "El Torrent Set"}	\N	2026-12-23 19:12:39.863	2026-12-23 19:12:39.864
+cmy0ifdfc000708l8l59sx09z	cmpu7a2oe0000l8t232dsj2jq	ADMIN_PHYSICAL_SHOP_ACTIVATED	{"city": "Mataró", "kind": "PROFESSIONAL", "sellerId": "cmy0hkyjg000308l85skdnvwe", "shopName": "El Torrent Set", "storeName": "El Torrent Set"}	2026-12-24 07:42:06.98	2026-12-23 19:12:39.863	2026-12-23 19:12:39.864
 cmvyxw3rg000a08l8zndraaqj	cmtt5e5m4000004jp9o3k38sj	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 303, "productTitles": "Sonall Llúdriga, Sonall Conilla amb llaç 2, Sonall Drac, Sonall Ovelleta, Sonall Osseta amb llaç, Dou-dou animalet, Conjunt de sonall + dou-dou, Sonall Cérvol, +295"}	\N	2026-11-02 07:30:37.707	2026-11-02 07:30:37.708
 cmvyxw3wa000b08l8mot5h0v9	cmu6v772j000004ib9q436ofn	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 1, "productTitles": "Fulard de seda estampats amb flors i plantes naturals (estampació botànica)"}	\N	2026-11-02 07:30:37.882	2026-11-02 07:30:37.882
 cmvyxw46m000d08l8j14wvr5i	cmvdeurfu000008jw80l5kir4	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 25, "productTitles": "Discovery cube Himalayan, Discovery cube Fresh Linen, Discovery cube Spiced Orange, Discovery cube Sota la Figuera, Discovery cube Roba Estesa, Discovery cube El Jardinet de l’Àvia, Discovery cube Manhattan, Discovery cube The Loft, +17"}	\N	2026-11-02 07:30:38.254	2026-11-02 07:30:38.254
@@ -17257,7 +17686,7 @@ cmw569ww0000508ic97nar6l6	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Jul
 cmvyxw41j000c08l8pkguav38	cmvb37nk5000006k0tab1hw85	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 10, "productTitles": "Trilogia de mantegues, Espelma de mantega noisette amb tòfona negra 60gr, Mantega fumada amb tòfona negra, Mantega Clàssica amb Tòfona negra, Mantega Noisette amb Tòfona negra, Oli d'oliva verge extra amb aroma de tòfona 250ml, Brisura de tòfona negra, Salsa de tòfona, +2"}	2026-11-13 13:29:26.839	2026-11-02 07:30:38.07	2026-11-02 07:30:38.071
 cmw8xz2r8000907l0vkgnp1lg	cmveackqg000208jw5rq9abbv	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 62, "productTitles": "Espelma aromàtica de soja \\"El jardín de Mulan\\", Wax melt El sombrero seleccionador, Wax melt Grimhilde, Espelma aromàtica de soja Grimhilde, Cremador de wax melts Carbassa blanca, Cremador de wax melts Gatet ratpenat, Cremador de wax melts Fantasmet, Cremador de wax melts Carbassa taronja, +54"}	2026-11-16 14:47:57.061	2026-11-09 07:30:38.131	2026-11-09 07:30:38.132
 cmxfz3i86000708l57620exil	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Marc Navarro", "email": "marcnavaniu@gmail.com"}	2026-12-09 15:30:08.605	\N	2026-12-09 10:16:09.99
-cmy0j8bqx000408jmv8eek29f	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Antoni García Bautista", "email": "antoni.garcia.bautista@gmail.com"}	\N	\N	2026-12-23 19:35:10.713
+cmy0j8bqx000408jmv8eek29f	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Antoni García Bautista", "email": "antoni.garcia.bautista@gmail.com"}	2026-12-24 07:42:06.98	\N	2026-12-23 19:35:10.713
 cmvjfclmi000008l8kixl9yqb	cmvjevflg000007jktox18oc9	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	2026-10-22 15:11:56.237	2026-10-22 10:55:02.005	2026-10-22 10:55:02.01
 cmvnj0lrc000208lbapwipydj	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Trufats", "productTitle": "Trilogia de mantegues"}	2026-10-26 10:26:12.129	2026-10-25 07:48:45.478	2026-10-25 07:48:45.48
 cmvwlhf0w000408laqcut6fjs	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Pilar Quiñonero Romero", "email": "pilar.recerca@gmail.com"}	2026-11-03 09:46:56.116	\N	2026-10-31 16:07:44.72
@@ -17265,7 +17694,7 @@ cmw2gc3el000i08l4lnlzktcx	cmw2eb3gl000208l4g8hoxdwe	SELLER_STATUS_CHANGED	{"stat
 cmw3x22sy000508jkg1heaxvp	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Emili Pérez", "email": "emili.pe.ub@gmail.com"}	2026-11-06 10:00:39.02	\N	2026-11-05 19:06:07.666
 cmxg0ou0u000607kuaa24rpce	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Joan Martín Carles", "email": "juanmartincarles@gmail.com"}	2026-12-09 15:30:08.605	\N	2026-12-09 11:00:44.67
 cmxodaxol000108jj1r2ulkl2	cmpu7a2oe0000l8t232dsj2jq	ADMIN_ACCOUNT_DELETED	{"role": "SELLER", "email": "ingridxybonn@gmail.com"}	2026-12-15 07:27:11.995	2026-12-15 07:16:00.644	2026-12-15 07:16:00.645
-cmy0mkoc8000107jpifzuppgl	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Message me on Telegram Darymarket", "name": "Telegram Darymarket", "excerpt": "Message me on Telegram Darymarket", "subject": "Telegram Darymarket", "fromEmail": "matvey80@gmail.com"}	\N	2026-12-23 21:08:45.749	2026-12-23 21:08:45.752
+cmy0mkoc8000107jpifzuppgl	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Message me on Telegram Darymarket", "name": "Telegram Darymarket", "excerpt": "Message me on Telegram Darymarket", "subject": "Telegram Darymarket", "fromEmail": "matvey80@gmail.com"}	2026-12-24 07:41:44.7	2026-12-23 21:08:45.749	2026-12-23 21:08:45.752
 cmv15wc0w000004l88sne4lzr	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SELLER_DELETION_REQUESTED	{"email": "somnisbrodats@gmail.com", "blocked": false, "storeName": "Somnis Brodats"}	2026-10-13 08:47:28.47	2026-10-09 16:10:35.356	2026-10-09 16:10:35.36
 cmv15wcat000104l8jixfl1ft	cmpu7a2oe0000l8t232dsj2jq	ADMIN_ACCOUNT_DELETED	{"role": "SELLER", "email": "somnisbrodats@gmail.com"}	2026-10-13 08:47:28.47	2026-10-09 16:10:35.716	2026-10-09 16:10:35.717
 cmv14u3xn000804juq1bmd4ve	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "ISOKISI ORIGINAL SOCKS"}	2026-10-13 08:47:28.47	2026-10-09 15:40:51.946	2026-10-09 15:40:51.947
@@ -17280,6 +17709,7 @@ cmvdomn9p000107jxw4pam7fu	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body
 cmxoh7gz7000607lgek1bcgpd	cmxoh1fv9000007l3a2vouale	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12}	\N	2026-12-15 09:05:17.489	2026-12-15 09:05:17.491
 cmxohbie7000008joc12fw5c9	cmxoh1fv9000007l3a2vouale	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-15 09:08:25.947	2026-12-15 09:08:25.951
 cmxoh1g3s000507l3gbkhc7si	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Onclick reform"}	2026-12-15 09:31:40.372	2026-12-15 09:00:36.422	2026-12-15 09:00:36.424
+cmy1963uq000008jv3mc1i4jm	cmy0hkyia000008l8z1wuc22c	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-24 07:41:17.181	2026-12-24 07:41:17.186
 cmvulnrhp000408k138wwd090	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Laia Sendra", "email": "sendralaia@gmail.com"}	2026-10-31 07:02:04.903	\N	2026-10-30 06:37:08.462
 cmvxffbl3000407l8j12myegm	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Gemma blasco fernandez", "email": "guaitalesflors@gmail.com"}	2026-11-03 09:46:57.549	\N	2026-11-01 06:05:55.431
 cmw2gmdeo000a08ku7tgybhj0	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Neus Casademont Mencio", "email": "neus.casademont@gmail.com"}	2026-11-06 10:00:39.02	\N	2026-11-04 18:38:14.88
@@ -17296,14 +17726,19 @@ cmxoh7k8t000a07lgcctry2eb	cmxoh1fv9000007l3a2vouale	SELLER_SUBSCRIPTION_INVOICE	
 cmttnndvf00000agm0z4jw1sm	cmtt5e5m4000004jp9o3k38sj	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	2026-10-18 21:26:59.275	2026-09-09 05:25:39.186	2026-09-09 05:25:39.195
 cmxoh7h3h000907lg8m8oyzjr	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12, "sellerId": "cmxoh1fxc000307l3lm1v4bmd", "storeName": "Onclick reform"}	2026-12-15 09:31:40.372	2026-12-15 09:05:17.643	2026-12-15 09:05:17.645
 cmuk99s4i00010agmplu1a1xg	cmtt5e5m4000004jp9o3k38sj	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Alas de Mariposa"}	2026-10-18 21:26:59.275	2026-09-27 20:12:56.609	2026-09-27 20:12:56.61
+cmy1day5b000108jvuwkbf9gm	cmy1bzl2q000008jyqsndxqij	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-24 09:37:01.535	2026-12-24 09:37:01.535
 cmvea3460000308jn8ih484cb	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Alas de Mariposa", "productTitle": "Pack Regal Nadó - Sonall / Mossegador de Fusta i Xarrup de Crochet"}	2026-10-19 08:04:32.258	2026-10-18 20:28:50.518	2026-10-18 20:28:50.52
 cmvebdg9f000z08jn704395jv	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Komorebi artesanal", "productTitle": "Esprai Tèxtil"}	2026-10-19 08:04:32.258	2026-10-18 21:04:52.37	2026-10-18 21:04:52.371
 cmvealscp000008lejg8fdfr0	cmveackqg000208jw5rq9abbv	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	2026-10-19 19:55:44.454	2026-10-18 20:43:21.669	2026-10-18 20:43:21.673
+cmy1bzlb3000508jy5i7bhhb0	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Farmàcia Nova,73"}	2026-12-24 09:42:46.743	2026-12-24 09:00:12.061	2026-12-24 09:00:12.063
+cmy1ezvy2000207lc4jytl49d	cmy1evb7n000108jjovnm9nx9	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12}	\N	2026-12-24 10:24:24.696	2026-12-24 10:24:24.698
+cmy1ezw2x000307lcrwvbvzkx	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12, "sellerId": "cmy1evb8s000408jjwqfgtl03", "storeName": "2.17 ARQUITECTURA"}	2026-12-24 13:11:45.283	2026-12-24 10:24:24.872	2026-12-24 10:24:24.873
 cmw0ilibp000107k1cagct5vf	cmvdeurfu000008jw80l5kir4	SELLER_SUBSCRIPTION_PAYMENT_FAILED	{"total": 72.6}	\N	2026-11-03 09:58:01.475	2026-11-03 09:58:01.477
 cmvdvvffi000408l2q0gbprwz	cmutnkcgo000004l3j9e55tuy	SELLER_SUBSCRIPTION_INVOICE	{"plan": "YEARLY", "total": 72.6, "invoiceNumber": "F260017"}	2026-11-03 17:00:36.759	2026-10-18 13:50:57.245	2026-10-18 13:50:57.246
 cmw2h8xwu000008l6p5yitiby	cmw2eb3gl000208l4g8hoxdwe	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Cervesa LAVA"}	\N	2026-11-04 18:55:47.881	2026-11-04 18:55:47.886
 cmxg3jnmi000508l7j1bhrqtv	cmxg2iafl000208kwna48d5t3	SELLER_SUBSCRIPTION_INVOICE	{"plan": "YEARLY", "total": 14.52, "invoiceNumber": "F260047"}	\N	2026-12-09 12:20:41.945	2026-12-09 12:20:41.946
 cmxpttcqv000508l27bvudsk4	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Marta Gombau Fotografia"}	2026-12-16 09:13:40.808	2026-12-16 07:46:00	2026-12-16 07:46:00.007
+cmy1d5pgh000508lehqskjr75	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Espai Libelista de Calonge"}	2026-12-24 09:42:46.743	2026-12-24 09:32:56.991	2026-12-24 09:32:56.993
 cmveackz2000a08jw6qf67jmh	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Komorebi artesanal"}	2026-10-19 08:04:32.258	2026-10-18 20:36:12.204	2026-10-18 20:36:12.206
 cmvebqcc7000208lcafxf4oin	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Alas de Mariposa", "productTitle": "Dinosaure Amigurumi Bleu"}	2026-10-19 08:04:32.258	2026-10-18 21:14:53.814	2026-10-18 21:14:53.815
 cmvey6egr000d08l0zhlurqah	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Hola bon dia, \\r\\nM,agradaria que em truquéssiu per tel \\r\\n609089336\\r\\nGràcies !!", "name": "Bernat", "excerpt": "Hola bon dia, \\r\\nM,agradaria que em truquéssiu per tel \\r\\n609089336\\r\\nGràcies !!", "subject": "Tinc un producte ecològic per vendre", "fromEmail": "bernatamc@hotmail.com"}	2026-10-19 08:04:32.258	2026-10-19 07:43:14.617	2026-10-19 07:43:14.619
@@ -17320,6 +17755,7 @@ cmvf45wv5000808i39bz05p7q	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName
 cmxg8uvwq000508juwn9xajvh	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "ISABEL BARNIOL LLIMOS", "email": "ibarniol@xtec.cat"}	2026-12-09 15:30:08.605	\N	2026-12-09 14:49:23.978
 cmvb85m8f000006jts2vv0qvo	cmvb37nk5000006k0tab1hw85	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	2026-10-19 15:52:26.583	2026-10-16 17:11:29.483	2026-10-16 17:11:29.487
 cmxpvz9pm000008jnuneh9vkd	cmxpttci5000008l2s5lw13hu	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-16 08:46:35.236	2026-12-16 08:46:35.242
+cmy1daw3n000008jv5dn27uwc	cmy1d5p8z000008leshxibi7w	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-24 09:36:58.879	2026-12-24 09:36:58.883
 cmvfat8ar000307l6ho1k4k1r	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Komorebi artesanal", "productTitle": "Espelma de soja Lothlórien"}	2026-10-20 06:29:13.705	2026-10-19 13:36:55.105	2026-10-19 13:36:55.107
 cmvfil04g000a08l5ydq7dxv6	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "ÀCre, d'Àrea Creativa", "productTitle": "Bossa SAC"}	2026-10-20 06:29:13.705	2026-10-19 17:14:28.189	2026-10-19 17:14:28.192
 cmvfjwhe5000c07jraqe9uwfa	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "ÀCre, d'Àrea Creativa", "productTitle": "Kit d'elaboració. Bosseta quadrada amb cremallera"}	2026-10-20 06:29:13.705	2026-10-19 17:51:23.403	2026-10-19 17:51:23.405
@@ -17338,6 +17774,8 @@ cmvgcoa2s000008l9dr2ff75z	cmssm8wse000004jq70hkfvom	SELLER_LIFETIME_FREE_GRANTED
 cmvgb4ioy000008kzvzw2fwzz	cmvb37nk5000006k0tab1hw85	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Trufats"}	2026-10-20 08:21:31.43	2026-10-20 06:33:27.966	2026-10-20 06:33:27.97
 cmxgbyrmr000808l8fwod7t6q	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Nadia Carmona Aparicio", "email": "nadiaparicio@hotmail.com"}	2026-12-10 12:30:46.633	\N	2026-12-09 16:16:23.907
 cmxqk9jnz000408l0hxwodbhf	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Cristina Mas Font", "email": "cmasfont1968@gmail.com"}	2026-12-17 07:26:19.801	\N	2026-12-16 20:06:25.487
+cmy1f00af000208l6zoitbz6i	cmy1evb7n000108jjovnm9nx9	SELLER_SUBSCRIPTION_INVOICE	{"plan": "YEARLY", "total": 14.52, "invoiceNumber": "F260058"}	\N	2026-12-24 10:24:30.324	2026-12-24 10:24:30.327
+cmy1evbef000608jj3k6bcjp3	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "2.17 ARQUITECTURA"}	2026-12-24 13:11:45.283	2026-12-24 10:20:51.446	2026-12-24 10:20:51.447
 cmvgb53yv000108iau6vz3wxr	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Trufats", "productTitle": ""}	2026-10-20 21:34:04.659	2026-10-20 06:33:55.542	2026-10-20 06:33:55.543
 cmvgg5x36000708lgtomrdlfk	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Trufats", "productTitle": "Preparat de patata i tòfona"}	2026-10-20 21:34:04.659	2026-10-20 08:54:31.36	2026-10-20 08:54:31.362
 cmvggldt0000807l25mi2xi1b	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Trufats", "productTitle": ""}	2026-10-20 21:34:04.659	2026-10-20 09:06:32.866	2026-10-20 09:06:32.868
@@ -17353,6 +17791,7 @@ cmw35j6wt000108l8ym88scsj	cmutnkcgo000004l3j9e55tuy	SELLER_SUBSCRIPTION_CREDIT_N
 cmw929a4m000208l7efw3nrcb	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Good day \\r\\n\\r\\nLooking to improve your posture and live a healthier life? Our Medico Postura™ Body Posture Corrector is here to help!\\r\\n\\r\\nExperience instant posture improvement with Medico Postura™. This easy-to-use device can be worn anywhere, anytime – at home, work, or even while you sleep.\\r\\n\\r\\nMade from lightweight, breathable fabric, it ensures comfort all day long.\\r\\n\\r\\nGrab it today at a fantastic 60% OFF: https://medicopostura.com\\r\\n\\r\\nPlus, enjoy FREE shipping for today only!\\r\\n\\r\\nDon't miss out on this amazing deal. Get yours now and start transforming your posture!\\r\\n\\r\\nThanks and Best Regards, \\r\\n\\r\\nGerman", "name": "German", "excerpt": "Good day \\r\\n\\r\\nLooking to improve your posture and live a healthier life? Our Medico Postura™ Body Posture Corrector is here to help!\\r\\n\\r\\nExperience instant posture improvement with Medico Postura™. This easy-to-use device can be worn anywhere, anytime – at home, work, or even whil…", "subject": "Contacta amb CanGerard · CanGerard", "fromEmail": "german@cangerard.cat"}	2026-11-09 12:38:18.322	2026-11-09 09:30:32.708	2026-11-09 09:30:32.71
 cmxgdqpdf000507jwpvsmzg3g	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "NATALIA GIL GARRIGA", "email": "nataliag0574@hotmail.com"}	2026-12-10 12:30:46.633	\N	2026-12-09 17:06:06.963
 cmxqo5ars000708le187e9szj	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Agroduran sl"}	2026-12-17 07:26:19.801	2026-12-16 21:55:05.798	2026-12-16 21:55:05.8
+cmy1jd20d000008l75ai07gq7	cmy1evb7n000108jjovnm9nx9	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-24 12:26:37.544	2026-12-24 12:26:37.549
 cmw6fubga000b08jj3tphr9u3	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Oscar Aguilar", "email": "aguilar@mediterrani.club"}	2026-11-09 12:38:18.322	\N	2026-11-07 13:27:30.682
 cmw57ltq4000a08icrlaceaob	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Maite Bort Perez", "email": "maitebortbcn@gmail.com"}	2026-11-09 12:38:18.322	\N	2026-11-06 16:49:11.357
 cmw5ca6xt000a08lc85vzaii8	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Test 06/11"}	2026-11-09 12:38:18.322	2026-11-06 19:00:06.687	2026-11-06 19:00:06.689
@@ -17607,6 +18046,8 @@ cmxbyj3h9000508l1p6qzlsvg	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Man
 
 COPY "public"."NotificationPreference" ("id", "userId", "type", "inApp", "email", "whatsapp", "updatedAt") FROM stdin;
 cmtsllfnw00000agm1w5z18rt	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	t	t	f	2026-09-08 11:40:22.796
+cmy19tjko00bf08jk2srb9wju	cmpy87vzd000004l1nekjm03g	SELLER_SUBSCRIPTION_REMINDER	t	f	f	2026-12-24 07:59:30.648
+cmy1exkql000008jp5z4x800m	cmy1evb7n000108jjovnm9nx9	SELLER_SUBSCRIPTION_REMINDER	t	f	f	2026-12-24 10:22:36.861
 cmtslm3fr002m0agmay014fkg	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	t	t	f	2026-09-08 11:40:53.607
 cmwiyo2ac000007l8zls448mn	cmw2eb3gl000208l4g8hoxdwe	SELLER_DRAFT_PRODUCTS_REMINDER	t	f	f	2026-11-16 07:47:52.75
 \.
@@ -17727,6 +18168,7 @@ cmx3bqp3m000907l9ni6zly33	SUBSCRIPTION	ISSUED	cmx33aqbf000408lbw4oufmim	\N	\N	\N
 cmxr9lqld000108l8clz9kfnm	SUBSCRIPTION	ISSUED	cmxr97jur000308jww9jhbl8i	\N	\N	\N	12.00	21.00	2.52	14.52	6b2395812adfac1e470825f0	F260052	\N	\N	\N	\N	2026-12-17 07:55:49.361	2026-12-17 07:55:44.737	2026-12-17 07:55:49.364	\N	sub:in_1UnZVxGrwsKLqRAQAsN3odKX:SUBSCRIPTION	cangerard/fiscal/invoices/platform-cmxr9lqld000108l8clz9kfnm.pdf	\N	\N	\N
 cmxu8ucvb000108lblbqkzzip	SUBSCRIPTION	ISSUED	cmxu80agx000308l307r1x6nf	\N	\N	\N	12.00	21.00	2.52	14.52	6b26551bed6779a9d7070f0e	F260054	\N	\N	\N	\N	2026-12-19 09:57:49.524	2026-12-19 09:57:45.767	2026-12-19 09:57:49.526	\N	sub:in_1UoKOVGrwsKLqRAQlg8z06mq:SUBSCRIPTION	cangerard/fiscal/invoices/platform-cmxu8ucvb000108lblbqkzzip.pdf	\N	\N	\N
 cmy01xsm9000308kzpxs7bajp	SUBSCRIPTION	ISSUED	cmy01qmid000307k0df3wjpx2	\N	\N	\N	12.00	21.00	2.52	14.52	6b2bb0fa3ebdddd6a6019f0b	F260056	\N	\N	\N	\N	2026-12-23 11:31:10.464	2026-12-23 11:31:05.889	2026-12-23 11:31:10.466	\N	sub:in_1UpnkhGrwsKLqRAQBvEbwRb9:SUBSCRIPTION	cangerard/fiscal/invoices/platform-cmy01xsm9000308kzpxs7bajp.pdf	\N	\N	\N
+cmy1ezx0b000108l6eqyld159	SUBSCRIPTION	ISSUED	cmy1evb8s000408jjwqfgtl03	\N	\N	\N	12.00	21.00	2.52	14.52	6b2cf2dbcacc24c69e018542	F260058	\N	\N	\N	\N	2026-12-24 10:24:29.988	2026-12-24 10:24:26.075	2026-12-24 10:24:29.99	\N	sub:in_1Uq9BmGrwsKLqRAQhPZV69al:SUBSCRIPTION	cangerard/fiscal/invoices/platform-cmy1ezx0b000108l6eqyld159.pdf	\N	\N	\N
 cmx3m27qy000207jwm2zff3e9	SUBSCRIPTION	ISSUED	cmx3hu0pk000507l8uur87y3v	\N	\N	\N	12.00	21.00	2.52	14.52	6b0dc289ec7a45a0b50894be	F260040	\N	\N	\N	\N	2026-11-30 18:38:04.491	2026-11-30 18:38:00.634	2026-11-30 18:38:04.493	\N	sub:in_1UhZRfGrwsKLqRAQpFzc5Ll8:SUBSCRIPTION	cangerard/fiscal/invoices/platform-cmx3m27qy000207jwm2zff3e9.pdf	\N	\N	\N
 cmx4wxnso000607jskh2sulu1	SUBSCRIPTION	ISSUED	cmx4wq6r2000308list5rabx5	\N	\N	\N	12.00	21.00	2.52	14.52	6b0ef613f874c270e1029ce6	F260041	\N	\N	\N	\N	2026-12-01 16:30:22.245	2026-12-01 16:30:10.104	2026-12-01 16:30:22.247	\N	sub:in_1UhtvtGrwsKLqRAQcBqe9uvn:SUBSCRIPTION	cangerard/fiscal/invoices/platform-cmx4wxnso000607jskh2sulu1.pdf	\N	\N	\N
 cmxre91eh000508jt01pwzrd4	SUBSCRIPTION	ISSUED	cmxre4lsy000308l8mmar4a1n	\N	\N	\N	12.00	21.00	2.52	14.52	6b23b3ff7ac86ee92e0e93c8	F260053	\N	\N	\N	\N	2026-12-17 10:05:55.14	2026-12-17 10:05:50.297	2026-12-17 10:05:55.142	\N	sub:in_1UnbYeGrwsKLqRAQsOHXtrKw:SUBSCRIPTION	cangerard/fiscal/invoices/platform-cmxre91eh000508jt01pwzrd4.pdf	\N	\N	\N
@@ -32612,6 +33054,27 @@ cmy0k2khw000108jmqapp0e4t	Olis essencials	olis essencials	ca	41	\N	2026-12-23 19
 cmy0nve0h000008jkk9oz4yb5	Mel	mel	ca	84	\N	2026-12-23 21:45:05.201
 cmy0q1dys000008kx9ciyzrjj	Vi	vi	ca	54	\N	2026-12-23 22:45:44.308
 cmy0rkcbr000008k19oyrkuih	Finques	finques	ca	0	\N	2026-12-23 23:28:28.263
+cmy18i35x000008jzluykevg3	Olis essencials	olis essencials	ca	41	\N	2026-12-24 07:22:36.553
+cmy18ka95000108jzsi60ohez	Vilanova I la Geltrú	vilanova i la geltru	ca	0	\N	2026-12-24 07:24:19.049
+cmy18ksp9000208jzmghwftqn	La llacuna	la llacuna	ca	0	\N	2026-12-24 07:24:42.957
+cmy18kvdk000308jz5do3gjk5	La llacuna	la llacuna	ca	0	\N	2026-12-24 07:24:46.424
+cmy18lxm8000508jzpf8fodow	La llacuna	la llacuna	ca	0	\N	2026-12-24 07:25:35.984
+cmy18m0i5000608jzssjiqevf	La llacuna	la llacuna	ca	0	\N	2026-12-24 07:25:39.725
+cmy19n4hl000008jkvzdn2h7j	Cuadros pirogravados	cuadros pirogravados	es	0	\N	2026-12-24 07:54:31.161
+cmy19og4y000108jkq3bizfof	Oli ecencials	oli ecencials	es	0	\N	2026-12-24 07:55:32.914
+cmy19oq16000007jz9q609ovb	Oli humificador	oli humificador	es	0	\N	2026-12-24 07:55:45.739
+cmy19prhl000208jkug7im7b7	Nadal	nadal	es	70	\N	2026-12-24 07:56:34.281
+cmy19vwyb000808jzglo1gn91	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:21.299
+cmy19w0jw000a08jzbznqqmtb	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:25.964
+cmy19oti2000107jzdbew5lus	Oli humificador	oli humificador	es	0	\N	2026-12-24 07:55:50.234
+cmy19oxk0000207jzae2qhxpd	Oli humificador	oli humificador	es	0	\N	2026-12-24 07:55:55.488
+cmy19p3r2000307jz4e2vtzp8	Oli	oli	es	91	\N	2026-12-24 07:56:03.518
+cmy19vmud000708jz6idbcy0c	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:08.197
+cmy19vxtt000908jzb22a4jv4	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:22.433
+cmy1dkyqq000008jj98glges9	ARQUITECTURA	arquitectura	ca	0	\N	2026-12-24 09:44:48.866
+cmy1fqxtj000007kuvwp1wiig	Piles	piles	ca	5	\N	2026-12-24 10:45:26.84
+cmy1mmdh7000008jsvyws7zpk	Tomacas	tomacas	ca	0	\N	2026-12-24 13:57:51.163
+cmy1mml25000108js1f6p4ej0	Tomates	tomates	ca	30	\N	2026-12-24 13:58:00.989
 \.
 
 
@@ -35684,6 +36147,7 @@ cmxzyhuo6000407l2srk6ly9o	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmxzzi42l000507l20kyvon3y	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-23 10:22:55.005	cmwbpr5n66zr41uiatxvrpxih
 cmy02blcq000708kzmefn3h3a	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	OTHER	ca	2026-12-23 11:41:49.658	cmwbpul8q71je27uby5pg6ofv
 cmy02nowh000908kzsmpruttv	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-23 11:51:14.129	cmwbpv8m771vi3ajan79ahiir
+cmy178zug000007js3cxwda8k	cmun1w1c8000304jyitxai684	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 06:47:32.728	cmws1fotb000108jm909890w5
 cmxensz6f000708l98iovnrhd	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-08 12:12:16.791	cmwbpug5b71gw3hnpgqar7pyv
 cmxentda1000808l9bn3cxp4w	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-08 12:12:35.065	cmwbpug5b71gw3hnpgqar7pyv
 cmxeofuy1000208lby4k7muu9	cmwyqhrwi000307jpxky3q1ug	VIEW	\N	INTERNAL	ca	2026-12-08 12:30:04.393	\N
@@ -35759,6 +36223,9 @@ cmxytxvcq000008jmts1ms0bu	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	20
 cmy00lyfq000008jyc9hog8ed	cmxre4lsy000308l8mmar4a1n	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-23 10:53:53.942	cmxrgksfvv9374i8xhrhsg23k
 cmy01ekji000008kzysurl6yt	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-23 11:16:08.958	cmwbpwbea72g210ap7n72qddo
 cmy01gteq000108kzz9fnuyjg	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-23 11:17:53.762	cmsl2qzzg000004l9kvlykuej
+cmy19rxk6000407jsuoa92s8y	cmveacks3000808jwogg6z0kj	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 07:58:15.463	cmvfdshxc3cxe56g3apcc57dq
+cmy19sw2h000607jsut2m2qcj	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 07:59:00.185	cmvetaf0ffw7v0ffsi2as2mkj
+cmy19tooz000c07js1brf3h6d	cmqmvftzu000504jxy963ldl9	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 07:59:37.283	cmqq950di000904jr1zwgvsva
 cmxf9tagn000p08l77oh8yy6o	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-08 22:28:22.967	cmvednuf3432b2rxdyce1kdv0
 cmxf9wh4z000s08l7xevgm4n8	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-08 22:30:51.587	cmvgci62v5t9d2og6hdtu7qe9
 cmxfbdw91000t08l7pmigdvy5	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-08 23:12:23.941	cmwys7dmhklvn01uxtw9o68ku
@@ -35839,6 +36306,8 @@ cmxyty3qq000108jmz7heiy2o	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	SEARC
 cmy02jye6000808kzguighsp6	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-23 11:48:19.806	cmwbpthx870z90x0hbwu5hfn5
 cmy03ahmp000a08kzyq94y28i	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 12:08:57.793	cmvggldmg000707l2nlab18v8
 cmy03fjun000c08kzj520edju	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	OTHER	ca	2026-12-23 12:12:53.951	cmwbpul8q71je27uby5pg6ofv
+cmy19smuk000507jsaafnkdvg	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 07:58:48.236	cmxullavsj9r00nc3b7qu6r6l
+cmy19v4ft000f07js3b5sf7b2	cmx1r9g6n000408jm229l1ost	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 08:00:44.346	cmx1yx2tke0rw4sf04va2s59j
 cmxft0c7i000707jw7s0s1nyx	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 07:25:44.526	cmwys7ednklw12fawyvcysrpo
 cmxft0i69000807jwyeqbdz8t	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 07:25:52.257	cmwys7e44klvw205v31a7lsxm
 cmxvpblje000708l9v37bfx6k	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-20 10:26:50.186	cmwbpttbk71522ho212mr5imr
@@ -35853,6 +36322,13 @@ cmxyvz7qm000307ktbnrgcwlu	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	20
 cmy03d44g000b08kzcetfhz2c	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-23 12:11:00.256	cmwbps0p37073350ep2c8a7ol
 cmy03qjyk000d08kz8hg46ppv	cmu5df56z000504jsvxlxuzav	VIEW	\N	INTERNAL	ca	2026-12-23 12:21:27.308	\N
 cmy03rg11000e08kzdiyhqp7z	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-23 12:22:08.869	\N
+cmy19t5vr000807js2ojt3phv	cmqmvftzu000504jxy963ldl9	VIEW	\N	INTERNAL	es	2026-12-24 07:59:12.904	\N
+cmy19t7ad000907js4qyxaarb	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 07:59:14.725	cmvetaf0ffw7v0ffsi2as2mkj
+cmy19ta5n000a07jszp5kku20	cmtt5e5ni000504jpg4lzgr78	VIEW	\N	INTERNAL	ca	2026-12-24 07:59:18.443	\N
+cmy19thus000b07jsn5n7dm7x	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 07:59:28.42	cmvetaf0ffw7v0ffsi2as2mkj
+cmy1b9une000008jwivqxj66g	cmxu80agx000308l307r1x6nf	VIEW	\N	INTERNAL	ca	2026-12-24 08:40:11.114	\N
+cmy1c7so1000408jwberm7j0y	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-24 09:06:34.849	cmx30y4l3cl7n2k5h1mm4ftms
+cmy1c8pyu000508jw3qo59wl2	cmx2a88z7000508l84oosijfx	PURCHASE_CLICK	WEBSITE	SEARCH	ca	2026-12-24 09:07:18.006	cmx30y4l3cl7n2k5h1mm4ftms
 cmxft110d000907jwffurhxfa	cmwyqhrwi000307jpxky3q1ug	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-09 07:26:16.669	cmwys7e44klvw205v31a7lsxm
 cmxftkvq9000a07jwvqml9e0f	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-09 07:41:42.945	cmvgci1lu5t6s18k5hlb9ru7z
 cmxfuqhmk000008jr568zkwd5	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 08:14:04.22	cmwbprfos6zwl52piqmglcg7n
@@ -36057,6 +36533,8 @@ cmxwfbcq4000708jje32a80ju	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	INTER
 cmxxlnpy2000408la2cl8j5ak	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-21 18:19:49.658	cmxno04oo7jmy19vovus7n6v4
 cmxyxevpe000407ktz8q25m51	cmxdb5eo3000308i4ljs0c1bl	PRODUCT_VIEW	\N	DIRECT	es	2026-12-22 16:36:38.786	cmxeglg1i5v3x2t7eh36z24cn
 cmy04xcxp000g08kzze4nc23i	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	en	2026-12-23 12:54:44.413	\N
+cmy1btjbh000208jwcgezu32p	cmtttwq1d000504joleuz8k9q	PRODUCT_VIEW	\N	SEARCH	en	2026-12-24 08:55:29.549	cmttv4dci000304lgpdjczsyv
+cmy1btumb000308jwq14lmyhu	cmtttwq1d000504joleuz8k9q	PRODUCT_VIEW	\N	SEARCH	en	2026-12-24 08:55:44.196	cmttv4dci000304lgpdjczsyv
 cmxgnqhw7000607l51atiuz0a	cmutnkcio000604l30ke9ahad	PURCHASE_CLICK	WEBSITE	DIRECT	ca	2026-12-09 21:45:53.431	cmuvlkwcf000004l3o54twt88
 cmxgnqshe000707l50dof6q7m	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 21:46:07.154	cmwyxkak07bc921up3cwswk9f
 cmxgnt1m3000807l599mknmeq	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 21:47:52.299	cmwpka6fjc5ib2jj2q2ngyf2q
@@ -36269,6 +36747,9 @@ cmy0692rr000208lkmv5hisca	cmx1r9g6n000408jm229l1ost	VIEW	\N	INTERNAL	ca	2026-12-
 cmy07v65q000408lkxu6achln	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 14:17:01.166	cmu6v81x3000804ibda4nnj7m
 cmy08ngzo000h08lkt8v06d5h	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 14:39:01.572	cmvm3k1siavqe5c61gzz4k18q
 cmy09y1na000008lazybdn5hg	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	SEARCH	es	2026-12-23 15:15:14.519	cmt1pfsaz000604jsvjek8qd5
+cmy1edt0w000007lcxopuyvyi	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-24 10:07:14.48	cmwbpul8q71je27uby5pg6ofv
+cmy1fpq3w000007lbtci868ay	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 10:44:30.188	cmwbpsbye70co130uzs2aj2gi
+cmy1fyxjn000107lb2cwiu66g	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-24 10:51:39.731	cmwbpyjx673nj1v1b8ky8k8vn
 cmxi1suaq000r08lay3tzq69a	cmurd9yox000605p5oxvp9x16	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-10 21:07:23.618	cmusdqx4t000004lbflcbll0k
 cmxi217cs000s08la5ydg7u2f	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-10 21:13:53.788	cmwbpzo2x74913ff3yg1pfj2s
 cmxi22ibu000t08lair7hx0wz	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-10 21:14:54.667	cmvetagbsfw8e3u4ebm02k4ew
@@ -36299,6 +36780,10 @@ cmy082m7s000a08lk4e90aasm	cmu17ltw7000504l191l8596j	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmy082x4l000b08lkx8hcz3y8	cmu17ltw7000504l191l8596j	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 14:23:02.709	cmu3xaxah000604lg9c3ek8av
 cmy084x1t000e08lk4g0pn91h	cmu17ltw7000504l191l8596j	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 14:24:35.921	cmu3xaxah000604lg9c3ek8av
 cmy08mssj000g08lkqpje6o4x	cmssm8wtj000504jqj714t0qy	VIEW	\N	INTERNAL	ca	2026-12-23 14:38:30.211	\N
+cmy1eggsy000107lcdx3xere1	cmx2a88z7000508l84oosijfx	VIEW	\N	SEARCH	ca	2026-12-24 10:09:18.61	\N
+cmy1g05yg000207lbpt2xmknf	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	SEARCH	en	2026-12-24 10:52:37.288	cmwbpyjx673nj1v1b8ky8k8vn
+cmy1idi4h000208l589gjjtgs	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-24 11:58:58.817	cmx30y4l3cl7n2k5h1mm4ftms
+cmy1itleq000508l5g9l9hiwy	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 12:11:29.57	cmwbpxavz72zc0hpbyvrtov3u
 cmxi24wl7000v08la77e0j5ax	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-10 21:16:46.46	cmwyxka5y7bc03499c6v9h11t
 cmxi259ac000w08lazw6cjz1v	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-10 21:17:02.916	cmx58ae7cjwfq1g93fkrc9c21
 cmxi25d0a000y08laep0ud0xb	cmx4wq6r2000308list5rabx5	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-10 21:17:07.738	cmx58ae7cjwfq1g93fkrc9c21
@@ -36435,6 +36920,10 @@ cmy081xav000708lk2fnf12w9	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmy081zy5000808lkc99u9k1n	cmu17ltw7000504l191l8596j	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 14:22:19.709	cmu3wmot1000004jwuga98s04
 cmy0839ig000c08lkbluy3m1z	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 14:23:18.76	cmwyxkbp67bcy33b0h1kzch6h
 cmy0842bp000d08lke34x5pey	cmu17ltw7000504l191l8596j	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 14:23:56.101	cmu3xaxah000604lg9c3ek8av
+cmy1hwlix000307lbgkxupv6w	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-24 11:45:50.073	cmvkzzw8c000008l0lb9bshbj
+cmy1hwqwg000407lbazcjgc0o	cmvb37nm5000606k04r27atac	PURCHASE_CLICK	WHATSAPP	DIRECT	ca	2026-12-24 11:45:57.04	cmvkzzw8c000008l0lb9bshbj
+cmy1i53vw000008l58y41ar8y	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 11:52:27.116	cmtse0qeo000004lfrztwaka3
+cmy1i59yx000108l5pnjrgl4l	cmtmtvvcf000504l2a133x04p	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-24 11:52:35.001	cmtse0qeo000004lfrztwaka3
 cmxiy389c000007kz9nzu5nsg	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	SEARCH	es	2026-12-11 12:11:15.984	cmx30y4qncl7p0d7441yb10s8
 cmxizjijm000107kz78ai8o9v	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-11 12:51:55.426	cmwbq09vc74ka02tyts2a1se0
 cmxizsxyn000207kzkfrgvj8b	cmvjevfn3000607jklupgg325	VIEW	\N	SEARCH	ca	2026-12-11 12:59:15.311	\N
@@ -36521,6 +37010,9 @@ cmxz482pw000108jr8yxirim6	cmxkghiaa000707jsuzhyc54k	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmxz48476000208jr5u79fd14	cmxkghiaa000707jsuzhyc54k	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-22 19:47:20.514	cmxocjubw0rvu2figmg0cb9pm
 cmy082dcf000908lkm4if3n4c	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 14:22:37.071	cmwyxk8ng7bb44xr314vrusz5
 cmy08ljll000f08lkr7k5q4u7	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-23 14:37:31.641	cmvm3k0s6avq20dlygqcgn83q
+cmy1idw0h000308l5p0v4c0wu	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 11:59:16.817	cmx30y4l3cl7n2k5h1mm4ftms
+cmy1itpq4000608l5ch3hb3pm	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	SEARCH	es	2026-12-24 12:11:35.164	cmwbpxavz72zc0hpbyvrtov3u
+cmy1kc6oa000307jrzt13i5zf	cmx33aqbf000408lbw4oufmim	PRODUCT_VIEW	\N	DIRECT	en	2026-12-24 12:53:56.554	cmx38rw15e11y0lqqligpa2dk
 cmxk1znjr000f08jvx1jv4kij	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 06:48:13.815	cmu6v81x3000804ibda4nnj7m
 cmxk20xp1000g08jvv9v0sh12	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2026-12-12 06:49:13.621	\N
 cmxk23tjo000j08jvyfi0y3da	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 06:51:28.212	cmu5du9kr000004i3s6hxirla
@@ -36532,6 +37024,9 @@ cmxxs8tef000208l171atmicx	cmxbnh2tq000307kzeck1hhx8	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmxz4ah53000308jrs2mps3wb	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-22 19:49:10.599	cmtqzkuis000504l4yv6v570h
 cmxz4aq95000408jrryc8vspp	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-22 19:49:22.409	cmtqzkuis000504l4yv6v570h
 cmy0cgf3c000108lax62fp4yn	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	SEARCH	es	2026-12-23 16:25:30.984	cmvetb1aifwhy19di23pgyn67
+cmy1ii9qf000408l5x6o1n885	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 12:02:41.223	cmwbpq8hp6zak2txk7xytl0qy
+cmy1k56pq000207jrrvm2xyhe	cmvdeurhk000608jw49r1an3u	PURCHASE_CLICK	WEBSITE	INTERNAL	en	2026-12-24 12:48:30.014	cmvedo71a438l2rrocbu4jxgi
+cmy1lh21n000507jr7rf2x4yd	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 13:25:43.451	cmwbq0g7k74nk4dtxohkylfwl
 cmxk2248o000h08jvxzbnqrdt	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 06:50:08.76	cmu2umwqc000004l531ihk0qi
 cmxk246h7000k08jv0v8tpr64	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2026-12-12 06:51:44.971	\N
 cmxk25joo000m08jvo4urbnpe	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 06:52:48.744	cmtr11len000004jyajo1979x
@@ -36603,6 +37098,8 @@ cmxz4ciw6000508jro55z3sd6	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmxz5988k000908jrt5jtak7o	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	en	2026-12-22 20:16:12.02	\N
 cmxz60f13000a08jrkbi4htpz	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-22 20:37:20.535	cmx30y4l3cl7n2k5h1mm4ftms
 cmy0d0iwg000208lafkl6msfu	cmwtjno6o000507jk2tmtlq1k	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-23 16:41:09.04	cmwttse56000608jn8ae4i9bn
+cmy1k4wga000107jrccndg5zf	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-24 12:48:16.714	cmvedo71a438l2rrocbu4jxgi
+cmy1lc4qr000407jrxkjwe39z	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-24 13:21:53.667	cmwbpu52n71bc1ppjchxldc4y
 cmxkzcopz000008l06h14xpj1	cmxdb5eo3000308i4ljs0c1bl	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 22:22:09.191	cmxeglg1i5v3x2t7eh36z24cn
 cmxl19u0e000108l0rylkeup1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 23:15:55.31	cmwbpwhel72j92kszs3eksno6
 cmxl1be1z000208l057oucfm6	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-12 23:17:07.943	cmspbwr37000004lf4tfuu756
@@ -36679,6 +37176,7 @@ cmxxthnh3000107k6e8kgltli	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	SEARCH	ca	20
 cmxxtjffr000307k6p6pfmr9z	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-21 22:00:26.343	cmwys7ct0klva5427f1z4e9qf
 cmxz4f90i000608jr18ipoaez	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-22 19:52:53.346	cmxno0dbe7jpt22752d1uk6bl
 cmy0dn28d000308la8re7zazx	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 16:58:40.525	cmwbq0hs774oa3d3wuwmmr3h5
+cmy1lxfdn000607jr4py9r9ky	cmx33aqbf000408lbw4oufmim	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 13:38:27.227	cmx38ru6fe10v4ijzl4s3jbjp
 cmxlx949h000h08jn8mv0qxg8	cmwtjno6o000507jk2tmtlq1k	PRODUCT_VIEW	\N	DIRECT	es	2026-12-13 14:11:09.653	cmwtu1t10000008jv4hgapvks
 cmxlxi7qn000i08jntuw9sto1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-13 14:18:14.063	cmwbppoy96z143rsc3zngf7w8
 cmxlxpbqn000j08jny31usa0n	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	DIRECT	es	2026-12-13 14:23:45.839	cmx5891bejvl926hxnk5k5by8
@@ -36761,6 +37259,8 @@ cmy0ekios000108ld1rtjhnim	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	SEARCH	ca	20
 cmy0gawm1000308ld0t9jqygv	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 18:13:12.218	cmxno0sh67jux4qr0bfktlzu9
 cmy0gb2ad000408ldxd8n3dlk	cmxni3f7g000408l20lhy71dn	PURCHASE_CLICK	WHATSAPP	INTERNAL	ca	2026-12-23 18:13:19.573	cmxno0sh67jux4qr0bfktlzu9
 cmy0gbcrt000608ldm2hcf5s5	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 18:13:33.161	cmvetb6gqfwk80sxh6kcap5xn
+cmy1nxrgt000007jv252frgna	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-24 14:34:42.125	cmwbptojx712m2a5szsif71p7
+cmy1o3ji6000107jv15sx33jl	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 14:39:11.742	cmwpka6fjc5ib2jj2q2ngyf2q
 cmxmhskwl000008l2cmj2s74w	cmveacks3000808jwogg6z0kj	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-13 23:46:10.005	cmvfdstvu3d3i18bigkwuv1pl
 cmxmi06tn000108l2iibt2m3x	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-13 23:52:05.003	cmwbpxo7m73640sb2rjff4qku
 cmxmkp5as000208l2458fgody	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-14 01:07:28.66	cmwbpul8q71je27uby5pg6ofv
@@ -36903,6 +37403,11 @@ cmy0gati7000208ld6ovgone8	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmy0h0n5u000908ldbii3cw6l	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	SEARCH	es	2026-12-23 18:33:13.026	cmxull0qhj9nf5b8k75hmgxyc
 cmy0h0xej000a08ldqbyko730	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	SEARCH	es	2026-12-23 18:33:26.299	cmxull0qhj9nf5b8k75hmgxyc
 cmy0h12sy000b08ld5eyva4b1	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	SEARCH	es	2026-12-23 18:33:33.299	cmxull0qhj9nf5b8k75hmgxyc
+cmy1o7626000207jvbili2i24	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 14:42:00.942	cmure20ql000004l40vgy23sf
+cmy1p938z000507jvmx2ehxgq	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 15:11:30.227	cmwbpq7cd6za04fno7rz4qovf
+cmy1pgqgd000607jvk6rjvqs3	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 15:17:26.893	cmwbpul8q71je27uby5pg6ofv
+cmy1pot2x000707jvuihw91si	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-24 15:23:43.545	cmwpka6fjc5ib2jj2q2ngyf2q
+cmy1q3xm1000807jvz31g9ht6	cmv14u3pv000604juyxk38678	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-24 15:35:29.257	cmwqmvd9y2zsw0seow3imvhlu
 cmxoa1vww000607lh6hutrpzy	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-15 05:44:59.6	cmxno0syj7jv34wgtmotg1uym
 cmxoc0thz000008l6w4aznr1h	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-15 06:40:09.047	cmwbpwhel72j92kszs3eksno6
 cmxod4yvs000108l6bo8p0lyi	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-15 07:11:22.264	cmwbpsqit70kp2yh74zxhhx42
@@ -36987,6 +37492,14 @@ cmy0gb9v4000508ldsr6ntdry	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmy0gbe8n000708ld2nej3xju	cmtt5e5ni000504jpg4lzgr78	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-23 18:13:35.063	cmvetb6gqfwk80sxh6kcap5xn
 cmy0gqddt000808ld5uvcfvkz	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-23 18:25:13.793	cmwbpplzr6yzk3xmhqsuog3kk
 cmy0h1a4a000c08ldeczr9fh8	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	SEARCH	es	2026-12-23 18:33:42.778	cmxull0qhj9nf5b8k75hmgxyc
+cmy1t339f000008jr49bcrgde	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-24 16:58:48.771	cmvetaophfwcb26m76r60cb3v
+cmy1ybojg000008l57gdzwrdi	cmutnkcio000604l30ke9ahad	VIEW	\N	OTHER	ca	2026-12-24 19:25:27.677	\N
+cmy1ybzz9000208l5dcwibw1w	cmutnkcio000604l30ke9ahad	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-24 19:25:42.501	cmuu59ui5000804lenxijshfo
+cmy21j9z2000208lh2hwfgpko	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 20:55:20.894	cmur6g29b000006najdt8n17m
+cmy21jtyo000308lh7e6zduw7	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 20:55:46.8	cmur6la48000r04l8r60eikrh
+cmy21mlpr000708lhqor5alkq	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-24 20:57:56.079	cmur7jl1q000505nykqlfcrua
+cmy21nitp000808lh231xhh0c	cmsq2qfh9000504jor63lbyxz	VIEW	\N	INTERNAL	en	2026-12-24 20:58:38.99	\N
+cmy21oxww000908lhcmb9as67	cmx4wq6r2000308list5rabx5	VIEW	\N	SEARCH	es	2026-12-24 20:59:45.2	\N
 cmxp1ud5h000407jsfw6efjfw	cmu5df56z000504jsvxlxuzav	VIEW	\N	SEARCH	es	2026-12-15 18:42:57.941	\N
 cmxp4ed08000007jnh1x744ta	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-15 19:54:30.104	cmvkwfimb000008jmnpw6eo1y
 cmxp4ehsi000107jni329txih	cmvb37nm5000606k04r27atac	VIEW	\N	INTERNAL	ca	2026-12-15 19:54:36.306	\N
@@ -37070,6 +37583,7 @@ cmxxy42gg000608lhgqwmzojy	cmu5df56z000504jsvxlxuzav	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmxxyqjlt000708lhbw3ntrw4	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-22 00:25:56.417	cmwbpx8bd72xw4r54ql0iz6or
 cmxz7bxty000g08jrvegr5vvv	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-22 21:14:17.734	cmwbpycj973ji2jvcu9perh4s
 cmy0h1ten000d08ldkrr37s4p	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-23 18:34:07.775	cmxull0qhj9nf5b8k75hmgxyc
+cmy1u66sv000108jr0zjdlmop	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	DIRECT	es	2026-12-24 17:29:12.943	cmsgycl0x000204l7toy08vbf
 cmxqach8d000607jp7kat7dtp	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	SEARCH	es	2026-12-16 15:28:46.141	cmxno0dh17jpv212pq1pjgd24
 cmxqb7fjj000a07jpyaon1zut	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-16 15:52:50.287	cmvkzzw8c000008l0lb9bshbj
 cmxqcahsz000f07jpe60pbytc	cmschno2s000504i9u18et026	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-16 16:23:12.803	cmsfuvgp0000004l15hhh90a0
@@ -37098,6 +37612,9 @@ cmxya6vda000108jsimd5kzbw	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmxz8riur000008lcgwr3wvjd	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-22 21:54:24.435	cmwbpr6yk6zrr0k5cjo06k2xk
 cmxz93toh000108lc1yianhlo	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2026-12-22 22:03:58.337	\N
 cmy0hwxwt000j08ldqllksjrq	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	SEARCH	es	2026-12-23 18:58:19.949	cmx5u56pwsfq115kj4jupkrdm
+cmy1ybuho000108l5orjj0hri	cmutnkcio000604l30ke9ahad	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 19:25:35.388	cmuu59ui5000804lenxijshfo
+cmy1zin6s000008lh23va3alp	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 19:58:52.132	cmtse0qeo000004lfrztwaka3
+cmy24di4o000008jt1v7bnyfi	cmx4wq6r2000308list5rabx5	VIEW	\N	SEARCH	es	2026-12-24 22:14:50.376	\N
 cmxqb7hx4000c07jp7i0r07ls	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-16 15:52:53.368	cmvkzzw8c000008l0lb9bshbj
 cmxqca50l000e07jpz3lh7zwb	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-16 16:22:56.229	cmwbpshey70fo2k9qsqw4n2lg
 cmxqcfeka000g07jp0bb6d48d	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-16 16:27:01.882	cmwbpulhz71jj3rnfbko098lh
@@ -37172,6 +37689,10 @@ cmxybr088000308jsj2z9m3sj	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	20
 cmxzato63000208lc55h0rjpr	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-22 22:52:03.867	cmwbq070n74ix3b7yhadixvtc
 cmy0hxemm000k08ldenpbu6yv	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-23 18:58:41.614	cmx5u55xosfpm53nu7vwy8niy
 cmy0idm29000007jv5glv424u	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-23 19:11:17.745	cmx5u56pwsfq115kj4jupkrdm
+cmy1zw6jb000108lh8pygafk1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-24 20:09:23.735	cmwbpx8ju72y01zuo1ndk5361
+cmy21k0k4000408lhz7n4w1t2	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 20:55:55.348	cmur7n1no000i04ihlvmwge6a
+cmy21kn1f000508lhvi6gbbrk	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 20:56:24.483	cmur7jl1q000505nykqlfcrua
+cmy21l7zl000608lhnnt5x3mr	cmsq2qfh9000504jor63lbyxz	PURCHASE_CLICK	WEBSITE	INTERNAL	es	2026-12-24 20:56:51.633	cmur7jl1q000505nykqlfcrua
 cmxr83tvf000008kw3v3rsnm6	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-17 07:13:49.563	cmu5du9kr000004i3s6hxirla
 cmxrbozgk000608l8jcrt5jw9	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-17 08:54:15.428	cmwbpth0b70yq43hknv5x1l3u
 cmxvzkros000f07kyw2zatsku	cmtt5e5ni000504jpg4lzgr78	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-20 15:13:54.22	cmusz7fyr000504k2g00hofgx
@@ -37184,6 +37705,8 @@ cmxyf9xk5000608l2khu74os6	cmschno2s000504i9u18et026	PURCHASE_CLICK	WEBSITE	INTER
 cmxzbmfus000308lc1x07da57	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-22 23:14:26.116	cmwbpstvc70mh4mgshxmy3gyd
 cmy0j650i000008k3yznqeoue	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 19:33:28.674	cmtse0qeo000004lfrztwaka3
 cmy0l5t47000108k3fpgzuvoe	cmu3ryyjw000504l5hlnyg2n6	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 20:29:12.487	cmu44a45q000004la93hd9vye
+cmy26ddum000008jgu9hj9j4f	cmwql4hkn000308l8lcd344lz	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-24 23:10:44.062	cmwqlvnyutfug4i3t0d9zkdrc
+cmy26dkmc000108jgp1pw905d	cmwql4hkn000308l8lcd344lz	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-24 23:10:52.836	cmwqlvnyutfug4i3t0d9zkdrc
 cmxr84dl8000108kwk7kbfpnf	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-17 07:14:15.116	cmu49udkl000004l3cn9v846d
 cmxr8t4b8000008jt34ms5mpi	cmx1r9g6n000408jm229l1ost	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-17 07:33:29.492	cmx1yx48se0se0ewy3wylmzao
 cmxr8xfac000108jt7tf5f7ln	cmveacks3000808jwogg6z0kj	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-17 07:36:50.34	cmveuez8fqomq4hwmo55jp2vq
@@ -37258,6 +37781,7 @@ cmxzegrxo000007l5rgo2un1v	cmvb37nm5000606k04r27atac	VIEW	\N	INTERNAL	ca	2026-12-
 cmxzeh2lj000107l52neucizr	cmu48zg1j000804latnnz8suj	VIEW	\N	INTERNAL	ca	2026-12-23 00:34:14.503	\N
 cmxzeh9ew000207l5oyyiqjq5	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 00:34:23.337	cmxullkzsj9v10u77is8wx9t9
 cmy0lq5ie000208k3t8iekpce	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	SEARCH	en	2026-12-23 20:45:01.67	cmur5xvv6000006p49b875hhh
+cmy27wk1g000208jgphga9yw4	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 23:53:38.164	cmwbprlom6zzq4e1gofn3iaz6
 cmxs46l04000708jgcwkka33b	cmxkghiaa000707jsuzhyc54k	VIEW	\N	SOCIAL	ca	2026-12-17 22:11:45.748	\N
 cmxs4mn8u000908jgju9kp9ys	cmx4wq6r2000308list5rabx5	PURCHASE_CLICK	WEBSITE	SEARCH	en	2026-12-17 22:24:15.15	cmx589zf1jw6i3jc3sco1c50f
 cmxs5egxh000a08jgruyxprju	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-17 22:45:53.333	cmwbpz7f173zw5g4rgi29kv2a
@@ -37339,6 +37863,7 @@ cmxzfbik3000307l5k1fy21mw	cmvjevfn3000607jklupgg325	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmxzfcbau000008k2i8uf75y3	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 00:58:32.118	cmtr11len000004jyajo1979x
 cmxzghads000007jy2xbinphr	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-23 01:30:23.824	cmtr11len000004jyajo1979x
 cmy0mvvpl000007kz4ywyucpw	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-23 21:17:28.522	cmwbq04q174hr3kbc4bmtprac
+cmy2959on000008jxq7sk1lll	cmufpbpez000504jvim1xuoet	VIEW	\N	DIRECT	ca	2026-12-25 00:28:24.263	\N
 cmxt9spgj000908ijdw379no6	cmxni3f7g000408l20lhy71dn	PURCHASE_CLICK	WHATSAPP	SEARCH	ca	2026-12-18 17:36:42.211	cmxno0e9z7jq543ltv2fpwivd
 cmxt9t7le000a08ij712cttk6	cmxre4lsy000308l8mmar4a1n	VIEW	\N	DIRECT	ca	2026-12-18 17:37:05.714	\N
 cmxt9way3000c08ijuqtzhlc7	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-18 17:39:30.027	cmxno0e9z7jq543ltv2fpwivd
@@ -37354,6 +37879,9 @@ cmxzq2se9000008laud3qp23j	cmww3xj6w000308jvj7qi0vdl	PRODUCT_VIEW	\N	INTERNAL	es	
 cmxzq39h9000108lay89icm0g	cmww3xj6w000308jvj7qi0vdl	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-23 05:59:25.629	cmwwce4kiuhv33fq460jvjxlo
 cmxzq753g000308lak5c6p1o7	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 06:02:26.572	cmx589m4rjvy31p0g7kg5a2u0
 cmy0mw54o000107kz6m64buaq	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 21:17:40.728	cmwbq04q174hr3kbc4bmtprac
+cmy2e9ss0000008l6yjlkbtep	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-25 02:51:53.712	cmwbpq1hl6z772ptr5zs2b1wp
+cmy2e9w1s000108l6p9kwzt1p	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	SEARCH	en	2026-12-25 02:51:57.952	cmwbpq1hl6z772ptr5zs2b1wp
+cmy2eh76r000308l63lfp4zew	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-25 02:57:38.979	cmwbpq1hl6z772ptr5zs2b1wp
 cmxt9vkbm000b08ijy1kdq8fl	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-18 17:38:55.522	\N
 cmxta2l75000f08ij4x48ubj6	cmvjevfn3000607jklupgg325	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-18 17:44:23.249	cmvjlhf9xa9fk5bcla8gqweev
 cmxta3drv000h08ijq2022tuy	cmvjevfn3000607jklupgg325	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-18 17:45:00.283	cmvjlhfi5a9fo0vg5lzsk981p
@@ -37439,6 +37967,7 @@ cmxyghpab000708l29tcbzzwq	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	20
 cmxzq6poi000208lapkslzdyu	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 06:02:06.594	cmx589os1jvzr0qtar25nr6hu
 cmxzq7rsr000408lae7jdro8y	cmww3xj6w000308jvj7qi0vdl	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 06:02:55.995	cmwwce3dfuhup1kla0y3y2ba8
 cmy0ny8gk000207kz4tmjbmjh	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-23 21:47:17.972	cmwbpq3l26z8620vd8x5sfogr
+cmy2eg67s000208l6i3hufb14	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-25 02:56:51.064	cmwbpq1hl6z772ptr5zs2b1wp
 cmxudd5aa000808le6p4y190g	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-19 12:04:20.866	cmwbptnw7712c1zj2r1ftoecl
 cmxw62z6e000308l51mcoehbt	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-20 18:16:01.43	cmvkxse2u000008l25rx1kqto
 cmxw66yat000808l5im6tyxcx	cmvb37nm5000606k04r27atac	VIEW	\N	INTERNAL	ca	2026-12-20 18:19:06.917	\N
@@ -37541,6 +38070,9 @@ cmxyi699h000508jtpsu3iqas	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	20
 cmxyj6p3m000608jtajzrl84g	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-22 09:58:22.354	cmwbpq1hl6z772ptr5zs2b1wp
 cmxyjd12v000708jtnxn6rirh	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2026-12-22 10:03:17.815	\N
 cmxzwemq6000008jqvoz40y9f	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-23 08:56:13.711	cmsl2qzzg000004l9kvlykuej
+cmy12eerx000108l7zpbovl6r	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 04:31:47.277	cmwbpw1u872b72tz7108qicbe
+cmy15mlye000007l5y1qy0pi3	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-24 06:02:08.678	cmwbpst8070m42zg2mpj1jng5
+cmy15mn8m000107l5r24gu1ox	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	DIRECT	es	2026-12-24 06:02:10.342	cmwbpst8070m42zg2mpj1jng5
 cmxutyzp5000708l6ccdoxkrm	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:49:13.913	cmx30y42vcl7h3kj8r21b9gtt
 cmxutzu4s000a08l63q5b50jh	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:49:53.356	cmx30y42vcl7h3kj8r21b9gtt
 cmxuu4s0t000b08l66dcgu0fr	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:53:43.901	cmwpka6qrc5ii4vjounk4vd3v
@@ -37552,6 +38084,10 @@ cmxxemegl000a07l43y57cn2o	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	20
 cmxykhjym000808jtfboov9bp	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-22 10:34:48.526	cmwbpshey70fo2k9qsqw4n2lg
 cmxyp03g4000108l3hanjlqmf	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-22 12:41:12.052	cmtqz95nq000004l4um3vqwi7
 cmxzy3bvq000007l2u8usqs8j	cmv14u3pv000604juyxk38678	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-23 09:43:25.67	cmwqmvstd30244966gjtd72kj
+cmy12mg8f000208l7p94at38a	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 04:38:02.415	cmwbpw1u872b72tz7108qicbe
+cmy1507jf000008laxwvw4k1l	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-24 05:44:43.563	cmwbpst8070m42zg2mpj1jng5
+cmy1575pb000108lameui602b	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-24 05:50:07.775	cmwbpst8070m42zg2mpj1jng5
+cmy1579qg000208lavw25zfly	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	DIRECT	es	2026-12-24 05:50:13	cmwbpst8070m42zg2mpj1jng5
 cmxutzal7000808l61eb0wz58	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:49:28.027	cmx30y3i5cl7b24jv9iq4p4sm
 cmxutzpdg000908l6ielg6y2h	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:49:47.188	cmx30y3i5cl7b24jv9iq4p4sm
 cmxuu5dxl000c08l6ayqi4mpq	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:54:12.297	cmwpka7irc5j11nlkck43qjcn
@@ -37606,6 +38142,13 @@ cmxym288p000008l3wyr434to	cmwyqhrwi000307jpxky3q1ug	VIEW	\N	SEARCH	ca	2026-12-22
 cmxypca0q000208l3y0lah6gg	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-22 12:50:40.442	cmwbponbu6yie3jwgs3na6p93
 cmxzyamoc000107l2gok9jg6e	cmv14u3pv000604juyxk38678	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-23 09:49:06.252	cmwqmvstd30244966gjtd72kj
 cmxzyg3ne000307l2capv3oap	cmx33aqbf000408lbw4oufmim	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-23 09:53:21.53	cmx38rtise10e34hw2odylp29
+cmy15qdrn000207l5gsggdomz	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	SEARCH	en	2026-12-24 06:05:04.691	cmvedo7u1438x4apbl5l4wdnw
+cmy18b8ft000107jswp265z8h	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 07:17:16.793	cmwbpwlez72lh4wef4d96md1d
+cmy18mk8u000207jsic8gkg5o	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-24 07:26:05.31	cmwbpws5e72p42yvft9r38382
+cmy19sybp000707jsgfxit1uw	cmqmvftzu000504jxy963ldl9	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 07:59:03.109	cmqq950di000904jr1zwgvsva
+cmy19u218000d07jslh8r0w9n	cmveacks3000808jwogg6z0kj	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 07:59:54.572	cmvfdshxc3cxe56g3apcc57dq
+cmy19u9km000e07jsw62aiak0	cmx1r9g6n000408jm229l1ost	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 08:00:04.342	cmx1yx2tke0rw4sf04va2s59j
+cmy19x2l9000g07jsan1gpzo1	cmx1r9g6n000408jm229l1ost	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-24 08:02:15.261	cmx1yx2tke0rw4sf04va2s59j
 \.
 
 
@@ -37767,6 +38310,13 @@ cmx4wq6rk000408lihvfdqhvt	cmx4wq6r2000308list5rabx5	WEBSITE	https://tugawear.com
 cmxzuj1fx000k07l29zresorx	cmxzuj1fo000j07l2oyy9uem0	WEBSITE	https://www.gruplarasa.cat/	2026-12-23 08:03:40.119	2026-12-23 08:03:40.119	\N	\N	0
 cmxzuj1fx000l07l28t6074ja	cmxzuj1fo000j07l2oyy9uem0	WHATSAPP	https://wa.me/34977652547	2026-12-23 08:03:40.119	2026-12-23 08:03:40.119	\N	\N	0
 cmxzuj1fx000m07l24tlys2pt	cmxzuj1fo000j07l2oyy9uem0	INSTAGRAM	https://www.instagram.com/gruplarasa/	2026-12-23 08:03:40.119	2026-12-23 08:03:40.119	\N	\N	0
+cmy21o6ps000107jmokgbpztt	cmuh5f3lz000504l0be1w892k	WEBSITE	https://www.claradarder.com/	2026-12-24 20:59:09.952	2026-12-24 20:59:09.952	\N	\N	0
+cmy21o6py000207jm1wive6uo	cmuh5f3lz000504l0be1w892k	WHATSAPP	https://wa.me/34620507634	2026-12-24 20:59:09.958	2026-12-24 20:59:09.958	\N	\N	0
+cmy21o6q1000307jm6ka8kq5v	cmuh5f3lz000504l0be1w892k	INSTAGRAM	https://www.instagram.com/sokkisok.ig/	2026-12-24 20:59:09.961	2026-12-24 20:59:09.961	\N	\N	0
+cmy21o6q4000407jmwm8886dr	cmuh5f3lz000504l0be1w892k	EMAIL	mailto:clararadio@gmail.com	2026-12-24 20:59:09.964	2026-12-24 20:59:09.964	\N	\N	0
+cmy21o6q8000507jmpscw6u7z	cmuh5f3lz000504l0be1w892k	PHONE	tel:+34620507634	2026-12-24 20:59:09.968	2026-12-24 20:59:09.968	\N	\N	0
+cmy21yciq000607jmj9qn9upz	cmuh5f3lz000504l0be1w892k	TIKTOK	https://www.tiktok.com/@sok.ki.sok	2026-12-24 21:07:04.034	2026-12-24 21:07:04.034	\N	\N	0
+cmy21yciy000707jmafod7edc	cmuh5f3lz000504l0be1w892k	YOUTUBE	https://www.youtube.com/@claradarderlisson714	2026-12-24 21:07:04.042	2026-12-24 21:07:04.042	\N	\N	0
 \.
 
 
@@ -37811,6 +38361,7 @@ cmxu8ucsx000008lbzcd8kwdg	cmxu80agx000308l307r1x6nf	in_1UoKOVGrwsKLqRAQlg8z06mq	
 cmxwz0gcz000g07l8s455l6sl	cmxwcqjnv000308lbd3tjogmv	in_1Up1HYGrwsKLqRAQi3RuSp4P	sub_1Up1I0GrwsKLqRAQAWwOJdeo	YEARLY	PAID	12.00	2.52	14.52	EUR	2026-12-21 07:45:20	2027-12-21 07:45:20	2026-12-21 07:45:45	https://invoice.stripe.com/i/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WcWlqd0hpeW1wNlZiOVcyMTFMUU5vRnVuV216cHZ4LDE4ODM3OTk1MQ0200fK6Zz6oA?s=ap	https://pay.stripe.com/invoice/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WcWlqd0hpeW1wNlZiOVcyMTFMUU5vRnVuV216cHZ4LDE4ODM3OTk1MQ0200fK6Zz6oA/pdf?s=ap	cmxwz0ggw000h07l8ehsrbf21	\N	2026-12-21 07:45:52.595	2026-12-21 07:45:57.001	\N	\N	\N
 cmy01xsjk000208kzp4zo8ohy	cmy01qmid000307k0df3wjpx2	in_1UpnkhGrwsKLqRAQBvEbwRb9	sub_1Upnl3GrwsKLqRAQ7kTLNrDZ	YEARLY	PAID	12.00	2.52	14.52	EUR	2026-12-23 11:30:39	2027-12-23 11:30:39	2026-12-23 11:31:00	https://invoice.stripe.com/i/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WcldvSW4zOUFBU1ZCVDZ1VHpaU1NCSkIxaGtIT3ZRLDE4ODU2NjI2NQ0200ZexBB8uZ?s=ap	https://pay.stripe.com/invoice/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WcldvSW4zOUFBU1ZCVDZ1VHpaU1NCSkIxaGtIT3ZRLDE4ODU2NjI2NQ0200ZexBB8uZ/pdf?s=ap	cmy01xsm9000308kzpxs7bajp	\N	2026-12-23 11:31:05.792	2026-12-23 11:31:10.494	\N	\N	\N
 cmy0hs1g9000e08ld06u2hexv	cmy0hkyjg000308l85skdnvwe	in_1UpudvGrwsKLqRAQ87XpzE8L	sub_1UpugBGrwsKLqRAQXQQhcNj7	YEARLY	PAID	12.00	2.52	14.52	EUR	2026-12-23 18:52:07	2027-12-23 18:52:07	2026-12-23 18:54:24	https://invoice.stripe.com/i/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WcmR5RVk0VU43dzhwd05rdkllcEp2cDRlRWVvNDlrLDE4ODU5Mjg3MA0200ynr8VK5W?s=ap	https://pay.stripe.com/invoice/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WcmR5RVk0VU43dzhwd05rdkllcEp2cDRlRWVvNDlrLDE4ODU5Mjg3MA0200ynr8VK5W/pdf?s=ap	cmy0hs1ij000f08ld4gcfn4aw	\N	2026-12-23 18:54:31.257	2026-12-23 18:54:34.687	\N	\N	\N
+cmy1ezwwr000008l6so47yv7p	cmy1evb8s000408jjwqfgtl03	in_1Uq9BmGrwsKLqRAQhPZV69al	sub_1Uq9C4GrwsKLqRAQ6wQ8ajG4	YEARLY	PAID	12.00	2.52	14.52	EUR	2026-12-24 10:24:02	2027-12-24 10:24:02	2026-12-24 10:24:18	https://invoice.stripe.com/i/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WcnN5MTJmSnBRRHhFcGJHQXgwNGttQ2xLSGpQQ2N3LDE4ODY0ODY2Mw0200vHmDnvIU?s=ap	https://pay.stripe.com/invoice/acct_1TbFFVGrwsKLqRAQ/live_YWNjdF8xVGJGRlZHcndzS0xxUkFRLF9WcnN5MTJmSnBRRHhFcGJHQXgwNGttQ2xLSGpQQ2N3LDE4ODY0ODY2Mw0200vHmDnvIU/pdf?s=ap	cmy1ezx0b000108l6eqyld159	\N	2026-12-24 10:24:25.947	2026-12-24 10:24:30.031	\N	\N	\N
 \.
 
 
@@ -37831,6 +38382,7 @@ COPY "public"."ServicesConversion" ("day", "kind", "source", "locale", "count") 
 2026-12-22	MEMBER_SIGNUP	/	ca	1
 2026-12-23	MEMBER_SIGNUP	/	ca	1
 2026-12-23	MEMBER_SIGNUP	/requests	ca	1
+2026-12-24	MEMBER_SIGNUP	/requests	ca	1
 \.
 
 
@@ -37839,7 +38391,8 @@ COPY "public"."ServicesConversion" ("day", "kind", "source", "locale", "count") 
 --
 
 COPY "public"."SessionBridgeToken" ("id", "tokenHash", "userId", "expiresAt", "usedAt", "createdAt") FROM stdin;
-cmy04i8n9000f08kzd5ss2ked	207c86b3d0fe3374956ec237867c656d79af150e8cea84007ad4313dd19148cb	cmpu7a2oe0000l8t232dsj2jq	2026-12-23 12:43:58.976	2026-12-23 12:42:59.252	2026-12-23 12:42:59.013
+cmy1op3ya000307jvts5ncw8j	0e58f9c24fcce0dc4847fe5cde01c68ceeb27379dfbd352cc48cb36a4bdfa6df	cmpu7a2oe0000l8t232dsj2jq	2026-12-24 14:56:57.998	2026-12-24 14:55:58.245	2026-12-24 14:55:58.018
+cmy1p1tw6000407jv4adfwh3e	f68cffa9e5312dacf5548b1c1d7ec4e88fd59e108c5e406b11ff6b65ffb11f76	cmpu7a2oe0000l8t232dsj2jq	2026-12-24 15:06:51.485	2026-12-24 15:05:52.135	2026-12-24 15:05:51.51
 \.
 
 
@@ -37861,14 +38414,14 @@ accounting.stripeAccount	44100001	2026-10-18 19:29:38.66
 accounting.bankTreasuryId	6ab1942314b50de95e026a4a	2026-10-18 19:29:38.744
 accounting.bankAccount	57200002	2026-10-18 19:29:38.786
 accounting.stripeSupplierContactId	6ac48f2eb8d645b6ef0ef115	2026-10-18 19:29:38.828
+accounting.lockedAt		2026-12-25 03:40:03.678
 platform.mode	marketplace	2026-11-05 06:09:45.454
-accounting.treasuryBalance	481.62	2026-12-23 18:55:04.387
 support.stripe.productId.live	prod_Vkowgzpq9TEknT	2026-12-05 13:46:59.969
 accounting.clearingTreasuryId	6af4b13727323916c001779a	2026-11-11 18:17:27.292
 accounting.clearingAccount	55500001	2026-11-11 18:17:28.191
 accounting.clearingBalance	0	2026-11-11 18:17:30.265
 seo.noIndexDistributed	["cafes-sole-s-l"]	2026-12-12 13:10:47.086
-accounting.lockedAt		2026-12-24 03:55:03.585
+accounting.treasuryBalance	496.14	2026-12-24 10:25:04.547
 subscriptions.plans	{"monthly":{"enabled":false,"priceNet":10},"yearly":{"enabled":true,"priceNet":12},"trialDays":0}	2026-11-20 16:38:53.761
 \.
 
@@ -38547,6 +39100,6 @@ SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 1, false);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict xpBtwKSm9Zk14KPbbpj6y0afTrshb1dOjArU0XPVnqss4OhsvrJejIfyefS3c8J
+-- \unrestrict 8ZtYepJZTfAqhJPKpr6rGp4XrWcY68gprseR5whW5npWpGrvhnTuz5yISMdDI8a
 
 RESET ALL;
