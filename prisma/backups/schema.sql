@@ -1926,7 +1926,9 @@ CREATE TABLE IF NOT EXISTS "public"."SearchQuery" (
     "locale" "text" NOT NULL,
     "resultCount" integer NOT NULL,
     "userId" "text",
-    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL
+    "createdAt" timestamp(3) without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    "sellersEstimated" boolean DEFAULT false NOT NULL,
+    "shownSellerIds" "text"[] DEFAULT ARRAY[]::"text"[]
 );
 
 
