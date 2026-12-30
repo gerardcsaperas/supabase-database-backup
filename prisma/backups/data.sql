@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict iTojkGT5dggD2nn7IjQ7Y5NH5zGd9VIMtzXr94444hDPLKN3hGtFBV0gql5cXjl
+-- \restrict YuwdZI7BhrYBfeiBDKfY9tVFxuJu5l5tGgxkNcVnehUiY9BOdGwhCpmL8OCk0bS
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -283,6 +283,7 @@ cmy2fgg46000o07jjuyxkc7co	bt:txn_1UqOy8GrwsKLqRAQFi6P64pg	FEES	SKIPPED	txn_1UqOy
 cmwqltb3f000008jqn4xvf6rw	bt:txn_3UeGdOGrwsKLqRAQ1cTV3JwS	SUBSCRIPTION_CHARGE	RECONCILED	txn_3UeGdOGrwsKLqRAQ1cTV3JwS	charge	ch_3UeGdOGrwsKLqRAQ1e5ooI6S	14.52	0.47	2026-11-21 15:55:59	\N	cmwql4hkn000308l8lcd344lz	\N	\N	cmwqlbb18000107js39cqyke4	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-11-21", "amount": 14.52, "description": "Stripe ch_3UeGdOGrwsKLqRAQ1e5ooI6S · suscripción de El Llimonet de Can Planet [bt:txn_3UeGdOGrwsKLqRAQ1cTV3JwS]"}, "documents": [{"type": "invoice", "label": "Factura de suscripción", "amount": 14.52, "holdedId": "6b01bf166d00018adc00e658"}]}	6b01c25d27412f434f00ba98	44.55	\N	\N	\N	1	\N	2026-11-21 16:10:03.736	2026-11-21 16:10:03.736	2026-11-21 16:10:04.779	2026-11-21 16:10:08.339
 cmx318jbi001108k40lm4setn	bt:txn_3UhQJTGrwsKLqRAQ1MNViyel	SUBSCRIPTION_CHARGE	RECONCILED	txn_3UhQJTGrwsKLqRAQ1MNViyel	charge	ch_3UhQJTGrwsKLqRAQ1ITZTX58	14.52	0.47	2026-11-30 08:52:48	\N	cmx30zmfq000307kz2rtzvk7d	\N	\N	cmx315r1v000308i61mfdkng5	\N	{"reason": null, "entries": [], "outcome": "ready", "movement": {"date": "2026-11-30", "amount": 14.52, "description": "Stripe ch_3UhQJTGrwsKLqRAQ1ITZTX58 · suscripción de LES PUNTADES DE LA MAR [bt:txn_3UhQJTGrwsKLqRAQ1MNViyel]"}, "documents": [{"type": "invoice", "label": "Factura de suscripción", "amount": 14.52, "holdedId": "6b0d396744839b0021025673"}]}	6b0d39e871753df4740e1154	216.27	\N	\N	\N	1	\N	2026-11-30 08:55:03.268	2026-11-30 08:55:03.268	2026-11-30 08:55:03.63	2026-11-30 08:55:05.869
 cmx5lxq7p001k07k48d67hmve	bt:txn_1Ui4lHGrwsKLqRAQLUj9d07H	FEES	SKIPPED	txn_1Ui4lHGrwsKLqRAQLUj9d07H	stripe_fee	\N	-0.20	0.00	2026-12-02 04:03:18	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-12"}	\N	0	\N	\N	\N	2026-12-02 04:10:03.638	2026-12-02 04:10:03.638
+cmy8k7z8q000608l6b2lzspta	bt:txn_1UrxYIGrwsKLqRAQ1cychVfd	FEES	SKIPPED	txn_1UrxYIGrwsKLqRAQ1cychVfd	stripe_fee	\N	-0.10	0.00	2026-12-29 10:22:46	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-12"}	\N	0	\N	\N	\N	2026-12-29 10:25:03.53	2026-12-29 10:25:03.53
 cmw35c2e8000008l4gjb0i74r	bt:txn_1UYJqwGrwsKLqRAQSX4f9Nut	FEES	SKIPPED	txn_1UYJqwGrwsKLqRAQSX4f9Nut	stripe_fee	\N	-0.05	0.00	2026-11-05 06:08:50	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-11"}	\N	0	\N	\N	\N	2026-11-05 06:10:04.448	2026-11-05 06:10:04.448
 cmwwxjl4y000808l8da3xf72l	bt:txn_1UfsM2GrwsKLqRAQCu6K8IVG	FEES	SKIPPED	txn_1UfsM2GrwsKLqRAQCu6K8IVG	stripe_fee	\N	-0.10	0.00	2026-11-26 02:24:10	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	FEE_IN_MONTH {"month":"2026-11"}	\N	0	\N	\N	\N	2026-11-26 02:25:03.682	2026-11-26 02:25:03.682
 cmwi6j2ly000808i3egahw40s	bt:txn_3ULfitGrwsKLqRAQ1G2UzKjI	SELLER_TRANSFER	RECONCILED	txn_3ULfitGrwsKLqRAQ1G2UzKjI	transfer	tr_3ULfitGrwsKLqRAQ1ZY4abCM	-14.94	0.00	2026-11-15 18:30:03	cmupaptqj000106rtce46vxzi	cmumzn74i000504l6rajo6gsl	cmv6g25u7000004i7l1a0c2t1	\N	\N	\N	{"reason": null, "entries": [{"ref": "transfer", "lines": [{"debit": 14.94, "credit": 0, "account": {"kind": "seller", "sellerId": "cmumzn74i000504l6rajo6gsl"}, "description": "Transferencia tr_3ULfitGrwsKLqRAQ1ZY4abCM"}, {"debit": 0, "credit": 14.94, "account": {"kind": "stripe"}, "description": "Transferencia tr_3ULfitGrwsKLqRAQ1ZY4abCM"}], "notes": "Pago a Moodscandles, pedido CG-20261001-2VYESP [bt:txn_3ULfitGrwsKLqRAQ1G2UzKjI]", "contactId": "6abe20a6ca53b128ca08124d"}], "outcome": "ready", "movement": {"date": "2026-11-15", "amount": -14.94, "description": "Stripe tr_3ULfitGrwsKLqRAQ1ZY4abCM · pago a Moodscandles, pedido CG-20261001-2VYESP [bt:txn_3ULfitGrwsKLqRAQ1G2UzKjI]"}, "documents": []}	6af9fc83cc1d3695060d0a92	38.82	[{"ref": "transfer", "state": "posted", "entryId": "6af9fc845e0bd806af02f6e1", "paymentId": "6af9fc845e0bd806af02f6e4", "paymentType": "payment"}]	\N	\N	1	\N	2026-11-15 18:40:03.219	2026-11-15 18:40:03.219	2026-11-15 18:40:03.574	2026-11-15 18:40:06.026
@@ -602,6 +603,7 @@ cmvuwx72f000008jkrubv2j1q	adejorge@hotmail.com	$2b$12$vB5zmZ4Z63A8a.VXxjv.C.4Yzv
 cmvuxbmd3000008lhtg7red3h	anna.vallug@gmail.com	$2b$12$gJ.2e/cSeEnPUtUNPYlwCO3cirLtDZt5KNrixvacKIqYDGVnHvDge	Anna Vallugera i Casals	BUYER	ca	2026-10-30 12:09:01.915	\N	\N	\N	f	2026-10-30 12:03:37.335	2026-10-30 12:09:01.926	\N	1970-10-09 00:00:00	\N	2026-10-30 12:03:37.284	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmvwlhext000008lanikbo3ks	pilar.recerca@gmail.com	$2b$12$FOo6S9e88cxjZWWgIyg77.YHJ9aH4kjLKeWKScGJEaX5uW7kP3QOu	Pilar Quiñonero Romero	BUYER	ca	2026-10-31 16:08:01.377	\N	\N	\N	f	2026-10-31 16:07:44.609	2026-10-31 16:08:01.384	\N	1969-10-26 00:00:00	\N	2026-10-31 16:07:44.56	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmvxffbih000007l85j7vp4rx	guaitalesflors@gmail.com	$2b$12$MXJqs8GDMHrGCVTghjYFSOjqqEV4CvKA1vhPubkIt5EngHiy9VLxe	Gemma blasco fernandez	BUYER	ca	\N	b6d4b5e8e7d091596f14a397b73c13be4debc52180015a91b9a6e9993e6d6830	\N	\N	f	2026-11-01 06:05:55.337	2026-11-01 06:05:55.337	\N	1968-03-26 00:00:00	\N	2026-11-01 06:05:55.309	1.0	0	f	\N	\N	\N	\N	\N	\N
+cmy8bmxat000008l3tgvv9kkw	f.salvarmasso@gmail.com	$2b$12$bNGRWag8SnyDte5qn/IItuEATDigc33JfctSVm7PB7G7HRgn/EYsC	Marta Massó	BUYER	ca	\N	a0a6cbc348fffd78ddbfa9d0b80717c351bf10ef34064484deb05b117768ba52	\N	\N	f	2026-12-29 06:24:44.309	2026-12-29 06:24:44.309	\N	\N	\N	2026-12-29 06:24:43.814	1.0	0	f	\N	\N	\N	\N	2026-12-29 06:24:43.814	\N
 cmw2e05b5000008lb31o10dr0	jordigarriga1965@gmail.com	$2b$12$CZzRH4jLRj9Qn7S3JwIgb.IiVY8eaec/AVBjmlPbh3vRPUEsjnAL2	Jordi Garriga i Puig	BUYER	ca	2026-11-04 17:25:17.017	\N	\N	\N	f	2026-11-04 17:24:58.721	2026-11-04 17:25:17.019	\N	1965-11-29 00:00:00	\N	2026-11-04 17:24:58.684	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmw2eb3gl000208l4g8hoxdwe	mserraco@gmail.com	$2b$12$3KdFTqRHAixM.LKCDWfM6.DgYSQ2D83aWwavnxU1k/X8TZfYu7YV6	Marc Serra Colomer	SELLER	ca	2026-11-04 17:40:01.627	\N	\N	\N	f	2026-11-04 17:33:29.541	2026-11-04 17:40:01.63	\N	1992-09-18 00:00:00	\N	2026-11-04 17:33:29.516	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmw2gmdcn000608kukf7y8uqg	neus.casademont@gmail.com	$2b$12$riw/ZRApGjgmwjLgGGHxT..iAgBoJ51ZimLqz6.Rv10wXHtp8Drjy	Neus Casademont Mencio	BUYER	ca	\N	d84ddff0939390489e492b22f55674711c983f73b0fbde938cacd359b43c3e7d	\N	\N	f	2026-11-04 18:38:14.807	2026-11-04 18:39:41.34	\N	1974-01-03 00:00:00	\N	2026-11-04 18:38:14.784	1.0	0	f	\N	\N	\N	\N	\N	\N
@@ -750,7 +752,7 @@ cmxrxr6xb000008l7uerom9vx	manaufotografs@gmail.com	$2b$12$0S7ZqstipecgOy5zhz4sDe
 cmy1bzl2q000008jyqsndxqij	aurora.mateu@gmail.com	$2b$12$5XhAHnjsHgM3iE9gpbQJ..Ja01M0OukF.7wB9dnGE6lTkWFF/iBe2	Miquel Gonzalez Huidobro	SELLER	ca	2026-12-28 12:44:28.047	\N	\N	\N	f	2026-12-24 09:00:11.762	2026-12-28 12:44:28.053	\N	\N	\N	2026-12-24 09:00:11.687	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmxu80adr000008l385csembe	info@xevivilaregut.com	$2b$12$SZp8CiVhs8OA/80xTJpmNOnmQpYyQ3D0sIhw7hIf4AQeOJtfH0eem	Xavier Vilaregut Saez	SELLER	ca	2026-12-19 09:34:45.99	\N	\N	\N	f	2026-12-19 09:34:22.863	2026-12-19 09:34:45.997	\N	\N	\N	2026-12-19 09:34:22.796	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmxubygzp000008l8047xwjch	lali_latorre@hotmail.com	$2b$12$5oXY3DXIYLy9EoWQ0.F.2u5qgzm28EiVMcxSZ19OMguMvsFmdf/di	Eulalia Latorre Mas	BUYER	ca	\N	9a8f947e2749821b6bc6f460172b0918f5c4df3ed1812dd8c4f66015175fc1f3	\N	\N	f	2026-12-19 11:24:56.581	2026-12-19 11:24:56.581	\N	\N	\N	2026-12-19 11:24:56.064	1.0	0	f	\N	\N	\N	\N	2026-12-19 11:24:56.064	\N
-cmpu7a2oe0000l8t232dsj2jq	gerard@cangerard.cat	$2b$12$zYjDulOm5Sx1Er1IEZPpPOxxK0ZVjy/hFkTbp2qk8BI25j8.gk/L6	Gerard	ADMIN	ca	2026-05-31 19:56:21.074	\N	\N	\N	f	2026-05-31 19:56:21.134	2026-12-28 10:21:39.807	\N	1993-07-10 00:00:00	\N	2026-07-08 23:42:23.652	1.0	0	t	v1:xDIdZVOZ2FSqOTxK:FEU2AoZtKZM9c+mtWQBg7w==:5eKIpjzs6cAO6mTaBZCHt9xNb6BexPWsXfQBKooG0Aw=	\N	2026-12-15 07:25:52.469	59948443	2026-12-15 07:26:21.142	\N
+cmpu7a2oe0000l8t232dsj2jq	gerard@cangerard.cat	$2b$12$zYjDulOm5Sx1Er1IEZPpPOxxK0ZVjy/hFkTbp2qk8BI25j8.gk/L6	Gerard	ADMIN	ca	2026-05-31 19:56:21.074	\N	\N	\N	f	2026-05-31 19:56:21.134	2026-12-29 08:12:48.486	\N	1993-07-10 00:00:00	\N	2026-07-08 23:42:23.652	1.0	0	t	v1:xDIdZVOZ2FSqOTxK:FEU2AoZtKZM9c+mtWQBg7w==:5eKIpjzs6cAO6mTaBZCHt9xNb6BexPWsXfQBKooG0Aw=	\N	2026-12-15 07:25:52.469	59951065	2026-12-15 07:26:21.142	\N
 cmxwcqjlc000008lbenv21qud	arantxagc@hotmail.com	$2b$12$SBp.HBB6BCuJPDFRmDNYyuxqOZmPUvqbPHu39x2PBZ5mW8SlfBg0.	Arantxa García Cardoso	SELLER	ca	2026-12-20 21:24:33.278	\N	\N	\N	f	2026-12-20 21:22:18.672	2026-12-20 21:24:33.281	\N	\N	\N	2026-12-20 21:22:18.567	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmxwf9rln000008l36e7wk2sj	admin@neudecoto.com	$2b$12$etVMdhJg4Mpk8vpBK8YlzOlbbjJCSPfXwmBE1Ku2Vvhi6.bdlqR06	Clothing pyrenees scp - Josep Estany Peguera	SELLER	ca	\N	bbccecdfd9de71184564c198d1121161a9f52048a05ac1e9a929f0a3f3860957	\N	\N	f	2026-12-20 22:33:14.747	2026-12-20 22:33:14.747	\N	\N	\N	2026-12-20 22:33:14.71	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmy0hkyia000008l8z1wuc22c	adm@eltorrentset.cat	$2b$12$SpNR2x1vXmiPzdzCgS6UWuxLHW46diO05jO0DIBPmCo91Kb8ZNDSe	Òscar Guerrero Pérez	SELLER	ca	2026-12-23 18:56:13.373	\N	\N	\N	f	2026-12-23 18:49:00.85	2026-12-23 18:58:25.128	\N	\N	\N	2026-12-23 18:49:00.8	1.0	0	f	\N	\N	\N	\N	2026-12-23 18:58:25.117	\N
@@ -803,81 +805,81 @@ cmw2eg6dr000c08l45zh31zy5	cmw2e05b5000008lb31o10dr0	Jordi Garriga i Puig	Carrer 
 --
 
 COPY "public"."SellerProfile" ("id", "userId", "storeName", "slug", "bioCa", "bioEs", "bioEn", "logoUrl", "region", "status", "rejectionReason", "commissionRate", "stripeAccountId", "stripeChargesEnabled", "stripePayoutsEnabled", "stripeDetailsSubmitted", "stripeOnboardingComplete", "approvedAt", "createdAt", "updatedAt", "originCity", "originCountry", "originPostalCode", "originProvince", "originStreet", "fiscalAddressLine1", "fiscalAddressLine2", "fiscalCity", "fiscalCountry", "fiscalPostalCode", "fiscalProvince", "fiscalResidenceCountry", "holdedContactId", "legalName", "payoutIban", "taxId", "vatExemptionLegalBasis", "vatRegime", "phone", "fiscalEmail", "saleInvoiceNextNumber", "saleInvoiceSeriesPrefix", "rgseaa", "sellerTermsAcceptedAt", "sellerTermsVersion", "vacationFrom", "vacationUntil", "ownShippingOnly", "shipStandardEnabled", "shipInpostEnabled", "shipCorreosEnabled", "shippingConfiguredAt", "stripeCustomerId", "lifetimeFree", "lifetimeFreeAt", "lifetimeFreeSource", "subscriptionStatus", "subscriptionPlan", "stripeSubscriptionId", "subscriptionPriceNet", "subscriptionTrialEndsAt", "subscriptionCurrentPeriodEnd", "subscriptionCancelAtPeriodEnd", "subscriptionCanceledAt", "subscriptionEndedAt", "subscriptionTrialUsedAt", "traderCertificationVersion", "traderCertifiedAt", "holdedCreditorAccount", "bannerUrl", "primaryPurchaseLink", "deliveryComarques", "deliveryScope", "internationalCountries", "internationalScope", "saleMode", "verifiedAt", "offerings", "subscriptionReminderAt") FROM stdin;
-cmuh5f3lz000504l0be1w892k	cmuh59kyc000004l0sk4mode2	SOK KI SOK-Servei	sok-ki-sok-servei	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798146039/cangerard/stores/aentahxzuew55qqf4jhn.jpg	Barcelona	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-09-25 16:01:47.783	2026-12-24 21:07:04.004	Barcelona	ES	08012	Barcelona	Carrer Vardi 94	Carrer dels Caponata, 3	2-1	Barcelona	ES	08034	Barcelona	ES	\N	Clara Darder Gimenez-Zadaba-Lisson	\N	46132577M	D’acord amb el que estableix l’article 20, apartat un, número 9 de la Llei 37/1992, aquesta activitat està exempta d’IVA.	GENERAL	+34620507634	clararadio@gmail.com	1	CG-46132577M	\N	2026-12-24 20:58:09.351	2.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798146025/cangerard/stores/yzedc6tqwswd4hhvag4o.jpg	WEBSITE	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
-cmsjhakh9000504lcfpa38wei	cmsjhakg8000004lca4y2lv2i	OPTIMIZARTE 3.0 S.L.U.	optimizarte-3-0-s-l-u	Som una agència d'assegurances i podríem oferir la cobertura de Responsabilitat Civil de Comerç on-line pels venedors de CanGerard.cat, a banda de la resta de necessitats asseguradores que puguin tenir, (privades, personals, locals, salut.. )\r\n\r\nTenim capacitat de negociació amb companyies per dissenyar productes a mida amb cobertures especifiques per col·lectius. \r\n\r\nSi encaixa dins de la filosofia de cangerard.cat estarem encantats de formar-ne part. \r\n\r\nSalut i Felicitats per l'iniciativa.	Som una agència d'assegurances i podríem oferir la cobertura de Responsabilitat Civil de Comerç on-line pels venedors de CanGerard.cat, a banda de la resta de necessitats asseguradores que puguin tenir, (privades, personals, locals, salut.. )\r\n\r\nTenim capacitat de negociació amb companyies per dissenyar productes a mida amb cobertures especifiques per col·lectius. \r\n\r\nSi encaixa dins de la filosofia de cangerard.cat estarem encantats de formar-ne part. \r\n\r\nSalut i Felicitats per l'iniciativa.	Som una agència d'assegurances i podríem oferir la cobertura de Responsabilitat Civil de Comerç on-line pels venedors de CanGerard.cat, a banda de la resta de necessitats asseguradores que puguin tenir, (privades, personals, locals, salut.. )\r\n\r\nTenim capacitat de negociació amb companyies per dissenyar productes a mida amb cobertures especifiques per col·lectius. \r\n\r\nSi encaixa dins de la filosofia de cangerard.cat estarem encantats de formar-ne part. \r\n\r\nSalut i Felicitats per l'iniciativa.	\N	ALT EMPORDA	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-08-07 21:50:19.4	2026-12-22 08:00:10.824	Figueres	ES	17600	Girona	Caamaño 1	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	972426665	\N	1	\N	\N	2026-08-07 21:50:19.374	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
-cmsyujcl4000504l69d8d3lva	cmsyujck1000004l6s097kgc6	Carla Andreu estètica	carla-andreu-estetica	Centre d’estètica amb el que tenim el propi producte, donant valor al parlar del territori. Cada producte Porta el nom d’alguna paraula de l’Empordà i que tingui relació me’n el producte de cosmètica.	Centre d’estètica amb el que tenim el propi producte, donant valor al parlar del territori. Cada producte Porta el nom d’alguna paraula de l’Empordà i que tingui relació me’n el producte de cosmètica.	Centre d’estètica amb el que tenim el propi producte, donant valor al parlar del territori. Cada producte Porta el nom d’alguna paraula de l’Empordà i que tingui relació me’n el producte de cosmètica.	\N	Figueres	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-21 06:02:27.232	2026-08-18 15:57:36.722	2026-12-22 08:00:10.979	Figueres	ES	17600	Girona	Sant Llàtzer 13	Marinada 15	Sant pere pescador	Sant pere pescador	ES	17470	Girona	ES	\N	Carla Andreu Pujadas	\N	41558431F	\N	GENERAL	+34608521861	andreucarla96@hotmail.com	1	CG-41558431F	\N	2026-08-18 15:57:36.67	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
+cmxmxijyy000308l9tk9iooax	cmxmxijwp000008l9a4gz9nqe	Genoher - Taller de Fusteria s.l.	genoher-taller-de-fusteria-s-l	\N	\N	\N	\N	Vilanna	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-14 07:48:20.903	2026-12-14 07:06:16.01	2026-12-29 08:00:13.086	Vilanna	ES	17162	Girona	Ctra.N-141e km 104	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-14 07:06:15.963	2.3	\N	\N	f	t	f	f	\N	cus_Vo5ef1MkR3kWMb	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-14 07:48:22.148	{SERVICES}	2026-12-29 08:00:10.283
 cmxajpyqp000002p4xstrc7ua	cmpvchf4w0004yjt2isrskbox	NEGDICAT	negdicat	\N	\N	\N	\N	Corró d'Avall	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-05 15:14:30.73	2026-12-05 15:06:53.089	2026-12-05 15:14:43.135	Corró d'Avall	ES	08520	Barcelona	c/ Serra, 46 1-3	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-05 15:06:52.913	2.2	\N	\N	t	t	f	f	\N	\N	t	2026-12-05 15:14:43.126	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-05 15:14:41.139	{SERVICES}	\N
-cmu08q83y000504lbb7gqsrfi	cmu08q82o000004lbsvv8htxc	Brilla despacio	brilla-despacio	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	\N	Blanes	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-14 05:28:54.103	2026-09-13 20:02:20.64	2026-12-22 08:00:11.852	Blanes	ES	17300	Girona	Carrer s'Auguer 72	Carrer sauguer	72	Blanes	ES	17300	Girona	ES	\N	Carmen Mata Caro	\N	39436291P	\N	GENERAL	603801661	cmata838@gmail.com	1	CG-39436291P	\N	2026-09-13 20:02:20.609	1.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
-cmpy87w4o000204l1twrbo7ye	cmpy87vzd000004l1nekjm03g	Quota Vita	quota-vita	Whey protein amb gustos locals de crema catalana i orxata	Whey protein amb gustos locals de crema catalana i orxata	Whey protein amb gustos locals de crema catalana i orxata	\N	Premià de Mar	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-06-03 15:33:43.465	2026-12-24 07:59:12.054	\N	ES	\N	\N	\N	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	683338038	\N	1	\N	\N	2026-12-24 07:59:12.012	2.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
+cmsyujcl4000504l69d8d3lva	cmsyujck1000004l6s097kgc6	Carla Andreu estètica	carla-andreu-estetica	Centre d’estètica amb el que tenim el propi producte, donant valor al parlar del territori. Cada producte Porta el nom d’alguna paraula de l’Empordà i que tingui relació me’n el producte de cosmètica.	Centre d’estètica amb el que tenim el propi producte, donant valor al parlar del territori. Cada producte Porta el nom d’alguna paraula de l’Empordà i que tingui relació me’n el producte de cosmètica.	Centre d’estètica amb el que tenim el propi producte, donant valor al parlar del territori. Cada producte Porta el nom d’alguna paraula de l’Empordà i que tingui relació me’n el producte de cosmètica.	\N	Figueres	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-21 06:02:27.232	2026-08-18 15:57:36.722	2026-12-29 08:00:10.879	Figueres	ES	17600	Girona	Sant Llàtzer 13	Marinada 15	Sant pere pescador	Sant pere pescador	ES	17470	Girona	ES	\N	Carla Andreu Pujadas	\N	41558431F	\N	GENERAL	+34608521861	andreucarla96@hotmail.com	1	CG-41558431F	\N	2026-08-18 15:57:36.67	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
 cmxhclu9h000308jngmxxlh8b	cmxhclu7b000008jnd0ptur0o	ROTULOS TECNEPLAS, S.L.	rotulos-tecneplas-s-l	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796906879/cangerard/stores/member-logo-rotulos-tecneplas-s-l.png	BARCELONA	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-10 12:30:57.001	2026-12-10 09:22:06.503	2026-12-14 09:13:34.466	BARCELONA	ES	08030	Barcelona	COSTA BRAVA, 25  LOCAL 1	\N	\N	\N	ES	\N	\N	ES	6b1fadedafc1aa0114003ddc	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-10 09:22:06.471	2.2	\N	\N	f	t	f	f	\N	cus_Vmco7c4Yd5i7ec	f	\N	\N	ACTIVE	YEARLY	sub_1UmUy5GrwsKLqRAQAaqMpsEF	12.00	\N	2027-12-14 08:49:37	f	\N	\N	\N	\N	\N	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-12-14 09:13:34.458	{PRODUCTS}	\N
-cmxmxijyy000308l9tk9iooax	cmxmxijwp000008l9a4gz9nqe	Genoher - Taller de Fusteria s.l.	genoher-taller-de-fusteria-s-l	\N	\N	\N	\N	Vilanna	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-14 07:48:20.903	2026-12-14 07:06:16.01	2026-12-22 08:00:13.385	Vilanna	ES	17162	Girona	Ctra.N-141e km 104	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-14 07:06:15.963	2.3	\N	\N	f	t	f	f	\N	cus_Vo5ef1MkR3kWMb	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-14 07:48:22.148	{SERVICES}	2026-12-22 08:00:10.176
 cmy47ul5v000308jtdr18asya	cmy47ul4x000008jtrjo0cvx6	CIPSA	cipsa	\N	\N	\N	\N	BARCELONA	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-26 10:37:24.622	2026-12-26 09:27:38.626	2026-12-26 10:37:30.497	BARCELONA	ES	08011	Barcelona	Comte Urgell 100	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-26 09:27:38.592	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-26 10:37:30.489	{SERVICES}	\N
-cmsf6qv7e00000akk4khdsled	cmsevmhnf000004juxs39ww7f	iamassa	iamassa	\N	\N	\N	\N	Barcelona	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-08-04 21:43:59.354	2026-12-22 08:00:10.667	Barcelona	ES	08009	Barcelona	Carrer de Girona 120	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	+34692614446	\N	1	\N	\N	2026-08-04 21:43:59.316	1.0	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
-cmxz9dhev000308jyao8mu934	cmxz9dhdq000008jyj7mtnqhv	Restaurant Siurana	restaurant-siurana	\N	\N	\N	\N	siurana	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 07:50:01.708	2026-12-22 22:11:28.958	2026-12-23 07:50:01.711	siurana	ES	43362	Tarragona	c/cornudella s/n	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-22 22:11:28.92	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
+cmpy87w4o000204l1twrbo7ye	cmpy87vzd000004l1nekjm03g	Quota Vita	quota-vita	Whey protein amb gustos locals de crema catalana i orxata	Whey protein amb gustos locals de crema catalana i orxata	Whey protein amb gustos locals de crema catalana i orxata	\N	Premià de Mar	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-06-03 15:33:43.465	2026-12-29 08:00:10.364	\N	ES	\N	\N	\N	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	683338038	\N	1	\N	\N	2026-12-24 07:59:12.012	2.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
+cmu08q83y000504lbb7gqsrfi	cmu08q82o000004lbsvv8htxc	Brilla despacio	brilla-despacio	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	\N	Blanes	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-14 05:28:54.103	2026-09-13 20:02:20.64	2026-12-29 08:00:11.635	Blanes	ES	17300	Girona	Carrer s'Auguer 72	Carrer sauguer	72	Blanes	ES	17300	Girona	ES	\N	Carmen Mata Caro	\N	39436291P	\N	GENERAL	603801661	cmata838@gmail.com	1	CG-39436291P	\N	2026-09-13 20:02:20.609	1.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
 cmxanoqpt000307kzmvo9une2	cmxanoqog000007kzdq7xgj5e	Doitwithalba	doitwithalba	\N	\N	\N	\N	Badalona	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-05 18:17:43.158	2026-12-05 16:57:54.448	2026-12-05 18:18:15.05	Badalona	ES	08915	Barcelona	Carrer De La Sardana, 5, 1r	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-05 16:57:54.409	2.2	\N	\N	t	t	f	f	\N	cus_Vks2sbe8DkR16h	t	2026-12-05 18:18:15.041	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-05 18:17:51.53	{SERVICES}	\N
 cmy5r3ecg000408la0s2nt2pf	cmy5r3ebf000108la5j375w21	Ferreteria Decofer	ferreteria-decofer	\N	\N	\N	\N	Sarrià de Ter	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-27 13:29:40.85	2026-12-27 11:14:08.571	2026-12-27 13:29:40.851	Sarrià de Ter	ES	17840	Girona	Avda de França, 183	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-27 11:14:08.521	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
+cmsf6qv7e00000akk4khdsled	cmsevmhnf000004juxs39ww7f	iamassa	iamassa	\N	\N	\N	\N	Barcelona	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-08-04 21:43:59.354	2026-12-29 08:00:10.473	Barcelona	ES	08009	Barcelona	Carrer de Girona 120	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	+34692614446	\N	1	\N	\N	2026-08-04 21:43:59.316	1.0	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
+cmxz9dhev000308jyao8mu934	cmxz9dhdq000008jyj7mtnqhv	Restaurant Siurana	restaurant-siurana	\N	\N	\N	\N	siurana	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 07:50:01.708	2026-12-22 22:11:28.958	2026-12-29 08:00:13.831	siurana	ES	43362	Tarragona	c/cornudella s/n	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-22 22:11:28.92	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	2026-12-29 08:00:10.283
 cmxni3f7g000408l20lhy71dn	cmxni3f4v000108l20zd0u0dj	Antiga casa magi	antiga-casa-magi	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1797276507/cangerard/stores/member-logo-antiga-casa-magi.png	Torà	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-14 16:53:45.624	2026-12-14 16:42:21.919	2026-12-15 07:04:05.705	Torà	ES	25750	Lleida	Plaça De La Creu, 7	\N	\N	\N	ES	\N	\N	ES	6b201cac8da4957b48011c9d	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-14 16:42:21.898	2.3	\N	\N	f	t	f	f	\N	cus_VoEo5Vc6HX5Cuo	f	\N	\N	ACTIVE	YEARLY	sub_1UmcLMGrwsKLqRAQy3v5T9t2	12.00	\N	2027-12-14 16:43:18	f	\N	\N	\N	\N	\N	\N	\N	WHATSAPP	{}	\N	{}	\N	SHOWCASE	2026-12-14 16:53:55.945	{PRODUCTS,SERVICES}	\N
 cmt76tzum000504jw9uxs78na	cmt76tztq000004jw5yct5po2	VIBRA by MAGENTA	vibra-by-magenta	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207473/cangerard/stores/member-logo-vibra-by-magenta.png	Manresa	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-25 05:33:20.866	2026-08-24 12:03:58.238	2026-11-21 16:17:28.361	Manresa	ES	08241	Barcelona	C/ Viladordis, 33 Bajos 1a (LOCAL)	C/ Viladordis, 33 Bajos 1a	\N	Manresa	ES	08241	Barcelona	ES	\N	Magenta Centre de Teràpies S.L.	\N	B66629668	\N	GENERAL	674222638	magenta@magenta-terapies.cat	1	CG-B66629668	\N	2026-11-05 10:50:27.959	1.5	\N	\N	f	t	f	f	2026-09-21 15:38:18.852	\N	t	2026-09-27 20:13:50.277	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-01 07:28:43.604	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:28.361	{PRODUCTS}	\N
-cmxb1638t000308jznm3ysmvc	cmxb1637l000008jzoeaoeo0x	Traguinyol licors	traguinyol-licors	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796567160/cangerard/stores/member-logo-traguinyol-licors.png	Santa Coloma de Farners	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-06 10:06:26.62	2026-12-05 23:15:18.849	2026-12-22 08:00:12.921	Santa Coloma de Farners	ES	17430	Girona	C/Ter	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-05 23:15:18.813	2.2	\N	\N	t	t	f	f	\N	cus_Vky9YdQLjVRLzQ	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-06 10:06:33.783	{PRODUCTS}	2026-12-22 08:00:10.176
 cmwqpuaym000308l6qvois9hv	cmwqpuax0000008l6vmda0v0n	Llenya Grau Garcia	llenya-grau-garca	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795461670/cangerard/stores/member-logo-llenya-grau-garca.png	Els Prats de Rei	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-22 07:19:15.942	2026-11-21 18:02:49.668	2026-12-15 07:24:54.76	Els Prats de Rei	ES	08282	Barcelona	C/ del Ravalet 8	\N	\N	\N	ES	\N	\N	ES	6b02e9dc685442701b075018	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-21 18:02:49.638	2.0	\N	\N	t	t	f	f	2026-11-21 19:30:32.541	cus_VfeKsbpERoMrDH	f	\N	\N	ACTIVE	YEARLY	sub_1UeaXcGrwsKLqRAQ6BMWTe1M	12.00	\N	2027-11-22 13:10:18	f	\N	\N	\N	\N	\N	\N	\N	\N	{03,06,07,13,32,35}	COMARQUES	{}	NONE	SHOWCASE	2026-11-22 07:19:25.445	{PRODUCTS,SERVICES}	\N
 cmy5s3nu6000007l8wyekvlbq	cmsyw4ybz000004jmum7b9cce	MYSISTERCANDLES	mysistercandles-1	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798381065/cangerard/stores/member-logo-mysistercandles-1.png	Gironella	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-27 13:23:12.975	2026-12-27 11:42:20.526	2026-12-27 14:17:46.29	Gironella	ES	08680	Barcelona	Avda Catalunya, 28 1er 2a	\N	\N	\N	ES	\N	\N	ES	6b30fb893e888364c104be21	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-27 11:42:20.445	2.3	\N	\N	f	t	f	f	\N	cus_Vt1u8KdbfDfoZk	f	\N	\N	ACTIVE	YEARLY	sub_1UrFy3GrwsKLqRAQEQtmXIdI	24.00	\N	2027-12-27 11:49:58	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-27 13:23:22.284	{PRODUCTS}	\N
 cmpu7a2qp0002l8t2jom93w15	cmpu7a2oe0000l8t232dsj2jq	Demo CanGerard	demo-cangerard	Botiga de demostració del personal de CanGerard. Productes amb variants per provar el flux de compra.	Tienda de demostración del personal de CanGerard. Productos con variantes para probar el flujo de compra.	A demo storefront run by the CanGerard team. Products carry variants so the buying flow can be exercised end-to-end.	\N	Barcelonès	SUSPENDED	\N	10.00	acct_1TuTE5KHMnTrRsOK	t	t	t	t	2026-05-31 19:56:21.074	2026-05-31 19:56:21.134	2026-11-20 23:26:58.465	Barcelona	ES	08036	Barcelonès	Carrer de Mallorca, 100	Carrer de Mallorca, 100	\N	Barcelona	ES	08036	Barcelonès	ES	6a5b3d40923e3f80f707805b	CanGerard Demo SL	ES · STRIPE TEST BANK ··7890	A12345674	\N	GENERAL	+34 932 000 100	admin@cangerard.cat	7	CG-A12345674	\N	\N	\N	\N	\N	f	t	f	f	2026-10-01 04:21:07.667	\N	t	2026-09-27 21:27:39.818	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	\N
-cmxno6un8000308l8ay1oqz0n	cmxno6ulx000008l8a3us0pnf	Gemdi Candles	gemdi-candles	\N	\N	\N	\N	Roda de Berà	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-14 20:31:32.454	2026-12-14 19:32:59.637	2026-12-22 08:00:13.529	Roda de Berà	ES	43883	Tarragona	Peixos, 6	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-14 19:32:59.603	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-14 20:31:58.248	{PRODUCTS}	2026-12-22 08:00:10.176
-cmxzaxzzb000308jst88a49zs	cmxzaxzy6000008jskzmch53i	Tresoreria digital	tresoreria-digital	\N	\N	\N	\N	Granollers	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-12-22 22:55:25.759	2026-12-22 22:55:25.759	Granollers	ES	08402	Barcelona	Rbla Josep Tarradellas 4	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-22 22:55:25.707	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
+cmxb1638t000308jznm3ysmvc	cmxb1637l000008jzoeaoeo0x	Traguinyol licors	traguinyol-licors	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796567160/cangerard/stores/member-logo-traguinyol-licors.png	Santa Coloma de Farners	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-06 10:06:26.62	2026-12-05 23:15:18.849	2026-12-29 08:00:12.794	Santa Coloma de Farners	ES	17430	Girona	C/Ter	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-05 23:15:18.813	2.2	\N	\N	t	t	f	f	\N	cus_Vky9YdQLjVRLzQ	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-06 10:06:33.783	{PRODUCTS}	2026-12-29 08:00:10.283
+cmxno6un8000308l8ay1oqz0n	cmxno6ulx000008l8a3us0pnf	Gemdi Candles	gemdi-candles	\N	\N	\N	\N	Roda de Berà	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-14 20:31:32.454	2026-12-14 19:32:59.637	2026-12-29 08:00:13.236	Roda de Berà	ES	43883	Tarragona	Peixos, 6	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-14 19:32:59.603	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-14 20:31:58.248	{PRODUCTS}	2026-12-29 08:00:10.283
+cmxzaxzzb000308jst88a49zs	cmxzaxzy6000008jskzmch53i	Tresoreria digital	tresoreria-digital	\N	\N	\N	\N	Granollers	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-12-22 22:55:25.759	2026-12-29 08:00:13.981	Granollers	ES	08402	Barcelona	Rbla Josep Tarradellas 4	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-22 22:55:25.707	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	2026-12-29 08:00:10.283
 cmtmtvvcf000504l2a133x04p	cmtmtvvbf000004l2sry7757s	Agrícola i SC La Ginesta SCCL	agricola-i-sc-la-ginesta-sccl	Cooperativa centenaria de la Ribera d'Ebre amb productes de qualitat a preu molt competitiu!	Cooperativa centenaria de la Ribera d'Ebre con productos de calidad a precio competitivo.	A century-old cooperative in the Ribera d’Ebre region, offering high-quality products at very competitive prices!	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207458/cangerard/stores/member-logo-agricola-i-sc-la-ginesta-sccl.png	Ginestar	APPROVED	\N	10.00	acct_1UCGa9GShPWkHvXY	t	t	t	t	2026-09-04 10:57:10.27	2026-09-04 10:45:49.515	2026-11-21 16:15:24.453	GINESTAR	ES	43748	Tarragona	PLAÇA CATALUNYA 3-5	PLAÇA CATALUNYA 3-5	\N	GINESTAR	ES	43748	Tarragona	ES	6abcf4091a015b7f650df2d5	Agrícola i Secció de Crèdit La Ginesta SCCL	ES · CAIXABANK, S.A. ··6812	F43011832	\N	GENERAL	684416705	coopginestar@gmail.com	3	CG-F43011832	16.01928/T	2026-09-26 10:41:17.141	1.3	\N	\N	f	t	t	t	2026-10-01 06:31:18.384	\N	t	2026-09-27 20:12:53.682	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-01 06:24:18.42	41000002	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:15:24.453	{PRODUCTS}	\N
 cmsq2qfh9000504jor63lbyxz	cmsq2qfg1000004jo7010ocrx	Aplom sl	aplom-sl	No som una botiga fisica, de fet tenim una empresa de construcció, però fem plats de dutxa i lavabos de porcelanic, volia fer una tenda on line, pero al veure el teu video per tik tok vaig pensar que em seria mes facil. Ja em dius si ho veus viable.\r\nGràcias!	No som una botiga fisica, de fet tenim una empresa de construcció, però fem plats de dutxa i lavabos de porcelanic, volia fer una tenda on line, pero al veure el teu video per tik tok vaig pensar que em seria mes facil. Ja em dius si ho veus viable.\r\nGràcias!	No som una botiga fisica, de fet tenim una empresa de construcció, però fem plats de dutxa i lavabos de porcelanic, volia fer una tenda on line, pero al veure el teu video per tik tok vaig pensar que em seria mes facil. Ja em dius si ho veus viable.\r\nGràcias!	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795461668/cangerard/stores/member-logo-aplom-sl.png	Manlleu	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-21 06:02:49.697	2026-08-12 12:37:08.401	2026-12-15 07:24:23.346	Manlleu	ES	08560	Barcelona	Mas can purat s/n	Mas can Purat	\N	Manlleu	ES	08560	Barcelona	ES	6a81502506cb7aa5500aaa00	Aplom sl	\N	B75826156	\N	GENERAL	644616434	aplom@aplom.es	1	CG-B75826156	\N	2026-11-02 16:12:16.355	1.4	\N	\N	t	t	f	f	2026-10-01 04:22:14.094	\N	t	2026-09-27 21:26:38.831	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-01 06:58:16.693	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:15:31.894	{PRODUCTS,SERVICES}	\N
 cmsz4btib000504jo28yu4wx0	cmsz4btgb000004joiaegtpw4	Bendhora Marxa Nòrdica	bendhora-marxa-nordica	Especialistes en marxa nòrdica	Especialistes en marxa nòrdica	Especialistes en marxa nòrdica	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207460/cangerard/stores/member-logo-bendhora-marxa-nordica.png	Barcelona	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-22 01:32:11.977	2026-08-18 20:31:41.531	2026-12-15 07:24:26.965	Barcelona	ES	08024	Barcelona	Polònia 27, 2n	Polònia 27, 2n	\N	Barcelona	ES	08024	Barcelona	ES	\N	Bendhora Bcn SL	\N	B67965582	\N	GENERAL	+34674110478	info@bendhora.com	1	BDH	\N	2026-08-18 20:31:41.494	1.1	\N	\N	f	t	f	f	\N	\N	t	2026-09-27 20:13:20.187	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:15:37.311	{PRODUCTS,SERVICES}	\N
 cmwabumzb000c08l5qg9pp7e4	cmwabumwr000608l5dckc42h3	CAFES SOLE S.L	cafes-sole-s-l	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207463/cangerard/stores/member-logo-cafes-sole-s-l.png	MATARO	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-10 09:09:31.201	2026-11-10 06:46:51.771	2026-12-15 07:24:32.154	MATARO	ES	08301	Barcelona	C/ SANT JOAN, 45	C/ SANT JOAN, 45	C/ SANT JOAN, 45	MATARO	ES	08301	Barcelona	ES	\N	CAFES SOLE S.L	\N	B62935184	\N	GENERAL	937907602	comercial@cafessole.com	1	CG-B62935184	25333	2026-11-10 06:46:51.737	1.5	\N	\N	t	t	f	f	2026-11-10 06:49:06.371	\N	t	2026-11-10 09:09:41.546	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-11-10 06:46:51.737	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:15:55.897	{PRODUCTS,SERVICES}	\N
-cmxztfrl6000307l2m56tyi11	cmxztfrjh000007l2foc8vp4n	BCN fotomató	bcn-fotomato	\N	\N	\N	\N	Les Franqueses del Vallès	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 07:49:58.775	2026-12-23 07:33:07.757	2026-12-23 07:49:58.807	Les Franqueses del Vallès	ES	08520	Barcelona	Carrer mas pujol 38 a	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 07:33:07.704	2.3	\N	\N	f	t	f	f	\N	cus_VrSzBxwdXgnc2d	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
 cmy729g2y000307lelhqz36ni	cmy729g1o000007lerfblquxu	LOOM	loom	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798449667/cangerard/stores/xijauxdem33auo48jeoa.png	Bagà	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-28 10:21:52.716	2026-12-28 09:14:32.701	2026-12-28 10:22:01.042	Bagà	ES	08695	Barcelona	C/ Gaudí, 1	\N	\N	\N	ES	\N	\N	ES	6b3229645f4b6842e8079b6c	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-28 09:14:32.663	2.3	\N	\N	f	t	f	f	\N	cus_VtMlTm3wR5u0di	f	\N	\N	ACTIVE	YEARLY	sub_1Ura4SGrwsKLqRAQzubnWCD0	12.00	\N	2027-12-28 09:18:10	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-28 10:22:01.039	{PRODUCTS,SERVICES}	\N
+cmxztfrl6000307l2m56tyi11	cmxztfrjh000007l2foc8vp4n	BCN fotomató	bcn-fotomato	\N	\N	\N	\N	Les Franqueses del Vallès	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 07:49:58.775	2026-12-23 07:33:07.757	2026-12-29 08:00:14.212	Les Franqueses del Vallès	ES	08520	Barcelona	Carrer mas pujol 38 a	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 07:33:07.704	2.3	\N	\N	f	t	f	f	\N	cus_VrSzBxwdXgnc2d	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	2026-12-29 08:00:10.283
 cmunz9pwn00050bgmvlesejsj	cmunz9pv300000bgm6wfqaldi	Somnis Brodats	somnis-brodats	\N	\N	\N	\N	Olot - Garrotxa	SUSPENDED	\N	10.00	\N	f	f	f	f	2026-09-30 12:03:01.927	2026-09-30 10:44:02.224	2026-10-14 10:52:24.118	Olot	ES	17800	Garrotxa	Mestre Turina, 68 3B	Mestre Turina, 68 3B	\N	Olot	ES	17800	Girona	ES	\N	Marina Garcia i  Bacà	\N	37264201S	\N	GENERAL	625770407	somnisbrodats@gmail.com	1	CG-37264201S	\N	2026-09-30 10:44:02.183	1.3	\N	\N	f	t	t	f	2026-09-30 10:45:27.973	cus_VM39ioqPD1sGiC	f	\N	\N	CANCELED	MONTHLY	sub_1ULL8MGrwsKLqRAQYSdyVJMV	10.00	2026-10-14 10:51:56	2026-10-14 10:51:56	t	2026-10-09 16:05:24	2026-10-14 10:51:56	2026-09-30 10:51:56	1.0	2026-09-30 16:16:31.374	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	\N
 cmta0ytwc000504joj757a11g	cmta0ytv5000004jo4lot3rgr	TAIRONGO COFFEE	tairongo-coffee	Tairongo Coffee és una cafeteria i torradora de cafè d’especialitat de Palau-solità i Plegamans.\r\n\r\nSeleccionem cafès d’orígens diferents i els torrem nosaltres mateixos en petits lots.\r\n\r\nA la nostra botiga trobaràs cafè d’especialitat acabat de torrar, tant en gra com mòlt segons el teu mètode de preparació, amb diferents orígens i perfils perquè puguis trobar el cafè que millor encaixa amb tu.\r\n\r\nPer a nosaltres, el cafè no és només una beguda: és un moment per parar, gaudir i connectar.	Tairongo Coffee és una cafeteria i torradora de cafè d’especialitat de Palau-solità i Plegamans.\r\n\r\nSeleccionem cafès d’orígens diferents i els torrem nosaltres mateixos en petits lots.\r\n\r\nA la nostra botiga trobaràs cafè d’especialitat acabat de torrar, tant en gra com mòlt segons el teu mètode de preparació, amb diferents orígens i perfils perquè puguis trobar el cafè que millor encaixa amb tu.\r\n\r\nPer a nosaltres, el cafè no és només una beguda: és un moment per parar, gaudir i connectar.	Tairongo Coffee és una cafeteria i torradora de cafè d’especialitat de Palau-solità i Plegamans.\r\n\r\nSeleccionem cafès d’orígens diferents i els torrem nosaltres mateixos en petits lots.\r\n\r\nA la nostra botiga trobaràs cafè d’especialitat acabat de torrar, tant en gra com mòlt segons el teu mètode de preparació, amb diferents orígens i perfils perquè puguis trobar el cafè que millor encaixa amb tu.\r\n\r\nPer a nosaltres, el cafè no és només una beguda: és un moment per parar, gaudir i connectar.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795461672/cangerard/stores/member-logo-tairongo-coffee.png	Palau-solità i Plegamans	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-30 05:13:44.896	2026-08-26 11:43:04.625	2026-12-15 07:25:03.133	Palau-solità i Plegamans	ES	08184	BARCELONA	Avenida Catalunya, 212	Avenida Catalunya, 212	TAIRONGO COFFEE	Palau-solità i Plegamans	ES	08184	Barcelona	ES	\N	Salvador Arderiu Jimenez	\N	52438641K	\N	GENERAL	633451468	tairongocoffee@gmail.com	1	CG-52438641K	08156-1101-02-00105	2026-09-22 14:58:54.99	1.3	\N	\N	f	t	f	f	2026-09-22 15:04:54.816	\N	t	2026-09-27 21:24:49.926	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-01 08:59:57.979	\N	\N	WHATSAPP	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:22.674	{PRODUCTS,SERVICES}	\N
-cmxzuav54000308l8ii7kblvd	cmxzuav3t000008l8mj0mhbdg	Hotel cani Tossuts	hotel-cani-tossuts	\N	\N	\N	\N	Riudoms	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 08:08:21.27	2026-12-23 07:57:18.713	2026-12-23 08:08:21.274	Riudoms	ES	43330	Tarragona	carretera Riudoms a Vinyols km 1	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 07:57:18.673	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
-cmucpwqpt000504kzwbfqlfle	cmucpwqoa000004kz5p73vi2k	LaMineria Artesana	lamineria-artesana	Joies artesanas amb minerals natural, montats en plata 925 i acer inoxidable. Joies amb intenció per portar cada dia.	Joies artesanas amb minerals natural, montats en plata 925 i acer inoxidable. Joies amb intenció per portar cada dia.	Joies artesanas amb minerals natural, montats en plata 925 i acer inoxidable. Joies amb intenció per portar cada dia.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795292628/cangerard/stores/member-logo-lamineria-artesana.png	Súria	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-22 16:08:42.324	2026-09-22 13:36:32.266	2026-12-22 08:00:12.195	Súria	ES	08260	Bages	Ignasi abadal 67 baixos	Ignasi abadal 67 baixos	\N	Súria	ES	08260	Barcelona	ES	\N	Laia planas sardans	\N	77115622A	\N	GENERAL	608109597	info@lamineriaartesana.net	1	CG-77115622A	\N	2026-09-22 13:36:32.242	1.3	\N	\N	f	t	f	f	2026-09-23 18:31:56.008	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:50:45.999	{PRODUCTS}	2026-12-22 08:00:10.176
-cmxzuj1fo000j07l2oyy9uem0	cmxzuj1ef000g07l24135azp5	Garden Gaià	garden-gaia	\N	\N	\N	\N	Altafulla	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 08:08:23.55	2026-12-23 08:03:40.119	2026-12-23 08:08:23.551	Altafulla	ES	43893	Tarragona	n340 km1173 Altafulla, grup la rasa	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 08:03:40.104	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS,SERVICES}	\N
+cmsjhakh9000504lcfpa38wei	cmsjhakg8000004lca4y2lv2i	OPTIMIZARTE 3.0 S.L.U.	optimizarte-3-0-s-l-u	Som una agència d'assegurances i podríem oferir la cobertura de Responsabilitat Civil de Comerç on-line pels venedors de CanGerard.cat, a banda de la resta de necessitats asseguradores que puguin tenir, (privades, personals, locals, salut.. )\r\n\r\nTenim capacitat de negociació amb companyies per dissenyar productes a mida amb cobertures especifiques per col·lectius. \r\n\r\nSi encaixa dins de la filosofia de cangerard.cat estarem encantats de formar-ne part. \r\n\r\nSalut i Felicitats per l'iniciativa.	Som una agència d'assegurances i podríem oferir la cobertura de Responsabilitat Civil de Comerç on-line pels venedors de CanGerard.cat, a banda de la resta de necessitats asseguradores que puguin tenir, (privades, personals, locals, salut.. )\r\n\r\nTenim capacitat de negociació amb companyies per dissenyar productes a mida amb cobertures especifiques per col·lectius. \r\n\r\nSi encaixa dins de la filosofia de cangerard.cat estarem encantats de formar-ne part. \r\n\r\nSalut i Felicitats per l'iniciativa.	Som una agència d'assegurances i podríem oferir la cobertura de Responsabilitat Civil de Comerç on-line pels venedors de CanGerard.cat, a banda de la resta de necessitats asseguradores que puguin tenir, (privades, personals, locals, salut.. )\r\n\r\nTenim capacitat de negociació amb companyies per dissenyar productes a mida amb cobertures especifiques per col·lectius. \r\n\r\nSi encaixa dins de la filosofia de cangerard.cat estarem encantats de formar-ne part. \r\n\r\nSalut i Felicitats per l'iniciativa.	\N	ALT EMPORDA	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-08-07 21:50:19.4	2026-12-29 08:00:10.715	Figueres	ES	17600	Girona	Caamaño 1	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	972426665	\N	1	\N	\N	2026-08-07 21:50:19.374	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
+cmuh5f3lz000504l0be1w892k	cmuh59kyc000004l0sk4mode2	SOK KI SOK-Servei	sok-ki-sok-servei	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	Es un servei emocional per joves. Un grup de creixement personal on els joves es troben per parlar del que els passa i millorar.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798146039/cangerard/stores/aentahxzuew55qqf4jhn.jpg	Barcelona	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-09-25 16:01:47.783	2026-12-29 08:00:12.2	Barcelona	ES	08012	Barcelona	Carrer Vardi 94	Carrer dels Caponata, 3	2-1	Barcelona	ES	08034	Barcelona	ES	\N	Clara Darder Gimenez-Zadaba-Lisson	\N	46132577M	D’acord amb el que estableix l’article 20, apartat un, número 9 de la Llei 37/1992, aquesta activitat està exempta d’IVA.	GENERAL	+34620507634	clararadio@gmail.com	1	CG-46132577M	\N	2026-12-24 20:58:09.351	2.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798146025/cangerard/stores/yzedc6tqwswd4hhvag4o.jpg	WEBSITE	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
+cmxzuav54000308l8ii7kblvd	cmxzuav3t000008l8mj0mhbdg	Hotel cani Tossuts	hotel-cani-tossuts	\N	\N	\N	\N	Riudoms	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 08:08:21.27	2026-12-23 07:57:18.713	2026-12-29 08:00:14.359	Riudoms	ES	43330	Tarragona	carretera Riudoms a Vinyols km 1	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 07:57:18.673	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	2026-12-29 08:00:10.283
 cmwi73gfs000f07gt0ofk54p6	cmwi73gex000c07gtqk67205c	TresVoltes.Cat	tresvoltes-cat	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795208380/cangerard/stores/member-logo-tresvoltes-cat.png	Barcelona	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-16 06:14:25.592	2026-11-15 18:55:54.585	2026-11-30 08:30:04.55	Barcelona	ES	08020	Barcelona	Carrer de Huelva, 102	\N	\N	\N	ES	\N	\N	ES	6b0d340c989cdb466c04d5ed	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-15 18:55:54.561	2.0	\N	\N	t	t	f	f	\N	cus_Vdaki13GK7I0Rg	f	\N	\N	ACTIVE	YEARLY	sub_1UcKK8GrwsKLqRAQcupozZ6N	12.00	2026-11-30 07:26:32	2027-11-30 07:26:32	f	\N	\N	2026-11-16 07:26:32	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:25.179	{PRODUCTS}	\N
 cmwyu0vpk000707jnh7b6l3i2	cmwyu0vog000407jn111wivcu	LULU Estudi de joies	lulu-estudi-de-joies	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795798409/cangerard/stores/member-logo-lulu-estudi-de-joies.png	La Torre d'Oristà	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-27 10:38:14.909	2026-11-27 10:22:04.384	2026-11-30 15:14:04.307	La Torre d'Oristà	ES	08518	Barcelona	Mossèn Riba Pont, 54	\N	\N	\N	ES	\N	\N	ES	6b095e68f6fd954b7604c564	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-27 10:22:04.376	2.0	\N	\N	t	t	f	f	\N	cus_Vhlp7HxHDkL1uq	f	\N	\N	ACTIVE	YEARLY	sub_1UgMb2GrwsKLqRAQXcHjIoB3	12.00	\N	2027-11-27 10:41:04	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-30 15:14:04.301	{PRODUCTS}	\N
+cmucpwqpt000504kzwbfqlfle	cmucpwqoa000004kz5p73vi2k	LaMineria Artesana	lamineria-artesana	Joies artesanas amb minerals natural, montats en plata 925 i acer inoxidable. Joies amb intenció per portar cada dia.	Joies artesanas amb minerals natural, montats en plata 925 i acer inoxidable. Joies amb intenció per portar cada dia.	Joies artesanas amb minerals natural, montats en plata 925 i acer inoxidable. Joies amb intenció per portar cada dia.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795292628/cangerard/stores/member-logo-lamineria-artesana.png	Súria	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-22 16:08:42.324	2026-09-22 13:36:32.266	2026-12-29 08:00:11.936	Súria	ES	08260	Bages	Ignasi abadal 67 baixos	Ignasi abadal 67 baixos	\N	Súria	ES	08260	Barcelona	ES	\N	Laia planas sardans	\N	77115622A	\N	GENERAL	608109597	info@lamineriaartesana.net	1	CG-77115622A	\N	2026-09-22 13:36:32.242	1.3	\N	\N	f	t	f	f	2026-09-23 18:31:56.008	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:50:45.999	{PRODUCTS}	2026-12-29 08:00:10.283
+cmxzuj1fo000j07l2oyy9uem0	cmxzuj1ef000g07l24135azp5	Garden Gaià	garden-gaia	\N	\N	\N	\N	Altafulla	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 08:08:23.55	2026-12-23 08:03:40.119	2026-12-29 08:00:14.512	Altafulla	ES	43893	Tarragona	n340 km1173 Altafulla, grup la rasa	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 08:03:40.104	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS,SERVICES}	2026-12-29 08:00:10.283
 cmsiutxii000504joynhtbi7b	cmsiutxhk000004jodggt83b3	Aymà	ayma	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795291807/cangerard/stores/member-logo-ayma.png	Les franqueses del valles	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-07 14:46:24.656	2026-08-07 11:21:31.592	2026-11-21 20:10:08.029	Corró d'Avall	ES	08520	Barcelona	Carrer Verge de la Mercè, 92	Carrer Verge de la Mercè, 92	\N	Corró d'Avall	ES	08520	Barcelona	ES	6a75c025ab81381b11001b29	Esteve Aymà Tintó	\N	47819337Z	\N	GENERAL	622046151	aymaboard@gmail.com	1	CG-47819337Z	\N	2026-09-27 13:57:38.486	1.3	\N	\N	f	t	f	f	\N	\N	t	2026-09-27 20:13:01.64	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:15:35.31	{PRODUCTS}	\N
 cmxdb5eo3000308i4ljs0c1bl	cmxdb5ema000008i4xj57j04i	BUST Café	bust-cafe	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796719844/cangerard/stores/member-logo-bust-cafe.png	L'Hospitalet de Llobregat	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-07 16:20:42.553	2026-12-07 13:30:15.49	2026-12-08 08:50:44.568	L'Hospitalet de Llobregat	ES	08902	Barcelona	Carrer de Castelao, 167, local 1	Toletxe 31	Bajo B	Elgoibar	ES	20870	Gipuzkoa	ES	6b16b566785105535a027bc8	Café sin tonterías S.L.	\N	B21936414	\N	GENERAL	\N	\N	1	\N	\N	2026-12-07 13:30:15.461	2.2	\N	\N	f	t	f	f	\N	cus_VlZ8F0x2gom9WG	f	\N	\N	ACTIVE	YEARLY	sub_1Uk23eGrwsKLqRAQ4Yq04baR	12.00	\N	2027-12-07 13:33:36	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-07 16:20:48.313	{PRODUCTS}	\N
 cmxoh1fxc000307l3lm1v4bmd	cmxoh1fv9000007l3a2vouale	Onclick reform	onclick-reform	\N	\N	\N	\N	Vic	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-15 09:08:25.758	2026-12-15 09:00:36.117	2026-12-15 09:08:30.796	Vic	ES	08500	Barcelona	C/Manuel galadies 7	\N	\N	\N	ES	\N	\N	ES	6b2102cea6d5e2c50f0fb61a	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-15 09:00:36.059	2.3	\N	\N	f	t	f	f	\N	cus_VoUa12GdjkSF3B	f	\N	\N	ACTIVE	YEARLY	sub_1UmrfZGrwsKLqRAQLv4miQCM	12.00	\N	2027-12-15 09:04:44	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-15 09:08:30.786	{SERVICES}	\N
-cmxpttckb000308l2aipvp8x9	cmxpttci5000008l2s5lw13hu	Marta Gombau Fotografia	marta-gombau-fotografia	\N	\N	\N	\N	Sant Fruitós de Bages	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-16 08:46:34.946	2026-12-16 07:45:59.693	2026-12-22 08:00:13.68	Sant Fruitós de Bages	ES	08272	Barcelona	Av. Jaume l, 51	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-16 07:45:59.647	2.3	\N	\N	f	t	f	f	\N	cus_VoqcYdMJMFZGk9	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-16 08:46:36.539	{SERVICES}	2026-12-22 08:00:10.176
 cmun1w1c8000304jyitxai684	cmu0w8aj600000bgm658h1sni	Irregular stone	irregular-stone	Botiga taller de manualitats, cursos per grans i petits, casals per infants, extraescolars, regals artesanals	Botiga taller de manualitats, cursos per grans i petits, casals per infants, extraescolars, regals artesanals	Botiga taller de manualitats, cursos per grans i petits, casals per infants, extraescolars, regals artesanals	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795461669/cangerard/stores/member-logo-irregular-stone.png	Sant Fruitós de Bages	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-30 06:13:24.207	2026-09-29 19:09:36.584	2026-11-23 19:21:10.09	Sant Fruitós de Bages	ES	08272	Barcelona	Carrer de la pesca, 1	Arquitecte Gaudí, 7 3-1	\N	Sant Fruitós de Bages	ES	08272	Barcelona	ES	\N	Maria Lluïsa Jorba velasco	\N	39355403B	\N	GENERAL	656983481	irregularstone@gmail.com	1	CG-39355403B	\N	2026-11-22 15:53:55.458	2.0	\N	\N	f	f	f	t	2026-09-29 19:13:17.264	\N	t	2026-10-01 04:07:08.525	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-09-30 17:00:35.839	\N	\N	WHATSAPP	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:10.544	{PRODUCTS}	\N
 cmxdel0vw000908jjhz7zky0q	cmxdel0ut000608jjybvbdaiq	Tan Panxus	tan-panxus	\N	\N	\N	\N	Olot	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-07 16:20:33.533	2026-12-07 15:06:22.997	2026-12-07 16:20:37.895	Olot	ES	17800	Girona	Pare roca 6 baixos 3	\N	\N	\N	ES	\N	\N	ES	6b16cc7dc5ca1cbf0e0112af	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-07 15:06:22.979	2.2	\N	\N	f	t	f	f	\N	cus_VlahjptopiBBGB	f	\N	\N	ACTIVE	YEARLY	sub_1Uk3YvGrwsKLqRAQb5duV7qd	12.00	\N	2027-12-07 15:09:56	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-07 16:20:37.892	{SERVICES}	\N
 cmy01qmid000307k0df3wjpx2	cmy01qmfx000007k0timd5v81	ASSESSORIA FISCAL CATALUNYA	assessoria-fiscal-catalunya	\N	\N	\N	\N	BARCELONA	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-23 12:31:23.157	2026-12-23 11:25:31.293	2026-12-23 12:31:23.163	BARCELONA	ES	08021	Barcelona	TRAVESSERA DE GRACIA 18, 2-1	TRAVESSERA DE GRACIA 18, 2-1	TRAVESSERA DE GRACIA 18, 2-1	BARCELONA	ES	08021	BARCELONA	ES	6b2bb072d6215c887e01e6da	ASSESSORIA FISCAL CATALUNYA	\N	B23960404	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 11:25:31.242	2.3	\N	\N	f	t	f	f	\N	cus_VrWnX7kh9UMZnG	f	\N	\N	ACTIVE	YEARLY	sub_1Upnl3GrwsKLqRAQ7kTLNrDZ	12.00	\N	2027-12-23 11:30:39	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
+cmxpttckb000308l2aipvp8x9	cmxpttci5000008l2s5lw13hu	Marta Gombau Fotografia	marta-gombau-fotografia	\N	\N	\N	\N	Sant Fruitós de Bages	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-16 08:46:34.946	2026-12-16 07:45:59.693	2026-12-29 08:00:13.384	Sant Fruitós de Bages	ES	08272	Barcelona	Av. Jaume l, 51	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-16 07:45:59.647	2.3	\N	\N	f	t	f	f	\N	cus_VoqcYdMJMFZGk9	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-16 08:46:36.539	{SERVICES}	2026-12-29 08:00:10.283
 cmxbnh2tq000307kzeck1hhx8	cmxbnh2sj000007kzptlm2aeg	Pitaia Alcanar	pitaia-alcanar	La pitaia d'Alcanar aposta per una agricultura de proximitat i de qualitat, amb fruita fresca que va del camp a la taula. Una fruita de temporada, cultivada al nostre territori i que es pot gaudir entre els mesos de juny i novembre/desembre.	La pitaya de Alcanar apuesta por una agricultura de proximidad y de calidad, con fruta fresca que va del campo a la mesa. Una fruta de temporada, cultivada en nuestro territorio y que se puede disfrutar entre los meses de junio y noviembre/diciembre.	Alcanar dragon fruit champions high-quality, locally sourced produce, bringing fresh fruit straight from the field to the table. It is a seasonal fruit, grown in our own region, which can be enjoyed between the months of June and November/December.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796680896/cangerard/stores/fxfocj2vrad2iaf7ncbz.jpg	Alcanar	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-06 10:06:14.052	2026-12-06 09:39:43.075	2026-12-15 07:24:57.761	Alcanar	ES	43530	Tarragona	Alcalde Sanmartí 67	\N	\N	\N	ES	\N	\N	ES	6b17286464b7568b0e0bb067	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-06 09:39:43.043	2.2	\N	\N	t	t	f	f	\N	cus_Vlh1I5wjrljuBm	f	\N	\N	ACTIVE	YEARLY	sub_1Uk9gQGrwsKLqRAQMjnH9SWb	12.00	\N	2027-12-07 21:41:35	f	\N	\N	\N	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796680876/cangerard/stores/qvyqwwdepaagfvq6evpf.jpg	INSTAGRAM	{}	\N	{}	\N	SHOWCASE	2026-12-06 10:06:19.595	{PRODUCTS,SERVICES}	\N
 cmy0hkyjg000308l85skdnvwe	cmy0hkyia000008l8z1wuc22c	El Torrent Set	el-torrent-set	\N	\N	\N	\N	Mataró	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-24 07:41:16.989	2026-12-23 18:49:00.85	2026-12-24 07:41:25.587	Mataró	ES	08302	Barcelona	El Torrent, 7	\N	\N	\N	ES	\N	\N	ES	6b2c18e781ab5d3bd601014f	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-23 18:49:00.808	2.3	\N	\N	f	t	f	f	\N	cus_VrdtrESfOHjMt4	f	\N	\N	ACTIVE	YEARLY	sub_1UpugBGrwsKLqRAQXQQhcNj7	12.00	\N	2027-12-23 18:52:07	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-24 07:41:25.583	{SERVICES}	\N
 cmx30zmfq000307kz2rtzvk7d	cmx30zmf6000007kz0gqt9nau	LES PUNTADES DE LA MAR	les-puntades-de-la-mar	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796030566/cangerard/stores/member-logo-les-puntades-de-la-mar.png	caldes de Montbui	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-30 09:16:54.025	2026-11-30 08:48:07.746	2026-11-30 09:22:47.516	caldes de Montbui	ES	08140	Barcelona	carrer Santiago rusiñol 14	\N	\N	\N	ES	\N	\N	ES	6b0d3966da12e15fc20b64d9	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-30 08:48:07.706	2.0	\N	\N	t	t	f	f	\N	cus_Vis0EndtFk66bK	f	\N	\N	ACTIVE	YEARLY	sub_1UhQKMGrwsKLqRAQqERQ0hrp	12.00	\N	2027-11-30 08:51:54	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-30 09:17:06.181	{PRODUCTS}	\N
-cmy1bzl49000308jy3o2ma9tj	cmy1bzl2q000008jyqsndxqij	Farmàcia Nova,73	farmacia-nova-73	\N	\N	\N	\N	La Garriga	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-24 09:37:01.388	2026-12-24 09:00:11.762	2026-12-24 09:37:01.388	La Garriga	ES	08530	Barcelona	Carretera Nova,73	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-24 09:00:11.697	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
 cmsq9vcg3000504ii72boaqr9	cmsq9vcen000004ii6z56qxvd	Nonna Margot	nonna-margot	Art en Cera. Creo espelmes aromàtiques, peces artístiques en cera i originals creacions d'inspiració gastronòmica, elaborades artesanalment a Vilobí d'Onyar. També ofereixo tallers i experiències creatives per a particulars, empreses i esdeveniments.	Arte en Cera. Creo velas aromáticas, piezas artísticas en cera y originales creaciones de inspiración gastronómica, elaboradas artesanalmente en Vilobí d'Onyar. También ofrezco talleres y experiencias creativas para particulares, empresas y eventos.	Wax Art. I create scented candles, artistic wax pieces and original culinary-inspired creations, handcrafted in Vilobí d'Onyar, Catalonia. I also offer candle-making workshops and creative experiences for individuals, businesses and events.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207471/cangerard/stores/member-logo-nonna-margot.png	Vilobí d'Onyar	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-16 15:04:45.697	2026-08-12 15:56:55.055	2026-12-28 07:58:22.45	Vilobí d'Onyar	ES	17185	Girona	Carrer Tramuntana, 21, Urbanització Can Terrer	Tramuntana, 21	\N	Vilobí d'Onyar	ES	17185	Girona	ES	6a819101e2cfc121970f45cb	Eva Juarez Guerra	\N	33949477M	\N	GENERAL	618124586	nonnettamargot@gmail.com	1	NM	\N	2026-11-22 11:23:37.746	2.0	\N	\N	f	t	f	f	2026-09-21 21:44:32.68	\N	t	2026-10-01 04:06:49.494	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-09-30 17:50:23.632	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798444670/cangerard/stores/dvz5poorgaygijwe3yje.webp	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:18.725	{PRODUCTS}	\N
+cmy1bzl49000308jy3o2ma9tj	cmy1bzl2q000008jyqsndxqij	Farmàcia Nova,73	farmacia-nova-73	\N	\N	\N	\N	La Garriga	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-24 09:37:01.388	2026-12-24 09:00:11.762	2026-12-29 08:00:14.66	La Garriga	ES	08530	Barcelona	Carretera Nova,73	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-24 09:00:11.697	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	2026-12-29 08:00:10.283
 cmxedu7r6000308jyu7tgu2q5	cmxedu7pb000008jybko3m6ob	PLANA Fisioteràpia · Osteopatia	plana-fisioterapia-osteopatia	\N	\N	\N	\N	GRANOLLERS	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-08 08:03:04.641	2026-12-08 07:33:18.335	2026-12-08 17:12:52.929	Granollers	ES	08401	Barcelona	Carrer d'Anníbal, 28	\N	\N	\N	ES	\N	\N	ES	6b17f38aaad2e4b57607ea9d	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-08 07:33:18.293	2.2	\N	\N	f	t	f	f	\N	cus_VlrEjTmMeEnq3R	f	\N	\N	ACTIVE	YEARLY	sub_1UkNDFGrwsKLqRAQEIBP85gT	12.00	\N	2027-12-08 12:09:20	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-08 08:03:19.506	{SERVICES}	\N
 cmxr97jur000308jww9jhbl8i	cmxr97jts000008jwt8etj4z6	Agroduran sl	agroduran-sl-1	\N	\N	\N	\N	Llofriu	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-17 07:56:28.252	2026-12-17 07:44:42.785	2026-12-17 07:56:57.068	Llofriu	ES	17124	Girona	Paratge de molló s/n	\N	\N	\N	ES	\N	\N	ES	6b239581b0ad99494109a116	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-17 07:44:42.748	2.3	\N	\N	f	t	f	f	\N	cus_VpDoTW4rwKxwUr	f	\N	\N	ACTIVE	YEARLY	sub_1UnZXLGrwsKLqRAQRhA1vqFq	12.00	\N	2027-12-17 07:54:13	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-17 07:56:38.788	{SERVICES}	\N
-cmtlpip0b000504l8ymo3zzbx	cmtlpioz3000004l807h01wjs	Pixel Penedès	pixel-penedes	Clauers, figures 3D, pòsters metàl·lics, tallers creació videojocs i impressió 3D	Clauers, figures 3D, pòsters metàl·lics, tallers creació videojocs i impressió 3D	Clauers, figures 3D, pòsters metàl·lics, tallers creació videojocs i impressió 3D	\N	Vilafranca del Penedès	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-04 07:41:11.411	2026-09-03 15:55:50.127	2026-12-22 08:00:11.705	Vilafranca del Penedès	ES	08720	Barcelona	Carrer Puigmoltó, 5	Carrer del Nord, 37	\N	Vilafranca del Penedès	ES	08720	Barcelona	ES	\N	Gloria Gany Cruz Paredes	\N	49768223H	\N	GENERAL	633454159	mikelteru@gmail.com	1	CG-49768223H	\N	2026-09-03 15:55:50.085	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
-cmunnnxao000504l96g5cp2bk	cmunnnx96000004l91ospmwze	Boisans	boisans	Productes alimentaris ecològics i de proximitat.	Productes alimentaris ecològics i de proximitat.	Productes alimentaris ecològics i de proximitat.	\N	Bigues i Riells del Fai	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-30 06:18:52.806	2026-09-30 05:19:09.594	2026-12-22 08:00:12.628	Bigues i Riells	ES	08415	Vallès Oriental/Barcelona	Anna Mogas, 41	Anna Mogas,41	\N	Bigues i Riells	ES	08415	Barcelona	ES	\N	Xavier Julian	\N	47792334J	\N	GENERAL	676974553	info@boisans.cat	1	CG-47792334J	\N	2026-09-30 05:19:09.571	1.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	INSTAGRAM	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
-cmy1d5paj000308lehiyf4mz5	cmy1d5p8z000008leshxibi7w	Espai Libelista de Calonge	espai-libelista-de-calonge	\N	\N	\N	\N	Calonge	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-24 09:36:58.691	2026-12-24 09:32:56.723	2026-12-24 09:36:58.7	Calonge	ES	17251	Girona	Plaça Major, 4	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-24 09:32:56.663	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
+cmtlpip0b000504l8ymo3zzbx	cmtlpioz3000004l807h01wjs	Pixel Penedès	pixel-penedes	Clauers, figures 3D, pòsters metàl·lics, tallers creació videojocs i impressió 3D	Clauers, figures 3D, pòsters metàl·lics, tallers creació videojocs i impressió 3D	Clauers, figures 3D, pòsters metàl·lics, tallers creació videojocs i impressió 3D	\N	Vilafranca del Penedès	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-04 07:41:11.411	2026-09-03 15:55:50.127	2026-12-29 08:00:11.48	Vilafranca del Penedès	ES	08720	Barcelona	Carrer Puigmoltó, 5	Carrer del Nord, 37	\N	Vilafranca del Penedès	ES	08720	Barcelona	ES	\N	Gloria Gany Cruz Paredes	\N	49768223H	\N	GENERAL	633454159	mikelteru@gmail.com	1	CG-49768223H	\N	2026-09-03 15:55:50.085	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
+cmunnnxao000504l96g5cp2bk	cmunnnx96000004l91ospmwze	Boisans	boisans	Productes alimentaris ecològics i de proximitat.	Productes alimentaris ecològics i de proximitat.	Productes alimentaris ecològics i de proximitat.	\N	Bigues i Riells del Fai	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-30 06:18:52.806	2026-09-30 05:19:09.594	2026-12-29 08:00:12.497	Bigues i Riells	ES	08415	Vallès Oriental/Barcelona	Anna Mogas, 41	Anna Mogas,41	\N	Bigues i Riells	ES	08415	Barcelona	ES	\N	Xavier Julian	\N	47792334J	\N	GENERAL	676974553	info@boisans.cat	1	CG-47792334J	\N	2026-09-30 05:19:09.571	1.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	INSTAGRAM	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
 cmxg2iahs000508kwnoicft3w	cmxg2iafl000208kwna48d5t3	La Temptació	la-temptacio	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796892843/cangerard/stores/member-logo-la-temptacio.png	Avinyó	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-09 11:57:23.632	2026-12-09 11:51:38.577	2026-12-10 08:54:04.047	Avinyó	ES	08279	Barcelona	Masia Les Planes	\N	\N	\N	ES	\N	\N	ES	6b1947956c308b4c4603825c	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-09 11:51:38.496	2.2	\N	\N	f	t	f	f	\N	cus_VmI1PdxXQGam2y	f	\N	\N	ACTIVE	YEARLY	sub_1UkjrHGrwsKLqRAQqCvDLOGT	12.00	\N	2027-12-09 12:19:54	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-09 11:57:34.835	{PRODUCTS,SERVICES}	\N
+cmy1d5paj000308lehiyf4mz5	cmy1d5p8z000008leshxibi7w	Espai Libelista de Calonge	espai-libelista-de-calonge	\N	\N	\N	\N	Calonge	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-24 09:36:58.691	2026-12-24 09:32:56.723	2026-12-29 08:00:14.824	Calonge	ES	17251	Girona	Plaça Major, 4	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-24 09:32:56.663	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	2026-12-29 08:00:10.283
 cmxre4lsy000308l8mmar4a1n	cmxre4lqv000008l8gs9eb58g	Botanic & Fruits	botanic-fruits	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1797505881/cangerard/stores/member-logo-botanic-fruits.png	vic	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-17 10:21:23.704	2026-12-17 10:02:23.383	2026-12-17 11:11:21.855	vic	ES	08500	Barcelona	C/ Santiago Ramón y Cajal 93	\N	\N	\N	ES	\N	\N	ES	6b23b3fef401e5dd570e886b	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-17 10:02:23.349	2.3	\N	\N	f	t	f	f	\N	cus_VpG2T9ObD4vFjW	f	\N	\N	ACTIVE	YEARLY	sub_1UnbZFGrwsKLqRAQRKG86qm9	12.00	\N	2027-12-17 10:05:08	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-17 10:21:29.417	{PRODUCTS}	\N
 cmx1r9g6n000408jm229l1ost	cmx1r9g4m000108jmx7u3yhfz	Encerats	encerats	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795965088/cangerard/stores/member-logo-encerats.png	Vic	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-29 14:47:05.791	2026-11-29 11:28:03.814	2026-11-29 15:11:29.06	Vic	ES	08500	Barcelona	Passeig Generalitat n. 35	\N	\N	\N	ES	\N	\N	ES	6b0c0d1f92c33d45e504fb25	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-29 11:28:03.79	2.0	\N	\N	t	t	f	f	\N	cus_ViXMPAgQyjBp0C	f	\N	\N	ACTIVE	YEARLY	sub_1Uh6KMGrwsKLqRAQghQNqR0h	12.00	\N	2027-11-29 11:30:23	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-29 14:47:12.891	{PRODUCTS}	\N
 cmsfp9jqk000a04lam2x5k8c6	cmsfp9jpr000504la2pkuvnqf	Hericamps	hericamps	Hericamps, elaborem vins i oove, neix arran de la il·lusió d’emprendre un projecte que uneixi la tradició i la qualitat. Tradició, per què són les terres que han treballat any rere any els nostres avis, besavis i avantpassats. I qualitat, que reflecteix la nostra dedicació completa al llarg de les darreres dècades. Creiem que la sostenibilitat és l’únic camí possible cap al futur, cada dia intentem millorar i ser més sostenibles.	Hericamps, elaborem vins i Oove, neix arran de la il·lusió d’emprendre un projecte que uneixi la tradició i la qualitat. Tradició, per què són les terres que han treballat any rere any els nostres avis, besavis i avantpassats. I qualitat, que reflecteix la nostra dedicació completa al llarg de les darreres dècades. Creiem que la sostenibilitat és l’únic camí possible cap al futur, cada dia intentem millorar i ser més sostenibles.	Hericamps, elaborem vins i Oove, neix arran de la il·lusió d’emprendre un projecte que uneixi la tradició i la qualitat. Tradició, per què són les terres que han treballat any rere any els nostres avis, besavis i avantpassats. I qualitat, que reflecteix la nostra dedicació completa al llarg de les darreres dècades. Creiem que la sostenibilitat és l’únic camí possible cap al futur, cada dia intentem millorar i ser més sostenibles.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207467/cangerard/stores/member-logo-hericamps.png	La Figuera	APPROVED	\N	10.00	acct_1UShnWGpTzMNnIMV	t	t	t	t	2026-08-05 06:58:51.011	2026-08-05 06:22:24.015	2026-12-15 07:24:50.885	La Figuera	ES	43736	PRIORAT	Camí de les planes 1	Camí de les planes 1	\N	La Figuera	ES	43736	Tarragona	ES	6a72d81a0b80b96efa0a3e21	Heribert Cubells	ES · CAIXA DE CREDIT DELS. ENGINYERS-CAJA DE CREDITO DE LOS INGENIEROS SOCIEDAD COOPERATIVA DE CREDIT ··0520	45834264W	\N	GENERAL	684129357	heribert@hericamps.cat	4	CG-45834264W	30.09597/T	2026-09-27 20:25:39.18	1.3	\N	\N	f	f	t	t	2026-09-27 20:27:12.433	\N	t	2026-09-27 20:13:45.835	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-09-30 18:52:31.607	41000003	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:09.368	{PRODUCTS,SERVICES}	\N
 cmy1evb8s000408jjwqfgtl03	cmy1evb7n000108jjovnm9nx9	2.17 ARQUITECTURA	2-17-arquitectura	\N	\N	\N	\N	Tarragona	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-24 12:26:37.328	2026-12-24 10:20:51.204	2026-12-24 13:11:50.755	Tarragona	ES	43001	Tarragona	C/Martí d'Ardenya 6B	\N	\N	\N	ES	\N	\N	ES	6b2cf2dac517a8d3f008bc3c	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-24 10:20:51.177	2.3	\N	\N	f	t	f	f	\N	cus_Vrswe4EXDtiCZC	f	\N	\N	ACTIVE	YEARLY	sub_1Uq9C4GrwsKLqRAQ6wQ8ajG4	12.00	\N	2027-12-24 10:24:02	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-24 13:11:50.752	{SERVICES}	\N
-cmxrxr6y7000308l7dmfuz22m	cmxrxr6xb000008l7uerom9vx	Manau Fotògrafs	manau-fotografs	\N	\N	\N	\N	Arenys de Mar	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-17 22:58:59.844	2026-12-17 19:11:49.967	2026-12-22 08:00:13.826	Arenys de Mar	ES	08350	Barcelona	carrer d'avall, 14	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-17 19:11:49.909	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-17 22:59:05.62	{SERVICES}	2026-12-22 08:00:10.176
+cmxrxr6y7000308l7dmfuz22m	cmxrxr6xb000008l7uerom9vx	Manau Fotògrafs	manau-fotografs	\N	\N	\N	\N	Arenys de Mar	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-17 22:58:59.844	2026-12-17 19:11:49.967	2026-12-29 08:00:13.53	Arenys de Mar	ES	08350	Barcelona	carrer d'avall, 14	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-17 19:11:49.909	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-17 22:59:05.62	{SERVICES}	2026-12-29 08:00:10.283
 cmv14u3pv000604juyxk38678	cmv14u3nt000004ju5lfepd6b	ISOKISI ORIGINAL SOCKS	isokisi-original-socks	Mitjons dissenyats per artistes	Mitjons dissenyats per artistes	Mitjons dissenyats per artistes	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795279277/cangerard/stores/member-logo-isokisi-original-socks.png	Maresme	APPROVED	\N	10.00	\N	f	f	f	f	2026-10-09 16:25:39.42	2026-10-09 15:40:51.593	2026-11-21 16:44:55.152	El Masnou	ES	08320	BARCELONA	Josep Anselm Clavé 7	Josep Anselm Clavé 7	\N	El Masnou	ES	08320	BARCELONA	ES	\N	THE BIG BOX Priduccions sl	\N	B65698086	\N	GENERAL	627950355	jordi@thebigbox.cat	1	CG-B65698086	\N	2026-10-09 15:40:51.555	1.3	\N	\N	f	t	f	f	\N	cus_VPUwiL8KABfI9X	t	2026-10-09 20:55:09.656	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-09 15:40:51.555	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:19:32.563	{PRODUCTS}	\N
 cmutrxyp4000a04jphgg3inl9	cmutrxynv000404jpecmq8cof	Zabart creaciones vidrieras	zabart-creaciones-vidrieras	Creaciones de cristal elaboradas à manos con la técnica Tiffany.	Creaciones de cristal elaboradas à manos con la técnica Tiffany.	Creaciones de cristal elaboradas à manos con la técnica Tiffany.	\N	Sitges	APPROVED	\N	10.00	\N	f	f	f	f	2026-10-04 12:56:58.614	2026-10-04 12:05:33.5	2026-12-02 07:46:45.988	Sitges	ES	08870	Barcelona	Carrer creu roja 14	Carrer ceeu roja 14	\N	Sitges	ES	08870	Barcelona	ES	\N	Elisabeth Levavasseur	\N	X4208455F	\N	GENERAL	647 23 62 70	Zabart.world@gmail.com	1	CG-X4208455F	\N	2026-10-04 12:05:33.466	1.3	\N	\N	f	t	f	f	\N	\N	t	2026-10-04 12:57:09.576	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-04 12:05:33.466	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:19:34.314	{PRODUCTS}	\N
-cmun4wanx000504jtmtytx5y6	cmun4wamd000004jtvnc4pcun	Xarodist	xarodist	Venda de productes de perruqueria ,fabricats a Constantí(comarques del Camp )i Bigues i Riells( BCN)	Venta de productos de peluquería, fabricados en Constantí (comarcas del Camp) y Bigues i Riells (BCN)	Sale of hairdressing products, manufactured in Constantí (Camp regions) and Bigues i Riells (BCN	\N	Alforja	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-30 06:20:57.085	2026-09-29 20:33:47.461	2026-12-22 08:00:12.486	Alforja	ES	43365	Tarragona	Carrer Ramon de Ganagot 9	Carrer Ramon de Ganagot 9	\N	Alforja	ES	43365	Tarragona	ES	\N	Roger Vinaixa i Siuró	\N	39897258D	\N	GENERAL	655887974	gestio@xarodist.com	1	CG-39897258D	\N	2026-09-29 20:33:47.43	1.3	\N	\N	f	f	f	t	2026-09-29 20:34:56.753	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
-cmx58vjqv000308l9gol6c0b6	cmx58vjol000008l9zhvxrl4z	Mel.lífera	mel-lifera	\N	\N	\N	\N	Sant Climent de Llobregat	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-02 07:07:52.667	2026-12-01 22:04:26.853	2026-12-22 08:00:12.775	Sant Climent de Llobregat	ES	08849	Barcelona	C/Rafael Casanovas n°8	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-01 22:04:26.822	2.0	\N	\N	t	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
+cmun4wanx000504jtmtytx5y6	cmun4wamd000004jtvnc4pcun	Xarodist	xarodist	Venda de productes de perruqueria ,fabricats a Constantí(comarques del Camp )i Bigues i Riells( BCN)	Venta de productos de peluquería, fabricados en Constantí (comarcas del Camp) y Bigues i Riells (BCN)	Sale of hairdressing products, manufactured in Constantí (Camp regions) and Bigues i Riells (BCN	\N	Alforja	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-30 06:20:57.085	2026-09-29 20:33:47.461	2026-12-29 08:00:12.35	Alforja	ES	43365	Tarragona	Carrer Ramon de Ganagot 9	Carrer Ramon de Ganagot 9	\N	Alforja	ES	43365	Tarragona	ES	\N	Roger Vinaixa i Siuró	\N	39897258D	\N	GENERAL	655887974	gestio@xarodist.com	1	CG-39897258D	\N	2026-09-29 20:33:47.43	1.3	\N	\N	f	f	f	t	2026-09-29 20:34:56.753	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
+cmx58vjqv000308l9gol6c0b6	cmx58vjol000008l9zhvxrl4z	Mel.lífera	mel-lifera	\N	\N	\N	\N	Sant Climent de Llobregat	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-02 07:07:52.667	2026-12-01 22:04:26.853	2026-12-29 08:00:12.642	Sant Climent de Llobregat	ES	08849	Barcelona	C/Rafael Casanovas n°8	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-01 22:04:26.822	2.0	\N	\N	t	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
 cmx0s7b1k000308jp2vaoke4y	cmx0s7az2000008jpuwjt8p5c	Flor de Muntanya	flor-de-muntanya	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795906251/cangerard/stores/member-logo-flor-de-muntanya.png	Camprodon	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-28 22:40:06.915	2026-11-28 19:06:37.263	2026-11-30 15:14:16.621	Camprodon	ES	17867	Girona	C/Monestir 16	\N	\N	\N	ES	\N	\N	ES	6b0b273369d1d2be980a96f2	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-28 19:06:37.223	2.0	\N	\N	t	t	f	f	\N	cus_ViHWDiJQPHGWtf	f	\N	\N	ACTIVE	YEARLY	sub_1Ugr19GrwsKLqRAQ4s69mlpM	12.00	\N	2027-11-28 19:09:46	f	\N	\N	\N	\N	\N	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-30 15:14:16.62	{PRODUCTS}	\N
 cmvjevfn3000607jklupgg325	cmvjevflg000007jktox18oc9	Mosaics Martí	mosaics-marti	Fabricants del tradicional mosaic hidràulic des de 1913	Fabricants del tradicional mosaic hidràulic des de 1913	Fabricants del tradicional mosaic hidràulic des de 1913	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795461671/cangerard/stores/member-logo-mosaics-marti.png	Manresa -Bages-	APPROVED	\N	10.00	\N	f	f	f	f	2026-10-22 10:55:01.715	2026-10-22 10:41:41.045	2026-11-23 19:21:12.043	MANRESA	ES	08243	Bages	Sant Antoni Maria Claret, 6, baixos	Ctra. de Santpedor, 22, SOT	\N	MANRESA	ES	08243	Barcelona	ES	\N	OBRADOR DE MOSAICS, SCP	\N	J67249367	\N	GENERAL	+34640257184	info@mosaicsmarti.com	1	CG-J67249367	\N	2026-10-22 10:41:41.019	1.3	\N	\N	f	t	f	f	\N	cus_VUI3GgOUVIqER8	t	2026-11-04 09:14:38.257	ADMIN	CANCELED	YEARLY	sub_1UTJV9GrwsKLqRAQCSYKsoOQ	60.00	2026-11-05 10:45:04	2026-11-05 10:45:04	t	2026-11-04 09:14:38	2026-11-05 10:45:04	2026-10-22 10:45:04	1.0	2026-10-22 10:41:41.019	\N	\N	WHATSAPP	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:16.557	{PRODUCTS}	\N
 cmwyqhrwi000307jpxky3q1ug	cmwyqhrvq000007jp9t51poef	Quins Pebrots!	quins-pebrots	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795771882/cangerard/stores/member-logo-quins-pebrots.png	Parlavà	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-27 09:30:48.162	2026-11-27 08:43:14.15	2026-11-27 09:34:58.538	Parlavà	ES	17133	Girona	Arrabal 6	\N	\N	\N	ES	\N	\N	ES	6b09436080db534aa60b16d3	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-27 08:43:14.114	2.0	\N	\N	t	t	f	f	\N	cus_VhkFerNGKoh43o	f	\N	\N	ACTIVE	YEARLY	sub_1UgKnQGrwsKLqRAQ827hpfO8	12.00	\N	2027-11-27 08:45:57	f	\N	\N	\N	\N	\N	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-27 09:30:53.052	{PRODUCTS}	\N
+cmy2sxy47000307l5arnjbitt	cmy2sxy38000007l5fy2zdspe	Mia Egara	mia-egara	\N	\N	\N	\N	Terrassa	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-26 07:59:06.023	2026-12-25 09:42:34.964	2026-12-29 08:00:14.968	Terrassa	ES	08221	Barcelona	Carrer de la Font Vella 11	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-25 09:42:34.908	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-26 07:59:07.857	{SERVICES}	2026-12-29 08:00:10.283
 cmxgrh609000307l0jbad91q6	cmxgrh5y8000007l0i10g0s0r	Rawly	rawly	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796906788/cangerard/stores/member-logo-rawly.png	Sant Martí de Tous	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-10 12:29:37.785	2026-12-09 23:30:36.512	2026-12-10 12:46:28.737	Sant Martí de Tous	ES	08712	Barcelona	Masia Cal Cardó s/n	\N	\N	\N	ES	\N	\N	ES	6b19e578304bf292f3076372	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-09 23:30:36.47	2.2	\N	\N	f	t	f	f	\N	cus_VmTHIsFjyBrY7m	f	\N	\N	ACTIVE	YEARLY	sub_1UkuNEGrwsKLqRAQp96pDrab	12.00	\N	2027-12-09 23:34:10	f	\N	\N	\N	\N	\N	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-12-10 12:29:45.462	{PRODUCTS}	\N
 cmxu80agx000308l307r1x6nf	cmxu80adr000008l385csembe	Xevi Vilaregut	xevi-vilaregut	\N	\N	\N	\N	Manlleu	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-19 09:51:10.556	2026-12-19 09:34:22.863	2026-12-19 10:15:08.986	Manlleu	ES	08560	Barcelona	carrer Sant Antoni 21, 1r, 1a	\N	\N	\N	ES	\N	\N	ES	6b26551a29b60cf2e60feaa9	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-19 09:34:22.821	2.3	\N	\N	f	t	f	f	\N	cus_Vq0ObM1QxMmdeI	f	\N	\N	ACTIVE	YEARLY	sub_1UoKOXGrwsKLqRAQSXrMC9jh	12.00	\N	2027-12-19 09:57:38	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-19 10:15:08.975	{PRODUCTS,SERVICES}	\N
-cmy2sxy47000307l5arnjbitt	cmy2sxy38000007l5fy2zdspe	Mia Egara	mia-egara	\N	\N	\N	\N	Terrassa	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-26 07:59:06.023	2026-12-25 09:42:34.964	2026-12-26 07:59:07.867	Terrassa	ES	08221	Barcelona	Carrer de la Font Vella 11	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-25 09:42:34.908	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-26 07:59:07.857	{SERVICES}	\N
 cmw977xhr000608jptto1aobr	cmw977xg3000008jprr41r1ae	Calmacrem	calmacrem	Calmacrem és una crema cosmètica de recuperació muscular i articular 100% natural (98% si incloem l'aigua) i un 45% d'ingredients d'orígen ecològic.  Què fa diferent a Calmacrem?: Actua en 3 minuts. Efecte durador. Absorció en menys de 10 segons. No necessita massatge.  No deixa sensació greixosa ni taca la roba.  Aplicació il.limitada, a diferència d'altres cremes, Calmacrem, es pot aplicar tantes vegades com la persona ho necessiti, ja no s'ha de patir ni un minut de dolor.  Lliure de tòxics, al·lergens i disruptors endocrins.	Calmacrem es una crema cosmética de recuperación muscular y articular 100% natural (98% si incluimos el agua) y un 45% de ingredientes de origen ecológico. ¿Qué hace diferente a Calmacrem?: Actúa en 3 minutos. Efecto duradero. Absorción en menos de 10 segundos. No necesita masaje. No deja sensación grasa ni mancha la ropa. Aplicación ilimitada, a diferencia de otras cremas, Calmacrem se puede aplicar tantas veces como la persona lo necesite, ya no hay que sufrir ni un minuto de dolor. Libre de tóxicos, alérgenos y disruptores endocrinos.	Calmacrem is a 100% natural cosmetic cream for muscle and joint recovery (98% if water is included), with 45% of its ingredients sourced from organic farming. What makes Calmacrem different? It works in just 3 minutes. Long-lasting effect. Absorbs in less than 10 seconds. No massage required. Leaves no greasy residue and does not stain clothes. Unlimited use: unlike other creams, Calmacrem can be applied as often as needed, so there's no need to put up with pain for even a minute. Free from toxins, allergens and endocrine disruptors.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1794233891/cangerard/stores/dj3ayy10jsteoajcsmag.webp	Caldes de Montbui	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-09 12:14:39.903	2026-11-09 11:49:27.699	2026-11-23 18:37:00.201	Caldes de Montbui	ES	08140	Vallès Oriental (Barcelona)	c/ d'Homs, 33A	Camí Lloberes, 31	\N	Sant Feliu de Codines	ES	08182	Barcelona	ES	6b043832c8365c3d42013407	Brugascon, s.l.	\N	B67608471	\N	GENERAL	623032593	isabel.gascon@calmacrem.com	1	CG-B67608471	\N	2026-11-09 11:49:27.63	1.5	\N	\N	t	t	f	f	2026-11-09 14:59:35.581	cus_Vb3CGf6vbGvOit	f	\N	\N	ACTIVE	YEARLY	sub_1UZrEGGrwsKLqRAQWnF8fvlW	12.00	2026-11-23 11:56:36	2027-11-23 11:56:36	f	\N	\N	2026-11-09 11:56:36	1.0	2026-11-09 11:49:27.63	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1794236921/cangerard/stores/mdwwpcimwscahknrqjze.webp	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:16:11.086	{PRODUCTS}	\N
 cmxwcqjnv000308lbd3tjogmv	cmxwcqjlc000008lbenv21qud	Weimaraner	weimaraner	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1797849918/cangerard/stores/member-logo-weimaraner.png	Agullana	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-21 06:40:08.089	2026-12-20 21:22:18.672	2026-12-21 10:45:18.427	Agullana	ES	17707	Girona	Germans escoles cristianes 6	\N	\N	\N	ES	\N	\N	ES	6b28d931477131598705bc0d	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-20 21:22:18.636	2.3	\N	\N	f	t	f	f	\N	cus_VqiiAp3sMr1fTn	f	\N	\N	ACTIVE	YEARLY	sub_1Up1I0GrwsKLqRAQAWwOJdeo	12.00	\N	2027-12-21 07:45:20	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	\N
 cmw2eb3h2000808l4gduephaq	cmw2eb3gl000208l4g8hoxdwe	Cervesa LAVA	cervesa-lava	Cervesa artesana de la Zona Volcànica de la Garrotxa	Cervesa artesana de la Zona Volcànica de la Garrotxa	Cervesa artesana de la Zona Volcànica de la Garrotxa	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207463/cangerard/stores/member-logo-cervesa-lava.png	La Garrotxa	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-04 18:30:15.153	2026-11-04 17:33:29.541	2026-11-21 16:16:12.544	Olot	ES	17800	Girona	Avinguda València 2	Avinguda València 2	\N	Olot	ES	17800	Girona	ES	\N	Marc Serra Colomer	\N	43636360R	\N	GENERAL	690691401	mserraco@gmail.com	1	CG-43636360R	RGSEAA 30.013870/GI	2026-11-04 17:33:29.518	1.5	\N	\N	t	t	f	f	\N	cus_VZGc3a5fHpV3Z0	t	2026-11-04 18:55:47.042	ADMIN	CANCELED	MONTHLY	sub_1UY87RGrwsKLqRAQ2Pu7D0jd	10.00	2026-11-18 17:36:38	2026-11-18 17:36:38	t	2026-11-04 18:55:47	2026-11-18 17:36:38	2026-11-04 17:36:38	1.0	2026-11-04 17:33:29.518	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:16:12.543	{PRODUCTS}	\N
 cmurd9yox000605p5oxvp9x16	cmurd9yo6000005p55lihgqy6	MyGreen Cosmetics	mygreen-cosmetics	Fitocosmética Nicho 100% Natural de Autor.	Fitocosmética Nicho 100% Natural de Autor.	Fitocosmética Nicho 100% Natural de Autor.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207470/cangerard/stores/member-logo-mygreen-cosmetics.png	Barcelona	APPROVED	\N	10.00	acct_1UN8YBK0gC61k3B2	t	t	t	t	2026-10-03 07:41:35.429	2026-10-02 19:39:26.79	2026-11-21 16:17:17.678	BARCELONA	ES	08015	Province	Floridablanca 85, 2-1ª	Floridablanca 85, 2º-1ª	\N	Barcelona	ES	08015	Barcelona	ES	\N	Miguel Lopez Ceron Hoyos	ES · CAIXABANK, S.A. ··9206	16046550W	\N	GENERAL	659945283	miguel.galeon@hotmail.com	1	CG-16046550W	\N	2026-10-02 19:39:26.771	1.3	\N	\N	f	t	f	f	\N	cus_VMwCVnUdCqZH5D	t	2026-10-03 07:42:16.877	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-02 19:39:26.771	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:17.677	{PRODUCTS}	\N
-cmtjw77e8000504lhhwhn6jkg	cmtjw77cw000004lhs9ec5r0g	ArteArual	artearual	Som una botiga de productes artesans, espelmes, wax melts, productes fets amb guix o resina al agua etc	Som una botiga de productes artesans, espelmes, wax melts, productes fets amb guix o resina al agua etc	Som una botiga de productes artesans, espelmes, wax melts, productes fets amb guix o resina al agua etc	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795291850/cangerard/stores/member-logo-artearual.png	Tordera	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-02 14:34:39.898	2026-09-02 09:27:19.04	2026-12-22 08:00:11.276	Tordera	ES	08490	Barcelona	Carrer La Manxa, 46	Calle la Manxa, 46	Urbanització Tordera Park	Tordera	ES	08490	Barcelona	ES	\N	Laura López Soriano	\N	38813699A	\N	GENERAL	628232883	aartearual@gmail.com	1	CG-38813699A	\N	2026-11-05 12:44:43.451	1.5	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-11-05 12:44:43.451	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:15:33.62	{PRODUCTS}	2026-12-22 08:00:10.176
-cmtkabph9000504jxfa1efp93	cmtkabpft000004jxcbxpq407	Flamaire	flamaire	\N	\N	\N	\N	L'Ametlla de Mar	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-09-02 16:02:43.721	2026-12-22 08:00:11.413	L'Ametlla de Mar	ES	43860	Tarragona	Carrer Jacint Verdaguer, 37	Carrer Jacint Verdaguer, 37	\N	L'Ametlla de Mar	ES	43860	Tarragona	ES	\N	Joan Martínez Obispo	\N	41016198E	\N	GENERAL	653554178	flamaire.nj@gmail.com	1	CG-41016198E	\N	2026-09-02 16:02:43.696	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
-cmtkewiz9000504jz1exe4wtw	cmtkewixl000004jz2e7qwpti	Jo-Joia	jo-joia	Joieria artesanal	Joieria artesanal	Joieria artesanal	\N	L'Ametlla de Mar	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-04 07:41:50.764	2026-09-02 18:10:53.529	2026-12-22 08:00:11.561	L'Ametlla de Mar	ES	43860	Tarragona	Carrer Sant Joan 25	Carrer Candela 9	\N	L'Ametlla de Mar	ES	43860	Tarragona	ES	\N	Gisela Fernández Daude	\N	47907321T	\N	GENERAL	+34648925843	gfdaude@gmail.com	1	CG-47907321T	\N	2026-09-20 16:51:36.486	1.3	2026-10-23 00:00:00	2026-11-08 00:00:00	f	t	t	t	2026-09-20 16:52:37.54	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
-cmy3ftby2000307jtuk67e2b5	cmy3ftbwr000007jtaiukh1x3	700 MILLES	700-milles	\N	\N	\N	\N	Barcelona	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-26 07:58:24.064	2026-12-25 20:22:50.763	2026-12-26 07:58:25.426	Barcelona	ES	08002	Barcelona	La Rambla, 12 -14.	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-25 20:22:50.723	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-26 07:58:25.423	{SERVICES}	\N
+cmtkabph9000504jxfa1efp93	cmtkabpft000004jxcbxpq407	Flamaire	flamaire	\N	\N	\N	\N	L'Ametlla de Mar	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-09-02 16:02:43.721	2026-12-29 08:00:11.178	L'Ametlla de Mar	ES	43860	Tarragona	Carrer Jacint Verdaguer, 37	Carrer Jacint Verdaguer, 37	\N	L'Ametlla de Mar	ES	43860	Tarragona	ES	\N	Joan Martínez Obispo	\N	41016198E	\N	GENERAL	653554178	flamaire.nj@gmail.com	1	CG-41016198E	\N	2026-09-02 16:02:43.696	1.1	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
+cmy3ftby2000307jtuk67e2b5	cmy3ftbwr000007jtaiukh1x3	700 MILLES	700-milles	\N	\N	\N	\N	Barcelona	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-26 07:58:24.064	2026-12-25 20:22:50.763	2026-12-29 08:00:15.113	Barcelona	ES	08002	Barcelona	La Rambla, 12 -14.	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-25 20:22:50.723	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-26 07:58:25.423	{SERVICES}	2026-12-29 08:00:10.283
+cmtjw77e8000504lhhwhn6jkg	cmtjw77cw000004lhs9ec5r0g	ArteArual	artearual	Som una botiga de productes artesans, espelmes, wax melts, productes fets amb guix o resina al agua etc	Som una botiga de productes artesans, espelmes, wax melts, productes fets amb guix o resina al agua etc	Som una botiga de productes artesans, espelmes, wax melts, productes fets amb guix o resina al agua etc	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795291850/cangerard/stores/member-logo-artearual.png	Tordera	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-02 14:34:39.898	2026-09-02 09:27:19.04	2026-12-29 08:00:11.028	Tordera	ES	08490	Barcelona	Carrer La Manxa, 46	Calle la Manxa, 46	Urbanització Tordera Park	Tordera	ES	08490	Barcelona	ES	\N	Laura López Soriano	\N	38813699A	\N	GENERAL	628232883	aartearual@gmail.com	1	CG-38813699A	\N	2026-11-05 12:44:43.451	1.5	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-11-05 12:44:43.451	\N	\N	WEBSITE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:15:33.62	{PRODUCTS}	2026-12-29 08:00:10.283
+cmtkewiz9000504jz1exe4wtw	cmtkewixl000004jz2e7qwpti	Jo-Joia	jo-joia	Joieria artesanal	Joieria artesanal	Joieria artesanal	\N	L'Ametlla de Mar	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-04 07:41:50.764	2026-09-02 18:10:53.529	2026-12-29 08:00:11.328	L'Ametlla de Mar	ES	43860	Tarragona	Carrer Sant Joan 25	Carrer Candela 9	\N	L'Ametlla de Mar	ES	43860	Tarragona	ES	\N	Gisela Fernández Daude	\N	47907321T	\N	GENERAL	+34648925843	gfdaude@gmail.com	1	CG-47907321T	\N	2026-09-20 16:51:36.486	1.3	2026-10-23 00:00:00	2026-11-08 00:00:00	f	t	t	t	2026-09-20 16:52:37.54	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
 cmu5df56z000504jsvxlxuzav	cmu5df55n000004jss16v4a68	Afuera	afuera	Afuera és un projecte inspirat en la naturalesa a través de prints / postales i llibretes fetes a mà!	Afuera és un projecte inspirat en la naturalesa a través de prints / postales i llibretes fetes a mà!	Afuera és un projecte inspirat en la naturalesa a través de prints / postales i llibretes fetes a mà!	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795461667/cangerard/stores/member-logo-afuera.png	Corbera de Llobregat	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-18 12:57:40.295	2026-09-17 10:12:32.603	2026-11-23 19:21:08.228	Corbera de Llobregat	ES	08757	Barcelona	Carrer Esglèsia	Carrer Esglèsia 7B	\N	Corbera de Llobregat	ES	08757	Barcelona	ES	6ab270100c7b7cf4ce03aa65	Maria Paola Ciani	\N	Y5379760M	\N	GENERAL	677210694	pao.ciani@gmail.com	1	CG-Y5379760M	\N	2026-09-22 11:30:46.406	1.3	\N	\N	f	f	f	t	2026-09-22 11:32:14.251	\N	t	2026-09-27 20:12:51.2	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-19 15:19:42.046	\N	\N	WHATSAPP	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:15:22.462	{PRODUCTS}	\N
 cmwql4hkn000308l8lcd344lz	cmwql4hiv000008l8f6ng7zv6	El Llimonet de Can Planet	el-llimonet-de-can-planet	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795277426/cangerard/stores/member-logo-el-llimonet-de-can-planet.png	Tossa de mar	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-21 16:12:22.391	2026-11-21 15:50:46.711	2026-11-21 16:12:36.506	Tossa de mar	ES	17320	Girona	La Guàrdia 21	\N	\N	\N	ES	\N	\N	ES	6b01bf156f8031c25c054935	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-21 15:50:46.681	2.0	\N	\N	t	t	f	f	\N	cus_Vfbn9VXaZmNenV	f	\N	\N	ACTIVE	YEARLY	sub_1UeGdxGrwsKLqRAQa2zN0VFM	12.00	\N	2027-11-21 15:55:26	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:12:36.498	{PRODUCTS}	\N
 cmu48zg1j000804latnnz8suj	cmu48zg0a000304labnrvves6	Tierra y Tinta	tierra-y-tinta	Botiga online de packs regals, elaborats al nostre propi taller. Creem peces originals combinant disseny, artesania i creativitat.	Botiga online de packs regals, elaborats al nostre propi taller. Creem peces originals combinant disseny, artesania i creativitat.	Botiga online de packs regals, elaborats al nostre propi taller. Creem peces originals combinant disseny, artesania i creativitat.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207473/cangerard/stores/member-logo-tierra-y-tinta.png	Riells i Viabrea	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-16 15:36:57.689	2026-09-16 15:20:35.53	2026-12-03 14:28:57.072	Riells i Viabrea	ES	17404	Girona	Torrent 7	Torrent 7	\N	Riells i Viabrea	ES	17404	Girona	ES	\N	Begonia Franco Garcia	\N	40346667K	\N	GENERAL	616710209	onix87@gmail.com	1	CG-40346667K	\N	2026-09-28 15:50:24.938	1.3	\N	\N	f	f	t	t	2026-09-28 15:51:20.781	\N	t	2026-09-29 18:10:12.236	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-09-30 16:12:41.709	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-03 14:28:57.066	{PRODUCTS}	\N
@@ -885,19 +887,19 @@ cmu17ltw7000504l191l8596j	cmu17ltv4000004l1amj70xoa	Brucart Joies	brucart-joies	
 cmx2a88z7000508l84oosijfx	cmx2a88y2000208l8vyju60lz	Ksumai	ksumai	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796028427/cangerard/stores/member-logo-ksumai.png	Sant Medir	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-30 06:26:36.856	2026-11-29 20:19:00.554	2026-11-30 08:47:09.377	Sant Medir	ES	17199	Girona	Can Joan Gros	\N	\N	\N	ES	\N	\N	ES	6b0c8ad518678e90d60fc050	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-29 20:19:00.53	2.0	\N	\N	t	t	f	f	\N	cus_VifxBSiL5GtUSI	f	\N	\N	ACTIVE	YEARLY	sub_1UhEhYGrwsKLqRAQlwCE2R1X	12.00	\N	2027-11-29 20:27:15	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-30 06:26:43.557	{PRODUCTS}	\N
 cmu6v773m000504ib9freseq1	cmu6v772j000004ib9q436ofn	Silvestrem	silvestrem	Productes artesans d'estampació botànica i tints naturals en teles de seda, cotó, lli... I ceràmica. Tallers a diferentes poblacions, Ajuntaments, particulars...	Productes artesans d'estampació botànica i tints naturals en teles de seda, cotó, lli... I ceràmica. Tallers a diferentes poblacions, Ajuntaments, particulars...	Productes artesans d'estampació botànica i tints naturals en teles de seda, cotó, lli... I ceràmica. Tallers a diferentes poblacions, Ajuntaments, particulars...	\N	El Masnou	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-18 12:57:48.105	2026-09-18 11:18:01.099	2026-12-02 07:46:43.808	El Masnou	ES	08320	Barcelona	Carrer Esperança, 6	Carrer Esperança	6	El Masnou	ES	08320	Barcelona	ES	\N	Eva Ribas Teixidó	\N	38092821Z	\N	GENERAL	665614998	evaribasteixido@gmail.com	1	CG-38092821Z	\N	2026-09-28 10:16:52.626	1.3	\N	\N	f	t	f	f	\N	\N	t	2026-09-27 21:24:59.546	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	\N
 cmx561mjx000307jyu2ebehh6	cmx561mhq000007jyxenktgnc	EL MEU TALLER	el-meu-taller	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796197390/cangerard/stores/member-logo-el-meu-taller.png	Torredembarra	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-01 20:57:16.019	2026-12-01 20:45:11.582	2026-12-02 08:02:00.31	Torredembarra	ES	43830	Tarragona	Carrer De La GardÈnia 13c	\N	\N	\N	ES	\N	\N	ES	6b0f32f5fa1fa19663086f41	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-01 20:45:11.553	2.0	\N	\N	t	t	f	f	\N	cus_VjQnUj6bbO3eXs	f	\N	\N	ACTIVE	YEARLY	sub_1UhxzpGrwsKLqRAQ7PjHnJYh	12.00	\N	2027-12-01 20:49:06	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-01 20:57:25.232	{PRODUCTS}	\N
-cmu5517le000504jmk7cddism	cmu5517jw000004jmpv4t4bnk	Fusartstyle	fusartstyle	Petita produccio exclusiva i unica d,elements decoratius i funcionals en fusta i epoxi	Petita produccio exclusiva i unica d,elements decoratius i funcionals en fusta i epoxi	Petita produccio exclusiva i unica d,elements decoratius i funcionals en fusta i epoxi	\N	La selva	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-17 07:43:03.77	2026-09-17 06:17:45.597	2026-12-22 08:00:11.997	Blanes	ES	17300	Girona	Mas alberti 95	Mas alberti 95	\N	Blanes	ES	17300	Girona	ES	\N	Pere mateu mendez	\N	43672820Y	\N	GENERAL	626316436	fusartstyle@gmail.com	1	CG-43672820Y	\N	2026-09-17 06:17:45.56	1.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-22 08:00:10.176
+cmu5517le000504jmk7cddism	cmu5517jw000004jmpv4t4bnk	Fusartstyle	fusartstyle	Petita produccio exclusiva i unica d,elements decoratius i funcionals en fusta i epoxi	Petita produccio exclusiva i unica d,elements decoratius i funcionals en fusta i epoxi	Petita produccio exclusiva i unica d,elements decoratius i funcionals en fusta i epoxi	\N	La selva	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-17 07:43:03.77	2026-09-17 06:17:45.597	2026-12-29 08:00:11.792	Blanes	ES	17300	Girona	Mas alberti 95	Mas alberti 95	\N	Blanes	ES	17300	Girona	ES	\N	Pere mateu mendez	\N	43672820Y	\N	GENERAL	626316436	fusartstyle@gmail.com	1	CG-43672820Y	\N	2026-09-17 06:17:45.56	1.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
 cmtttwq1d000504joleuz8k9q	cmtttwq06000004jobkoxhya1	Aromik	aromik	Elaborem infusions des del principi, cultivem, assequem, envasem i distribuim tots els nostres productes, oferint una qualitat diferencial.	Elaborem infusions des del principi, cultivem, assequem, envasem i distribuim tots els nostres productes, oferint una qualitat diferencial.	Elaborem infusions des del principi, cultivem, assequem, envasem i distribuim tots els nostres productes, oferint una qualitat diferencial.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207459/cangerard/stores/member-logo-aromik.png	Maresme	APPROVED	\N	10.00	acct_1UJVADGw1HGgHyvB	t	t	t	t	2026-09-09 09:42:47.953	2026-09-09 08:20:52.518	2026-11-21 16:12:53.808	SANT ISCLE DE VALLALTA	ES	08359	Barcelona	Disseminat Can cucas s/n	Disseminat Can cucas s/n	\N	SANT ISCLE DE VALLALTA	ES	08359	Barcelona	ES	6ab0c3091d95ad49e0040ae2	Maria Puig Garrell	ES · CAIXABANK, S.A. ··9658	41009926Y	\N	GENERAL	646241666	puigmariag@gmail.com	3	CG-41009926Y	25.003357/B	2026-09-21 07:12:03.404	1.3	\N	\N	f	f	t	t	2026-09-20 13:34:21.704	\N	t	2026-09-27 20:12:59.518	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:12:53.801	{PRODUCTS}	\N
 cmszywj3r000504k3hsrpz7a0	cmszywj2d000004k34uij63g2	ÀCre, d'Àrea Creativa	acre-d-area-creativa	ÀCre és una empresa que elabora de manera artesanal peces i complements de roba com bolsos, necessers, fundes, estoigs, ...Tots ells estan fets a mà, amb materials de proximitat .	ÀCre es una empresa que elabora de manera artesanal piezas y complementos de tela como bolsos, neceseres, fundas, estuches, ...Todos ellos estan hechos a mano, con materiales de proximidad .	ÀCre és una empresa que elabora de manera artesanal peces i complements de roba com bolsos, necessers, fundes, estoigs, ...Tots ells estan fets a mà, amb materials de proximitat .	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207457/cangerard/stores/member-logo-acre-d-area-creativa.png	Premià de Dalt	APPROVED	\N	10.00	acct_1USIrWGUmdFFOdSf	t	t	t	t	2026-08-21 05:51:19.514	2026-08-19 10:47:36.325	2026-11-21 16:15:19.659	Premià de Dalt	ES	08338	Barcelona	Passatge de la Llançadora, 34	Passatge de la Llançadora, 34	\N	Premià de Dalt	ES	08338	Barcelona	ES	6abd2d0a55caff39190fc068	Lourdes Xivillé Solé	ES · CAIXABANK, S.A. ··0550	38824714R	\N	GENERAL	646883076	areacreativa.kits@gmail.com	3	CG-38824714R	\N	2026-11-03 16:19:47.854	1.5	\N	\N	f	t	t	t	2026-09-21 15:37:52.869	\N	t	2026-09-27 20:12:47.999	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-09-30 16:41:41.937	41000001	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:15:19.659	{PRODUCTS}	\N
 cmtt5e5ni000504jpg4lzgr78	cmtt5e5m4000004jp9o3k38sj	Alas de Mariposa	alas-de-mariposa	Som una petita asociació sense ánim de lucre que confecciona productes artesanals i solidaris per recaudar fons pel nostre refugi i per ajudar a altres petites associacions.	Som una petita asociació sense ánim de lucre que confecciona productes artesanals i solidaris per recaudar fons pel nostre refugi i per ajudar a altres petites associacions.	Som una petita asociació sense ánim de lucre que confecciona productes artesanals i solidaris per recaudar fons pel nostre refugi i per ajudar a altres petites associacions.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207458/cangerard/stores/member-logo-alas-de-mariposa.png	Llinars del Vallés	APPROVED	\N	10.00	acct_1ULppD2c32BYnw84	t	t	t	t	2026-09-09 05:25:38.882	2026-09-08 20:54:35.501	2026-11-21 16:43:13.023	Llinars del Vallés	ES	08450	Barcelona	Carrer de la Mare de Déu del Coll, 46	Carrer de la Mare de Déu del Coll 46	\N	Llinars del Vallés	ES	08450	Barcelona	ES	\N	Associació Alas de Mariposa	ES · BANCO SANTANDER S.A. ··5833	G19965243	\N	GENERAL	629352621	alasdemariposa.costura@gmail.com	1	CG-G19965243	\N	2026-11-21 16:43:13.011	2.0	\N	\N	f	t	t	t	2026-10-01 19:38:00.861	\N	t	2026-09-27 20:12:56.402	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-01 19:37:42.239	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:15:26.049	{PRODUCTS}	\N
 cmx1wbo25000308jn6keh9xza	cmx1wbo0c000008jnym5znmm0	Lluna d’Agost	lluna-d-agost	Marca catalana d'elaboració de complements i accesoris tèxtils. Disseny i confecció de productes fets a mà. Apostem per a l'originalitat de les nostres teles, majoritàriament de cotó,  i la cura dels petits detalls, oferint productes pràctics, amb peces que combinen la funcionalitat amb la personalitat dels nostres clients. Donem valor al treball artesanal i a la producció local.	Marca catalana de elaboración de complementos y accesorios textiles. Diseño y confección de productos hechos a mano. Apostamos por la originalidad de nuestras telas, mayormente de algodón, y el cuidado de los pequeños detalles, ofreciendo productos prácticos, con piezas que combinan la funcionalidad con la personalidad de nuestros clientes. Damos valor al trabajo artesanal y a la producción local.	A Catalan brand that creates textile accessories and add-ons. We design and craft handmade products, prioritizing unique fabrics—primarily cotton—and with close attention to the smallest details. Our practical pieces blend functionality with the distinct personality of each customer. We value artisanal hadmade and local production.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795967020/cangerard/stores/member-logo-lluna-d-agost.png	Palau-solità i Plegamans	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-29 15:44:53.845	2026-11-29 13:49:45.42	2026-11-30 08:44:39.351	Palau-solità i Plegamans	ES	08184	Barcelona	Ma Jesus Frances Bravo, 31	\N	\N	\N	ES	\N	\N	ES	6b0c2e0a1510368a1801f626	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-29 13:49:45.385	2.0	\N	\N	t	t	f	f	2026-11-30 08:44:39.344	cus_ViZdyGimaOaNTu	f	\N	\N	ACTIVE	YEARLY	sub_1Uh8WQGrwsKLqRAQyl9YkXJp	12.00	\N	2027-11-29 13:51:08	f	\N	\N	\N	\N	\N	\N	\N	WHATSAPP	{}	EVERYWHERE	{}	WORLDWIDE	SHOWCASE	2026-11-29 15:44:56.469	{PRODUCTS}	\N
 cmww3xj6w000308jvj7qi0vdl	cmww3xj5u000008jv5tbva4pn	Ferro Forjat 97	ferro-forjat-97	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795624213/cangerard/stores/member-logo-ferro-forjat-97.png	Garriguella	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-25 12:54:45.354	2026-11-25 12:36:05.826	2026-11-25 16:50:13.26	Garriguella	ES	17780	Girona	Verge del Camp, 7	\N	\N	\N	ES	\N	\N	ES	6b06fc762b26f9bec302e84a	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-25 12:36:05.796	2.0	\N	\N	t	t	f	f	\N	cus_Vh618MupvPpsuT	f	\N	\N	ACTIVE	YEARLY	sub_1UfhyXGrwsKLqRAQyPlkJVo9	12.00	\N	2027-11-25 15:18:12	f	\N	\N	\N	\N	\N	\N	\N	WHATSAPP	{}	\N	{}	\N	SHOWCASE	2026-11-25 16:50:13.253	{PRODUCTS}	\N
-cmy430scz000308kwab7wlnuc	cmy430sb0000008kwen84aqfb	All Ship 2006	all-ship-2006	\N	\N	\N	\N	Castelldefels	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-26 07:57:57.943	2026-12-26 07:12:29.772	2026-12-26 07:57:59.27	Castelldefels	ES	08860	Barcelona	Port Ginesta, local 707	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-26 07:12:29.736	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-26 07:57:59.265	{SERVICES}	\N
+cmy430scz000308kwab7wlnuc	cmy430sb0000008kwen84aqfb	All Ship 2006	all-ship-2006	\N	\N	\N	\N	Castelldefels	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-26 07:57:57.943	2026-12-26 07:12:29.772	2026-12-29 08:00:15.262	Castelldefels	ES	08860	Barcelona	Port Ginesta, local 707	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-26 07:12:29.736	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-26 07:57:59.265	{SERVICES}	2026-12-29 08:00:10.283
 cmu74eks0000504jzncojsx3w	cmu74ekqi000004jzuoqaiw43	DAMUNE	damune	Aquí podeu trobar productes gourmet d'alta qualitat, acuradament seleccionats en origen de diferents parts del món: safrà, pebre, sal, pebres, sucre i altres espècies.	Aquí encontrará una amplia variedad de azafranes, pimientas, sales, chiles y otras especias premium de diversos orígenes, cuidadosamente seleccionados y presentados.	Here you can find high quality gourmet products carefully selected in origin from different parts of the world: saffron, pepper, salt, chili peppers, sugar and other spices.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795461669/cangerard/stores/member-logo-damune.png	Barcelona	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-19 07:09:16.261	2026-09-18 15:35:41.946	2026-11-23 19:21:09.55	Barcelona	ES	08028	Barcelona	Miquel Angel, 100, local 6	Provenza, 257	Entlo C	Barcelona	ES	08008	Barcelona	ES	\N	DAMUNE SL	\N	B66544396	\N	GENERAL	933606027	info@damune.com	1	CG-B66544396	40.075705/B	2026-09-21 17:01:34.781	1.3	\N	\N	f	t	f	t	2026-09-21 17:02:06.508	\N	t	2026-09-27 21:26:00.445	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-01 16:30:41.591	\N	\N	PHONE	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:03.404	{PRODUCTS}	\N
 cmtuipd97000504ih65dt77q5	cmtuipd7j000004iha92xkfut	Brau Snacks	brau-snacks	Snacks naturals per a gossos assecats lentament a baixa temperatura, sense additius ni farciments, per cuidar dents, digestió, pell i articulacions.	Snacks naturals per a gossos assecats lentament a baixa temperatura, sense additius ni farciments, per cuidar dents, digestió, pell i articulacions.	Snacks naturals per a gossos assecats lentament a baixa temperatura, sense additius ni farciments, per cuidar dents, digestió, pell i articulacions.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207461/cangerard/stores/member-logo-brau-snacks.png	Igualada	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-10 06:35:51.465	2026-09-09 19:54:59.743	2026-11-21 16:19:31.122	Igualada	ES	08700	Barcelona	Carrer del Paradís, 3	Calle Paisos Baixos, 13	\N	Igualada	ES	08700	Barcelona	ES	\N	MAXTON TRADING S.L	\N	B63639363	\N	GENERAL	633380307	tplancina@gmail.com	1	CG-B63639363	\N	2026-10-07 10:14:24.037	1.3	\N	\N	f	t	t	t	2026-09-20 13:35:04.723	\N	t	2026-09-27 20:13:23.616	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-07 10:14:24.037	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:19:31.121	{PRODUCTS}	\N
 cmvb37nm5000606k04r27atac	cmvb37nk5000006k0tab1hw85	Trufats	trufats	Venda de productes alimentaris amb tòfona i tòfona de temporada.	Venta de productos alimentarios con trufa y trufa de temporada.	Sale of truffle-based food products and truffles.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1794580779/cangerard/stores/l8zih1wggsxbihrcerso.webp	Sant Jordi de Cercs	APPROVED	\N	10.00	\N	f	f	f	f	2026-10-16 17:11:29.206	2026-10-16 14:53:06.437	2026-11-27 13:04:26.455	Sant Jordi de Cercs	ES	08698	BARCELONA	Camí de Sant Jordi,91	Camí de Sant Jordi, 91	Camid de sant jordi, 91	Sant Jordi de Cercs	ES	08698	BARCELONA	ES	6ad64ad2eb1309bb5b05c146	Anna Bosch Palomino	\N	39373273X	\N	GENERAL	636838384	aboschpalomino@hotmail.com	1	CG-39373273X	16.04886/CAT	2026-11-13 13:29:14.003	1.5	\N	\N	f	t	f	f	2026-11-13 13:49:18.871	\N	t	2026-10-20 06:33:27.757	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-16 14:53:06.355	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1794580724/cangerard/stores/cvx6uedssreoqzb7pokf.webp	WHATSAPP	{}	EVERYWHERE	{}	NONE	SHOWCASE	2026-11-21 16:17:26.462	{PRODUCTS}	\N
 cmx33aqbf000408lbw4oufmim	cmx33aqa2000108lbkxxhwobj	Lilith Joies	lilith-joies	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796041610/cangerard/stores/member-logo-lilith-joies.png	Sant Pol de Mar	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-30 12:00:28.685	2026-11-30 09:52:45.194	2026-11-30 13:49:09.035	Sant Pol de Mar	ES	08395	Barcelona	Carrer Onze de Setembre, 16	\N	\N	\N	ES	\N	\N	ES	6b0d7ed32ded66d800062d2c	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-30 09:52:45.155	2.0	\N	\N	t	t	f	f	\N	cus_ViworBS9ll6NSa	f	\N	\N	ACTIVE	YEARLY	sub_1UhUx1GrwsKLqRAQHkPaaKxb	12.00	\N	2027-11-30 13:48:33	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-30 12:00:30.897	{PRODUCTS}	\N
 cmschno2s000504i9u18et026	cmschno1p000004i9bggg2mhw	Clos de Basella	clos-de-basella	A Clos de Basella treballem la terra amb respecte i passió, convençuts que la vinya forma part d’un ecosistema viu i equilibrat. Som un celler ecològic certificat des del 2007 i seguim principis biodinàmics per crear vins que neixen en harmonia amb la natura. \r\n \r\nLa sostenibilitat és el nostre compromís de futur: elaborar vins d’alta qualitat cuidant els recursos que donaran vida a les generacions que vindran.	A Clos de Basella treballem la terra amb respecte i passió, convençuts que la vinya forma part d’un ecosistema viu i equilibrat. Som un celler ecològic certificat des del 2007 i seguim principis biodinàmics per crear vins que neixen en harmonia amb la natura. \r\n \r\nLa sostenibilitat és el nostre compromís de futur: elaborar vins d’alta qualitat cuidant els recursos que donaran vida a les generacions que vindran.	A Clos de Basella treballem la terra amb respecte i passió, convençuts que la vinya forma part d’un ecosistema viu i equilibrat. Som un celler ecològic certificat des del 2007 i seguim principis biodinàmics per crear vins que neixen en harmonia amb la natura. \r\n \r\nLa sostenibilitat és el nostre compromís de futur: elaborar vins d’alta qualitat cuidant els recursos que donaran vida a les generacions que vindran.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207464/cangerard/stores/member-logo-clos-de-basella.png	Siurana	APPROVED	\N	10.00	\N	f	f	f	f	2026-08-05 04:25:23.831	2026-08-03 00:26:07.357	2026-12-15 07:24:43.965	Siurana	ES	17469	Girona	Camí de Sant Miquel amb Ctra San Tomàs de Fluvià | d	CAMI DE SANT MIQUEL AMB CRTA S TOMAS FLUVIA, S/N	\N	SIURANA	ES	17469	GIRONA	ES	6a75efa67239fb12d5001ce8	CLOS DE BASELLA SL	\N	B17767245	\N	GENERAL	680717134	info@closdebasella.com	1	CG-B17767245	\N	2026-11-11 10:45:47.088	1.5	\N	\N	f	t	f	f	\N	\N	t	2026-09-27 20:13:28.25	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-16 12:51:03.725	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:04.806	{PRODUCTS,SERVICES}	\N
-cmxwf9rmn000308l305yd5jtm	cmxwf9rln000008l36e7wk2sj	Neu de cotó	neu-de-coto	\N	\N	\N	\N	Montferrer	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-21 06:40:00.619	2026-12-20 22:33:14.747	2026-12-21 06:40:00.627	Montferrer	ES	25711	Lleida	Carrer La Llau 7	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-20 22:33:14.72	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	\N
+cmxwf9rmn000308l305yd5jtm	cmxwf9rln000008l36e7wk2sj	Neu de cotó	neu-de-coto	\N	\N	\N	\N	Montferrer	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-21 06:40:00.619	2026-12-20 22:33:14.747	2026-12-29 08:00:13.683	Montferrer	ES	25711	Lleida	Carrer La Llau 7	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-20 22:33:14.72	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
 cmy45dipk000308jwj7s3vhcc	cmy45dior000008jw9msvo5va	NIMBEX EUROPA SL	nimbex-europa-sl	\N	\N	\N	\N	Mataró	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-26 08:29:33.571	2026-12-26 08:18:23.067	2026-12-27 09:16:09.124	Mataró	ES	08302	Barcelona	Carretera de Barcelona 34	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-26 08:18:23.034	2.3	\N	\N	f	t	f	f	\N	cus_VszXcYVe76mSOn	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-26 08:29:40.888	{SERVICES}	\N
 cmwtjno6o000507jk2tmtlq1k	cmwtjno57000207jks99qdzkv	Montes del Quindío	montes-del-quindio	De la nostra finca familiar al teu cafè de cada dia ☕\r\n\r\nA Montes del Quindío portem l’autèntic sabor de Colòmbia fins a casa teva. El nostre cafè 100% aràbica prové d’una finca familiar al Quindío, Colòmbia, on el cultiu i la cura del cafè formen part d’una tradició, una història i una passió que es transmeten de generació en generació.\r\n\r\nSeleccionem un cafè que conserva l’essència de la seva terra, amb un aroma, sabor i qualitat que fan de cada tassa un moment especial.\r\n\r\nMés que cafè, compartim les nostres arrels, la nostra família i l’amor per la terra.	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795461670/cangerard/stores/member-logo-montes-del-quindio.png	Agullana	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-23 18:32:28.041	2026-11-23 17:33:01.051	2026-11-23 22:25:14.099	Agullana	ES	17707	Girona	Concordia 26	\N	\N	\N	ES	\N	\N	ES	6b0479e0b3ff5cbce10b18dc	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-23 17:33:01.02	2.0	\N	\N	t	t	f	f	2026-11-23 22:25:14.087	cus_VgNt3wxZQbx8Gp	f	\N	\N	ACTIVE	YEARLY	sub_1Uf1BHGrwsKLqRAQxJ5G5oIJ	12.00	\N	2027-11-23 17:36:17	f	\N	\N	\N	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795471534/cangerard/stores/cq3ifyfwwmzqjbui9skp.png	WHATSAPP	{}	EVERYWHERE	{}	WORLDWIDE	SHOWCASE	2026-11-23 18:32:35.877	{PRODUCTS}	\N
 cmqmvftzu000504jxy963ldl9	cmqmvftz6000304jxm441kpeg	Granja Cervesera Lo Vilot	granja-cervesera-lo-vilot	A la granja cervesera Lo Vilot fem cervesa artesana ecològica de granja, amb ingredients ecològics que produïm nosaltres mateixes, temps i passió.\r\n\r\nCada ampolla és una petita obra d’art que garanteix la seva qualitat, terrer, sabor i autenticitat.\r\n\r\nSi vols una cervesa honesta, amb caràcter i amb ingredients d’aquí, tria Lo Vilot.	A la granja cervesera Lo Vilot fem cervesa artesana ecològica de granja, amb ingredients ecològics que produïm nosaltres mateixes, temps i passió.\r\n\r\nCada ampolla és una petita obra d’art que garanteix la seva qualitat, terrer, sabor i autenticitat.\r\n\r\nSi vols una cervesa honesta, amb caràcter i amb ingredients d’aquí, tria Lo Vilot.	A la granja cervesera Lo Vilot fem cervesa artesana ecològica de granja, amb ingredients ecològics que produïm nosaltres mateixes, temps i passió.\r\n\r\nCada ampolla és una petita obra d’art que garanteix la seva qualitat, terrer, sabor i autenticitat.\r\n\r\nSi vols una cervesa honesta, amb caràcter i amb ingredients d’aquí, tria Lo Vilot.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207465/cangerard/stores/member-logo-granja-cervesera-lo-vilot.png	Lleida	APPROVED	\N	10.00	\N	f	f	f	f	2026-06-23 09:58:52.991	2026-06-20 21:30:13.506	2026-11-21 16:17:08.259	Almacelles	ES	25100	Lleida	Carrer de Sant Josep, 19	Carrer de Sant Josep, 19	\N	Almacelles	ES	25100	Lleida	ES	6abd66efdc3ed15c530045c7	LO VILOT FARM BREWERY SCCL	\N	F25862491	\N	GENERAL	635409999	info@cervesalovilot.com	6	CG-F25862491	30.013192/L	2026-11-02 09:48:20.46	1.4	\N	\N	t	t	f	f	2026-09-28 21:46:54.45	\N	t	2026-09-27 20:06:21.613	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-01 07:40:45.649	41000005	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:08.258	{PRODUCTS}	\N
@@ -905,7 +907,7 @@ cmveacks3000808jwogg6z0kj	cmveackqg000208jw5rq9abbv	Komorebi artesanal	komorebi-
 cmx3hu0pk000507l8uur87y3v	cmx3hu0or000207l8zdob0fvn	Küru-küru	kuru-kuru	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796065954/cangerard/stores/member-logo-kuru-kuru.png	Santa Eulàlia de Ronçana	APPROVED	\N	10.00	\N	f	f	f	f	2026-11-30 17:00:07.294	2026-11-30 16:39:39.771	2026-11-30 19:12:35.149	Santa Eulàlia de Ronçana	ES	08187	Barcelona	Guifré el Pilós, 8	\N	\N	\N	ES	\N	\N	ES	6b0dc289994648552b0ed9e1	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-11-30 16:39:39.74	2.0	\N	\N	t	t	f	f	\N	cus_Vj1SNfxus2mrbK	f	\N	\N	ACTIVE	YEARLY	sub_1UhZSaGrwsKLqRAQ0gWkMupk	12.00	\N	2027-11-30 18:36:59	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-30 17:00:14.105	{PRODUCTS}	\N
 cmutnkcio000604l30ke9ahad	cmutnkcgo000004l3j9e55tuy	Dido cosmètica natural	dido-cosmetica-natural-marta-tobarra-salas	Som un obrador de cosmètica natural i elaborem sabons sòlids, xampús i acondicionador sòlids, espelmes de soja, manteca de karité artesanalment.	Somos un obrador de cosmética natural y elaboramos jabones sólidos, champús y acondicionador sólidos, velas de soja, manteca de karité artesanalmente.	We are a natural cosmetics workshop and we make solid soaps, solid shampoos and conditioners, soy candles, and shea butter by hand.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207464/cangerard/stores/member-logo-dido-cosmetica-natural-marta-tobarra-salas.png	Montferri	APPROVED	\N	10.00	acct_1UMn5OGXhiEIWScr	t	t	t	t	2026-10-04 12:56:53.399	2026-10-04 10:02:59.736	2026-11-21 16:17:05.946	Montferri	ES	43812	Tarragona	Ermita,2	Ermita,2	\N	Montferri	ES	43812	Tarragona	ES	6ad4cebe3622c564cf0c36e8	Marta Tobarra	ES · CAJAMAR CAJA RURAL, SOCIEDAD COOPERATIVA DE CREDITO ··3943	52209245G	\N	GENERAL	670010371	tobarra11@gmail.com	1	CG-52209245G	\N	2026-11-03 16:59:49.767	1.5	\N	\N	f	t	f	f	\N	cus_VNXjnEcgAHDZF1	t	2026-11-04 14:37:22.265	ADMIN	CANCELED	YEARLY	sub_1UMmiWGrwsKLqRAQpJIsGePA	60.00	2026-10-18 10:31:58	2027-10-18 10:31:58	f	2026-11-04 14:37:22	2026-11-04 14:38:52	2026-10-04 10:31:58	1.0	2026-10-04 10:02:59.71	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:05.945	{PRODUCTS}	\N
 cmufpbpez000504jvim1xuoet	cmufpbpdm000004jvs1hd5r8y	Espelmes Suni	espelmes-suni	Fabricants d'Espelmes energètiques treballades amb energies i minerals. Les nostres espelmes són artesanes i naturals, d'estearina vegetal i espelmes de mel.	Fabricants d'Espelmes energètiques treballades amb energies i minerals. Les nostres espelmes són artesanes i naturals, d'estearina vegetal i espelmes de mel.	Fabricants d'Espelmes energètiques treballades amb energies i minerals. Les nostres espelmes són artesanes i naturals, d'estearina vegetal i espelmes de mel.	\N	Osona	APPROVED	\N	10.00	acct_1UKhxqGuBXcTWaqa	t	t	t	t	2026-09-25 04:58:49.597	2026-09-24 15:43:29.338	2026-11-21 16:17:07.07	Sant Miquel de Balenyà	ES	08554	Osona	Ignasi Vilarrubia, num.30	Pompeu Fabra, 31	\N	Sant Miquel de Balenyà	ES	08554	Barcelona	ES	\N	Susana Alonso Coma	ES · BANCO DE SABADELL, S.A. ··5526	77303225H	\N	GENERAL	615939588	espelmessuni@gmail.com	1	CG-77303225H	\N	2026-09-24 15:43:29.314	1.3	\N	\N	f	t	f	f	2026-09-24 15:52:25.057	\N	t	2026-09-29 16:38:58.772	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	1.0	2026-10-01 05:10:32.42	\N	\N	WHATSAPP	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:07.069	{PRODUCTS}	\N
-cmxi5yxe7000608jy47p4ov02	cmxi5yxci000308jyyg51jyqq	Consulta mèdica Doctor Jordi	consulta-medica-doctor-jordi	\N	\N	\N	\N	Barcelona	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-11 07:09:03.068	2026-12-10 23:04:05.97	2026-12-22 08:00:13.212	Barcelona	ES	08007	Barcelona	Balmes 23 2n 1a B	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-10 23:04:05.929	2.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-11 07:09:20.389	{SERVICES}	2026-12-22 08:00:10.176
+cmxi5yxe7000608jy47p4ov02	cmxi5yxci000308jyyg51jyqq	Consulta mèdica Doctor Jordi	consulta-medica-doctor-jordi	\N	\N	\N	\N	Barcelona	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-11 07:09:03.068	2026-12-10 23:04:05.97	2026-12-29 08:00:12.941	Barcelona	ES	08007	Barcelona	Balmes 23 2n 1a B	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-10 23:04:05.929	2.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-11 07:09:20.389	{SERVICES}	2026-12-29 08:00:10.283
 cmvdeurhk000608jw49r1an3u	cmvdeurfu000008jw80l5kir4	Talabot Studio	talabot-studio	Talabot Studio va néixer buscant una resposta.\r\nUn arbre genealògic, un test d'ADN i un secret familiar guardat durant més de setanta anys van iniciar un viatge cap al passat, cap a les meves arrels i cap a aquells que van venir abans.\r\nD'aquesta recerca neix Talabot Studio, una marca creada a Barcelona on els records, els llocs i les petites històries es transformen en fragàncies per a la llar.\r\nCreem artesanalment espelmes aromàtiques, wax melts i altres peces que combinen disseny, emoció i sensibilitat olfactiva.	Talabot Studio nació buscando una respuesta.\r\nUn árbol genealógico, un test de ADN y un secreto familiar guardado durante más de setenta años dieron comienzo a un viaje hacia el pasado, hacia mis raíces y hacia quienes vinieron antes.\r\nDe esa búsqueda nace Talabot Studio, una marca creada en Barcelona donde los recuerdos, los lugares y las pequeñas historias se transforman en fragancias para el hogar.\r\nCreamos artesanalmente velas aromáticas, wax melts y otras piezas que combinan diseño, emoción y sensibilidad olfativa.	Talabot Studio was born from the search for an answer.\r\nA family tree, a DNA test and a family secret kept for over seventy years marked the beginning of a journey into the past, towards my roots and those who came before me.\r\nFrom this search, Talabot Studio was born — a brand created in Barcelona, where memories, places and little stories are transformed into home fragrances.\r\nWe handcraft scented candles, wax melts and other creations that bring together design, emotion and a thoughtful approach to scent.	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207472/cangerard/stores/member-logo-talabot-studio.png	Barcelona	APPROVED	\N	10.00	acct_1URnIWGacY0e1a8E	t	t	t	t	2026-10-18 06:47:48.475	2026-10-18 05:54:32.682	2026-11-21 16:17:23.84	Barcelona	ES	08011	Barcelona	carrer valencia 190 4o 3a	carrer valencia 190 4o 3a	carrer valencia 190 4o 3a	Barcelona	ES	08011	Barcelona	ES	\N	Agnès Pérez Pardo	ES · BANCO BILBAO VIZCAYA ARGENTARIA S.A. ··5042	46827603V	\N	GENERAL	626765487	info@talabotstudio.com	1	CG-46827603V	\N	2026-11-04 09:50:27.744	1.5	\N	\N	f	t	t	t	2026-10-18 05:59:02.257	cus_VSiWNa84j8Mhlz	t	2026-11-04 09:14:50.868	ADMIN	CANCELED	YEARLY	sub_1URn6HGrwsKLqRAQMizOqK35	60.00	2026-11-01 05:57:19	2027-11-01 05:57:19	f	2026-11-04 09:14:51	2026-11-04 14:00:20	2026-10-18 05:57:19	1.0	2026-10-18 05:54:32.655	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-11-21 16:17:23.831	{PRODUCTS}	\N
 cmu3ryyjw000504l5hlnyg2n6	cmu3ryyim000004l52dgivdic	Halcyon Home	halcyon-home	Productes per animals, plantes i persones	Productos para animales, plantas y personas	Productes for animals, plants and people	https://res.cloudinary.com/gerardcsaperas/image/upload/v1795207466/cangerard/stores/member-logo-halcyon-home.png	Taradell	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-16 07:38:15.514	2026-09-16 07:24:19.39	2026-11-20 20:59:34.686	Taradell	ES	08552	Barcelona	Carrer Treball, 19 - Polígon Industrial "El Vivet"	Carrer Treball, 19	Polígon Industrial El Vivet	Taradell	ES	08552	Barcelona	ES	\N	Juno Manufacturing S.L.	\N	B44728319	\N	GENERAL	938126964	info@halcyon-home.com	1	CG-B44728319	\N	2026-09-16 07:24:19.364	1.2	\N	\N	f	t	f	f	\N	\N	t	2026-09-27 20:13:32.589	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	\N
 cmx4wq6r2000308list5rabx5	cmx4wq6ow000008lir7wotiwp	Tuga Wear	tuga-wear	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1796161720/cangerard/stores/member-logo-tuga-wear.png	Igualada	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-01 20:55:46.583	2026-12-01 16:24:21.345	2026-12-01 21:48:41.257	Igualada	ES	08700	Barcelona	C/Grècia nº5	\N	\N	\N	ES	\N	\N	ES	6b0ef6121ff63c29380901f7	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-01 16:24:21.318	2.0	\N	\N	t	t	f	f	\N	cus_VjMalvvUr4rdKf	f	\N	\N	ACTIVE	YEARLY	sub_1UhtwQGrwsKLqRAQ0SkfgRaf	12.00	\N	2027-12-01 16:29:33	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-01 20:55:51.953	{PRODUCTS}	\N
@@ -13076,6 +13078,9 @@ cmy7hbut1000308jx6j3tnlch	cmy7hbuqg000008jxxjcxypew	BUYER_TERMS	t	Accepto les co
 cmy7hbut1000408jx6293v5iu	cmy7hbuqg000008jxxjcxypew	MARKETING_EMAIL	t	Vull rebre per correu les novetats de CATMercat (opcional). Me’n puc donar de baixa quan vulgui.	ca	2.136.166.103	2026-12-28 16:16:19.288
 cmy7neau5000208jkwomf555j	cmy7neas2000008jka2w9o4n9	PRIVACY_NOTICE	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	79.154.138.113	2026-12-28 19:06:11.091
 cmy7neau5000308jk4nvcva9y	cmy7neas2000008jka2w9o4n9	BUYER_TERMS	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	79.154.138.113	2026-12-28 19:06:11.091
+cmy8bmxbz000208l37g8vb9co	cmy8bmxat000008l3tgvv9kkw	PRIVACY_NOTICE	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	93.176.159.77	2026-12-29 06:24:44.309
+cmy8bmxbz000308l3q3j8947a	cmy8bmxat000008l3tgvv9kkw	BUYER_TERMS	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	93.176.159.77	2026-12-29 06:24:44.309
+cmy8bmxbz000408l3k3fbp6g3	cmy8bmxat000008l3tgvv9kkw	MARKETING_EMAIL	t	Vull rebre per correu les novetats de CATMercat (opcional). Me’n puc donar de baixa quan vulgui.	ca	93.176.159.77	2026-12-29 06:24:44.309
 \.
 
 
@@ -17451,7 +17456,7 @@ cmxdb5eur000708i4zk19wz5w	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName
 cmxkgmczy000207jw2yxwplyv	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Acabo de pagar 12 euros, això només és per subscriure's? Per poder vendre he de pagar 12 € més?", "name": "MAGP Salud y Relax", "excerpt": "Acabo de pagar 12 euros, això només és per subscriure's? Per poder vendre he de pagar 12 € més?", "subject": "Suscripció i venda", "fromEmail": "dulceria.marian@gmail.com"}	2026-12-12 15:13:27.658	2026-12-12 13:37:47.852	2026-12-12 13:37:47.854
 cmxwwnr5z000008kzeciurrip	cmxwf9rln000008l36e7wk2sj	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-21 06:40:00.834	2026-12-21 06:40:00.839
 cmxwwnwvd000108kzd9sqyabx	cmxwcqjlc000008lbenv21qud	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-21 06:40:08.233	2026-12-21 06:40:08.233
-cmy5l5xi2000008l61gklbeug	cmpu7a2oe0000l8t232dsj2jq	ADMIN_PHYSICAL_SHOP_ACTIVATED	{"city": "Castelldefels", "kind": "PROFESSIONAL", "sellerId": "cmy430scz000308kwab7wlnuc", "shopName": "All Ship 2006", "storeName": "All Ship 2006"}	\N	2026-12-27 08:28:09.046	2026-12-27 08:28:09.051
+cmy5l5xi2000008l61gklbeug	cmpu7a2oe0000l8t232dsj2jq	ADMIN_PHYSICAL_SHOP_ACTIVATED	{"city": "Castelldefels", "kind": "PROFESSIONAL", "sellerId": "cmy430scz000308kwab7wlnuc", "shopName": "All Ship 2006", "storeName": "All Ship 2006"}	2026-12-29 08:13:21.773	2026-12-27 08:28:09.046	2026-12-27 08:28:09.051
 cmsf6qv8x00020akklr8aif01	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "iamassa"}	2026-08-05 04:55:38.623	\N	2026-08-04 21:43:59.409
 cmshq0ag1000404i2oxynfkns	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Sonia Manzanares Bosch", "email": "soniamanbo@gmail.com"}	2026-08-07 01:59:01.057	\N	2026-08-06 16:18:44.065
 cmsq2qfj3000704jobx6czdk2	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Aplom sl"}	2026-08-12 23:26:49.003	\N	2026-08-12 12:37:08.511
@@ -17502,7 +17507,7 @@ cmu027kko000804l41meffgr0	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeNam
 cmu3ryyrn000704l5z0knde1n	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Halcyon Home"}	2026-09-30 12:16:44.305	2026-09-16 07:24:19.713	2026-09-16 07:24:19.715
 cmur5h4ob001a04jwndyt5chd	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Aplom sl", "productTitle": "Pica de lavabo Incline de Dekton Grigio"}	2026-10-02 16:18:08.872	2026-10-02 16:01:04.234	2026-10-02 16:01:04.235
 cmur5zrby001x04jw74gb7s8f	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Aplom sl", "productTitle": "Pica de lavabo Incline de Dekton Sabbia"}	2026-10-02 16:18:08.872	2026-10-02 16:15:33.406	2026-10-02 16:15:33.406
-cmy5r3ei9000608lab341d3ub	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Ferreteria Decofer"}	\N	2026-12-27 11:14:08.815	2026-12-27 11:14:08.817
+cmy5r3ei9000608lab341d3ub	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Ferreteria Decofer"}	2026-12-29 08:13:21.773	2026-12-27 11:14:08.815	2026-12-27 11:14:08.817
 cmxdel11t000b08jj50evy8mg	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Tan Panxus"}	2026-12-08 08:47:45.036	2026-12-07 15:06:23.248	2026-12-07 15:06:23.249
 cmuocmira000504jt3vvrxpj6	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Somnis Brodats", "productTitle": "Penjoll amb paisatge brodat a mà"}	2026-09-30 17:37:12.3	2026-09-30 16:57:54.549	2026-09-30 16:57:54.55
 cmuoc7tns000c04jp1lerxhxg	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Tierra y Tinta", "productTitle": "Pack regal «Tragedias Medievales»"}	2026-09-30 17:37:13.222	2026-09-30 16:46:28.839	2026-09-30 16:46:28.84
@@ -17523,7 +17528,7 @@ cmt6sk2x0000404iiuxnznqvb	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Ele
 cmtmnafly00000agmpwy29r8e	cmtlpioz3000004l807h01wjs	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-09-04 07:41:11.677	2026-09-04 07:41:11.686
 cmur60sdv000m06nn6p40dhqg	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Aplom sl", "productTitle": "Pica de lavabo Incline de Dekton Somnia"}	2026-10-02 16:18:08.872	2026-10-02 16:16:21.42	2026-10-02 16:16:21.427
 cmur62sxu000m06nr80imc5ug	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Aplom sl", "productTitle": "Pica de lavabo Incline de Dekton Trilium"}	2026-10-02 16:18:08.872	2026-10-02 16:17:55.457	2026-10-02 16:17:55.458
-cmy5s3o0v000507l80ckuux66	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "MYSISTERCANDLES"}	\N	2026-12-27 11:42:20.765	2026-12-27 11:42:20.767
+cmy5s3o0v000507l80ckuux66	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "MYSISTERCANDLES"}	2026-12-29 08:13:21.773	2026-12-27 11:42:20.765	2026-12-27 11:42:20.767
 cmur6hek5000q04l8j1a4xqo8	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Aplom sl", "productTitle": "Plat de dutxa de Dekton Grigio"}	2026-10-02 16:34:39.716	2026-10-02 16:29:16.659	2026-10-02 16:29:16.661
 cmur6laeh001h04l8ty42yf4t	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Aplom sl", "productTitle": "Plat de dutxa de Dekton Laurent"}	2026-10-02 16:34:39.716	2026-10-02 16:32:17.897	2026-10-02 16:32:17.897
 cmu05ojif000404lajz3mm5za	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Brau Snacks", "productTitle": "Costelles de cérvol deshidratades per a gossos, mastegable natural 100% cérvol"}	2026-09-30 12:16:44.305	2026-09-13 18:37:03.301	2026-09-13 18:37:03.303
@@ -17546,10 +17551,10 @@ cmxdeqwfl000208jsno43zx8s	cmxdel0ut000608jjybvbdaiq	SELLER_SUBSCRIPTION_INVOICE	
 cmxwz0jza000k07l83wq05uns	cmxwcqjlc000008lbenv21qud	SELLER_SUBSCRIPTION_INVOICE	{"plan": "YEARLY", "total": 14.52, "invoiceNumber": "F260055"}	\N	2026-12-21 07:45:57.284	2026-12-21 07:45:57.286
 cmuoevneu000804l6xrxsq88r	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "NUR · atelier de velas"}	2026-10-01 04:06:02.361	2026-09-30 18:00:59.716	2026-09-30 18:00:59.718
 cmy5se7rv000008jy5liod3xm	cmsyw4ybz000004jmum7b9cce	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 24}	\N	2026-12-27 11:50:32.916	2026-12-27 11:50:32.923
-cmy5se7x3000108jy36vdzogy	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 24, "sellerId": "cmy5s3nu6000007l8wyekvlbq", "storeName": "MYSISTERCANDLES"}	\N	2026-12-27 11:50:33.109	2026-12-27 11:50:33.111
 cmsisu9oa000404lgdmwftl7s	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Judith Moya Paz", "email": "aryaju360@gmail.com"}	2026-08-07 14:47:01.995	\N	2026-08-07 10:25:48.154
 cmuof05ko000504jl9uwzwc2k	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Nonna Margot", "productTitle": "Mini Mediterrània"}	2026-10-01 04:06:02.361	2026-09-30 18:04:29.878	2026-09-30 18:04:29.88
 cmsqmh75t000404jw9q41s496	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Fernando Zambón", "email": "ferzambon@gmail.com"}	2026-08-12 23:26:49.003	\N	2026-08-12 21:49:50.081
+cmy5se7x3000108jy36vdzogy	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 24, "sellerId": "cmy5s3nu6000007l8wyekvlbq", "storeName": "MYSISTERCANDLES"}	2026-12-29 08:13:21.773	2026-12-27 11:50:33.109	2026-12-27 11:50:33.111
 cmur6bfpw002506lg4uzs84n9	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Aplom sl", "productTitle": "Plat de dutxa de Dekton Avorio"}	2026-10-02 16:34:39.716	2026-10-02 16:24:38.227	2026-10-02 16:24:38.228
 cmte6ueqk000104jq1lt1qxqt	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Hi do you want to acquire the domain name ngerard.com?", "name": "Jake", "excerpt": "Hi do you want to acquire the domain name ngerard.com?", "subject": "ngerard.com", "fromEmail": "k2za.unsworn423@passmail.com"}	2026-08-31 06:09:42.683	2026-08-29 09:38:40.794	2026-08-29 09:38:40.796
 cmsyujcn2000704l6i0x1wd6g	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Carla Andreu estètica"}	2026-08-31 06:10:41.643	\N	2026-08-18 15:57:36.83
@@ -17603,8 +17608,8 @@ cmu0syttj00000agmwby0053p	cmu08q82o000004lbsvv8htxc	SELLER_STATUS_CHANGED	{"stat
 cmxdhgh9o000108l7cs146603	cmpu7a2oe0000l8t232dsj2jq	ADMIN_PHYSICAL_SHOP_ACTIVATED	{"city": "Olot", "kind": "PROFESSIONAL", "sellerId": "cmxdel0vw000908jjhz7zky0q", "shopName": "Tan Panxus", "storeName": "Tan Panxus"}	2026-12-08 08:47:43.224	2026-12-07 16:26:49.835	2026-12-07 16:26:49.836
 cmxlxa66m000508jprlcdurg9	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Carmen Garicano", "email": "carmengaricano@gmail.com"}	2026-12-14 10:52:50.292	\N	2026-12-13 14:11:58.799
 cmxyeyoyf000908jjlinj3x6k	cmpy87vzd000004l1nekjm03g	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "PENDING", "priceNet": 12}	\N	2026-12-22 08:00:10.452	2026-12-22 08:00:10.455
-cmy5tg23l000508k12hcmn2bs	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Jaume Fuxet García", "email": "jaumefuxet@gmail.com"}	\N	\N	2026-12-27 12:19:58.497
 cmsj25f4s00000aj7u66jeoij	cmsiutxhk000004jodggt83b3	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-08-07 14:46:24.98	2026-08-07 14:46:24.988
+cmy5tg23l000508k12hcmn2bs	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Jaume Fuxet García", "email": "jaumefuxet@gmail.com"}	2026-12-29 08:13:21.773	\N	2026-12-27 12:19:58.497
 cmspsk800000404l5lomldgx6	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Domingo Vidal i Echauri", "email": "domvidalechauri@gmail.com"}	2026-08-12 23:26:49.003	\N	2026-08-12 07:52:22.656
 cmtfnjzyx000404l2xcb7fa26	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Sheila Artacho Vela", "email": "vela.sheila@gmail.com"}	2026-08-31 06:09:41.726	\N	2026-08-30 10:14:14.745
 cmsz4btl0000704jonap8vkch	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Bendhora Marxa Nòrdica"}	2026-08-31 06:10:41.643	\N	2026-08-18 20:31:41.7
@@ -17703,7 +17708,7 @@ cmttwu32u00000agmbtjg81ex	cmtttwq06000004jobkoxhya1	SELLER_STATUS_CHANGED	{"stat
 cmxm8ssdg000507l84lf3wd3n	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Emma Ribas Valls", "email": "emmaesther31@gmail.com"}	2026-12-14 10:52:50.292	\N	2026-12-13 19:34:23.14
 cmxm8z0cp000b07l8l101ybk5	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "NURIA MARTI GRAUPERA", "email": "rcastella63@gmail.com"}	2026-12-14 10:52:50.292	\N	2026-12-13 19:39:13.417
 cmxyf29xd000208l4hfhf251m	cmpu7a2oe0000l8t232dsj2jq	ADMIN_ACCOUNT_DELETED	{"role": "SELLER", "email": "info@debosc.com"}	2026-12-22 09:05:42.143	2026-12-22 08:02:57.6	2026-12-22 08:02:57.601
-cmy5vta9w000108jqgnwklhqx	cmpu7a2oe0000l8t232dsj2jq	ADMIN_ACCOUNT_DELETED	{"role": "SELLER", "email": "info@mysistercandles.com"}	\N	2026-12-27 13:26:14.85	2026-12-27 13:26:14.852
+cmy5vta9w000108jqgnwklhqx	cmpu7a2oe0000l8t232dsj2jq	ADMIN_ACCOUNT_DELETED	{"role": "SELLER", "email": "info@mysistercandles.com"}	2026-12-29 08:13:21.773	2026-12-27 13:26:14.85	2026-12-27 13:26:14.852
 cmsqrjcq5000f04l76xdxxm35	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Hericamps", "productTitle": "Enoturisme Ecològic a Celrà: Visita al celler i tast de vins, formatges i oli d'oliva"}	2026-08-31 06:10:41.643	\N	2026-08-13 00:11:28.685
 cmt0hotqt000404jrhztjdsjr	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Juan Jose Bellver Puig", "email": "jjpuig00@gmail.com"}	2026-08-31 06:10:41.643	\N	2026-08-19 19:33:29.621
 cmt7fcu23000104l3wfmvd27x	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "ÀCre, d'Àrea Creativa", "productTitle": "Bolso LU, rodones colors"}	2026-08-31 06:10:41.643	\N	2026-08-24 16:02:34.155
@@ -17942,17 +17947,17 @@ cmuk99lpc00000agm7pnzddfu	cmszywj2d000004k34uij63g2	SELLER_LIFETIME_FREE_GRANTED
 cmsn5jlpv000404l1up2vystt	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Gerard Santafe Porta", "email": "gsantafeporta@gmail.com"}	2026-08-11 23:49:52.624	\N	2026-08-10 11:32:30.259
 cmxmz0oal000008jvjv6613mm	cmxmxijwp000008l9a4gz9nqe	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-14 07:48:21.113	2026-12-14 07:48:21.117
 cmxzay04w000508jsbqrovkpl	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Tresoreria digital"}	2026-12-23 07:50:35.699	2026-12-22 22:55:25.997	2026-12-22 22:55:26
-cmy729gac000707le98bganwr	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "LOOM"}	\N	2026-12-28 09:14:33.009	2026-12-28 09:14:33.012
 cmy72ehuz000a07l6exy6635u	cmy729g1o000007lerfblquxu	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12}	\N	2026-12-28 09:18:28.33	2026-12-28 09:18:28.331
-cmy743osb000708lafyzlqvdk	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "LOOM", "productTitle": "Làmpada Industrial Mini M1"}	\N	2026-12-28 10:06:03.321	2026-12-28 10:06:03.323
 cmuk99w5x00030agmehajg92m	cmsiutxhk000004jodggt83b3	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Aymà"}	\N	2026-09-27 20:13:01.844	2026-09-27 20:13:01.845
 cmuk9ak1x000104jp288vgkoh	cmu3ryyim000004l52dgivdic	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Halcyon Home"}	\N	2026-09-27 20:13:32.804	2026-09-27 20:13:32.805
 cmt88bicb00000aj6r2ewvn8w	cmt76tztq000004jw5yct5po2	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	2026-08-25 07:54:03.32	2026-08-25 05:33:21.17	2026-08-25 05:33:21.179
 cmsuvpr32000404k7kiayd9n4	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Montserrat Llamas Palacio", "email": "llamas.montse@gmail.com"}	2026-08-31 06:10:41.643	\N	2026-08-15 21:19:30.398
 cmt1pjy9j000504lanjkkl8q4	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "ÀCre, d'Àrea Creativa", "productTitle": "TOTE bag lona cru ratlla granate"}	2026-08-31 06:10:41.643	\N	2026-08-20 16:01:25.303
 cmup37ff1001704kuqr08u64k	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Aplom sl", "productTitle": "Piques de lavabo grup 2"}	2026-10-01 05:45:53.789	2026-10-01 05:22:00.013	2026-10-01 05:22:00.013
+cmy729gac000707le98bganwr	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "LOOM"}	2026-12-29 08:13:21.773	2026-12-28 09:14:33.009	2026-12-28 09:14:33.012
 cmuk9aub500000agmkskw5qrj	cmsfp9jpr000504la2pkuvnqf	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Hericamps"}	\N	2026-09-27 20:13:46.088	2026-09-27 20:13:46.097
 cmupymru4000706p09czbyxhx	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Nuria Brixedo Gordillo", "email": "n_brixedo@hotmail.com"}	2026-10-02 06:00:12.411	\N	2026-10-01 20:01:44.044
+cmy743osb000708lafyzlqvdk	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "LOOM", "productTitle": "Làmpada Industrial Mini M1"}	2026-12-29 08:13:21.773	2026-12-28 10:06:03.321	2026-12-28 10:06:03.323
 cmukbvjhy000004lghsboxq0x	cmu3zvuoo000404jmp0tk5c9h	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Cafès Bofarull"}	\N	2026-09-27 21:25:51.09	2026-09-27 21:25:51.095
 cmukbvqwh00000agm85ey9pv0	cmu74ekqi000004jzuoqaiw43	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "DAMUNE"}	\N	2026-09-27 21:26:00.678	2026-09-27 21:26:00.689
 cmukbwkin00000agm4up6iig9	cmsq2qfg1000004jo7010ocrx	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Aplom sl"}	\N	2026-09-27 21:26:39.063	2026-09-27 21:26:39.071
@@ -17980,8 +17985,8 @@ cmuk99o7i00000agmebqp9m4f	cmu5df55n000004jss16v4a68	SELLER_LIFETIME_FREE_GRANTED
 cmspbwr4p000204lf7koob3sq	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Hericamps", "productTitle": "Vi Negre \\"A tort i a dret\\" - Garnatxa Negra"}	2026-08-12 23:26:49.003	\N	2026-08-12 00:06:13.849
 cmxn193is000208lfph2q6v30	cmxhclu7b000008jnd0ptur0o	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12}	\N	2026-12-14 08:50:53.329	2026-12-14 08:50:53.332
 cmxztfrrc000507l2b1k0k5jk	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "BCN fotomató"}	2026-12-23 07:50:35.699	2026-12-23 07:33:08.038	2026-12-23 07:33:08.04
-cmy72ehz9000c07l6nyieu3a0	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12, "sellerId": "cmy729g2y000307lelhqz36ni", "storeName": "LOOM"}	\N	2026-12-28 09:18:28.484	2026-12-28 09:18:28.485
 cmy72elnt000d07l6n8j1ury8	cmy729g1o000007lerfblquxu	SELLER_SUBSCRIPTION_INVOICE	{"plan": "YEARLY", "total": 14.52, "invoiceNumber": "F260060"}	\N	2026-12-28 09:18:33.255	2026-12-28 09:18:33.257
+cmy72ehz9000c07l6nyieu3a0	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12, "sellerId": "cmy729g2y000307lelhqz36ni", "storeName": "LOOM"}	2026-12-29 08:13:21.773	2026-12-28 09:18:28.484	2026-12-28 09:18:28.485
 cmuk99uj300020agm7ttfn5l4	cmtttwq06000004jobkoxhya1	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Aromik"}	\N	2026-09-27 20:12:59.727	2026-09-27 20:12:59.727
 cmsv0jjg800000akojcvr9a8x	cmssm8wse000004jq70hkfvom	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-08-15 23:34:38.634	2026-08-15 23:34:38.648
 cmuk9aahp000004jp07ktta84	cmsz4btgb000004joiaegtpw4	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Bendhora Marxa Nòrdica"}	\N	2026-09-27 20:13:20.408	2026-09-27 20:13:20.413
@@ -18043,7 +18048,7 @@ cmxf86l7l000508jnf5um8lc2	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Jen
 cmxn9v42l000108jm516m2bs3	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Buenas, soy Elba.\\r\\n\\r\\nTe escribo porque queremos publicar una noticia sobre CATMercat en nuestra red de periódicos digitales, más de 50.\\r\\n\\r\\nNo tienes que escribir nada: lo redactan nuestros periodistas, tú apruebas el texto y en 3 días está publicada. Garantizado.\\r\\n\\r\\nTe lo planteamos ahora porque hoy quienes deciden son Google y ChatGPT: cuando alguien busca lo que haces, son ellos los que eligen qué empresas ponen arriba y cuáles recomiendan, y lo eligen leyendo la prensa. Con los periódicos hablando de CATMercat, sales tú: arriba en Google y recomendado por ChatGPT. Y al final eso es lo que cuenta: que te encuentren cuando te buscan, que vean prensa y que te llamen a ti.\\r\\n\\r\\nTrabajamos con tarifas desde 99 euros, con garantía de devolución por resultados.\\r\\n\\r\\n¿Me dejas un teléfono? En 5 minutos te lo explico.\\r\\n\\r\\nUn saludo,\\r\\nElba\\r\\n\\r\\nPD: si prefieres que no te escriba más, dímelo y lo respeto.", "name": "Elba", "excerpt": "Buenas, soy Elba.\\r\\n\\r\\nTe escribo porque queremos publicar una noticia sobre CATMercat en nuestra red de periódicos digitales, más de 50.\\r\\n\\r\\nNo tienes que escribir nada: lo redactan nuestros periodistas, tú apruebas el texto y en 3 días está publicada. Garantizado.\\r\\n\\r\\nTe lo plante…", "subject": "Publicar una noticia sobre CATMercat", "fromEmail": "elba.santos@agencyprmadrid.com"}	2026-12-14 15:21:15.151	2026-12-14 12:51:57.402	2026-12-14 12:51:57.405
 cmxzup2hf000608l8mth0uesu	cmxzuav3t000008l8mj0mhbdg	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-23 08:08:21.458	2026-12-23 08:08:21.459
 cmxzuj1li000o07l2pa91c80h	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Garden Gaià"}	2026-12-23 08:15:21.482	2026-12-23 08:03:40.373	2026-12-23 08:03:40.374
-cmy74qrxc000807lel5t77gkn	cmpu7a2oe0000l8t232dsj2jq	ADMIN_PHYSICAL_SHOP_ACTIVATED	{"city": "Bagà", "kind": "PROFESSIONAL", "sellerId": "cmy729g2y000307lelhqz36ni", "shopName": "LOOM", "storeName": "LOOM"}	\N	2026-12-28 10:24:00.478	2026-12-28 10:24:00.48
+cmy74qrxc000807lel5t77gkn	cmpu7a2oe0000l8t232dsj2jq	ADMIN_PHYSICAL_SHOP_ACTIVATED	{"city": "Bagà", "kind": "PROFESSIONAL", "sellerId": "cmy729g2y000307lelhqz36ni", "shopName": "LOOM", "storeName": "LOOM"}	2026-12-29 08:13:21.773	2026-12-28 10:24:00.478	2026-12-28 10:24:00.48
 cmxf9z496000807jvoix9eyzh	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Pili Arnalda", "email": "parnalda@hotmail.com"}	2026-12-09 15:30:08.605	\N	2026-12-08 22:32:54.858
 cmxni4qrs000408liz6f7j2d5	cmxni3f4v000108l20zd0u0dj	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12}	\N	2026-12-14 16:43:23.655	2026-12-14 16:43:23.656
 cmxni3fdj000708l24rmkbx5g	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Antiga casa magi"}	2026-12-14 17:30:12.542	2026-12-14 16:42:22.229	2026-12-14 16:42:22.231
@@ -18051,7 +18056,7 @@ cmy01xsp6000408kz4436t7jq	cmy01qmfx000007k0timd5v81	SELLER_SUBSCRIPTION_STARTED	
 cmy01xwe0000608kza5ax8nk4	cmy01qmfx000007k0timd5v81	SELLER_SUBSCRIPTION_INVOICE	{"plan": "YEARLY", "total": 14.52, "invoiceNumber": "F260056"}	\N	2026-12-23 11:31:10.775	2026-12-23 11:31:10.776
 cmy01qmp3000507k0v74g1v7e	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "ASSESSORIA FISCAL CATALUNYA"}	2026-12-23 12:38:41.022	2026-12-23 11:25:31.621	2026-12-23 11:25:31.623
 cmy01xst6000508kzajh2uwrb	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12, "sellerId": "cmy01qmid000307k0df3wjpx2", "storeName": "ASSESSORIA FISCAL CATALUNYA"}	2026-12-23 12:38:41.022	2026-12-23 11:31:06.137	2026-12-23 11:31:06.138
-cmy7hbuvg000508jxjb0qxpqn	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Maria Presas", "email": "mariapresas@mailfence.com"}	\N	\N	2026-12-28 16:16:19.468
+cmy7hbuvg000508jxjb0qxpqn	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Maria Presas", "email": "mariapresas@mailfence.com"}	2026-12-29 08:13:21.773	\N	2026-12-28 16:16:19.468
 cmrsh4jov000604h1z4dpy2u8	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "BOTIGA DEMO"}	2026-08-01 01:37:25.704	\N	2026-07-20 00:15:51.727
 cmry5mq3c000604jpb42p8of8	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "TEST2 CANGERARD"}	2026-08-01 01:37:25.704	\N	2026-07-23 23:40:41.496
 cmry5ro58000604lah2ovyozi	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "TEST3 CANGERARD"}	2026-08-01 01:37:25.704	\N	2026-07-23 23:44:32.252
@@ -18068,7 +18073,7 @@ cmxnii2u2000008l6m403klnv	cmxni3f4v000108l20zd0u0dj	SELLER_STATUS_CHANGED	{"stat
 cmsg2r0bs000404jt6elt6b7d	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Núria Moncunill", "email": "nuria.moncu@yahoo.es"}	2026-08-05 13:09:16.749	\N	2026-08-05 12:39:53.704
 cmy043bvc000008ldaa5inrlv	cmy01qmfx000007k0timd5v81	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-23 12:31:23.348	2026-12-23 12:31:23.352
 cmspdq0yt000404l73osdzjdk	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Toni Cuminal", "email": "tonicuminal@gmail.com"}	2026-08-12 23:26:49.003	\N	2026-08-12 00:56:59.237
-cmy7neawn000408jkg6rlu4j4	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Lourdes Dinares Marcos", "email": "elektrak_02_lu@hotmail.com"}	\N	\N	2026-12-28 19:06:11.255
+cmy7neawn000408jkg6rlu4j4	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Lourdes Dinares Marcos", "email": "elektrak_02_lu@hotmail.com"}	2026-12-29 08:13:21.773	\N	2026-12-28 19:06:11.255
 cmt2odr7g00010aia8xweybds	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Bon dia, escric per fer varies consultes. Som una empresa catalana i els nostres productes han estat formulats per nosaltres desde fa bastants anys. Ara mateix ens els estan fabricant una empresa catalana amb laboratori i sala blanca, tots els productes estan registrats al portal europeu. Tenim Esprays, Gels de bany, Xampus i Crema base hidratant.\\r\\nL'altre cosa que no em queda clar és el tema d'etiquetat ja que les nostres etiquetes son en castellà.\\r\\nJa ens direu si aquests tipus de productes es podrien incloure a la vostra pàgina.\\r\\nDeixo la nostra web per si voleu donar un cop d'ull. www.vibracioicolor.cat\\r\\nSalutacions.", "name": "Eric Lopez Camprubi", "excerpt": "Bon dia, escric per fer varies consultes. Som una empresa catalana i els nostres productes han estat formulats per nosaltres desde fa bastants anys. Ara mateix ens els estan fabricant una empresa catalana amb laboratori i sala blanca, tots els productes estan registrats al porta…", "subject": "Productes per treballar part energètica i vibracional", "fromEmail": "magenta@magenta-terapies.cat"}	2026-08-31 06:10:41.643	2026-08-21 08:16:22.778	2026-08-21 08:16:22.78
 cmt8dfsa3000504js57iif99p	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "ÀCre, d'Àrea Creativa", "productTitle": "Bolset MIA, lona ratlles verd/Negre"}	2026-08-31 06:10:41.643	\N	2026-08-25 07:56:38.763
 cmtqzkum4000904l4tmpi312z	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Agrícola i SC La Ginesta SCCL", "productTitle": "Oli d’Oliva Verge Extra (2 litres)"}	2026-09-07 09:03:28.773	\N	2026-09-07 08:36:17.788
@@ -18092,6 +18097,7 @@ cmxfo2csa000808lehklu8n9o	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Ric
 cmvs1c291000407l5l1h1vg8s	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Joana Camprubí Farreras", "email": "joanacamprubi@hotmail.com"}	2026-10-28 16:08:01.124	\N	2026-10-28 11:32:37.861
 cmxno6ut9000508l8cosa4hre	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Gemdi Candles"}	2026-12-15 06:42:10.124	2026-12-14 19:32:59.899	2026-12-14 19:32:59.901
 cmy0hkypg000508l84yj5knco	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "El Torrent Set"}	2026-12-24 07:42:06.98	2026-12-23 18:49:01.106	2026-12-23 18:49:01.108
+cmy8bmxdm000508l3dav0f624	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Marta Massó", "email": "f.salvarmasso@gmail.com"}	2026-12-29 08:13:21.773	\N	2026-12-29 06:24:44.41
 cmvyxw2xm000408l8rlntb5id	cmsiutxhk000004jodggt83b3	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 1, "productTitles": "Làmpada Bauhaus"}	\N	2026-11-02 07:30:36.633	2026-11-02 07:30:36.634
 cmvyxw4g4000f08l8j58a65p3	cmvf45wn0000008i3arq49tr0	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 12, "productTitles": "Mel en bresca, Caramels de mel, Caramels de mel i llimona, Lot de tast de mel de romaní, milflors i pol·len, Espelma de cera d'abella cilíndrica petita en espiral, Pol·len d'abella del Berguedà, Lot de mel de romaní, milflors i pol·len (3 pots), Lot de mel de romaní i milflors (2 × 125 g), +4"}	\N	2026-11-02 07:30:38.596	2026-11-02 07:30:38.596
 cmvyxw2sr000308l89lfp5unh	cmqmvftz6000304jxm441kpeg	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 3, "productTitles": "Cervesa Super Suck Comet, Cervesa Super Suck Vista, Cervesa Cassis"}	2026-11-02 09:48:40.306	2026-11-02 07:30:36.458	2026-11-02 07:30:36.459
@@ -18105,25 +18111,46 @@ cmxnqa59m000008julwrz3pzc	cmxno6ulx000008l8a3us0pnf	SELLER_STATUS_CHANGED	{"stat
 cmy0hs1mz000g08ld9l7iorv8	cmy0hkyia000008l8z1wuc22c	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12}	\N	2026-12-23 18:54:31.498	2026-12-23 18:54:31.499
 cmy0hs4bh000i08ld58q1cjcv	cmy0hkyia000008l8z1wuc22c	SELLER_SUBSCRIPTION_INVOICE	{"plan": "YEARLY", "total": 14.52, "invoiceNumber": "F260057"}	\N	2026-12-23 18:54:34.971	2026-12-23 18:54:34.973
 cmy0hs1ro000h08ldp2t2fand	cmpu7a2oe0000l8t232dsj2jq	ADMIN_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 12, "sellerId": "cmy0hkyjg000308l85skdnvwe", "storeName": "El Torrent Set"}	2026-12-24 07:42:06.98	2026-12-23 18:54:31.667	2026-12-23 18:54:31.668
+cmy8f1nly000308kzeh5h8n5o	cmpy87vzd000004l1nekjm03g	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "PENDING", "priceNet": 12}	\N	\N	2026-12-29 08:00:10.438
 cmvu2h58q000408lbo93rrvue	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Manel", "email": "manel.largo@yahoo.es"}	2026-10-31 07:02:04.903	\N	2026-10-29 21:40:06.986
 cmvyxw32o000508l8q1zjpwa4	cmsq2qfg1000004jo7010ocrx	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 11, "productTitles": "Plats de Dutxa, Grup 4, Plats de Dutxa, Grup 3, Plats de Dutxa, Grup 2, Plats de Dutxa, Grup 1, Plats de Dutxa, Grup 0, Piques de Lavabo, Grup 4, Piques de Lavabo, Grup 3, Piques de lavabo grup 2, +3"}	\N	2026-11-02 07:30:36.815	2026-11-02 07:30:36.816
 cmvyxw388000608l8myvy1gte	cmsq9vcen000004ii6z56qxvd	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 71, "productTitles": "Safata Bombolles, Sotagot floral, Portaespelmes Flor de Lotus, Estrella de mar decorativa, Safata ovalada Lavanda, Safata ovalada Papallones, Safata ovalada petita, Cor decoratiu, +63"}	\N	2026-11-02 07:30:37.016	2026-11-02 07:30:37.016
 cmvyxw3cz000708l8znxeu3kb	cmssm8wse000004jq70hkfvom	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 2, "productTitles": "Mel amb cacau, Mel amb crema de cacauet"}	\N	2026-11-02 07:30:37.187	2026-11-02 07:30:37.187
 cmvyxw3hs000808l81wnxqecs	cmszywj2d000004k34uij63g2	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 1, "productTitles": "FUNDA estoreta de ioga+ goma"}	\N	2026-11-02 07:30:37.359	2026-11-02 07:30:37.36
+cmy8f1nta000408kzb151waq3	cmsevmhnf000004juxs39ww7f	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "PENDING", "priceNet": 12}	\N	2026-12-29 08:00:10.7	2026-12-29 08:00:10.702
 cmvyxw3mp000908l8s4ru8ev2	cmt76tztq000004jw5yct5po2	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 1, "productTitles": "Gel de bany vibracional blanc"}	2026-11-02 09:53:46.021	2026-11-02 07:30:37.536	2026-11-02 07:30:37.537
 cmw1whl1i000008jpn4eeif0y	cmvjevflg000007jktox18oc9	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Mosaics Martí"}	\N	2026-11-04 09:14:39.17	2026-11-04 09:14:39.174
+cmy8f1nxy000508kzufylbdm1	cmsjhakg8000004lca4y2lv2i	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "PENDING", "priceNet": 12}	\N	2026-12-29 08:00:10.87	2026-12-29 08:00:10.87
+cmy8f1o23000608kzz14dnoyo	cmsyujck1000004l6s097kgc6	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:11.019	2026-12-29 08:00:11.019
+cmy8f1o69000708kzdczjn7xq	cmtjw77cw000004lhs9ec5r0g	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:11.169	2026-12-29 08:00:11.169
+cmy8f1oac000808kzcwqcnyt1	cmtkabpft000004jxcbxpq407	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "PENDING", "priceNet": 12}	\N	2026-12-29 08:00:11.316	2026-12-29 08:00:11.316
+cmy8f1oem000908kza6n91v9z	cmtkewixl000004jz2e7qwpti	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:11.47	2026-12-29 08:00:11.47
+cmy8f1oix000a08kzd1liiz4t	cmtlpioz3000004l807h01wjs	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:11.625	2026-12-29 08:00:11.625
+cmy8f1ona000b08kzeo0g0hne	cmu08q82o000004lbsvv8htxc	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:11.782	2026-12-29 08:00:11.782
+cmy8f1orb000c08kz7tstr6vq	cmu5517jw000004jmpv4t4bnk	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:11.927	2026-12-29 08:00:11.927
 cmuv83b7q000104jtvmyzrf14	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Good Morning, \\r\\n\\r\\nI hope you're doing well. I wanted to let you know about our new BANGE backpacks and sling bags that just released.\\r\\n\\r\\nThe bags are waterproof and anti-theft, and have a built-in USB cable that can recharge your phone while you're on the go.\\r\\n\\r\\nBoth bags are made of durable and high-quality materials, and are perfect for everyday use or travel.\\r\\n\\r\\nOrder yours now at 50% OFF with FREE Shipping: http://bangeshop.com\\r\\n\\r\\nThanks and Best Regards,\\r\\n\\r\\nAbbey", "name": "Abbey", "excerpt": "Good Morning, \\r\\n\\r\\nI hope you're doing well. I wanted to let you know about our new BANGE backpacks and sling bags that just released.\\r\\n\\r\\nThe bags are waterproof and anti-theft, and have a built-in USB cable that can recharge your phone while you're on the go.\\r\\n\\r\\nBoth bags are ma…", "subject": "Abbey Cape", "fromEmail": "sales@cangerard.cat"}	2026-10-05 13:37:57.272	2026-10-05 12:25:23.075	2026-10-05 12:25:23.078
 cmxfuywp0000608le75otj8pk	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "ANTONI VILA GIRALT", "email": "vilagiralt@gmail.com"}	2026-12-09 15:30:08.605	\N	2026-12-09 08:20:36.996
 cmvjf0lhy000007lc5skbhd39	cmvjevflg000007jktox18oc9	SELLER_SUBSCRIPTION_STARTED	{"plan": "YEARLY", "priceNet": 60, "trialEndsAt": "2026-11-05T10:45:04.000Z"}	2026-10-22 10:45:55.181	2026-10-22 10:45:41.97	2026-10-22 10:45:41.974
 cmvjevftw000807jkcfbin26i	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "Mosaics Martí"}	2026-10-22 11:03:24.276	2026-10-22 10:41:41.344	2026-10-22 10:41:41.348
 cmxnwzeb8000408l2es1s3f34	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Mar Caballero Palazón", "email": "mar.vng73@gmail.com"}	2026-12-15 06:42:10.966	\N	2026-12-14 23:39:08.468
 cmy0ifdfc000708l8l59sx09z	cmpu7a2oe0000l8t232dsj2jq	ADMIN_PHYSICAL_SHOP_ACTIVATED	{"city": "Mataró", "kind": "PROFESSIONAL", "sellerId": "cmy0hkyjg000308l85skdnvwe", "shopName": "El Torrent Set", "storeName": "El Torrent Set"}	2026-12-24 07:42:06.98	2026-12-23 19:12:39.863	2026-12-23 19:12:39.864
+cmy8f1oym000d08kznv39b6pj	cmucpwqoa000004kz5p73vi2k	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:12.189	2026-12-29 08:00:12.19
 cmvyxw3rg000a08l8zndraaqj	cmtt5e5m4000004jp9o3k38sj	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 303, "productTitles": "Sonall Llúdriga, Sonall Conilla amb llaç 2, Sonall Drac, Sonall Ovelleta, Sonall Osseta amb llaç, Dou-dou animalet, Conjunt de sonall + dou-dou, Sonall Cérvol, +295"}	\N	2026-11-02 07:30:37.707	2026-11-02 07:30:37.708
 cmvyxw3wa000b08l8mot5h0v9	cmu6v772j000004ib9q436ofn	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 1, "productTitles": "Fulard de seda estampats amb flors i plantes naturals (estampació botànica)"}	\N	2026-11-02 07:30:37.882	2026-11-02 07:30:37.882
+cmy8f1p2u000e08kz9ew8lipb	cmuh59kyc000004l0sk4mode2	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "PENDING", "priceNet": 12}	\N	2026-12-29 08:00:12.341	2026-12-29 08:00:12.342
 cmvyxw46m000d08l8j14wvr5i	cmvdeurfu000008jw80l5kir4	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 25, "productTitles": "Discovery cube Himalayan, Discovery cube Fresh Linen, Discovery cube Spiced Orange, Discovery cube Sota la Figuera, Discovery cube Roba Estesa, Discovery cube El Jardinet de l’Àvia, Discovery cube Manhattan, Discovery cube The Loft, +17"}	\N	2026-11-02 07:30:38.254	2026-11-02 07:30:38.254
+cmy8f1p6w000f08kzaslncwd1	cmun4wamd000004jtvnc4pcun	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:12.488	2026-12-29 08:00:12.488
 cmvyxw4b6000e08l80espbcd4	cmveackqg000208jw5rq9abbv	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 62, "productTitles": "Espelma aromàtica de soja \\"El jardín de Mulan\\", Wax melt El sombrero seleccionador, Wax melt Grimhilde, Espelma aromàtica de soja Grimhilde, Cremador de wax melts Carbassa blanca, Cremador de wax melts Gatet ratpenat, Cremador de wax melts Fantasmet, Cremador de wax melts Carbassa taronja, +54"}	2026-11-02 09:48:41.626	2026-11-02 07:30:38.418	2026-11-02 07:30:38.418
 cmvw4jdsi000108jznyw1ye9z	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Great-Value Bags at Wholesale Prices!\\r\\n\\r\\nUp to 50% OFF + Fast, Free Shipping!\\r\\n\\r\\nShop Now → https://clarimart.com", "name": "Florine", "excerpt": "Great-Value Bags at Wholesale Prices!\\r\\n\\r\\nUp to 50% OFF + Fast, Free Shipping!\\r\\n\\r\\nShop Now → https://clarimart.com", "subject": "Contacta amb CanGerard · CanGerard", "fromEmail": "florine@cangerard.cat"}	2026-11-03 09:46:54.913	2026-10-31 08:13:22.96	2026-10-31 08:13:22.962
 cmw1whuo9000108jppgalwnmd	cmvdeurfu000008jw80l5kir4	SELLER_LIFETIME_FREE_GRANTED	{"storeName": "Talabot Studio"}	\N	2026-11-04 09:14:51.656	2026-11-04 09:14:51.657
+cmy8f1pax000g08kz5pgdebqp	cmunnnx96000004l91ospmwze	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:12.633	2026-12-29 08:00:12.633
+cmy8f1pf2000h08kzm9bh0x38	cmx58vjol000008l9zhvxrl4z	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:12.782	2026-12-29 08:00:12.782
+cmy8f1pj8000i08kzviswl3r1	cmxb1637l000008jzoeaoeo0x	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:12.932	2026-12-29 08:00:12.932
+cmy8f1pn9000j08kzysk2pv1o	cmxi5yxci000308jyyg51jyqq	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:13.076	2026-12-29 08:00:13.077
+cmy8f1prg000k08kzs4b4dgaf	cmxmxijwp000008l9a4gz9nqe	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:13.227	2026-12-29 08:00:13.228
+cmy8f1pvj000l08kz3omj49nb	cmxno6ulx000008l8a3us0pnf	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:13.375	2026-12-29 08:00:13.375
+cmy8f1pzl000m08kz4isfope8	cmxpttci5000008l2s5lw13hu	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:13.521	2026-12-29 08:00:13.521
+cmy8f1q3v000n08kz0c6e4l44	cmxrxr6xb000008l7uerom9vx	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:13.675	2026-12-29 08:00:13.675
 cmw97kle2000007jms03i3lz2	cmw977xg3000008jprr41r1ae	SELLER_SUBSCRIPTION_STARTED	{"plan": "MONTHLY", "priceNet": 10, "trialEndsAt": "2026-11-23T11:56:36.000Z"}	2026-11-09 12:00:21.559	2026-11-09 11:59:18.598	2026-11-09 11:59:18.602
 cmw4w4f79000e08lbfogq0je1	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Montserrat vilà", "email": "mvila120@gmail.com"}	2026-11-09 12:38:18.322	\N	2026-11-06 11:27:43.605
 cmw50jck8000407l3sztxtpoj	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Núria Grabulosa Serra", "email": "ngrabulo@gmail.com"}	2026-11-09 12:38:18.322	\N	2026-11-06 13:31:18.488
@@ -18133,8 +18160,19 @@ cmw8xz2r8000907l0vkgnp1lg	cmveackqg000208jw5rq9abbv	SELLER_DRAFT_PRODUCTS_REMIND
 cmxfz3i86000708l57620exil	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Marc Navarro", "email": "marcnavaniu@gmail.com"}	2026-12-09 15:30:08.605	\N	2026-12-09 10:16:09.99
 cmy0j8bqx000408jmv8eek29f	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Antoni García Bautista", "email": "antoni.garcia.bautista@gmail.com"}	2026-12-24 07:42:06.98	\N	2026-12-23 19:35:10.713
 cmvjfclmi000008l8kixl9yqb	cmvjevflg000007jktox18oc9	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	2026-10-22 15:11:56.237	2026-10-22 10:55:02.005	2026-10-22 10:55:02.01
+cmy8f1q7x000o08kzit3znahp	cmxwf9rln000008l36e7wk2sj	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:13.82	2026-12-29 08:00:13.821
 cmvnj0lrc000208lbapwipydj	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_PRODUCT	{"storeName": "Trufats", "productTitle": "Trilogia de mantegues"}	2026-10-26 10:26:12.129	2026-10-25 07:48:45.478	2026-10-25 07:48:45.48
+cmy8f1qc4000p08kzewp2vs0e	cmxz9dhdq000008jyj7mtnqhv	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:13.972	2026-12-29 08:00:13.972
+cmy8f1qij000q08kz38rfieaa	cmxzaxzy6000008jskzmch53i	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "PENDING", "priceNet": 12}	\N	2026-12-29 08:00:14.203	2026-12-29 08:00:14.203
+cmy8f1qmn000r08kzth2neaeg	cmxztfrjh000007l2foc8vp4n	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:14.351	2026-12-29 08:00:14.351
+cmy8f1qqv000s08kzib21icst	cmxzuav3t000008l8mj0mhbdg	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:14.502	2026-12-29 08:00:14.503
+cmy8f1qv0000t08kzdk6c4ms1	cmxzuj1ef000g07l24135azp5	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:14.652	2026-12-29 08:00:14.652
+cmy8f1qzk000u08kzeojqju9t	cmy1bzl2q000008jyqsndxqij	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:14.816	2026-12-29 08:00:14.816
+cmy8f1r3j000v08kzoqxcalad	cmy1d5p8z000008leshxibi7w	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:14.959	2026-12-29 08:00:14.959
+cmy8f1r7l000w08kz2cuvaw56	cmy2sxy38000007l5fy2zdspe	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:15.104	2026-12-29 08:00:15.105
+cmy8f1rbq000x08kzir8pm3l5	cmy3ftbwr000007jtaiukh1x3	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:15.254	2026-12-29 08:00:15.254
 cmvwlhf0w000408laqcut6fjs	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Pilar Quiñonero Romero", "email": "pilar.recerca@gmail.com"}	2026-11-03 09:46:56.116	\N	2026-10-31 16:07:44.72
+cmy8f1rfw000y08kzc6ys2ppl	cmy430sb0000008kwen84aqfb	SELLER_SUBSCRIPTION_REMINDER	{"plan": "YEARLY", "status": "APPROVED", "priceNet": 12}	\N	2026-12-29 08:00:15.404	2026-12-29 08:00:15.404
 cmw2gc3el000i08l4lnlzktcx	cmw2eb3gl000208l4g8hoxdwe	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-11-04 18:30:15.356	2026-11-04 18:30:15.357
 cmw3x22sy000508jkg1heaxvp	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Emili Pérez", "email": "emili.pe.ub@gmail.com"}	2026-11-06 10:00:39.02	\N	2026-11-05 19:06:07.666
 cmxg0ou0u000607kuaa24rpce	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Joan Martín Carles", "email": "juanmartincarles@gmail.com"}	2026-12-09 15:30:08.605	\N	2026-12-09 11:00:44.67
@@ -30434,11 +30472,11 @@ cmqwr75ko000004l1kky8sg6j	Oli	oli	ca	13	cmqjf6xyq000004jl4zdta7ss	2026-06-27 19:
 cmqytxv0m000004le7z6paeoc	Fruita	fruita	ca	6	\N	2026-06-29 06:21:29.542	f	{}
 cmqyvq7z6000004jv9rx3h5dp	Fruita	fruita	ca	6	\N	2026-06-29 07:11:32.322	f	{}
 cmqzcn0t6000004l4xr93vnck	Fruita	fruita	ca	6	\N	2026-06-29 15:04:56.538	f	{}
+cmy8fhmde000008jksmb4j7r0	garrofa	garrofa	es	0	\N	2026-12-29 08:12:35.33	f	{}
 cmrna847y000309j6rye2s2ai	mel	mel	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-07-16 09:03:50.11	f	{}
 cmrq3cmjt000004jvg62cuisq	mel	mel	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-07-18 08:14:41.705	f	{}
 cmrq54k5b00000akpynxrqgon	ceràmica	ceramica	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-07-18 09:04:24.575	f	{}
 cmrq7y8nj00000ajdxju9w6i1	ceràmica	ceramica	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-07-18 10:23:28.591	f	{}
-cmw8whisw000007l57rezo1if	Roba	roba	ca	20	\N	2026-11-09 06:48:59.504	f	{}
 cmrtn5o0j000004l9sw9asmy0	Pa	pa	ca	9	\N	2026-07-20 19:52:27.859	f	{}
 cmrtvy5q600000aj3vx0fvn2j	espardenyes	espardenyes	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-07-20 23:58:34.11	f	{}
 cmrtvzp5100010aj3fqxzv7j3	espardenyes	espardenyes	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-07-20 23:59:45.925	f	{}
@@ -30479,6 +30517,7 @@ cmtw02mvo000004kzcwz9t3z4	Espelmes	espelmes	ca	1	\N	2026-09-10 20:48:58.452	f	{}
 cmtw03oft000004k0ou1k1nmi	Espelmes	espelmes	ca	1	\N	2026-09-10 20:49:47.129	f	{}
 cmty8ges7000004l7vfn92s05	Motor	motor	ca	0	\N	2026-09-12 10:19:10.423	f	{}
 cmty8ie32000004l4o4f8zxrj	Verdu	verdu	ca	0	\N	2026-09-12 10:20:42.83	f	{}
+cmw8whisw000007l57rezo1if	Roba	roba	ca	20	\N	2026-11-09 06:48:59.504	t	{cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0}
 cmtz7qbcr000004jv9imxso2d	La vall	la vall	ca	6	\N	2026-09-13 02:46:39.099	f	{}
 cmtz7qzap00000agmbyh0qozb	La vall	la vall	ca	6	\N	2026-09-13 02:47:10.129	f	{}
 cmrrkjiyv00000ajbx5jlqhmy	test	test	ca	1	\N	2026-07-19 09:03:43.303	f	{}
@@ -30723,59 +30762,24 @@ cmuwzulk8000004jw1tpoh4s3	vela	vela	ca	18	\N	2026-10-06 18:10:12.008	f	{}
 cmuwzv2ez000204jwejymfstc	xocolata	xocolata	ca	12	\N	2026-10-06 18:10:33.851	f	{}
 cmuwzwanh000304jwlh3wbf8e	sabons	sabons	ca	60	\N	2026-10-06 18:11:31.181	f	{}
 cmuwzwcd6000404jwxekr1vu3	sabo	sabo	ca	58	\N	2026-10-06 18:11:33.402	f	{}
-cmw8wolen000407kxt8k7rtvh	Fruita	fruita	ca	45	\N	2026-11-09 06:54:29.471	f	{}
+cmy8gaxzk000008ice9r4g5zi	fustes	fustes	ca	223	cmpu7a2oe0000l8t232dsj2jq	2026-12-29 08:35:23.408	f	{cmtt5e5ni000504jpg4lzgr78,cmvjevfn3000607jklupgg325,cmy5s3nu6000007l8wyekvlbq,cmwabumzb000c08l5qg9pp7e4,cmwqpuaym000308l6qvois9hv}
 cmw8xdxhu000507kxpuhpi3vj	Mongetes	mongetes	es	0	\N	2026-11-09 07:14:11.538	f	{}
 cmw93uenk000008l968l6sf53	Rentaplats	rentaplats	ca	0	\N	2026-11-09 10:14:57.968	f	{}
-cmw9cg427000307lay8lqztpf	Fruites	fruites	ca	58	\N	2026-11-09 14:15:47.599	f	{}
 cmw9jtkd8000508jgxj6m185k	Llimoncello	llimoncello	es	0	\N	2026-11-09 17:42:12.572	f	{}
 cmw9jw6ce000708jggvqmu15r	Llimoncello	llimoncello	es	0	cmw9jvlhg000307jvj2ns84ez	2026-11-09 17:44:14.366	f	{}
 cmw9k9z7c000e07jv6vy5y967	Llegums	llegums	ca	0	\N	2026-11-09 17:54:58.296	f	{}
 cmw9ka0xp000f07jv3xad3o16	Llegums	llegums	ca	0	\N	2026-11-09 17:55:00.541	f	{}
-cmw9s51de000008jvu0w22ggy	Cafe	cafe	ca	15	\N	2026-11-09 21:35:04.754	f	{}
-cmwaejakf000408jmtxa3b7ag	espelma	espelma	ca	102	\N	2026-11-10 08:02:01.407	f	{}
-cmwaejcr2000508jmaap3yzyy	espelma	espelma	ca	102	\N	2026-11-10 08:02:04.238	f	{}
 cmwarnd6d000007l0r9fe2s6r	Neceser	neceser	ca	0	\N	2026-11-10 14:09:06.421	f	{}
 cmwaro7cb000008l9nlsofb38	Bossa de viatge	bossa de viatge	ca	0	\N	2026-11-10 14:09:45.515	f	{}
-cmwb1zjyn000108l31frn5g79	lava	lava	ca	1	\N	2026-11-10 18:58:31.248	f	{}
-cmwbqznpr000108jmkxv6rd70	cafe	cafe	ca	289	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 06:38:26.511	f	{}
-cmwbr039i000208l9pvy45mu1	cafe	cafe	ca	289	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 06:38:46.662	f	{}
 cmwbyvtat000008l5ts95jh7p	wisku	wisku	ca	0	\N	2026-11-11 10:19:24.053	f	{}
-cmwc7u9s6000408jvrcsxudka	Alvocats	alvocats	ca	2	\N	2026-11-11 14:30:08.646	f	{}
-cmwc8irb8000008jpflz81e3z	Oli	oli	ca	50	\N	2026-11-11 14:49:11.108	f	{}
-cmwc9jozz000008l6d883ranq	Comida	comida	es	12	\N	2026-11-11 15:17:54.383	f	{}
 cmwdadcmb000007l1vtjr48c7	Il·lustració	illustracio	ca	0	\N	2026-11-12 08:28:44.195	f	{}
-cmwe4bvrp000008jurz7b1fnf	Crema facial	crema facial	ca	6	\N	2026-11-12 22:27:24.181	f	{}
 cmwf5jz9o000008jvdy8sh89e	Jerseis	jerseis	ca	0	\N	2026-11-13 15:49:27.756	f	{}
 cmwgdvrl1000008jse16epvu9	rura powrotna grupy Iberital IB7	rura powrotna grupy iberital ib7	es	0	\N	2026-11-14 12:30:20.773	f	{}
-cmwgt6enf000108jme3ixw1gp	Regals	regals	es	71	\N	2026-11-14 19:38:31.467	f	{}
-cmwi5vz45000607gt5ensbn78	cafe	cafe	ca	681	\N	2026-11-15 18:22:05.957	f	{}
-cmwj7f1vp000207k1ta3jky1v	cafe	cafe	ca	681	\N	2026-11-16 11:52:41.797	f	{}
-cmwj7fnl6000407k1mkyo1ra7	sole	sole	ca	28	\N	2026-11-16 11:53:09.93	f	{}
-cmwj7fnx0000507k10pdsrsne	afuera	afuera	ca	10	\N	2026-11-16 11:53:10.356	f	{}
 cmwj7fohg000707k1yiefu2lp	dessuadora	dessuadora	ca	0	\N	2026-11-16 11:53:11.092	f	{}
-cmwjlvumh000008l0qhujse2k	Festucs	festucs	ca	1	\N	2026-11-16 18:37:40.169	f	{}
-cmwjteb8q000208l42adm7sst	àvia	avia	ca	8	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:07:58.826	f	{}
 cmwjthz3w000508l3x3tlr6ya	àvia	avia	ca	0	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:10:49.724	f	{}
-cmwknoja8000007l52m2nw2va	Tamper cafe	tamper cafe	ca	15	\N	2026-11-17 12:15:44.288	f	{}
-cmwknphk1000207l5npflis1l	Hibrew h10 plus	hibrew h10 plus	ca	2	\N	2026-11-17 12:16:28.705	f	{}
 cmwllh57h000008l83vf54mt0	Ratafia	ratafia	ca	0	\N	2026-11-18 04:01:46.397	f	{}
-cmwmtn8vm000008l36a5db2sf	Cava	cava	ca	4	\N	2026-11-19 00:38:14.195	f	{}
-cmwopkk48000007l5wd1mhjuo	Carn	carn	ca	24	\N	2026-11-20 08:19:42.68	f	{}
-cmwqgd6us000307jqjmaigdaq	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 13:37:34.708	f	{}
 cmwqtf8vy000007ifhse99emb	Jersei	jersei	ca	0	\N	2026-11-21 19:43:05.662	f	{}
-cmwrjp7xl000108lb9nzh3vpt	Sabó	sabo	ca	141	\N	2026-11-22 07:58:41.001	f	{}
-cmwryzl2z000008ju5hnqy79k	Art	art	ca	79	\N	2026-11-22 15:06:38.843	f	{}
-cmwryzprw000008k2mcmzr8we	Art	art	ca	79	\N	2026-11-22 15:06:44.924	f	{}
-cmwsvjk3n000008l5gxg4sz5p	Cafe	cafe	ca	1751	\N	2026-11-23 06:17:58.403	f	{}
-cmwtm5mir000a07jkklerhwm6	de finca	de finca	ca	4	cmpu7a2oe0000l8t232dsj2jq	2026-11-23 18:42:57.987	f	{}
-cmwud1jvg000008jv2xcm4hf9	Cremador	cremador	ca	53	\N	2026-11-24 07:15:37.564	f	{}
-cmwvt2dyn000007l8s8lntamn	Cafès	cafes	ca	702	\N	2026-11-25 07:31:56.591	f	{}
-cmwxfhl4u000007i6f6vf40tg	Alimentació	alimentacio	ca	23	\N	2026-11-26 10:47:23.455	f	{}
-cmwy409ri000008lbu5s8qvl4	Art	art	es	85	\N	2026-11-26 22:13:45.966	f	{}
-cmwy440r7000408lbnac0djw4	Quadres	quadres	es	17	\N	2026-11-26 22:16:40.915	f	{}
-cmwz16ij1000007l0lf0a1lb5	molinillo	molinillo	es	135	\N	2026-11-27 13:42:24.589	f	{}
 cmwz176zc000207l0jvu93l97	recambio molinillo solac 4810	recambio molinillo solac 4810	es	0	\N	2026-11-27 13:42:56.28	f	{}
-cmwz183qj000507l0mafrkumn	recambio molinillo	recambio molinillo	es	80	\N	2026-11-27 13:43:38.731	f	{}
 cmx0jswcj000008jntovt6uki	Escalfador de mans	escalfador de mans	ca	0	\N	2026-11-28 15:11:28.195	f	{}
 cmx1k1whe000107jp2yfz29id	croket	croket	ca	0	\N	2026-11-29 08:06:14.451	f	{}
 cmx1k1wtq000207jpxezx343e	panadons	panadons	ca	0	\N	2026-11-29 08:06:14.894	f	{}
@@ -30783,26 +30787,6 @@ cmx1k1x5b000307jp6i52hl59	sant antoni	sant antoni	ca	0	\N	2026-11-29 08:06:15.31
 cmx1k65rc000008iiw2nnqda5	annatural	annatural	ca	0	\N	2026-11-29 08:09:33.096	f	{}
 cmx1k66wa000a07jp965blvm6	argudell	argudell	ca	0	\N	2026-11-29 08:09:34.57	f	{}
 cmx1k67p4000208iibu0ejjnh	cami de sirga	cami de sirga	ca	0	\N	2026-11-29 08:09:35.608	f	{}
-cmx21dyxz000107l5ccc5wp41	Espelmes	espelmes	ca	185	\N	2026-11-29 16:11:30.983	f	{}
-cmx29wvsr000108l895eej8e0	Espelmes	espelmes	ca	185	\N	2026-11-29 20:10:10.299	f	{}
-cmx33olcr000007l4630w9jlq	galletes	galletes	ca	7	\N	2026-11-30 10:03:31.995	f	{}
-cmx3jvdty000108igb4m6w26w	oli d'oliva	oli d'oliva	ca	32	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 17:36:42.694	f	{}
-cmx4blzkc000008i6o8gzxyrd	ksumai	ksumai	ca	9	cmpu7a2oe0000l8t232dsj2jq	2026-12-01 06:33:13.548	f	{}
-cmx4cmutj000007jsyinzysmo	P	p	ca	110	\N	2026-12-01 07:01:53.671	f	{}
-cmx4j1tro000308la5vuvqa1a	Cervesa	cervesa	ca	29	\N	2026-12-01 10:01:29.844	f	{}
-cmx4yt25t000808lik30wwfrb	cervesa	cervesa	ca	29	\N	2026-12-01 17:22:34.673	f	{}
-cmx4yt5j3000b08li7zz0m56f	ginebra	ginebra	ca	1	\N	2026-12-01 17:22:39.039	f	{}
-cmx4yt6bn000c08lijmz0pdep	espelma	espelma	ca	178	\N	2026-12-01 17:22:40.067	f	{}
-cmx5a8exo000808l91lc4lszs	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:42:26.844	f	{}
-cmx5a9ccm000908l9crga4off	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:43:10.151	f	{}
-cmx5aa88m000a08l9jnlasvlx	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:43:51.478	f	{}
-cmx5ahsv1000c08l9qqom7314	Cecotec Power Espresso 20 grind	cecotec power espresso 20 grind	es	12	\N	2026-12-01 22:49:44.797	f	{}
-cmx5vf3ds000008ibn81ukdea	meu taller	meu taller	ca	204	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 08:35:30.401	f	{}
-cmx5x3yyr000h08ibiqtdb3jd	taller	taller	ca	233	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 09:22:50.691	f	{}
-cmx67telt000207la5d7ygp0o	nonna	nonna	ca	33	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 14:22:33.521	f	{}
-cmx67tjv7000307la5i3bf2ga	nonna	nonna	ca	33	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 14:22:40.34	f	{}
-cmx6ax3ek000007l5a995bqcd	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-12-02 15:49:24.476	f	{}
-cmx6dgw4s000107jwda4ljv65	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:00:47.405	f	{}
 cmuwzwdk7000504jwqr6rfolv	jabon	jabon	ca	60	\N	2026-10-06 18:11:34.951	f	{}
 cmuwzwjqs000604jws47ubuk9	xampu	xampu	ca	6	\N	2026-10-06 18:11:42.964	f	{}
 cmuwzxm20000004l6yyspit15	sabons	sabons	ca	60	cmpu7a2oe0000l8t232dsj2jq	2026-10-06 18:12:32.616	f	{}
@@ -30899,81 +30883,34 @@ cmveukdc0000r08i9fmrn1vs7	vela	vela	es	26	cmvdeurfu000008jw80l5kir4	2026-10-19 0
 cmvev0rly000c08la8lgr39c8	vela	vela	es	41	cmvdeurfu000008jw80l5kir4	2026-10-19 06:14:52.87	f	{}
 cmvev9w8v000s07kzs28c1ssk	vela	vela	es	44	cmvdeurfu000008jw80l5kir4	2026-10-19 06:21:58.783	f	{}
 cmw8xdlme000507k01zxhh4sm	Cigrons	cigrons	es	0	\N	2026-11-09 07:13:56.15	f	{}
-cmw94doey000008jqt1ftzgpv	Formatges	formatges	ca	11	\N	2026-11-09 10:29:57.082	f	{}
+cmy8gb3y1000108icx7rr7jwo	fusta	fusta	ca	203	cmpu7a2oe0000l8t232dsj2jq	2026-12-29 08:35:31.129	f	{cmtt5e5ni000504jpg4lzgr78,cmvjevfn3000607jklupgg325,cmy5s3nu6000007l8wyekvlbq,cmwabumzb000c08l5qg9pp7e4,cmwqpuaym000308l6qvois9hv}
 cmw9dy1qd000407l7uh242dwf	calmacrem	calmacrem	es	0	cmw977xg3000008jprr41r1ae	2026-11-09 14:57:44.006	f	{}
-cmw9dy6xg000008l1jyfvu106	Etiquetes	etiquetes	ca	13	\N	2026-11-09 14:57:50.74	f	{}
-cmw9dy889000108l14bob79v2	Etiquetes	etiquetes	ca	13	\N	2026-11-09 14:57:52.425	f	{}
 cmw9edqoj000707l7gwax2uvu	calmacrem	calmacrem	es	0	cmw977xg3000008jprr41r1ae	2026-11-09 15:09:56.179	f	{}
 cmw9jtmj4000608jgipgj3ioa	Llimoncello	llimoncello	es	0	\N	2026-11-09 17:42:15.376	f	{}
-cmw9k9cxj000d07jvvg31dybg	Fruites	fruites	ca	58	\N	2026-11-09 17:54:29.431	f	{}
-cmw9kb5kq000h07jvxii4bhe0	Fruita	fruita	ca	45	\N	2026-11-09 17:55:53.21	f	{}
 cmw9l3mna000308kut3bzp3zo	Soja texturizada	soja texturizada	ca	0	\N	2026-11-09 18:18:01.702	f	{}
-cmw9s5xop000108jvve5de5t5	Llana	llana	ca	17	\N	2026-11-09 21:35:46.633	f	{}
 cmwafdf3e000008l5u0s1fnq6	Betara	betara	ca	0	\N	2026-11-10 08:25:26.954	f	{}
 cmwarnnfm000107l07x6fnqt8	Bossa de viatge	bossa de viatge	ca	0	\N	2026-11-10 14:09:19.714	f	{}
-cmwb3p0ag000008jyt8cqinef	Carn	carn	ca	16	\N	2026-11-10 19:46:18.424	f	{}
 cmwb3peqf000208jys843hy08	Llonganissa	llonganissa	ca	0	\N	2026-11-10 19:46:37.143	f	{}
-cmwbqzxtw000008l9davr4zns	cafe	cafe	ca	289	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 06:38:39.62	f	{}
-cmwbr05fu000308l99uc27biw	cafe	cafe	ca	289	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 06:38:49.482	f	{}
 cmwc218ir000008l7mvf3kw2i	Mallofré	mallofre	ca	0	\N	2026-11-11 11:47:35.907	f	{}
-cmwc8hiq5000708jv2l5q4lfw	Roba	roba	ca	21	\N	2026-11-11 14:48:13.325	f	{}
 cmwc8jsja000308jpswdcdomp	Merme	merme	ca	0	\N	2026-11-11 14:49:59.351	f	{}
 cmwdlb8cu000008lcozdhycwf	Xoco	xoco	es	0	\N	2026-11-12 13:35:01.134	f	{}
-cmwek7jyq000008icfrrw6mk5	Joguines	joguines	ca	2	\N	2026-11-13 05:51:56.114	f	{}
-cmwemh4g0000008l3vx9ldxfu	iberital	iberital	ca	88	\N	2026-11-13 06:55:21.792	f	{}
-cmweo04x8000008l6iuuyn748	vi	vi	ca	29	\N	2026-11-13 07:38:08.492	f	{}
-cmwf5k99i000307jyqm2w512g	Fruita	fruita	ca	12	\N	2026-11-13 15:49:40.711	f	{}
-cmwgdw7zw000108jsbn959vaz	Tubo de retorno izquierdo del grupo para Iberital IB7	tubo de retorno izquierdo del grupo para iberital ib7	es	2	\N	2026-11-14 12:30:42.044	f	{}
-cmwgts9cx000008i91oaoifpx	Formatges	formatges	ca	13	\N	2026-11-14 19:55:31.041	f	{}
-cmwi5yvj7000807gtq8g96zks	cafe	cafe	ca	681	\N	2026-11-15 18:24:21.283	f	{}
 cmwi5ziue000907gt83ouvmg3	torro	torro	ca	0	\N	2026-11-15 18:24:51.494	f	{}
 cmwi5zuk9000a07gtcs658sv3	torró	torro	ca	0	\N	2026-11-15 18:25:06.681	f	{}
 cmwi5zw1a000b07gtt3a6koc3	torró	torro	ca	0	\N	2026-11-15 18:25:08.59	f	{}
 cmwi603q7000808jpofwdbam5	torrons	torrons	ca	0	\N	2026-11-15 18:25:18.559	f	{}
-cmwj7xpn5000008jipeanzi7q	Oli	oli	ca	51	\N	2026-11-16 12:07:12.401	f	{}
-cmwj7yasr000907k1y3pkd0ip	Oli cosmetica	oli cosmetica	ca	9	\N	2026-11-16 12:07:39.819	f	{}
-cmwjlwebe000108l022utshcs	Formatges	formatges	ca	13	\N	2026-11-16 18:38:05.69	f	{}
-cmwjti1as000608l33mvzn687	àvia	avia	ca	8	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:10:52.564	f	{}
-cmwknp3qz000107l5bx1mcqid	Accesori cafe	accesori cafe	ca	2	\N	2026-11-17 12:16:10.811	f	{}
 cmwlryjfk000007kzpem7h358	Aloe vera 100%	aloe vera 100%	es	0	\N	2026-11-18 07:03:15.681	f	{}
 cmwn4y6h5000008l56ud77aaz	Tamponas	tamponas	ca	0	\N	2026-11-19 05:54:40.073	f	{}
-cmwn4yo58000308l53yoyqr7b	Tomaquet	tomaquet	ca	7	\N	2026-11-19 05:55:02.972	f	{}
 cmwn6pu7v000107l0z8c5umqy	Pessebre	pessebre	ca	0	\N	2026-11-19 06:44:10.171	f	{}
 cmwn6sl0j000007jmmceccogz	Tio	tio	ca	0	\N	2026-11-19 06:46:18.211	f	{}
-cmwou9mu4000008jp4un7hcv6	engranaje	engranaje	es	2	\N	2026-11-20 10:31:11.069	f	{}
-cmwqgecn6000108gxzwf9lru8	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 13:38:28.866	f	{}
 cmwqtfa3a000107ifo9mx8hyq	Jersei	jersei	ca	0	\N	2026-11-21 19:43:07.222	f	{}
-cmwrjpw4d000308ju44gsiztb	Sabó	sabo	ca	141	\N	2026-11-22 07:59:12.35	f	{}
 cmwrkm5ps000208l03o1a8wk1	Botes caminar	botes caminar	ca	0	\N	2026-11-22 08:24:17.776	f	{}
-cmws46qaz001707l5iknnphot	pel·let	pellet	ca	121	cmpu7a2oe0000l8t232dsj2jq	2026-11-22 17:32:10.283	f	{}
-cmws4ik6e001b07l5fmfx5qyp	pellet	pellet	ca	1	\N	2026-11-22 17:41:22.214	f	{}
-cmwsvsuy6000008l2aabebr2u	nur	nur	ca	2	\N	2026-11-23 06:25:12.366	f	{}
-cmwt0815e000007k0wvre7m75	cafè	cafe	ca	1751	\N	2026-11-23 08:28:58.706	f	{}
-cmwtm5rh2000b07jk7n3hdbw1	de finca	de finca	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-23 18:43:04.406	f	{}
-cmwto6aku000207jslbbzs96h	vermut	vermut	ca	1	\N	2026-11-23 19:39:28.398	f	{}
-cmwto6jch000308l3avn1rqw8	espelma	espelma	ca	164	\N	2026-11-23 19:39:39.761	f	{}
-cmwto7zp0000507js4xr6h3gp	anell	anell	ca	183	\N	2026-11-23 19:40:47.604	f	{}
-cmwugu0oc000307l5j55fzlhb	espelmes	espelmes	ca	168	\N	2026-11-24 09:01:44.556	f	{}
-cmwujd5y8000008l8q6h59buh	Oli d oliva verge extra	oli d oliva verge extra	ca	21	\N	2026-11-24 10:12:37.088	f	{}
-cmwvvl823000008l5cbo0sum7	double Breville Barista Max VCF126X	double breville barista max vcf126x	en	3	\N	2026-11-25 08:42:34.635	f	{}
-cmwxhx9pt000008l5mdsshjre	eje cafetero	eje cafetero	es	4	\N	2026-11-26 11:55:34.385	f	{}
-cmwy413cv000008jw3dp0oj9o	Pintura	pintura	es	3	\N	2026-11-26 22:14:24.32	f	{}
-cmwy42yfe000108lb96jxkgxx	Prints	prints	es	79	\N	2026-11-26 22:15:51.242	f	{}
-cmwy43vp8000308lb2csrjgfa	Prints	prints	es	79	\N	2026-11-26 22:16:34.364	f	{}
 cmwz16y3o000107l0cw6rod5l	molinillo solac 4810	molinillo solac 4810	es	0	\N	2026-11-27 13:42:44.772	f	{}
-cmx0jt28t000007l9xciy7smp	Escalfador	escalfador	ca	12	\N	2026-11-28 15:11:35.837	f	{}
 cmx1k1xiw000008jq5lhn8bwx	cabanya	cabanya	ca	0	\N	2026-11-29 08:06:15.8	f	{}
 cmx1k4xie000707jpnn4hht0c	te teca	te teca	ca	0	\N	2026-11-29 08:08:35.75	f	{}
 cmx1k4xum000807jp7y8ct48g	art integrat	art integrat	ca	0	\N	2026-11-29 08:08:36.19	f	{}
-cmx1kaj7z000c07jp7mhs6o99	qui mana	qui mana	ca	4	\N	2026-11-29 08:12:57.167	f	{}
 cmx1kajkg000d07jpy35v44al	protocol	protocol	ca	0	\N	2026-11-29 08:12:57.616	f	{}
 cmx1kakwx000g07jpzsewdipe	cavall de barcelona	cavall de barcelona	ca	0	\N	2026-11-29 08:12:59.361	f	{}
-cmx21ek72000207l5ysgzt4oz	Espelmes	espelmes	ca	185	\N	2026-11-29 16:11:58.526	f	{}
-cmx2ufk7e000007l034fl5o1v	Espelmes	espelmes	ca	185	\N	2026-11-30 05:44:34.058	f	{}
-cmx33owhx000008jv9901yvzd	galeta	galeta	ca	1	\N	2026-11-30 10:03:46.437	f	{}
 cmx34pach000007lbbn756fao	Fontirons	fontirons	ca	0	\N	2026-11-30 10:32:04.001	f	{}
-cmx35tbbk000008lbrc61lhtw	Arnica flor de muntanya	arnica flor de muntanya	ca	1	\N	2026-11-30 11:03:11.504	f	{}
-cmx3jvk35000208ig404fi9sr	oli d'oliva	oli d'oliva	ca	32	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 17:36:50.801	f	{}
 cmveukb0n000q08i9t2elerku	vela	vela	es	26	cmvdeurfu000008jw80l5kir4	2026-10-19 06:02:04.871	f	{}
 cmvev0kw6001608i9x2b94prd	vela	vela	es	41	cmvdeurfu000008jw80l5kir4	2026-10-19 06:14:44.166	f	{}
 cmvev0vj7000d08labgrxtjcj	vela	vela	es	41	cmvdeurfu000008jw80l5kir4	2026-10-19 06:14:57.955	f	{}
@@ -31102,268 +31039,100 @@ cmvzufw1k000108kzfxdvali5	Cervessa sense gluten	cervessa sense gluten	ca	0	\N	20
 cmvzufxt2000208kzu26c5y6a	Cervessa sense gluten	cervessa sense gluten	ca	0	\N	2026-11-02 22:41:50.822	f	{}
 cmvzufzf0000308kz2xaybtbt	Cervessa sense gluten	cervessa sense gluten	ca	0	\N	2026-11-02 22:41:52.908	f	{}
 cmvzug9xa000408kzaalm2lr6	Cervessa sense gluten	cervessa sense gluten	ca	0	\N	2026-11-02 22:42:06.526	f	{}
-cmvzugoxs000508kz7vxl4mrm	Gel de bany	gel de bany	ca	11	\N	2026-11-02 22:42:25.984	f	{}
-cmvzuh0pm000608kzq9yveh56	Sabo	sabo	ca	62	\N	2026-11-02 22:42:41.242	f	{}
-cmvzuhehp000708kzn4bhsa1n	Sabo	sabo	ca	62	\N	2026-11-02 22:42:59.101	f	{}
-cmvzui45x000808kzkgp1yd3i	Sabo	sabo	ca	62	\N	2026-11-02 22:43:32.373	f	{}
-cmvzuihv8000908kze2jrye3h	Sabo	sabo	ca	62	\N	2026-11-02 22:43:50.132	f	{}
-cmw0f88mk000008l35pr3cmpj	Sabo	sabo	ca	62	\N	2026-11-03 08:23:43.532	f	{}
-cmw0iljmm000008l0ibu37gyy	mel	mel	ca	69	\N	2026-11-03 09:58:03.166	f	{}
-cmw0iloc4000108l0m05aen24	mel	mel	ca	69	\N	2026-11-03 09:58:09.268	f	{}
-cmw0iltmc000208l0lc2juuu0	mel	mel	ca	69	\N	2026-11-03 09:58:16.116	f	{}
-cmw0iml3i000308l0xh0ufyt2	mel	mel	ca	69	\N	2026-11-03 09:58:51.726	f	{}
-cmw0o6cjs000008jjea4lci9n	Sabo	sabo	ca	62	\N	2026-11-03 12:34:11.848	f	{}
-cmw0r5ju7000108jps76glg33	Mel	mel	ca	71	cmpu7a2oe0000l8t232dsj2jq	2026-11-03 13:57:33.487	f	{}
-cmw1ugn41000008l2k7f5gvd1	Samarreta	samarreta	ca	2	\N	2026-11-04 08:17:55.969	f	{}
-cmw1x4m2f000308l24fvgu10k	Formatges	formatges	es	11	\N	2026-11-04 09:32:33.591	f	{}
-cmw1x7hsc000008jshhd7ppaj	Bolsos	bolsos	ca	70	\N	2026-11-04 09:34:48.015	f	{}
-cmw1x94r8000108jsyor1n2pa	Bolsos	bolsos	ca	70	\N	2026-11-04 09:36:04.436	f	{}
-cmw1x9oix000208jsivrv8htg	Bolsos	bolsos	ca	70	\N	2026-11-04 09:36:30.057	f	{}
+cmy8oay2t000007laoqtjjysu	Cafetera superautomatica	cafetera superautomatica	ca	41	\N	2026-12-29 12:19:20.453	f	{cmwabumzb000c08l5qg9pp7e4}
+cmy8od94l000107iik9u85l0k	Cafetera superautomatica	cafetera superautomatica	ca	41	\N	2026-12-29 12:21:08.085	f	{cmwabumzb000c08l5qg9pp7e4,cmu400wnd000804l46nzu9ujl}
+cmy8odakt000207iixc6p5e9b	Cafetera superautomatica	cafetera superautomatica	ca	41	\N	2026-12-29 12:21:09.965	f	{cmwabumzb000c08l5qg9pp7e4,cmu400wnd000804l46nzu9ujl}
+cmy8odcmn000307iijvyxeey1	Cafetera superautomatica	cafetera superautomatica	ca	41	\N	2026-12-29 12:21:12.623	f	{cmwabumzb000c08l5qg9pp7e4,cmu400wnd000804l46nzu9ujl}
 cmw207ggt000008l8nvxwsd7g	Blusa elegante	blusa elegante	ca	0	\N	2026-11-04 10:58:45.149	f	{}
 cmw207ggu000007lb1004s44t	Blusa elegante	blusa elegante	ca	0	\N	2026-11-04 10:58:45.15	f	{}
-cmw24hmbl000007l2p2l9vve1	Pa	pa	ca	19	\N	2026-11-04 12:58:37.761	f	{}
-cmw24hu42000107l2737b2sqp	Pa	pa	ca	19	\N	2026-11-04 12:58:47.858	f	{}
-cmw26ez6j000008juitp83nqc	Advent	advent	ca	5	\N	2026-11-04 13:52:33.692	f	{}
-cmw28akql000008lbuz92qxb3	Sense gluten	sense gluten	ca	4	\N	2026-11-04 14:45:07.581	f	{}
-cmw2bbyf0000007l6am37ouy7	mel	mel	ca	80	\N	2026-11-04 16:10:10.812	f	{}
-cmw2bc9kg000008i4kn83xat0	mel	mel	ca	80	\N	2026-11-04 16:10:25.264	f	{}
-cmw2bcqzk000108i4v5i0rvzg	mel la caseta	mel la caseta	ca	32	\N	2026-11-04 16:10:47.84	f	{}
-cmw2bd0g0000208i4ez2vyq5l	mel la caseta	mel la caseta	ca	32	\N	2026-11-04 16:11:00.096	f	{}
 cmw2kz899000008l37e83ztqn	Ratafia	ratafia	ca	0	\N	2026-11-04 20:40:13.197	f	{}
-cmw2q2fz0000008l8wps2ikak	Roba	roba	es	20	\N	2026-11-04 23:02:41.245	f	{}
 cmw37lwl1000007kuy7n5lr7v	anells	anells	ca	0	\N	2026-11-05 07:13:42.709	f	{}
 cmw37m8zv000008l9etam5uvp	anell	anell	ca	0	\N	2026-11-05 07:13:58.795	f	{}
-cmw3fq8g9000007jmjfnr7lkb	Bol	bol	ca	3	\N	2026-11-05 11:01:01.641	f	{}
 cmw3fqji2000107jmhctulnk8	Bol escultòric	bol escultoric	ca	0	\N	2026-11-05 11:01:15.962	f	{}
 cmw3fqu1u000207jmwcd75qhm	Safata	safata	ca	0	\N	2026-11-05 11:01:29.634	f	{}
 cmw3fqvxb000307jmk576uyp9	Safata	safata	ca	0	\N	2026-11-05 11:01:32.063	f	{}
-cmw3fr5xk000407jmao35s0fa	Decorat	decorat	ca	23	\N	2026-11-05 11:01:45.032	f	{}
-cmw3fu1z0000507jmklqqbphw	Ciment	ciment	ca	7	\N	2026-11-05 11:03:59.868	f	{}
 cmw3fuphz000607jmqlbhfg77	Bol decora	bol decora	ca	0	\N	2026-11-05 11:04:30.359	f	{}
 cmw3i1yhw000007l87tiksbwf	Per gossos	per gossos	ca	0	\N	2026-11-05 12:06:07.844	f	{}
-cmw3reckf000007jq8zn4no21	Mitjons	mitjons	ca	2	\N	2026-11-05 16:27:42.495	f	{}
 cmw3w54kj000008jkb20fg35e	Mato	mato	ca	22	\N	2026-11-05 18:40:30.307	f	{}
-cmw3xpmt1000008jsa165ssbz	Vins	vins	ca	20	\N	2026-11-05 19:24:26.677	f	{}
 cmw41fr9j000508jy0ar3sp9q	Barretina	barretina	ca	0	\N	2026-11-05 21:08:44.359	f	{}
-cmw42opt0000007l52gkbk8c5	Xampu	xampu	ca	7	\N	2026-11-05 21:43:41.988	f	{}
 cmw44dzgv000008leul0ui7az	Oli argan	oli argan	ca	0	\N	2026-11-05 22:31:20.527	f	{}
 cmw4lh8sp000008ideo7tpite	anell	anell	ca	0	\N	2026-11-06 06:29:46.057	f	{}
-cmw4lq9sp000008jpxwtvwgt3	Llibres	llibres	ca	12	\N	2026-11-06 06:36:47.257	f	{}
-cmw4lqgbd000008js7cebwrax	Llibres	llibres	ca	12	\N	2026-11-06 06:36:55.705	f	{}
 cmw4lrdmw000108id8qq2g040	Cartera	cartera	ca	0	\N	2026-11-06 06:37:38.888	f	{}
-cmw4lv7ye000108jsojotlig7	Vi ranci	vi ranci	ca	4	\N	2026-11-06 06:40:38.15	f	{}
-cmw4lyblg000007l39rr30t0q	Bolso	bolso	ca	45	\N	2026-11-06 06:43:02.836	f	{}
-cmw8y8xpi000008l7etjmtmlm	Fils	fils	ca	17	\N	2026-11-09 07:38:18.15	f	{}
+cmy8od87a000007iihx4j43lb	Cafetera superautomatica	cafetera superautomatica	ca	41	\N	2026-12-29 12:21:06.89	f	{cmwabumzb000c08l5qg9pp7e4,cmu400wnd000804l46nzu9ujl}
+cmy8odcnx000407iijgh2ot8g	Cafetera superautomatica	cafetera superautomatica	ca	41	\N	2026-12-29 12:21:12.669	f	{cmwabumzb000c08l5qg9pp7e4,cmu400wnd000804l46nzu9ujl}
 cmw8ya4wc000107l5kn0sbja9	Dmc	dmc	ca	0	\N	2026-11-09 07:39:14.124	f	{}
-cmw94f0g0000108l98zcfvxn7	Fruita	fruita	ca	45	\N	2026-11-09 10:30:59.329	f	{}
-cmw9dy94q000208l18nt9urgz	Etiquetes	etiquetes	ca	13	\N	2026-11-09 14:57:53.594	f	{}
 cmw9eh4zf000908l5qdefinje	calmacrem	calmacrem	ca	0	\N	2026-11-09 15:12:34.683	f	{}
 cmw9lnvqm000408kumn7427o6	cava	cava	ca	0	\N	2026-11-09 18:33:46.606	f	{}
 cmw9lp5bf000908kuaeqhqjyo	cava	cava	ca	0	\N	2026-11-09 18:34:45.675	f	{}
-cmw9n4hxl000007l52xlh47s5	Llar	llar	ca	31	\N	2026-11-09 19:14:41.481	f	{}
 cmwa955vo000008li2c9iy8m1	Barretina	barretina	ca	0	\N	2026-11-10 05:31:04.068	f	{}
-cmwafvfk7000308lathn39g84	Ecológico	ecologico	ca	33	\N	2026-11-10 08:39:27.367	f	{}
-cmwafyuas000508laqqqz6r5v	Festuc	festuc	ca	1	\N	2026-11-10 08:42:06.436	f	{}
-cmwafyzzb000108l5ntls799l	Pistacho	pistacho	ca	1	\N	2026-11-10 08:42:13.799	f	{}
-cmwafz18p000208l55pc79a2t	Pistach	pistach	ca	1	\N	2026-11-10 08:42:15.433	f	{}
 cmwaroaiv000108l98lve002g	Bossa de viatge	bossa de viatge	ca	0	\N	2026-11-10 14:09:49.639	f	{}
-cmwb3p0he000108jyv7q42k92	Carn	carn	ca	16	\N	2026-11-10 19:46:18.674	f	{}
-cmwb4e18r000308jyr6cbrx5k	Moneder	moneder	ca	38	\N	2026-11-10 20:05:46.059	f	{}
-cmwb4ex2y000008lehr06sbu8	Moneder	moneder	ca	38	\N	2026-11-10 20:06:27.322	f	{}
-cmwb4fkzi000008l2p9qsw3rs	Bolso	bolso	ca	45	\N	2026-11-10 20:06:58.302	f	{}
-cmwb4ggqw000108l2bfheaxzh	Bolso	bolso	ca	45	\N	2026-11-10 20:07:39.464	f	{}
-cmwbr00mr000108l95o15fs89	cafe	cafe	ca	289	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 06:38:43.251	f	{}
-cmwc25i6s000108l779syeeyh	Formatge	formatge	ca	14	\N	2026-11-11 11:50:55.06	f	{}
 cmwc2n1wl000008jpy7qigs9m	Ma carrons	ma carrons	ca	0	\N	2026-11-11 12:04:33.765	f	{}
-cmwc8hsr5000808jvz275bv25	Oli	oli	ca	50	\N	2026-11-11 14:48:26.321	f	{}
-cmwc8j3gi000108jp2kcfedcz	Carn	carn	ca	17	\N	2026-11-11 14:49:26.85	f	{}
 cmwc8jn60000208jplr9ks3cc	Mermelada	mermelada	ca	0	\N	2026-11-11 14:49:52.392	f	{}
-cmwc8k4g7000408jpzwjm2a19	Formatge	formatge	ca	14	\N	2026-11-11 14:50:14.791	f	{}
 cmwdnwu7t000008l6ibpghwf6	Vi rosat	vi rosat	ca	0	\N	2026-11-12 14:47:48.473	f	{}
 cmwdnzw4b000008l35dhdlijb	Oli 0,4	oli 0,4	ca	0	\N	2026-11-12 14:50:10.907	f	{}
 cmwdo5v7c000007l1s72bsvib	Cafe capsules	cafe capsules	ca	0	\N	2026-11-12 14:54:49.656	f	{}
 cmwdo6lgp000207l1vgcg16ic	Petadó	petado	ca	0	\N	2026-11-12 14:55:23.689	f	{}
 cmwdo6mvo000307l1bxx52dcf	Petadó	petado	ca	0	\N	2026-11-12 14:55:25.524	f	{}
-cmwemhdtz000008lfo3z57195	iberital	iberital	ca	88	\N	2026-11-13 06:55:33.959	f	{}
-cmwemk2w5000008l6dqgbdcac	cafe	cafe	ca	681	\N	2026-11-13 06:57:39.749	f	{}
 cmwf7vbyj000007l2o4azrcv0	Roig	roig	es	0	\N	2026-11-13 16:54:16.651	f	{}
 cmwf7vyhv000107l2qgtmovm3	Turro	turro	es	0	\N	2026-11-13 16:54:45.859	f	{}
-cmwgewm5g000008i9fp2raqim	Formatge	formatge	ca	13	\N	2026-11-14 12:59:00.004	f	{}
-cmwgxvt84000008jtpkkik17v	Cafe	cafe	ca	681	\N	2026-11-14 21:50:15.22	f	{}
-cmwi6j2vs000408jmoskftjlo	alvocat	alvocat	ca	2	\N	2026-11-15 18:40:03.928	f	{}
 cmwj7y4dg000108jihclcu1xp	Oli cosmetologia	oli cosmetologia	ca	0	\N	2026-11-16 12:07:31.492	f	{}
-cmwj7yafl000208jiiv2coutl	Oli cosmetica	oli cosmetica	ca	9	\N	2026-11-16 12:07:39.345	f	{}
-cmwjm9wdf000008icvgffl27z	Vi	vi	ca	29	\N	2026-11-16 18:48:35.619	f	{}
-cmwjv9k3x000008l7k3tib5eg	arròs	arros	ca	4	\N	2026-11-16 23:00:16.27	f	{}
-cmwkpt3x0000307l5dwcp30ip	Oli	oli	es	51	\N	2026-11-17 13:15:16.884	f	{}
-cmwlubsii000008jm1s17fjvg	Aixetes	aixetes	es	42	\N	2026-11-18 08:09:33.21	f	{}
 cmwn4y8o0000108l52a6993wv	Tampons	tampons	ca	0	\N	2026-11-19 05:54:42.912	f	{}
 cmwn4yjen000208l5bbx65q8b	Toma ayer	toma ayer	ca	0	\N	2026-11-19 05:54:56.831	f	{}
 cmwn6oc0c000007l0wzjihifk	Pesebre	pesebre	ca	0	\N	2026-11-19 06:42:59.916	f	{}
-cmwp5nmi9000008l8fj3z1xur	Compak	compak	ca	4	\N	2026-11-20 15:49:59.601	f	{}
-cmwqi9wai000008l8l81m84yr	Alimentació	alimentacio	ca	23	\N	2026-11-21 14:31:00.282	f	{}
-cmwqwmd9g000008l54t6f4fvo	Regals	regals	es	482	\N	2026-11-21 21:12:36.772	f	{}
-cmwqwnnji000208l5iur6t46c	Regals	regals	es	482	\N	2026-11-21 21:13:36.75	f	{}
 cmwrkleki000108l0ds7w6gxi	Botes caminar	botes caminar	ca	0	\N	2026-11-22 08:23:42.594	f	{}
-cmws48ax8001807l5cnnrr2ji	pellet	pellet	ca	1	\N	2026-11-22 17:33:23.66	f	{}
-cmws48b9s001907l5wrf785r3	pellet	pellet	ca	1	\N	2026-11-22 17:33:24.112	f	{}
 cmws48bll001a07l5s2guoqb0	pellet	pellet	ca	0	\N	2026-11-22 17:33:24.537	f	{}
-cmws4ikiw001c07l5brfnj252	pellet	pellet	ca	1	\N	2026-11-22 17:41:22.664	f	{}
-cmws4ikwa001d07l530hiuzod	pellet	pellet	ca	1	\N	2026-11-22 17:41:23.146	f	{}
-cmwsvswx9000108l2go0d1hh5	nur	nur	ca	2	\N	2026-11-23 06:25:14.925	f	{}
-cmwsz7add000108lbe3nd6fro	Mitjons	mitjons	ca	61	\N	2026-11-23 08:00:24.385	f	{}
-cmwsz7gkq000208lb5a6wn9p9	Mitjons	mitjons	ca	61	\N	2026-11-23 08:00:32.426	f	{}
-cmwt0dt56000008id5xw7laua	cafè	cafe	ca	1	\N	2026-11-23 08:33:28.266	f	{}
-cmwtm5t91000c07jkk2rvhpuv	de finca	de finca	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-23 18:43:06.709	f	{}
-cmwto5acq000007jsmcj45dik	mel	mel	ca	80	\N	2026-11-23 19:38:41.45	f	{}
-cmwto8kng000607jsww0hzrvk	espelma	espelma	ca	164	\N	2026-11-23 19:41:14.764	f	{}
-cmwugutht000507l5o8b14m3x	espelma nadal	espelma nadal	ca	20	\N	2026-11-24 09:02:21.905	f	{}
-cmwwgbxrh000007lbqchwwem2	ferro	ferro	ca	16	\N	2026-11-25 18:23:13.325	f	{}
 cmwxp2qui000007k7xhq7djio	Botigues de figueres	botigues de figueres	ca	0	\N	2026-11-26 15:15:47.178	f	{}
-cmwxp6iq9000107k7jurhvc52	Ferro	ferro	ca	16	\N	2026-11-26 15:18:43.281	f	{}
-cmwxp6q5j000307k7wlnhfr9d	Ferro	ferro	ca	16	\N	2026-11-26 15:18:52.904	f	{}
-cmwy41h8u000108jwbjwjtti1	Quadres	quadres	es	17	\N	2026-11-26 22:14:42.318	f	{}
-cmwy43ipd000208lbf13awhw1	Prints	prints	es	79	\N	2026-11-26 22:16:17.521	f	{}
 cmwy4vmfk000008icwy3wyv1d	Espumadora	espumadora	ca	0	\N	2026-11-26 22:38:08.721	f	{}
-cmx06ddc3000008l2o4ut1nud	pe·let	pelet	ca	3	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 08:55:28.707	f	{}
-cmx06i8h7000508l8uhkkqr77	pel·let	pellet	ca	108	\N	2026-11-28 08:59:15.691	f	{}
-cmx06i9dj000708l89ao4fq6m	pel‧let	pel‧let	ca	108	\N	2026-11-28 08:59:16.855	f	{}
-cmx06ialv000a08l8pz5la4hh	pel·lets	pellets	ca	108	\N	2026-11-28 08:59:18.451	f	{}
 cmx0tcho8000008l9i5zbs6t2	electrodomestic	electrodomestic	ca	0	\N	2026-11-28 19:38:38.84	f	{}
 cmx1k6655000907jpf3wf9e2b	la muga	la muga	ca	0	\N	2026-11-29 08:09:33.594	f	{}
 cmx1k67bv000b07jpldlbnxjq	pedrola	pedrola	ca	0	\N	2026-11-29 08:09:35.131	f	{}
-cmx1kh6ug000h07jpu0ce2d9y	Batidora	batidora	ca	1	\N	2026-11-29 08:18:07.72	f	{}
 cmx21qi1w000307l59o2n74bz	Docolatea	docolatea	ca	0	\N	2026-11-29 16:21:15.62	f	{}
 cmx21tn23000807l5lxdq21hw	Panaderie	panaderie	ca	0	\N	2026-11-29 16:23:42.075	f	{}
-cmx21tri3000907l5g9v2zap0	Pa	pa	ca	66	\N	2026-11-29 16:23:47.835	f	{}
-cmx21tt6k000a07l5a09c14aq	Pa	pa	ca	66	\N	2026-11-29 16:23:50.012	f	{}
 cmx21ucdo000c07l52dv9stkx	turro	turro	ca	0	\N	2026-11-29 16:24:14.892	f	{}
 cmx22jv46000e07l5dlq3wwv0	ratafia	ratafia	es	0	\N	2026-11-29 16:44:05.574	f	{}
-cmx2wdi40000107l3lcfnp3vz	Espelmes	espelmes	ca	185	\N	2026-11-30 06:38:57.264	f	{}
-cmx3a2lg5000007jwxb824lzb	lover mut	lover mut	ca	2	\N	2026-11-30 13:02:22.997	f	{}
-cmw4lz6kf000107l34ftw9dn9	Bolso	bolso	ca	45	\N	2026-11-06 06:43:42.975	f	{}
-cmw4n8qsj000008jucpmlmzht	Cargols	cargols	es	6	\N	2026-11-06 07:19:08.708	f	{}
+cmy8odct5000507ii3evvb2pr	Cafetera superautomatica	cafetera superautomatica	ca	41	\N	2026-12-29 12:21:12.857	f	{cmwabumzb000c08l5qg9pp7e4,cmu400wnd000804l46nzu9ujl}
 cmw4n95jx000108ju2lub0x25	Cargols menjar	cargols menjar	es	0	\N	2026-11-06 07:19:27.837	f	{}
-cmw4nd31r000007lbafphr44q	SAMARRETA	samarreta	ca	2	\N	2026-11-06 07:22:31.215	f	{}
-cmw4nd6kc000107lbyo29jg1j	SAMARRET	samarret	ca	2	\N	2026-11-06 07:22:35.772	f	{}
-cmw4nd8ox000207lb9kyuml26	SAMARRET	samarret	ca	2	\N	2026-11-06 07:22:38.53	f	{}
-cmw4ngnod000008jm1oxbrysb	DRAC	drac	ca	1	\N	2026-11-06 07:25:17.917	f	{}
 cmw4ngsfu000108jmeep2cdqq	JORDI	jordi	ca	0	\N	2026-11-06 07:25:24.09	f	{}
-cmw4ngwkk000208jm96xia5dg	SANT	sant	ca	3	\N	2026-11-06 07:25:29.444	f	{}
-cmw4p3kzn000008l58oxc4w1t	Embotits	embotits	ca	4	\N	2026-11-06 08:11:07.139	f	{}
 cmw4p6tnk000007i5o3z3djoz	Pantalons	pantalons	ca	0	\N	2026-11-06 08:13:38.336	f	{}
-cmw4p75od000107i5p17ncj6y	Sabates	sabates	ca	7	\N	2026-11-06 08:13:53.917	f	{}
-cmw4pi2nj000207i5a4jvzgun	Fustes	fustes	ca	61	\N	2026-11-06 08:22:23.215	f	{}
-cmw4pipke000308jmzxbbmlm5	Fustes	fustes	ca	61	\N	2026-11-06 08:22:52.91	f	{}
-cmw4qonzv000307i5ui7tlats	Sabates	sabates	ca	7	\N	2026-11-06 08:55:30.427	f	{}
-cmw4r1efw000408jm8ypaso67	Formatge	formatge	ca	11	\N	2026-11-06 09:05:24.572	f	{}
 cmw4r232u000508jmbagcex8a	Cava	cava	ca	0	\N	2026-11-06 09:05:56.502	f	{}
-cmw4r28i6000608jmhr015fqw	Vi	vi	ca	22	\N	2026-11-06 09:06:03.534	f	{}
-cmw4ranjf000008i8zwj6niap	Mel	mel	ca	80	\N	2026-11-06 09:12:36.267	f	{}
-cmw4rarnk000108l5rq8qa21z	Mel	mel	ca	80	\N	2026-11-06 09:12:41.6	f	{}
-cmw4rpyff000007jkvyxxfssx	Formatge	formatge	ca	11	\N	2026-11-06 09:24:30.219	f	{}
-cmw4rum9b000107jk2wj9n4o1	Roba	roba	ca	20	\N	2026-11-06 09:28:07.727	f	{}
 cmw4ruxhs000207jkdlnvezp3	Sabo ecologic	sabo ecologic	ca	0	\N	2026-11-06 09:28:22.288	f	{}
 cmw4ruyr2000307jkb6lgw5g5	Sabo ecologic	sabo ecologic	ca	0	\N	2026-11-06 09:28:23.918	f	{}
 cmw4ruzyo000407jkibsc0b6r	Sabo ecologic	sabo ecologic	ca	0	\N	2026-11-06 09:28:25.488	f	{}
-cmw4rv42o000208l5emggayzj	Sabo	sabo	ca	62	\N	2026-11-06 09:28:30.816	f	{}
-cmw4rv4r1000308l5di0mc3fe	Sabo	sabo	ca	62	\N	2026-11-06 09:28:31.693	f	{}
-cmw4rvmg0000408l5o86voji2	Sabo	sabo	ca	62	\N	2026-11-06 09:28:54.624	f	{}
-cmw4rvy4b000508l5rrmxlqmh	Sabo	sabo	ca	62	\N	2026-11-06 09:29:09.755	f	{}
-cmw4sm2p3000608l5ubjemjfi	Roba	roba	ca	20	\N	2026-11-06 09:49:28.743	f	{}
-cmw4sn6ht000008lbo46jxpz0	Espelma	espelma	ca	102	\N	2026-11-06 09:50:20.322	f	{}
-cmw4so4a9000108lb71wtcnoi	tomaquets	tomaquets	ca	7	\N	2026-11-06 09:51:04.113	f	{}
-cmw4sok4u000208lbagtjl42k	Espelma	espelma	ca	102	\N	2026-11-06 09:51:24.654	f	{}
-cmw4su40e000308lblyhfo4a8	Espelma	espelma	ca	102	\N	2026-11-06 09:55:43.694	f	{}
-cmw4svbsx000008l4r6594tt2	Espelma	espelma	ca	102	\N	2026-11-06 09:56:40.449	f	{}
-cmw4svqcr000108l4xi2s96rb	Espelma	espelma	ca	102	\N	2026-11-06 09:56:59.307	f	{}
 cmw4tqjqs000308l4880wl341	Tupi	tupi	ca	0	\N	2026-11-06 10:20:57.076	f	{}
-cmw4tvkdy000507jk4zqo7ayd	Alimentació	alimentacio	ca	11	\N	2026-11-06 10:24:51.19	f	{}
 cmw4ukq8j000408lbk3tmij8r	Boleta	boleta	ca	0	\N	2026-11-06 10:44:25.171	f	{}
 cmw4ukxk8000508lb3hzo8za2	Bolets	bolets	ca	0	\N	2026-11-06 10:44:34.664	f	{}
-cmw4uqvs9000008jpho5wotlr	Tomaquet	tomaquet	es	7	\N	2026-11-06 10:49:12.297	f	{}
-cmw4usn92000608lbzjp6e1v6	Mobils	mobils	ca	18	\N	2026-11-06 10:50:34.55	f	{}
-cmw4ut0rb000708lbue56qbv1	Iogurts	iogurts	ca	5	\N	2026-11-06 10:50:52.055	f	{}
-cmw4vt60f000008l0e4pw59i7	Oli	oli	ca	44	\N	2026-11-06 11:18:58.479	f	{}
-cmw4vuoqz000008l6akal3tbw	Oli	oli	ca	44	\N	2026-11-06 11:20:09.419	f	{}
 cmw4vwbip000108l68ctok30a	Fotmatge	fotmatge	ca	0	\N	2026-11-06 11:21:25.585	f	{}
-cmw4vwosa000208l6nw98byey	Formatge	formatge	ca	11	\N	2026-11-06 11:21:42.778	f	{}
-cmw4vxbwo000808lbupqgswou	Verdura	verdura	ca	6	\N	2026-11-06 11:22:12.744	f	{}
-cmw4vxcm8000908lbgret971o	Verdura	verdura	ca	6	\N	2026-11-06 11:22:13.664	f	{}
 cmw4w3y2m000008lbt2au81o5	Cavas	cavas	es	0	\N	2026-11-06 11:27:21.406	f	{}
 cmw4w43ag000108lb7j44aozq	Cava	cava	es	0	\N	2026-11-06 11:27:28.168	f	{}
 cmw4wjm1s000208lbrnurknke	Agenda	agenda	ca	0	\N	2026-11-06 11:39:32.32	f	{}
-cmw4wjn5z000308lb6zmciuo1	Roba	roba	ca	20	\N	2026-11-06 11:39:33.767	f	{}
 cmw4wjs37000408lbaia1vmrt	Calendari	calendari	ca	0	\N	2026-11-06 11:39:40.147	f	{}
 cmw4wjtcu000508lb6623hvsy	Calendari	calendari	ca	0	\N	2026-11-06 11:39:41.79	f	{}
-cmw4wju8f000608lbmasf4pkw	Roba	roba	ca	20	\N	2026-11-06 11:39:42.927	f	{}
-cmw4wxw09000008l00p1vg2t0	Bolsos	bolsos	es	70	\N	2026-11-06 11:50:38.409	f	{}
-cmw4wyry4000108l0ckt9pcpk	Bolsos	bolsos	es	70	\N	2026-11-06 11:51:19.804	f	{}
-cmw4wzhl8000208l0eze7zvpu	Bolsos	bolsos	es	70	\N	2026-11-06 11:51:53.036	f	{}
-cmw4xritw000708lbq40mhcth	Sabó	sabo	ca	62	\N	2026-11-06 12:13:41.012	f	{}
-cmw4y5h4r000008jvrd4vvchf	Espelmes	espelmes	ca	111	\N	2026-11-06 12:24:31.995	f	{}
-cmw4y65j0000108jv0zr4b13h	Roba de llit	roba de llit	ca	2	\N	2026-11-06 12:25:03.613	f	{}
-cmw4y764x000308l0ysvqn0gz	Neteja	neteja	ca	61	\N	2026-11-06 12:25:51.058	f	{}
 cmw4y7p8s000008l605m21g2n	Productes de Neteja	productes de neteja	ca	0	\N	2026-11-06 12:26:15.821	f	{}
 cmw4yh3jw000908lb778s2241	Cera abelles	cera abelles	es	0	\N	2026-11-06 12:33:34.268	f	{}
 cmw4yhc01000008jyiwj3lbxa	Melmelada	melmelada	es	0	\N	2026-11-06 12:33:45.217	f	{}
 cmw4yhdp9000a08lbs2sf7abc	Melmelada	melmelada	es	0	\N	2026-11-06 12:33:47.421	f	{}
-cmw4yzif6000108jylaizu29g	Carn	carn	ca	16	\N	2026-11-06 12:47:53.346	f	{}
-cmw4zlwli000408jvabehq19x	Frutas	frutas	es	95	\N	2026-11-06 13:05:18.15	f	{}
-cmw4zuh3a000108l64g2h2dfy	Fruita	fruita	ca	45	\N	2026-11-06 13:11:57.958	f	{}
-cmw4zxgky000208l6keylz03k	Begudes	begudes	ca	4	\N	2026-11-06 13:14:17.266	f	{}
 cmw504g7b000308l6py2yq77l	Plat dilutxa	plat dilutxa	ca	0	\N	2026-11-06 13:19:43.367	f	{}
 cmw50d3hj000008jn2r244rcs	Olleres sol	olleres sol	ca	0	\N	2026-11-06 13:26:26.791	f	{}
-cmw50hqk6000408l6txhtmqmc	Fruita	fruita	ca	45	\N	2026-11-06 13:30:03.319	f	{}
-cmw50kips000108jn5h5vpruo	Xocolat	xocolat	ca	12	cmw50jcf5000007l3va2vivxq	2026-11-06 13:32:13.12	f	{}
 cmw50l31k000508l61dbbtg9r	Galetes	galetes	ca	0	cmw50jcf5000007l3va2vivxq	2026-11-06 13:32:39.464	f	{}
 cmw50l5i5000507l3a1zm11jm	Galetes	galetes	ca	0	cmw50jcf5000007l3va2vivxq	2026-11-06 13:32:42.653	f	{}
 cmw50lb5w000607l3vhe0mmzk	Galeta	galeta	ca	0	cmw50jcf5000007l3va2vivxq	2026-11-06 13:32:49.988	f	{}
 cmw50lcbs000008jmu6hohqr2	Galeta	galeta	ca	0	cmw50jcf5000007l3va2vivxq	2026-11-06 13:32:51.496	f	{}
 cmw50levi000707l3jredqsta	Galeta	galeta	ca	0	cmw50jcf5000007l3va2vivxq	2026-11-06 13:32:54.798	f	{}
 cmw50leyf000108jmsihmodcf	Galeta	galeta	ca	0	cmw50jcf5000007l3va2vivxq	2026-11-06 13:32:54.903	f	{}
-cmw50lxkm000807l3znc6bleh	Sabates	sabates	ca	7	cmw50jcf5000007l3va2vivxq	2026-11-06 13:33:19.031	f	{}
 cmw50q2c2000208jmjki8zwfo	Cava	cava	ca	0	\N	2026-11-06 13:36:31.826	f	{}
 cmw50qlcu000008jx87zypopm	Cava	cava	ca	0	\N	2026-11-06 13:36:56.478	f	{}
-cmw514wao000608l6zx3o6gvr	Regals de nadal	regals de nadal	ca	1	\N	2026-11-06 13:48:03.84	f	{}
-cmw514yxc000708l66gt4h4vm	Regals de nadal	regals de nadal	ca	1	\N	2026-11-06 13:48:07.248	f	{}
-cmw519r6z000108jx8tb8oy5z	3d	3d	ca	1	\N	2026-11-06 13:51:50.507	f	{}
-cmw51r83z000208jn3x8duimu	Regals	regals	ca	68	\N	2026-11-06 14:05:25.583	f	{}
-cmw51uagf000308jnl2srtscd	Fruta	fruta	es	95	\N	2026-11-06 14:07:48.591	f	{}
 cmw52lcux000008kxlv9rm2w1	Butaco	butaco	ca	0	\N	2026-11-06 14:28:51.417	f	{}
-cmw52likp000108kxx9cfzpp9	Cadira	cadira	ca	2	\N	2026-11-06 14:28:58.825	f	{}
-cmw52msxm000208kxb8sedryw	Aceite	aceite	es	44	\N	2026-11-06 14:29:58.906	f	{}
-cmw52yz2f000907l368f5rypc	mel	mel	ca	80	\N	2026-11-06 14:39:26.727	f	{}
+cmy8yt0gx000008ldmdi91x20	Llet de cabra	llet de cabra	ca	1	\N	2026-12-29 17:13:19.521	f	{cmxni3f7g000408l20lhy71dn}
 cmw52z4s5000a07l3ozwvc5wy	Calendario	calendario	es	0	\N	2026-11-06 14:39:34.133	f	{}
 cmw5335f5000008jslptb8ps6	anell	anell	ca	0	\N	2026-11-06 14:42:41.585	f	{}
 cmw538cgv000107iltqeoj951	Mel de eucaliptus	mel de eucaliptus	ca	0	\N	2026-11-06 14:46:43.999	f	{}
 cmw538eac000207il8a2hsanc	Mel de eucaliptus	mel de eucaliptus	ca	0	\N	2026-11-06 14:46:46.356	f	{}
-cmw53iaix000307il9v5hajn6	Samarretes	samarretes	ca	2	\N	2026-11-06 14:54:28.041	f	{}
-cmw53ltrh000408kxtn8e0i5h	Fruits secs	fruits secs	ca	3	\N	2026-11-06 14:57:12.941	f	{}
-cmw53m75s000008l9i2uwxu3t	clauer	clauer	ca	4	\N	2026-11-06 14:57:30.304	f	{}
 cmw53mile000508kxqcuw7qhl	calendari	calendari	ca	0	\N	2026-11-06 14:57:45.122	f	{}
-cmw53ocat000608kxu9vt6xjp	arracades	arracades	ca	4	\N	2026-11-06 14:59:10.277	f	{}
-cmw53s0zp000407il9xdkrz98	Roba	roba	es	20	\N	2026-11-06 15:02:02.245	f	{}
-cmw53sac6000b07l3dj7o4zbm	Roba	roba	es	20	\N	2026-11-06 15:02:14.358	f	{}
 cmw53zkoj000c07l37six3kyg	Bicicleta	bicicleta	ca	0	\N	2026-11-06 15:07:54.355	f	{}
 cmw53zmqj000108l9rhpfg979	Bicicleta	bicicleta	ca	0	\N	2026-11-06 15:07:57.02	f	{}
-cmw55j2t6000708kxulj1o908	Carn	carn	ca	16	\N	2026-11-06 15:51:03.93	f	{}
-cmw55slwo000208l95mq0mm0b	Castanyes	castanyes	ca	1	\N	2026-11-06 15:58:28.584	f	{}
-cmw55t161000308l9undb2wry	Castañas	castanas	ca	1	\N	2026-11-06 15:58:48.361	f	{}
-cmw55t1x5000408l9pb47h67g	Castañas	castanas	ca	1	\N	2026-11-06 15:58:49.337	f	{}
-cmw55tsga000508l9p355uvqp	Castañas	castanas	ca	1	\N	2026-11-06 15:59:23.722	f	{}
-cmw55upm1000008icq0jir517	Castañas	castanas	ca	1	\N	2026-11-06 16:00:06.697	f	{}
-cmw560hpb000008jmv7w0dw58	Sabates	sabates	ca	7	\N	2026-11-06 16:04:36.383	f	{}
-cmw560lnv000108jma3avw07g	Sabates	sabates	ca	7	\N	2026-11-06 16:04:41.515	f	{}
 cmw56mma4000108l6xmel51td	Flor de Jamaica	flor de jamaica	es	0	\N	2026-11-06 16:21:48.748	f	{}
-cmw56u2by000308jmuogfu72v	Espelmes	espelmes	ca	111	\N	2026-11-06 16:27:36.142	f	{}
-cmw56uwav000008jvv4yors72	Espelmes	espelmes	ca	111	\N	2026-11-06 16:28:14.983	f	{}
 cmw56v6c8000108jvu8sf36g1	Rentadores	rentadores	ca	0	\N	2026-11-06 16:28:27.992	f	{}
 cmw574msi000208l68yxx9iah	Estris de cuina	estris de cuina	ca	0	\N	2026-11-06 16:35:49.218	f	{}
-cmw57pp3x000b08ick11txs78	Verduras	verduras	ca	6	cmw57ltnx000608icokjo63df	2026-11-06 16:52:11.997	f	{}
-cmw57qcg0000c08ic0mlw2n51	Roba	roba	ca	20	cmw57ltnx000608icokjo63df	2026-11-06 16:52:42.24	f	{}
-cmw57quzm000308l6qsfbv14f	Castañas	castanas	ca	1	\N	2026-11-06 16:53:06.274	f	{}
-cmw57qvhr000408l6y658k9bl	Castanyes	castanyes	ca	1	\N	2026-11-06 16:53:06.927	f	{}
 cmw58pdkz000108jjvko0hqjp	necesser	necesser	ca	0	\N	2026-11-06 17:19:56.675	f	{}
 cmw58pjos000208jj27a164qw	corpinnat	corpinnat	ca	0	\N	2026-11-06 17:20:04.588	f	{}
 cmw58pmhu000308jjrlxilq3e	corpinnat	corpinnat	ca	0	\N	2026-11-06 17:20:08.226	f	{}
@@ -31383,113 +31152,40 @@ cmw58zl6u000708jjighag3my	Plafó led	plafo led	ca	0	\N	2026-11-06 17:27:53.094	f
 cmw58ztrc000808jj04jxn64x	Llum sostre	llum sostre	ca	0	\N	2026-11-06 17:28:04.201	f	{}
 cmw5a13x2000607jsc2bdz6ub	Anxova	anxova	ca	0	\N	2026-11-06 17:57:03.638	f	{}
 cmw5a1d2k000707jsgkodnfsw	Vedella	vedella	ca	0	\N	2026-11-06 17:57:15.5	f	{}
-cmw5a31u4000208jviidf2kt9	Tomàquet	tomaquet	ca	7	\N	2026-11-06 17:58:34.252	f	{}
-cmw5a3e7n000108lfvwrlnvkr	Cervesa	cervesa	ca	19	\N	2026-11-06 17:58:50.291	f	{}
-cmw5a4fbk000208lff1kit6dr	Mel	mel	ca	80	\N	2026-11-06 17:59:38.384	f	{}
 cmw5awcg0000008lcul7f2r88	Embutir	embutir	es	0	\N	2026-11-06 18:21:21.024	f	{}
-cmw5b50d1000008jyq6ngqjni	Menjar	menjar	ca	4	\N	2026-11-06 18:28:05.269	f	{}
-cmw5baiog000807jsr6tuafz3	Carteres	carteres	ca	5	\N	2026-11-06 18:32:22.288	f	{}
-cmw5baoyr000907jsn568bfw3	Sabates	sabates	ca	7	\N	2026-11-06 18:32:30.435	f	{}
-cmw5bbgng000008l6ckzourms	Roba	roba	ca	20	\N	2026-11-06 18:33:06.316	f	{}
 cmw5bd4qe000108lclbyzv1wv	degotallet	degotallet	ca	0	\N	2026-11-06 18:34:24.182	f	{}
-cmw5bere1000108jyr6nlikjm	oli	oli	ca	44	\N	2026-11-06 18:35:40.202	f	{}
-cmw5bqerb000a07js8rc332mq	Carn	carn	ca	16	\N	2026-11-06 18:44:43.703	f	{}
 cmw5bwxld000108l66aoo4mmf	Cava	cava	ca	0	\N	2026-11-06 18:49:48.049	f	{}
-cmw5cf4qu000008kz6v95vdde	Cervesa	cervesa	es	19	\N	2026-11-06 19:03:57.126	f	{}
-cmw5ch6k5000b07jsgxjqk66u	Carns	carns	ca	57	\N	2026-11-06 19:05:32.789	f	{}
-cmw5chn5d000108kzgiwcx5ti	Carnes	carnes	ca	16	\N	2026-11-06 19:05:54.289	f	{}
-cmw5chot4000208kzu40g6b6z	Carnes	carnes	ca	16	\N	2026-11-06 19:05:56.44	f	{}
-cmw5cjlqf000008lbcdnzyj91	Comida	comida	es	12	\N	2026-11-06 19:07:25.767	f	{}
-cmw5ckg57000308kzr1p6ogmd	Comida	comida	es	12	\N	2026-11-06 19:08:05.179	f	{}
-cmw5crfz1000408kzqrkfupwt	Carnes	carnes	ca	16	\N	2026-11-06 19:13:31.549	f	{}
 cmw5crk80000508kzv35fonio	melmelada	melmelada	ca	0	\N	2026-11-06 19:13:37.056	f	{}
 cmw5crlrf000608kzxqv56vqk	melmelada	melmelada	ca	0	\N	2026-11-06 19:13:39.051	f	{}
-cmw5crnzu000708kzfszpf3u2	Formatges	formatges	ca	11	\N	2026-11-06 19:13:41.946	f	{}
-cmw5crr3y000808kzy9q0cx0t	mel	mel	ca	80	\N	2026-11-06 19:13:45.982	f	{}
-cmw5csawu000c07js23r7wez9	Carn	carn	ca	16	\N	2026-11-06 19:14:11.646	f	{}
-cmw5csleo000d07jsjldbp87x	sabons	sabons	ca	65	\N	2026-11-06 19:14:25.248	f	{}
 cmw5d81uf000007icf1wybixs	Cava	cava	ca	0	\N	2026-11-06 19:26:26.392	f	{}
-cmw5d8s9o000008ia673jwdz9	Menjar	menjar	ca	4	\N	2026-11-06 19:27:00.637	f	{}
-cmw5dbto7000108lbhb17wp5z	Oli	oli	ca	44	\N	2026-11-06 19:29:22.423	f	{}
 cmw5ddp3m000908kzx9hww1is	Pitaya	pitaya	es	0	\N	2026-11-06 19:30:49.81	f	{}
-cmw5dgtky000207icct5xnj5s	Moneder	moneder	ca	38	\N	2026-11-06 19:33:15.586	f	{}
-cmw5di12g000307ica9bqe9ks	Moneder	moneder	ca	38	\N	2026-11-06 19:34:11.944	f	{}
 cmw5dimct000308lbfdpar70l	Jersei	jersei	ca	0	\N	2026-11-06 19:34:39.533	f	{}
-cmw5e5s23000008jstnwjld72	Roba	roba	ca	20	\N	2026-11-06 19:52:40.011	f	{}
-cmw5eeld9000108jscy0t1pwq	Perfum	perfum	ca	38	\N	2026-11-06 19:59:31.245	f	{}
-cmw5eex83000208js7zoqqg79	Perfum	perfum	ca	38	\N	2026-11-06 19:59:46.611	f	{}
-cmw5efyjc000308js11qb808r	Alimentacion	alimentacion	es	11	\N	2026-11-06 20:00:34.968	f	{}
 cmw5eg3l3000408jsbb476lv2	navalla	navalla	ca	0	\N	2026-11-06 20:00:41.511	f	{}
 cmw5eg9gx000508js32azaro6	ganivet	ganivet	ca	0	\N	2026-11-06 20:00:49.137	f	{}
-cmw5eg9yw000608js8reg3o0q	Alimentacion	alimentacion	es	11	\N	2026-11-06 20:00:49.784	f	{}
-cmw8ycmp7000207l53vd0izng	Fils	fils	ca	17	\N	2026-11-09 07:41:10.507	f	{}
-cmw8z73ta000007k6n1mc4vib	Oli	oli	es	44	\N	2026-11-09 08:04:52.366	f	{}
-cmw95j130000108k0h664true	Tomàquets	tomaquets	ca	7	\N	2026-11-09 11:02:06.396	f	{}
-cmw95jgyk000108l9pb61156d	cerveses	cerveses	es	20	\N	2026-11-09 11:02:26.972	f	{}
-cmw95wo9p000108l7lyr6eppk	cafe	cafe	ca	15	\N	2026-11-09 11:12:42.974	f	{}
+cmy912jol000008l06cxt1k3n	fuet	fuet	ca	1	\N	2026-12-29 18:16:43.557	f	{cmxni3f7g000408l20lhy71dn}
+cmy92h7zl000107k1xcc4bc74	Calçots	calcots	ca	0	\N	2026-12-29 18:56:07.857	f	{}
+cmy92hagi000207k18j02sq58	Calçots	calcots	ca	0	\N	2026-12-29 18:56:11.058	f	{}
+cmy92hg6s000307k14hzyl1q6	Calçots	calcots	ca	0	\N	2026-12-29 18:56:18.484	f	{}
+cmy92hh7o000507k175dlbu7m	Calçots	calcots	ca	0	\N	2026-12-29 18:56:19.812	f	{}
+cmy92hlz0000607k1n3uwvj6h	Calçots	calcots	ca	0	\N	2026-12-29 18:56:25.98	f	{}
 cmw9dyx0w000008kx81fhh294	Pitaia	pitaia	ca	0	\N	2026-11-09 14:58:24.56	f	{}
 cmw9lo5ew000508kuyxy2ikkx	cava	cava	ca	0	\N	2026-11-09 18:33:59.144	f	{}
 cmw9lpnaa000108lapvyhgf3d	cava	cava	ca	0	\N	2026-11-09 18:35:08.962	f	{}
 cmw9lpvtu000d08ku4zvjmn24	cava	cava	ca	0	\N	2026-11-09 18:35:20.034	f	{}
-cmwa95bgj000108lii3ub5283	Bar	bar	ca	6	\N	2026-11-10 05:31:11.3	f	{}
-cmwaa4xzi000008l79vi3qcaw	Bolsos	bolsos	ca	70	\N	2026-11-10 05:58:53.454	f	{}
-cmwafwosk000408lazoqxsda3	Ecológico	ecologico	ca	33	\N	2026-11-10 08:40:25.988	f	{}
-cmwatizqa000008l5c766czfv	calmacrem	calmacrem	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 15:01:41.602	f	{}
-cmwb56lyn000108lewcsmtj99	Roba	roba	ca	21	\N	2026-11-10 20:27:59.279	f	{}
-cmwb56oik000308l2pbjapqyh	Roba	roba	ca	21	\N	2026-11-10 20:28:02.588	f	{}
-cmwb56pwx000608l20nsk5e18	Roba	roba	ca	21	\N	2026-11-10 20:28:04.401	f	{}
-cmwbrlvkd000008jxvcsnt2uz	Oli	oli	ca	50	\N	2026-11-11 06:55:43.117	f	{}
-cmwc46l71000008l3xjkeat0z	cafe	cafe	ca	289	\N	2026-11-11 12:47:44.845	f	{}
-cmwcd3xh3000007l0ckv4gjpc	Vi	vi	ca	30	\N	2026-11-11 16:57:37.335	f	{}
-cmwcd7hw7000008l913smhlpu	Roba	roba	ca	21	\N	2026-11-11 17:00:23.767	f	{}
-cmwceu07d000008laetsf5rco	Oli	oli	ca	50	\N	2026-11-11 17:45:53.545	f	{}
+cmy92htgr000907k1b1s1fnle	Calçots	calcots	ca	0	\N	2026-12-29 18:56:35.691	f	{}
 cmwcfm67y000008jwti92hzd7	Jo guiñes	jo guines	es	0	\N	2026-11-11 18:07:47.71	f	{}
 cmwdnwuyv000108l6wkfbu38b	Vi rosat	vi rosat	ca	0	\N	2026-11-12 14:47:49.447	f	{}
-cmwdo01sk000108l3a44ib45l	Oli	oli	ca	50	\N	2026-11-12 14:50:18.26	f	{}
-cmwdo2odv000008lfd8kqrwjo	Oli	oli	ca	50	\N	2026-11-12 14:52:20.851	f	{}
-cmwdo35e4000108lf8jse3iyt	Oli	oli	ca	50	\N	2026-11-12 14:52:42.892	f	{}
-cmwdo3gw2000208lfcj4i41tr	Cafetera	cafetera	ca	600	\N	2026-11-12 14:52:57.794	f	{}
 cmwdo56e5000308l6eaogq82c	Cafe reciclatge	cafe reciclatge	ca	0	\N	2026-11-12 14:54:17.501	f	{}
 cmwdo6a15000107l11cei4m8b	Fuet	fuet	ca	0	\N	2026-11-12 14:55:08.873	f	{}
 cmwdo6nk2000407l11x5t5agd	Petadó	petado	ca	0	\N	2026-11-12 14:55:26.402	f	{}
-cmwemhn7v000108lf45rmbowx	iberital	iberital	ca	88	\N	2026-11-13 06:55:46.123	f	{}
 cmwfa0z8j000008jqacmt915s	Llums led rodons	llums led rodons	ca	0	\N	2026-11-13 17:54:39.331	f	{}
 cmwgga83s000008jr3s2w9rd6	Aceite aromático	aceite aromatico	es	0	\N	2026-11-14 13:37:34.6	f	{}
-cmwhiubgg000007jvv293phxt	Jocs	jocs	ca	21	\N	2026-11-15 07:36:57.472	f	{}
-cmwhivu61000207jv6gpfbfbb	Bufanda	bufanda	ca	1	\N	2026-11-15 07:38:08.377	f	{}
 cmwhix193000507jvr2fj58ep	Oli oliva verge exrra	oli oliva verge exrra	ca	0	\N	2026-11-15 07:39:04.215	f	{}
-cmwhj0wbz000008jok8328iqd	Clauer	clauer	ca	6	\N	2026-11-15 07:42:04.463	f	{}
 cmwid1nfu000008laa6yzor0u	Bufats	bufats	es	0	\N	2026-11-15 21:42:28.075	f	{}
 cmwj8hp1s000a07k1zo1z0u3e	Mermelada	mermelada	ca	0	\N	2026-11-16 12:22:44.752	f	{}
-cmwjm9xvh000208l0opluwxb0	Vi	vi	ca	29	\N	2026-11-16 18:48:37.565	f	{}
-cmwjmaruy000008ibmfd4hm7v	Verdura	verdura	ca	6	\N	2026-11-16 18:49:16.426	f	{}
-cmwjmixot000108icpu1mb0b4	Vi	vi	ca	29	\N	2026-11-16 18:55:37.229	f	{}
-cmwjmnu05000208icenod8mt0	Vi	vi	ca	29	\N	2026-11-16 18:59:25.733	f	{}
-cmwjmxbbk000308icrl66syo0	Decoració	decoracio	ca	7	\N	2026-11-16 19:06:48.08	f	{}
-cmwjv9rho000108l7bq608zhp	pasta	pasta	ca	4	\N	2026-11-16 23:00:25.836	f	{}
-cmwksyfvh000007l0j93zesd5	Oli cosmetica	oli cosmetica	ca	9	\N	2026-11-17 14:43:24.509	f	{}
-cmwlucm2o000007l836j9xlo7	Aixetes lavabo	aixetes lavabo	es	21	\N	2026-11-18 08:10:11.52	f	{}
-cmwn8l3cf000208leq2lvl8ah	Cafè en gra	cafe en gra	ca	23	\N	2026-11-19 07:36:27.951	f	{}
-cmwn8ouc8000107l2taetg8tv	Cafè en gra	cafe en gra	ca	23	\N	2026-11-19 07:39:22.904	f	{}
 cmwpchkqi000008jv6934714b	Estovalles	estovalles	ca	0	\N	2026-11-20 19:01:14.682	f	{}
-cmwpcimxb000008jpr5efljev	Drap	drap	ca	15	\N	2026-11-20 19:02:04.175	f	{}
-cmwqi9xvy000108l806gxlarm	Alimentació	alimentacio	ca	23	\N	2026-11-21 14:31:02.351	f	{}
-cmwqwn56q000108l5cly8jpws	Regals	regals	es	482	\N	2026-11-21 21:13:12.962	f	{}
-cmwrn9mjq000008l5mwzfc02k	Oli d'oliva verge extra	oli d'oliva verge extra	ca	21	\N	2026-11-22 09:38:31.91	f	{}
 cmws4ilks001e07l5tek9kuzp	pellet	pellet	ca	0	\N	2026-11-22 17:41:24.028	f	{}
-cmwt4qd2g000108l65m5qu925	Oli d oliva verge extra	oli d oliva verge extra	ca	21	\N	2026-11-23 10:35:12.424	f	{}
-cmwto5de8000107jscj6b92o9	mel	mel	ca	80	\N	2026-11-23 19:38:45.392	f	{}
-cmwto6ctv000307jsh4b09xen	ceramica	ceramica	ca	7	\N	2026-11-23 19:39:31.315	f	{}
-cmwugvjs1000607l5dssymnw1	Espelma Nadal	espelma nadal	ca	20	\N	2026-11-24 09:02:55.969	f	{}
-cmwwgc6fc000107lbck0micbc	ferro	ferro	ca	2	\N	2026-11-25 18:23:24.553	f	{}
-cmwxp6odb000207k7f0vkahxt	Ferro	ferro	ca	16	\N	2026-11-26 15:18:50.592	f	{}
-cmwxpfwcl000108jqo97mayvw	Ferro	ferro	ca	16	\N	2026-11-26 15:26:00.837	f	{}
-cmwxqs1iz000208jq9332e7hc	Ferro	ferro	ca	16	\N	2026-11-26 16:03:27.035	f	{}
-cmwy4vqo1000007jqr7bw8ysb	Espumador	espumador	ca	1	\N	2026-11-26 22:38:14.209	f	{}
 cmx06dh5l000008l804tj46hi	pelet	pelet	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 08:55:33.657	f	{}
-cmx06ia1q000308l25mvoemmy	pel-let	pel-let	ca	108	\N	2026-11-28 08:59:17.726	f	{}
-cmx06iabi000908l8yl9nlot2	pellet	pellet	ca	1	\N	2026-11-28 08:59:18.078	f	{}
-cmx0tcm2f000108l9v27ri51q	molinet	molinet	ca	136	\N	2026-11-28 19:38:44.535	f	{}
 cmx1k66i8000108iiutd1mcfb	marimanu	marimanu	ca	0	\N	2026-11-29 08:09:34.064	f	{}
 cmx1kak95000008l3yugnsf0y	livingthings	livingthings	ca	0	\N	2026-11-29 08:12:58.505	f	{}
 cmx21quyy000407l5idmtzpbv	xocolqtes	xocolqtes	ca	0	\N	2026-11-29 16:21:32.362	f	{}
@@ -31497,485 +31193,192 @@ cmx21t909000607l5zp7613t3	Panaderia	panaderia	ca	0	\N	2026-11-29 16:23:23.865	f	
 cmx21u3ry000b07l5xxoqfg0p	Panettone	panettone	ca	0	\N	2026-11-29 16:24:03.742	f	{}
 cmx21uep4000d07l59n51i58u	turro	turro	ca	0	\N	2026-11-29 16:24:17.896	f	{}
 cmx2xddyf000008jtumgcgj3p	Ascaso steel v3	ascaso steel v3	ca	0	\N	2026-11-30 07:06:51.496	f	{}
-cmx2xdjd6000108jtosab5gx6	Ascaso steel duo plus	ascaso steel duo plus	ca	3	\N	2026-11-30 07:06:58.506	f	{}
 cmx3a9pwc000107jsug7krhct	Sacs termics	sacs termics	ca	0	\N	2026-11-30 13:07:55.356	f	{}
-cmx3oarl6000008jqnr5u8cbc	kuru	kuru	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 19:40:38.827	f	{}
 cmx4cn1mi000107jsx37kn9pt	enceeats	enceeats	ca	0	\N	2026-12-01 07:02:02.49	f	{}
-cmx4cyut9000207leinblr65m	vermut	vermut	ca	1	\N	2026-12-01 07:11:13.533	f	{}
-cmx4j3i4j000408laeye98vlr	complements alimentaris	complements alimentaris	ca	10	\N	2026-12-01 10:02:48.067	f	{}
-cmx4yt7db000d08li774bv06q	xocolata blanca	xocolata blanca	ca	1	\N	2026-12-01 17:22:41.423	f	{}
-cmx4yt8c1000e08liwjtv0gwx	kuru	kuru	ca	18	\N	2026-12-01 17:22:42.673	f	{}
-cmx4yt9xu000g08lium35fuih	vi	vi	ca	44	\N	2026-12-01 17:22:44.754	f	{}
-cmx4ytatg000007jqsh1lipmp	oli	oli	ca	80	\N	2026-12-01 17:22:45.892	f	{}
-cmx4yu149000h08liibyh899y	cafe sole	cafe sole	ca	55	\N	2026-12-01 17:23:19.977	f	{}
-cmw5epyhn000808js8gpbpqn5	Bosses	bosses	ca	59	\N	2026-11-06 20:08:21.467	f	{}
+cmy92gx50000007k1cy1ftzif	Sentmenat	sentmenat	ca	0	\N	2026-12-29 18:55:53.796	f	{}
 cmw5f3vya000008jpcdq1wpnc	Fuet	fuet	ca	0	\N	2026-11-06 20:19:11.362	f	{}
-cmw5f51zh000007l69llno1sp	Embotits	embotits	ca	4	\N	2026-11-06 20:20:05.837	f	{}
+cmy92hgna000407k1q1u8ibq5	Calçots	calcots	ca	0	\N	2026-12-29 18:56:19.078	f	{}
 cmw5f5f7g000107l6v6ismz6w	FuetI	fueti	ca	0	\N	2026-11-06 20:20:22.972	f	{}
 cmw5f5k0z000207l65to8f7ju	Fuet	fuet	ca	0	\N	2026-11-06 20:20:29.219	f	{}
-cmw5f5r3r000307l693qsehfb	vi	vi	ca	22	\N	2026-11-06 20:20:38.391	f	{}
-cmw5f6npx000908js8k4n3zw7	vi	vi	ca	22	\N	2026-11-06 20:21:20.661	f	{}
-cmw5f8kgt000108jpbycd36f8	Roba	roba	ca	20	\N	2026-11-06 20:22:49.757	f	{}
+cmy92hob2000707k10dpa6wug	Calçots	calcots	ca	0	\N	2026-12-29 18:56:29.006	f	{}
+cmy92hqnx000807k1s62xh2x3	Calçots	calcots	ca	0	\N	2026-12-29 18:56:32.061	f	{}
 cmw5f8xdz000208jpzj3sulx1	Jersei	jersei	ca	0	\N	2026-11-06 20:23:06.503	f	{}
 cmw5f9991000308jpbt0wh58o	Samarrera	samarrera	ca	0	\N	2026-11-06 20:23:21.877	f	{}
-cmw5f99k7000408jpola5rizm	Embotits	embotits	ca	4	\N	2026-11-06 20:23:22.279	f	{}
 cmw5f9bc2000508jpx3hfzlfx	Samarrera	samarrera	ca	0	\N	2026-11-06 20:23:24.578	f	{}
 cmw5f9dgc000608jparx2fhjz	Samarrera	samarrera	ca	0	\N	2026-11-06 20:23:27.324	f	{}
 cmw5f9ekp000708jpjmkbebp8	Samarrera	samarrera	ca	0	\N	2026-11-06 20:23:28.777	f	{}
-cmw5g1nry000808jp8lf4lg2k	Finestres	finestres	ca	8	cmw5fzbv0000008l5eu1e87kb	2026-11-06 20:45:27.07	f	{}
 cmw5g2bur000508l5qvwrdhcn	Portes automatiques	portes automatiques	ca	0	cmw5fzbv0000008l5eu1e87kb	2026-11-06 20:45:58.275	f	{}
-cmw5g2hm1000a08jscqjr951o	Portes	portes	ca	119	cmw5fzbv0000008l5eu1e87kb	2026-11-06 20:46:05.737	f	{}
 cmw5ghc02000908jpyj9zzoof	Motxilla	motxilla	ca	0	\N	2026-11-06 20:57:38.307	f	{}
 cmw5gjaf3000a08jpswmn8fvl	Roba de dona	roba de dona	ca	0	\N	2026-11-06 20:59:09.567	f	{}
-cmw5gpts5000b08jshqsgxoge	Llet	llet	ca	7	\N	2026-11-06 21:04:14.598	f	{}
-cmw5hdlrx000c08js335uizg1	Mel	mel	ca	80	\N	2026-11-06 21:22:43.966	f	{}
-cmw5hed4t000008l5e17gxbly	Mel	mel	ca	80	\N	2026-11-06 21:23:19.421	f	{}
-cmw5hga54000108l5fx3mnbmg	Iogurt	iogurt	ca	5	\N	2026-11-06 21:24:48.856	f	{}
-cmw5hgbj8000208l57z5lwglg	Iogurt	iogurt	ca	5	\N	2026-11-06 21:24:50.66	f	{}
-cmw5hw8my000b08jpdu20tswi	Formatge	formatge	ca	11	\N	2026-11-06 21:37:13.402	f	{}
-cmw5i8ewp000308l5edpw47eu	Formatges	formatges	ca	11	\N	2026-11-06 21:46:41.401	f	{}
-cmw5izuwv000108jv1gml203p	Moneder	moneder	ca	38	\N	2026-11-06 22:08:01.855	f	{}
 cmw5j0snp000008jz1ztx1spc	Bitlleter	bitlleter	ca	0	\N	2026-11-06 22:08:45.589	f	{}
 cmw5j0vy6000108jz7xxfm9e0	Bitlleter	bitlleter	ca	0	\N	2026-11-06 22:08:49.854	f	{}
-cmw5j74qg000208jvdcysp00v	Mel	mel	ca	80	\N	2026-11-06 22:13:41.176	f	{}
 cmw5ji0r1000208jzz21vw98a	Estelada	estelada	ca	0	\N	2026-11-06 22:22:09.229	f	{}
-cmw5kal6h000308jz175svlvs	Vins	vins	ca	20	\N	2026-11-06 22:44:22.074	f	{}
 cmw5n6h2f000008l55hy3z5bs	Llenya	llenya	ca	0	\N	2026-11-07 00:05:08.967	f	{}
 cmw5n6nla000008l5edgen137	Llenya	llenya	ca	0	\N	2026-11-07 00:05:17.422	f	{}
-cmw5oq0es000108l58hia1z4l	Formatge	formatge	ca	11	\N	2026-11-07 00:48:20.117	f	{}
-cmw5xnf5g000008k07e045lq3	Oli	oli	ca	44	\N	2026-11-07 04:58:15.796	f	{}
-cmw60c9vk000007jvfiq4k4yz	Pollastre	pollastre	ca	14	\N	2026-11-07 06:13:34.592	f	{}
-cmw60foxf000107jvmy2l7dqd	Iogurt	iogurt	ca	5	\N	2026-11-07 06:16:14.067	f	{}
-cmw60ksln000008jnv6o97oye	Carnes	carnes	ca	16	\N	2026-11-07 06:20:12.107	f	{}
-cmw60n4et000108kw9roquuc8	Joies	joies	ca	11	\N	2026-11-07 06:22:00.725	f	{}
-cmw60nglk000208kwujeg84yd	Joies	joies	ca	11	\N	2026-11-07 06:22:16.52	f	{}
-cmw60ni8c000308kwa7v4iype	Joies	joies	ca	11	\N	2026-11-07 06:22:18.636	f	{}
-cmw60njaj000307jvjdvi64ab	Joies	joies	ca	11	\N	2026-11-07 06:22:20.011	f	{}
-cmw60njdt000408kwqhk024y3	Joies	joies	ca	11	\N	2026-11-07 06:22:20.129	f	{}
-cmw60nk28000407jvfw6wln95	Joies	joies	ca	11	\N	2026-11-07 06:22:21.008	f	{}
-cmw60nlmx000507jvvyhb57fo	Roba	roba	ca	20	\N	2026-11-07 06:22:23.049	f	{}
 cmw60nwh8000508kwowpjag2m	Moda	moda	ca	1	\N	2026-11-07 06:22:37.1	f	{}
-cmw60ur0v000008lck1bvuba0	Joies	joies	ca	11	\N	2026-11-07 06:27:56.623	f	{}
-cmw60usny000108lc1awkk9ek	Joies	joies	ca	11	\N	2026-11-07 06:27:58.75	f	{}
-cmw60ussm000208lcu334n9ia	Joies	joies	ca	11	\N	2026-11-07 06:27:58.918	f	{}
-cmw60usvj000308lcidjv3jug	Joies	joies	ca	11	\N	2026-11-07 06:27:59.023	f	{}
-cmw60utfz000408lcy02ld2wq	Joies	joies	ca	11	\N	2026-11-07 06:27:59.759	f	{}
-cmw60uu4o000508lcqccrcqww	Joies	joies	ca	11	\N	2026-11-07 06:28:00.648	f	{}
 cmw612oie000108jn31bw13jk	Giblhi	giblhi	ca	0	\N	2026-11-07 06:34:06.614	f	{}
-cmw613091000708lcjiue6fwp	Bebè	bebe	ca	9	\N	2026-11-07 06:34:21.829	f	{}
-cmw613hfl000808lcj0b6kykd	Nadó	nado	ca	18	\N	2026-11-07 06:34:44.097	f	{}
-cmw61ppk9000007jhjjizhfyf	Roba	roba	ca	20	\N	2026-11-07 06:52:01.066	f	{}
-cmw61q7jy000107jhtkqtw1vy	Menjar	menjar	ca	4	\N	2026-11-07 06:52:24.382	f	{}
-cmw61qgpd000207jhcx8cw0sy	Menjar	menjar	ca	4	\N	2026-11-07 06:52:36.241	f	{}
-cmw6236qb000607jvwb669td6	Samarreta	samarreta	ca	2	\N	2026-11-07 07:02:29.844	f	{}
-cmw623reo000307jhzgf7h40v	Roba	roba	ca	20	\N	2026-11-07 07:02:56.64	f	{}
-cmw62aag4000708kw4p98a8li	Aceite	aceite	es	44	\N	2026-11-07 07:08:01.252	f	{}
-cmw62yu08000007k1b2gsnql6	Mitjons	mitjons	ca	2	\N	2026-11-07 07:27:06.344	f	{}
-cmw638efe000407jhjou4gzo1	Embotits	embotits	ca	4	\N	2026-11-07 07:34:32.714	f	{}
-cmw63cnh8000507jh72qsr4x9	xocolat	xocolat	ca	12	\N	2026-11-07 07:37:51.068	f	{}
-cmw63gqvl000107k1ohem35bl	Roba	roba	ca	20	\N	2026-11-07 07:41:02.097	f	{}
-cmw63i5i9000007jztz7sqom4	Pollastre	pollastre	ca	14	\N	2026-11-07 07:42:07.713	f	{}
 cmw63iohg000008iigeigc4w4	Jersei llana	jersei llana	ca	0	\N	2026-11-07 07:42:32.308	f	{}
-cmw63iumj000607jh26j0tl36	Roba	roba	ca	20	\N	2026-11-07 07:42:40.267	f	{}
 cmw63l3nr000207k107pgb458	Enganxines	enganxines	ca	0	\N	2026-11-07 07:44:25.287	f	{}
-cmw63tg7q000108iiyqiv6jy4	Mel	mel	ca	80	\N	2026-11-07 07:50:54.806	f	{}
-cmw63zzu9000307k1gpbgcfku	Samarreta	samarreta	ca	2	\N	2026-11-07 07:56:00.177	f	{}
 cmw640c5y000407k1jbmr43k7	Jaqueta	jaqueta	ca	0	\N	2026-11-07 07:56:16.15	f	{}
 cmw640ujp000507k1oyai3kyc	Butifarra de calaf	butifarra de calaf	ca	0	\N	2026-11-07 07:56:39.973	f	{}
 cmw645k4t000707jhwri3kd3u	Flores Llado	flores llado	ca	0	\N	2026-11-07 08:00:19.757	f	{}
-cmw64rdie000807jh05udeltd	Frutas	frutas	es	95	\N	2026-11-07 08:17:17.606	f	{}
-cmw65biv2000907k1s1m8t74f	Vela	vela	es	106	\N	2026-11-07 08:32:57.662	f	{}
-cmw65bw08000208iiqapt47ey	Vela	vela	es	106	\N	2026-11-07 08:33:14.696	f	{}
-cmw65dysw000907jh350qh1ud	Vela	vela	es	106	\N	2026-11-07 08:34:51.633	f	{}
-cmw65egj6000008jkcb38jb4u	Vela	vela	es	106	\N	2026-11-07 08:35:14.61	f	{}
 cmw65g9km000a07k19dbcl919	Exfoliant cara	exfoliant cara	ca	0	\N	2026-11-07 08:36:38.902	f	{}
 cmw65olsy000008l0tf9s9s66	Queso de cabra	queso de cabra	es	0	\N	2026-11-07 08:43:08.003	f	{}
-cmw65oro7000b07k1evrnq15g	Queso	queso	es	11	\N	2026-11-07 08:43:15.608	f	{}
 cmw660w5q000008jsza0c1dj1	Oli oliva	oli oliva	ca	0	\N	2026-11-07 08:52:41.294	f	{}
-cmw6612lx000c07k154txh252	Oli	oli	ca	44	\N	2026-11-07 08:52:49.653	f	{}
-cmw66205r000d07k1tmcak5tj	Oli	oli	ca	44	\N	2026-11-07 08:53:33.135	f	{}
-cmw6625wn000108l0tdefd8ej	Oli	oli	ca	44	\N	2026-11-07 08:53:40.583	f	{}
 cmw663mh8000e07k13qck6dwm	Mel crua	mel crua	ca	0	\N	2026-11-07 08:54:48.716	f	{}
-cmw663qh7000f07k1kd5lzm14	Mel	mel	ca	80	\N	2026-11-07 08:54:53.899	f	{}
 cmw66rxx6000208l0bfwq1ksc	Poca soltes	poca soltes	ca	0	\N	2026-11-07 09:13:43.29	f	{}
-cmw67bzo3000208jkojsqwt1y	Vi	vi	es	22	\N	2026-11-07 09:29:18.675	f	{}
-cmw67cav3000308jktvqs20md	Sabates	sabates	ca	7	\N	2026-11-07 09:29:33.183	f	{}
-cmw67cl9w000408jkvce6yzyb	Calçat	calcat	ca	2	\N	2026-11-07 09:29:46.676	f	{}
+cmy977fns000008jqail3zew6	Canelons	canelons	ca	4	\N	2026-12-29 21:08:29.321	f	{cmxni3f7g000408l20lhy71dn}
 cmw688ehc000608jktpsdkiz9	Arbeca	arbeca	ca	0	\N	2026-11-07 09:54:30.864	f	{}
-cmw8z5syz000108l8t50kbrdj	Oli	oli	es	44	\N	2026-11-09 08:03:51.659	f	{}
-cmw8zex2i000107k682jn6yen	Vinagre	vinagre	es	2	\N	2026-11-09 08:10:56.874	f	{}
+cmy982lsb000208lbb18b0dgi	Lavanda	lavanda	ca	48	\N	2026-12-29 21:32:43.595	f	{cmx3hu0pk000507l8uur87y3v,cmumzn74i000504l6rajo6gsl,cmy5s3nu6000007l8wyekvlbq,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmutnkcio000604l30ke9ahad,cmveacks3000808jwogg6z0kj}
+cmy983dmn000308lbju5owcvt	Dido	dido	ca	10	\N	2026-12-29 21:33:19.679	f	{cmutnkcio000604l30ke9ahad}
 cmw8zhwia000407l53372uxoj	Salsa de tomaquet	salsa de tomaquet	ca	0	\N	2026-11-09 08:13:16.115	f	{}
-cmw95mctb000008l7hqv9455j	Espelmes	espelmes	ca	111	\N	2026-11-09 11:04:41.567	f	{}
-cmw95w0wf000008k4l0cebbdb	cafe	cafe	ca	15	\N	2026-11-09 11:12:12.687	f	{}
+cmy984512000408lbq2wtz4z8	Agenda 3 voltes	agenda 3 voltes	ca	1	\N	2026-12-29 21:33:55.19	f	{cmwi73gfs000f07gt0ofk54p6}
+cmy984qxu000508lbed2zarkx	Llibre cosmetics	llibre cosmetics	ca	0	\N	2026-12-29 21:34:23.586	f	{}
 cmw9eh6c6000a08l56e1x9hjj	calmacrem	calmacrem	ca	0	\N	2026-11-09 15:12:36.438	f	{}
 cmw9loan3000608kuil8qeg3f	cava	cava	ca	0	\N	2026-11-09 18:34:05.919	f	{}
 cmw9loxbf000808kufcu68lxi	cava	cava	ca	0	\N	2026-11-09 18:34:35.307	f	{}
 cmw9lpmgd000008laihk33q9u	cava	cava	ca	0	\N	2026-11-09 18:35:07.885	f	{}
 cmw9lpr9b000c08ku0lclowtf	cava	cava	ca	0	\N	2026-11-09 18:35:14.111	f	{}
-cmwaa5ptu000208lip8app36n	Bolsos	bolsos	ca	70	\N	2026-11-10 05:59:29.538	f	{}
-cmwahprkg000008l8m9mpvcil	Anxoves	anxoves	ca	3	\N	2026-11-10 09:31:02.224	f	{}
+cmy984ulj000608lbl0hv2vct	cosmetics	cosmetics	ca	53	\N	2026-12-29 21:34:28.327	f	{cmutnkcio000604l30ke9ahad,cmtt5e5ni000504jpg4lzgr78,cmx3hu0pk000507l8uur87y3v,cmurd9yox000605p5oxvp9x16,cmveacks3000808jwogg6z0kj,cmx2a88z7000508l84oosijfx}
+cmy98562w000808lbxckvfqdp	cosmetics	cosmetics	ca	53	\N	2026-12-29 21:34:43.208	f	{cmx3hu0pk000507l8uur87y3v,cmveacks3000808jwogg6z0kj,cmx0s7b1k000308jp2vaoke4y,cmw977xhr000608jptto1aobr,cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy,cmx2a88z7000508l84oosijfx}
 cmwahsla9000008jqxpdnamxi	Anxova	anxova	ca	0	\N	2026-11-10 09:33:14.049	f	{}
-cmwajf617000008l74mzrlkhz	Ecológico	ecologico	ca	33	\N	2026-11-10 10:18:46.987	f	{}
-cmwajkoyv000008k0ad5zjatn	cbd	cbd	ca	1	\N	2026-11-10 10:23:04.807	f	{}
+cmy985i4g000908lb9gvajesh	cosmetics	cosmetics	ca	53	\N	2026-12-29 21:34:58.816	f	{cmx2a88z7000508l84oosijfx,cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy}
+cmy9864r8000b08lbbef7bh4g	violeta	violeta	ca	9	\N	2026-12-29 21:35:28.148	f	{cmt76tzum000504jw9uxs78na,cmveacks3000808jwogg6z0kj,cmurd9yox000605p5oxvp9x16,cmy5s3nu6000007l8wyekvlbq}
 cmwakadd7000608k0o2gssusi	Il·lustració	illustracio	ca	0	\N	2026-11-10 10:43:02.827	f	{}
 cmwatqrsn000008jywi0vowvp	Porta tapadores	porta tapadores	ca	0	\N	2026-11-10 15:07:44.567	f	{}
-cmwatwd60000008l8g8cvyky4	Wax melt	wax melt	ca	53	\N	2026-11-10 15:12:05.544	f	{}
-cmwatwudw000108l8elc0i5hq	Wax melt	wax melt	ca	53	\N	2026-11-10 15:12:27.86	f	{}
-cmwb56m0o000208l2l6h1bk19	Roba	roba	ca	21	\N	2026-11-10 20:27:59.352	f	{}
-cmwb56pa1000508l2lgmqmr7m	Roba	roba	ca	21	\N	2026-11-10 20:28:03.577	f	{}
-cmwb56qup000708l2o4f1mr9j	Roba	roba	ca	21	\N	2026-11-10 20:28:05.617	f	{}
+cmy98amo8000208jqodr3zwf3	Esprai textil	esprai textil	ca	9	\N	2026-12-29 21:38:57.992	f	{cmveacks3000808jwogg6z0kj,cmy5s3nu6000007l8wyekvlbq}
+cmy98eoz7000g08lb3c9u9q1z	Tairongo	tairongo	ca	5	\N	2026-12-29 21:42:07.603	f	{cmta0ytwc000504joj757a11g}
+cmy98g91s000i08lb1okfqn5m	Samarreta de running	samarreta de running	ca	43	\N	2026-12-29 21:43:20.272	f	{cmx4wq6r2000308list5rabx5}
 cmwb5717n000808l2ul9w0dsq	Camisa	camisa	ca	0	\N	2026-11-10 20:28:19.043	f	{}
-cmwb579lr000908l2qi1otad7	Mitjons	mitjons	ca	2	\N	2026-11-10 20:28:29.919	f	{}
-cmwbrmkmu000108jx30c7fi1y	Oli	oli	ca	50	\N	2026-11-11 06:56:15.606	f	{}
-cmwbry3i7000207lbsbj6gqnw	Molinos	molinos	es	50	\N	2026-11-11 07:05:13.279	f	{}
 cmwbt7umv000108l2kaaks8nk	Calçotets	calcotets	ca	0	\N	2026-11-11 07:40:47.959	f	{}
 cmwc4pbv8000008l20assrq5z	Oli aromàtic	oli aromatic	es	0	\N	2026-11-11 13:02:19.22	f	{}
 cmwc4plcj000008jvd3np4zz2	Aceite aromático	aceite aromatico	es	0	\N	2026-11-11 13:02:31.507	f	{}
-cmwcdwqe3000107l0sf0dit1u	Mel	mel	ca	81	\N	2026-11-11 17:20:01.179	f	{}
-cmwdnx325000208l6l57kyiab	Vi	vi	ca	30	\N	2026-11-12 14:47:59.933	f	{}
-cmwdo5b7x000408l6lnwpd918	Cafe	cafe	ca	289	\N	2026-11-12 14:54:23.757	f	{}
-cmwdo5puj000508l68zs0b8ig	Cafe	cafe	ca	289	\N	2026-11-12 14:54:42.715	f	{}
 cmwdo6s79000507l1kxegpv6s	Petadó	petado	ca	0	\N	2026-11-12 14:55:32.421	f	{}
 cmwetw8n3000007ib618m7mt4	Valvula de tres vies	valvula de tres vies	ca	0	\N	2026-11-13 10:23:04.383	f	{}
 cmwetwoo2000107ib6thk3mot	Vàlvula de tres vies	valvula de tres vies	ca	0	\N	2026-11-13 10:23:25.154	f	{}
-cmwetxauj000307iby1mhtb9e	Oli d'oliva	oli d'oliva	ca	29	\N	2026-11-13 10:23:53.899	f	{}
 cmwfbs80d000008jpu5ci68rm	Melmelades	melmelades	ca	0	\N	2026-11-13 18:43:50.029	f	{}
 cmwggqpoe000008l5nm003qjl	Aceite aromático	aceite aromatico	es	0	\N	2026-11-14 13:50:23.87	f	{}
-cmwhiuxjn000107jvoan7rpd0	Regals	regals	es	71	\N	2026-11-15 07:37:26.099	f	{}
 cmwhiw08r000407jv9i8lyk1r	Bufanda home	bufanda home	ca	0	\N	2026-11-15 07:38:16.251	f	{}
-cmwj0k9hw000208l2y7j06pyf	MEL	mel	ca	81	\N	2026-11-16 08:40:47.636	f	{}
 cmwjbvc0y000007lalx7x324a	Quadre	quadre	ca	0	\N	2026-11-16 13:57:19.906	f	{}
 cmwjbvqqn000307ladmz2u7im	Pintura	pintura	ca	0	\N	2026-11-16 13:57:38.975	f	{}
-cmwjmhtea000308l0q569etox	Vi	vi	ca	29	\N	2026-11-16 18:54:45.011	f	{}
 cmwk5okft000007igvjjix62k	Bull blanc	bull blanc	es	0	\N	2026-11-17 03:51:52.697	f	{}
-cmwkzfz3f000008kzinohyf6y	Trufats	trufats	ca	9	\N	2026-11-17 17:45:00.267	f	{}
-cmwkzghp4000108kz75tvyz5s	Trufats	trufats	ca	9	\N	2026-11-17 17:45:24.376	f	{}
-cmwlx12bh000008ic5jhisif9	Productos	productos	es	141	\N	2026-11-18 09:25:11.55	f	{}
 cmwnfv0pu000007listmtheit	Bicicleta	bicicleta	ca	0	\N	2026-11-19 11:00:08.418	f	{}
-cmwnfvmiq000008jnpo8lf3f8	Botes d'aigua	botes d'aigua	ca	15	\N	2026-11-19 11:00:36.674	f	{}
 cmwnfw2dn000208jns6xj9u18	Botes de goma	botes de goma	ca	0	\N	2026-11-19 11:00:57.227	f	{}
 cmwpcht3o000108jvncmd4qmg	farcell	farcell	ca	0	\N	2026-11-20 19:01:25.524	f	{}
-cmwqia1bf000008l0lup83dvi	Alimentació	alimentacio	ca	23	\N	2026-11-21 14:31:06.795	f	{}
-cmwqia26w000108l02r44ht3v	Alimentació	alimentacio	ca	23	\N	2026-11-21 14:31:07.928	f	{}
-cmwqiwm7r000007jiruiyziue	Vi	vi	es	43	\N	2026-11-21 14:48:40.311	f	{}
-cmwqy03bf000008l8amrdo183	Lavanda	lavanda	ca	17	\N	2026-11-21 21:51:16.683	f	{}
-cmwrrol5k000007jmwp2fhsw9	arracades or	arracades or	ca	1	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:08.408	f	{}
-cmws5v1q9001f07l5ep542asu	Escultura	escultura	ca	4	\N	2026-11-22 18:19:04.449	f	{}
 cmwt9klbg000007ij68ba7tbz	Pantalons	pantalons	es	0	\N	2026-11-23 12:50:41.26	f	{}
 cmwt9kmwe000107ij99joi9nh	Pantalons	pantalons	es	0	\N	2026-11-23 12:50:43.31	f	{}
 cmwt9knxu000207ijf809o3cd	Pantalons	pantalons	es	0	\N	2026-11-23 12:50:44.658	f	{}
 cmwt9koou000407ij0fq6pjrm	Pantalons	pantalons	es	0	\N	2026-11-23 12:50:45.63	f	{}
-cmwto66gz000208l3f0luwoab	formatge	formatge	ca	14	\N	2026-11-23 19:39:23.075	f	{}
-cmwto6ewp000107l93s8ompos	llana	llana	ca	15	\N	2026-11-23 19:39:34.01	f	{}
-cmwto6gxb000407jsvvz54pwj	xocolata	xocolata	ca	15	\N	2026-11-23 19:39:36.623	f	{}
-cmwto91an000207l9dz0pisot	anell	anell	ca	183	\N	2026-11-23 19:41:36.335	f	{}
-cmwulymxj000008l280jqr212	Oli d oliva verge extra	oli d oliva verge extra	ca	21	\N	2026-11-24 11:25:18.104	f	{}
-cmwwgchw9000207lb63lk7rdt	ferro	ferro	ca	16	\N	2026-11-25 18:23:39.417	f	{}
-cmwwgcjvm000007i3vp3ua9mf	ferro	ferro	ca	2	\N	2026-11-25 18:23:41.986	f	{}
-cmwxp6vue000008jqwxn9gacm	Ferro	ferro	ca	16	\N	2026-11-26 15:19:00.278	f	{}
-cmwysbi6g000008lg75tra9u0	quins pebrots	quins pebrots	ca	8	cmpu7a2oe0000l8t232dsj2jq	2026-11-27 09:34:20.872	f	{}
-cmx06dk6d000108l8bbfk5457	pellet	pellet	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 08:55:37.573	f	{}
 cmx06dvyy000208l8z833rxkq	pellet	pellet	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 08:55:52.858	f	{}
-cmx06e3bn000308l8y0p3xuv9	pellet	pellet	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 08:56:02.387	f	{}
-cmx06fa9n000108l2xr4mmoxd	pellet	pellet	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 08:56:58.043	f	{}
-cmx06hw1s000408l8cwt5p5nl	pel·let	pellet	ca	108	\N	2026-11-28 08:58:59.584	f	{}
-cmx06i8t5000208l2xy60t8u8	pel.let	pel.let	ca	108	\N	2026-11-28 08:59:16.121	f	{}
-cmx104pbp000108l5ixbpc78q	flor de	flor de	ca	97	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 22:48:32.822	f	{}
-cmx1ne6eg000008laev20kcs4	Art	art	es	87	\N	2026-11-29 09:39:46.024	f	{}
-cmx1nez2p000308iidbksnw2l	Quadres	quadres	es	22	\N	2026-11-29 09:40:23.185	f	{}
-cmx21qyvm000507l5nxcbtk6b	xocolates	xocolates	ca	22	\N	2026-11-29 16:21:37.426	f	{}
 cmx21teuy000707l5v9g91k7q	Panaderie	panaderie	ca	0	\N	2026-11-29 16:23:31.45	f	{}
-cmx2xt7ln000208jtgxjnnl6o	Espelmes	espelmes	ca	185	\N	2026-11-30 07:19:09.755	f	{}
 cmx3bryth000207jwv696ptgf	lilith joies	lilith joies	ca	0	cmx33aqa2000108lbkxxhwobj	2026-11-30 13:50:06.342	f	{}
 cmw67rz0k000508jkaqjkbc9g	Oli antara	oli antara	ca	0	\N	2026-11-07 09:41:44.324	f	{}
 cmw688pbb000708jkk8uc8pqk	Oli d'Arbeca	oli d'arbeca	ca	0	\N	2026-11-07 09:54:44.903	f	{}
-cmw6899se000808jkf2kbs6em	Lots	lots	ca	18	\N	2026-11-07 09:55:11.438	f	{}
-cmw68qrf1000908jk2mrh1vby	Sabates	sabates	ca	7	\N	2026-11-07 10:08:47.437	f	{}
+cmy97ajfw000007jtkrq1zc75	Canelons	canelons	ca	4	\N	2026-12-29 21:10:54.188	f	{cmxni3f7g000408l20lhy71dn}
+cmy97ake6000107jtgcb0cdxu	Canelons	canelons	ca	4	\N	2026-12-29 21:10:55.422	f	{cmxni3f7g000408l20lhy71dn}
 cmw68tkab000308l0kyxkoy9m	Clementines	clementines	ca	0	\N	2026-11-07 10:10:58.163	f	{}
-cmw68ytoq000a08jkxodvrz2r	Roba	roba	ca	20	\N	2026-11-07 10:15:03.626	f	{}
-cmw6abx6h000108jvng4v9b4y	Olives	olives	ca	31	\N	2026-11-07 10:53:14.297	f	{}
+cmy981ikz000008lbl73nwri9	Calendula	calendula	ca	14	\N	2026-12-29 21:31:52.787	f	{cmxre4lsy000308l8mmar4a1n,cmx3hu0pk000507l8uur87y3v,cmutnkcio000604l30ke9ahad,cmx2a88z7000508l84oosijfx}
+cmy981j3j000108lbhvzq46js	Calendula	calendula	ca	14	\N	2026-12-29 21:31:53.455	f	{cmxre4lsy000308l8mmar4a1n,cmx3hu0pk000507l8uur87y3v,cmutnkcio000604l30ke9ahad,cmx2a88z7000508l84oosijfx}
 cmw8zhjrr000207k60cj33nc6	Carn de vedella	carn de vedella	ca	0	\N	2026-11-09 08:12:59.607	f	{}
 cmw97dfhs000208l9cmil5ug2	Rentaplats	rentaplats	ca	0	\N	2026-11-09 11:53:44.368	f	{}
-cmw9ha2du000008jglv98qf7c	Nadal	nadal	ca	9	\N	2026-11-09 16:31:03.571	f	{}
+cmy986i5o000c08lbfrr4qgm1	Xampu verd	xampu verd	ca	2	\N	2026-12-29 21:35:45.516	f	{cmt76tzum000504jw9uxs78na,cmutnkcio000604l30ke9ahad}
 cmw9oeuf5000008lbbuhu58yc	galetes	galetes	ca	0	\N	2026-11-09 19:50:43.841	f	{}
-cmwab78ov000508l5s5v198ug	Carn	carn	ca	16	\N	2026-11-10 06:28:40.255	f	{}
-cmwab7mi3000008jpl2whfucx	Carn	carn	ca	16	\N	2026-11-10 06:28:58.155	f	{}
-cmwajkaq2000108jqdc30nw6l	calmacrem	calmacrem	ca	1	\N	2026-11-10 10:22:46.346	f	{}
-cmwajl53n000208k097osyjsm	muscular	muscular	ca	2	\N	2026-11-10 10:23:25.715	f	{}
-cmwajlawf000308k0fl3i0lc3	articular	articular	ca	18	\N	2026-11-10 10:23:33.231	f	{}
-cmwatx9h6000108jyfsujoa6n	Wax melt	wax melt	ca	53	\N	2026-11-10 15:12:47.418	f	{}
-cmwb56p1k000408l2vsdig14a	Roba	roba	ca	21	\N	2026-11-10 20:28:03.272	f	{}
+cmy9874w7000d08lbc1iuxjmd	Talabot	talabot	ca	70	\N	2026-12-29 21:36:14.983	f	{cmvdeurhk000608jw49r1an3u}
+cmy9889ns000e08lbhzp432cc	Talabot nadal	talabot nadal	ca	12	\N	2026-12-29 21:37:07.816	f	{cmvdeurhk000608jw49r1an3u}
+cmy98c8v7000308jqiwtzlwb2	Sumai	sumai	ca	0	\N	2026-12-29 21:40:13.411	f	{}
+cmy98cn1x000408jq9fczu1c3	Ksumai	ksumai	ca	9	\N	2026-12-29 21:40:31.797	f	{cmx2a88z7000508l84oosijfx}
+cmy98fkgv000h08lbxgicnt8z	Llimoncello	llimoncello	ca	1	\N	2026-12-29 21:42:48.415	f	{cmwql4hkn000308l8lcd344lz}
+cmy98he0d000508jq7ph213q6	Suport per mobil	suport per mobil	ca	1	\N	2026-12-29 21:44:13.357	f	{cmu48zg1j000804latnnz8suj}
+cmy98hr9y000608jqwyq3hmp0	Bossa	bossa	ca	390	\N	2026-12-29 21:44:30.55	f	{cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78}
 cmwb57lzt000a08l2jfcl9wc0	Calçotets	calcotets	ca	0	\N	2026-11-10 20:28:45.977	f	{}
-cmwbrwv6e000208jxjig82ztu	Oli	oli	ca	50	\N	2026-11-11 07:04:15.83	f	{}
-cmwbrxu96000007lbikdywnll	Molino	molino	es	3	cmwabumwr000608l5dckc42h3	2026-11-11 07:05:01.29	f	{}
 cmwbrxy4g000107lbm31c64cp	Molikis	molikis	es	0	\N	2026-11-11 07:05:06.304	f	{}
 cmwbt7u1m000008l2kwgtht97	Calçotets	calcotets	ca	0	\N	2026-11-11 07:40:47.194	f	{}
-cmwc575ur000008kw3nxt4qxw	Sole	sole	ca	10	\N	2026-11-11 13:16:11.235	f	{}
 cmwc5cncl000108kw0dovg6fl	Hules	hules	ca	0	\N	2026-11-11 13:20:27.189	f	{}
 cmwc5d49a000208kwn4scc2yo	Estovalles taules rodones	estovalles taules rodones	ca	0	\N	2026-11-11 13:20:49.103	f	{}
-cmwcdypbr000008l2pqj628rc	Mel de farigola	mel de farigola	ca	1	\N	2026-11-11 17:21:33.111	f	{}
-cmwdo70nx000007lb8gw9c7of	Embotits	embotits	ca	5	\N	2026-11-12 14:55:43.389	f	{}
-cmwetx95g000207ibwqqukayb	Oli d'oliva	oli d'oliva	ca	29	\N	2026-11-13 10:23:51.7	f	{}
-cmwfjnyw3000008l3b70jmswg	Oli essencial	oli essencial	ca	24	\N	2026-11-13 22:24:28.515	f	{}
-cmwghced8000008kzalfj87sa	Llibres	llibres	ca	12	\N	2026-11-14 14:07:15.645	f	{}
-cmwghcxd2000008jsj6hd2h7s	Llibres	llibres	ca	12	\N	2026-11-14 14:07:40.262	f	{}
-cmwghdqtv000208js3qllapju	Llibres	llibres	ca	12	\N	2026-11-14 14:08:18.451	f	{}
-cmwhivyla000307jv2xpmf3ak	Regals	regals	es	71	\N	2026-11-15 07:38:14.11	f	{}
-cmwhix720000607jvcjpok6ho	Oli oliva verge extra	oli oliva verge extra	ca	21	\N	2026-11-15 07:39:11.736	f	{}
-cmwhix9ue000707jv2xm4dldf	Oli oliva verge extra	oli oliva verge extra	ca	21	\N	2026-11-15 07:39:15.35	f	{}
 cmwhjqmn0000008jyk0v9o46u	Mermelades	mermelades	ca	0	\N	2026-11-15 08:02:04.956	f	{}
 cmwhjr3pg000008l5w8t94mq1	Merme	merme	ca	0	\N	2026-11-15 08:02:27.076	f	{}
 cmwj27h6d000008kuy5xtb4tm	Agenda	agenda	ca	0	cmwi73gex000c07gtqk67205c	2026-11-16 09:26:50.293	f	{}
 cmwj4r8zm000008ktzqqfwuis	dietari	dietari	ca	1	\N	2026-11-16 10:38:12.034	f	{}
 cmwjbvm5e000107la5zzf7dvo	Pintura	pintura	ca	0	\N	2026-11-16 13:57:33.026	f	{}
-cmwjoi38z000208kzuwd83l0r	Regals	regals	es	72	\N	2026-11-16 19:50:57.011	f	{}
-cmwjoo5qv000008l65wqi8cyi	llibres	llibres	ca	13	\N	2026-11-16 19:55:40.183	f	{}
 cmwk5oozs000107igu0pccug5	Fuet	fuet	es	0	\N	2026-11-17 03:51:58.6	f	{}
-cmwl7a5qq000008l4zcb7ch5p	Xocolata	xocolata	es	12	\N	2026-11-17 21:24:25.875	f	{}
-cmwm21hm4000008jmnwzeappm	Vibrational aura	vibrational aura	en	12	\N	2026-11-18 11:45:29.452	f	{}
-cmwnfvg3h000008l17rcotwed	Botes d'aigua	botes d'aigua	ca	15	\N	2026-11-19 11:00:28.349	f	{}
-cmwnfwwf4000308jnpk28ffwm	Calçat	calcat	ca	2	\N	2026-11-19 11:01:36.16	f	{}
-cmwnfwyte000408jnwpolb0xj	Calçat	calcat	ca	2	\N	2026-11-19 11:01:39.266	f	{}
-cmwpdxy7k000208jvkot3phlz	trufats	trufats	ca	9	cmpu7a2oe0000l8t232dsj2jq	2026-11-20 19:41:58.256	f	{}
-cmwqkga9x000008i60xxs3jc4	Tomate	tomate	es	7	\N	2026-11-21 15:31:57.573	f	{}
-cmwqkgkqy000108i6nbq1li4o	Tomaquet	tomaquet	es	7	\N	2026-11-21 15:32:11.147	f	{}
-cmwqlw9ik000007l562f2vmfo	Licors	licors	ca	4	cmwql4hiv000008l8f6ng7zv6	2026-11-21 16:12:22.7	f	{}
-cmwqmx1ar001q07jqes24o1db	Snacks	snacks	ca	17	\N	2026-11-21 16:40:58.323	f	{}
-cmwqynsh3000008jy4fqp48bn	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 22:09:42.375	f	{}
 cmwrrosgy000107jm67cl73fl	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:17.89	f	{}
 cmws95y0b000007l2vzaqxxpb	Botifarra	botifarra	ca	0	\N	2026-11-22 19:51:31.691	f	{}
 cmwt9koah000307ijb78umm5e	Pantalons	pantalons	es	0	\N	2026-11-23 12:50:45.113	f	{}
-cmwto9p7x000707jskwuhkthz	anell	anell	ca	183	\N	2026-11-23 19:42:07.341	f	{}
 cmwts5u45000007la2a6lvp5p	Coixí foradat	coixi foradat	ca	0	\N	2026-11-23 21:31:05.526	f	{}
-cmwum1s8f000007ld81wamf8y	Carn	carn	ca	28	\N	2026-11-24 11:27:44.943	f	{}
 cmwwjq8ir000008lb73ianwgg	Oli ooiva verge	oli ooiva verge	es	0	\N	2026-11-25 19:58:19.299	f	{}
 cmwwjqcrf000108lbhia57n6b	Oli ooiva	oli ooiva	es	0	\N	2026-11-25 19:58:24.795	f	{}
-cmwxp7rd2000407k7xc0wf2g0	Ferro	ferro	ca	16	\N	2026-11-26 15:19:41.126	f	{}
-cmwysruef000307jnouk75865	Pebrots	pebrots	ca	13	\N	2026-11-27 09:47:03.207	f	{}
 cmx06i92z000608l8759l7gcm	peŀlet	peŀlet	ca	0	\N	2026-11-28 08:59:16.476	f	{}
-cmx06i9ow000808l8bbsr5qs5	pel•let	pel•let	ca	108	\N	2026-11-28 08:59:17.264	f	{}
 cmx104sj6000208l56knaska2	flor de muntanya	flor de muntanya	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 22:48:36.978	f	{}
-cmx1nzzeu000108lajxis4qo6	Mel	mel	ca	80	\N	2026-11-29 09:56:43.398	f	{}
-cmx22k0oq000f07l5ulzu3u4c	crema	crema	es	183	\N	2026-11-29 16:44:12.794	f	{}
-cmx2zce83000008js8qrrwkqy	Alimentació	alimentacio	ca	23	\N	2026-11-30 08:02:04.419	f	{}
-cmx2zcgxt000208jsjhyn0qkq	Alimentació	alimentacio	ca	23	\N	2026-11-30 08:02:07.937	f	{}
-cmx3csdj1000007jtswzu6b71	lilith	lilith	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 14:18:25.022	f	{}
-cmx3r2sac000007l5mtwmc7z9	Lilith joies	lilith joies	ca	17	cmx33aqa2000108lbkxxhwobj	2026-11-30 20:58:25.332	f	{}
-cmx4cyqd7000107le71lvn56r	mel	mel	ca	80	\N	2026-12-01 07:11:07.771	f	{}
 cmx4cz1ry000407lebscwknl2	ratafia	ratafia	ca	0	\N	2026-12-01 07:11:22.558	f	{}
-cmx4m03p5000008l573ttc524	mel	mel	ca	80	\N	2026-12-01 11:24:08.249	f	{}
-cmx4yybvu000108lcgch98gpa	cafe etiopia	cafe etiopia	ca	1	\N	2026-12-01 17:26:40.554	f	{}
-cmx4yycec000k08li78h1ms9o	cafe brasil	cafe brasil	ca	3	\N	2026-12-01 17:26:41.22	f	{}
-cmx533xe0000107l2tdfi0tj2	Mel	mel	es	80	\N	2026-12-01 19:23:00.168	f	{}
-cmx5ac02o000007kw07y2wg3r	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:45:14.208	f	{}
-cmx5adnei000b08l96n23q43o	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:46:31.098	f	{}
-cmx5x79dg000i08ibpn9entha	Embotits	embotits	ca	5	\N	2026-12-02 09:25:24.148	f	{}
-cmx69mya0000007l7wamuav6b	Mantas	mantas	ca	12	\N	2026-12-02 15:13:31.656	f	{}
-cmx6b9h1u000008l0iom6xs7b	samarreta	samarreta	ca	46	\N	2026-12-02 15:59:02.034	f	{}
-cmw68yyuu000408l0d2se42dm	Roba	roba	ca	20	\N	2026-11-07 10:15:10.326	f	{}
-cmw68yzrg000b08jkdc212m54	Roba	roba	ca	20	\N	2026-11-07 10:15:11.501	f	{}
-cmw68z1co000508l0vd22w0jf	Roba	roba	ca	20	\N	2026-11-07 10:15:13.561	f	{}
+cmy9817b4000108jqtfeuhyqg	Dido	dido	ca	10	\N	2026-12-29 21:31:38.176	f	{cmutnkcio000604l30ke9ahad}
+cmy984v7u000708lbt9wyxwsi	cosmetics	cosmetics	ca	53	\N	2026-12-29 21:34:29.13	f	{cmutnkcio000604l30ke9ahad,cmtt5e5ni000504jpg4lzgr78,cmx3hu0pk000507l8uur87y3v,cmurd9yox000605p5oxvp9x16,cmveacks3000808jwogg6z0kj,cmx2a88z7000508l84oosijfx}
+cmy98608h000a08lb53g0md1x	Gelde bany violeta	gelde bany violeta	ca	0	\N	2026-12-29 21:35:22.289	f	{}
 cmw68z81q000c08jkjjzl4nkg	Roba de home	roba de home	ca	0	\N	2026-11-07 10:15:22.238	f	{}
 cmw6a6wus000008jvzf2xp3qa	Oli arbequina	oli arbequina	ca	0	\N	2026-11-07 10:49:20.596	f	{}
-cmw6csb8j000008kxnp1jwukk	Jaquetes	jaquetes	ca	2	\N	2026-11-07 12:01:58.243	f	{}
-cmw6edpjo000008l84phxj19f	Roba	roba	ca	20	\N	2026-11-07 12:46:36.18	f	{}
 cmw6ee3dc000008jt4q0geaf3	Anorac	anorac	ca	0	\N	2026-11-07 12:46:54.096	f	{}
 cmw6eecy1000108jtflnt644l	Jaqueta	jaqueta	ca	0	\N	2026-11-07 12:47:06.505	f	{}
 cmw6eefy0000208jt005o8dn8	Jaqueta	jaqueta	ca	0	\N	2026-11-07 12:47:10.392	f	{}
 cmw6eehdw000308jtxn4f42z0	Jaqueta	jaqueta	ca	0	\N	2026-11-07 12:47:12.26	f	{}
 cmw6eei6d000408jty613ek4c	Jaqueta	jaqueta	ca	0	\N	2026-11-07 12:47:13.285	f	{}
 cmw6eflr6000208l8wt0jkv3a	Torrons	torrons	ca	0	\N	2026-11-07 12:48:04.578	f	{}
-cmw6efw3s000508jtibkx29zc	Joguines	joguines	ca	2	\N	2026-11-07 12:48:17.992	f	{}
-cmw6etz44000108jje3gkqn6g	Vi	vi	es	22	\N	2026-11-07 12:59:15.076	f	{}
-cmw6ews1q000208jjetnqen7x	Vi	vi	ca	22	\N	2026-11-07 13:01:25.886	f	{}
 cmw6eyagv000208jvrfzeuijk	Rapitwnc	rapitwnc	ca	0	\N	2026-11-07 13:02:36.415	f	{}
 cmw6eyget000708jtwsqcauic	Rapitenc	rapitenc	ca	0	\N	2026-11-07 13:02:44.117	f	{}
-cmw6eyoeq000808jtp4ypatce	Vermouth	vermouth	ca	1	\N	2026-11-07 13:02:54.482	f	{}
-cmw6eyzgu000908jticth5rua	Mel	mel	ca	80	\N	2026-11-07 13:03:08.814	f	{}
-cmw6f0zyo000408jjmnarzz7n	Mel	mel	ca	80	\N	2026-11-07 13:04:42.768	f	{}
-cmw6f1mka000508jjro6gkgyi	Mel	mel	ca	80	\N	2026-11-07 13:05:12.058	f	{}
-cmw6f2ioz000308jv15jbynnr	Mel	mel	ca	80	\N	2026-11-07 13:05:53.699	f	{}
-cmw6f3ick000308l8op2vla8y	Tazas	tazas	ca	7	\N	2026-11-07 13:06:39.908	f	{}
-cmw6f4e0q000408jvjdfcjnap	Tazas	tazas	ca	7	\N	2026-11-07 13:07:20.954	f	{}
-cmw6f5ead000108l5kmq4lh86	Infusiones	infusiones	ca	24	\N	2026-11-07 13:08:07.957	f	{}
-cmw6f5zoz000208l5b2peyujy	Ropa	ropa	ca	38	\N	2026-11-07 13:08:35.699	f	{}
-cmw6fjpoc000608jjn9za8yrp	Spray	spray	ca	35	\N	2026-11-07 13:19:15.9	f	{}
-cmw6fkrnc000308l5zrqfc77c	Spray	spray	ca	35	\N	2026-11-07 13:20:05.112	f	{}
-cmw6fmt0d000408l5rc4mknip	Comida	comida	es	12	\N	2026-11-07 13:21:40.189	f	{}
 cmw6fzuzh000008leccerfqac	Cervesa la lava	cervesa la lava	ca	0	\N	2026-11-07 13:31:49.277	f	{}
-cmw6glcju000108lewgpmkmo9	Carn	carn	ca	16	\N	2026-11-07 13:48:31.818	f	{}
 cmw6glriv000208lewbhaxq7v	Olot	olot	ca	0	\N	2026-11-07 13:48:51.223	f	{}
-cmw6gpgvr000308le6sfgcsx3	Bossa	bossa	ca	40	\N	2026-11-07 13:51:44.055	f	{}
-cmw6gpl46000408le9lnyrk8i	Bossa	bossa	ca	40	\N	2026-11-07 13:51:49.542	f	{}
-cmw6gr948000008jymlgbdvxo	Pa	pa	ca	19	\N	2026-11-07 13:53:07.305	f	{}
 cmw6gwmg6000008jqd47vcmd5	fum líquid	fum liquid	ca	0	\N	2026-11-07 13:57:17.862	f	{}
 cmw6gwnfh000108jqxb4wlwpm	fum líquid	fum liquid	ca	0	\N	2026-11-07 13:57:19.133	f	{}
-cmw6h4cc4000208jqzphnipil	Fruita	fruita	ca	45	\N	2026-11-07 14:03:18.004	f	{}
 cmw6hcq4l000508le58cuje0c	Samarretes basiques	samarretes basiques	ca	0	\N	2026-11-07 14:09:49.126	f	{}
-cmw6henea000008l0obhg63sg	Oli	oli	ca	44	\N	2026-11-07 14:11:18.898	f	{}
 cmw6hppiy000108l0ctvwoct3	Jersei	jersei	ca	0	\N	2026-11-07 14:19:54.874	f	{}
 cmw6hq4by000208l00e6rpik3	Safata	safata	ca	0	\N	2026-11-07 14:20:14.062	f	{}
-cmw6i3qhr000007lbt39097lt	Peix	peix	ca	3	\N	2026-11-07 14:30:49.312	f	{}
-cmw6ilt26000408l07312ykd6	xampu	xampu	ca	7	\N	2026-11-07 14:44:52.446	f	{}
-cmw6iqbod000708l5oo677yjx	sabo cos	sabo cos	ca	1	\N	2026-11-07 14:48:23.197	f	{}
 cmw6iz2c4000508l0f2ncwn9b	Bambes	bambes	ca	0	\N	2026-11-07 14:55:10.996	f	{}
-cmw6iz2sf000608l09i6wtbo5	Aromik	aromik	ca	14	\N	2026-11-07 14:55:11.583	f	{}
-cmw6iz847000708l0bdo0015u	Samarreta	samarreta	ca	2	\N	2026-11-07 14:55:18.487	f	{}
 cmw6izgnd000808l5a7jgfpnq	Cakiswta	cakiswta	ca	0	\N	2026-11-07 14:55:29.545	f	{}
 cmw6izjut000908l5ue574fhe	Aromik orenga	aromik orenga	ca	0	\N	2026-11-07 14:55:33.701	f	{}
-cmw6izlqr000a08l5vhy12hr4	castanya	castanya	ca	1	\N	2026-11-07 14:55:36.147	f	{}
-cmw6iznu1000b08l5v2nki7uv	Aromik	aromik	ca	14	\N	2026-11-07 14:55:38.857	f	{}
-cmw6jf99n000007lcgjwl3rxz	Llar	llar	ca	31	\N	2026-11-07 15:07:46.475	f	{}
-cmw6jfyrj000107lcgd1dc137	Llar	llar	ca	31	\N	2026-11-07 15:08:19.519	f	{}
-cmw6jgind000207lcsvsxrqni	Decoració	decoracio	ca	6	\N	2026-11-07 15:08:45.289	f	{}
-cmw6jgjou000307lcrcvrzsbe	Decoració	decoracio	ca	6	\N	2026-11-07 15:08:46.638	f	{}
 cmw6ji4l8000808jqz4oey3ms	Rellotges	rellotges	ca	0	\N	2026-11-07 15:10:00.38	f	{}
 cmw6jibqk000908jqd2ty1om5	Bolígraf	boligraf	ca	0	\N	2026-11-07 15:10:09.644	f	{}
-cmw6jkx2f000a08l06jyl9yhk	Flors	flors	es	40	\N	2026-11-07 15:12:10.599	f	{}
-cmw6jt5i2000b08l0r7ewabid	Cafe	cafe	ca	15	\N	2026-11-07 15:18:34.779	f	{}
-cmw6ki46m000a08jq3n6erttl	Decoracio	decoracio	ca	6	\N	2026-11-07 15:37:59.47	f	{}
-cmw6kzxif000208l81tji1hv5	Espelmes	espelmes	ca	111	\N	2026-11-07 15:51:50.632	f	{}
 cmw6l2blf000008lhjqj8avt1	Pitaia	pitaia	ca	0	\N	2026-11-07 15:53:42.195	f	{}
 cmw6l2j05000007l955lg494y	Pitaies	pitaies	ca	0	\N	2026-11-07 15:53:51.797	f	{}
-cmw6l49ke000107l9lvnjvmc2	Fruita	fruita	ca	45	\N	2026-11-07 15:55:12.878	f	{}
-cmw6m0f93000008k1cez92t1q	Llet	llet	ca	7	\N	2026-11-07 16:20:13.239	f	{}
-cmw6m0xi5000108k1enjazneh	Llet	llet	ca	7	\N	2026-11-07 16:20:36.893	f	{}
 cmw6m11k0000208k1enemboj6	Galetes	galetes	ca	0	\N	2026-11-07 16:20:42.144	f	{}
-cmw6m8xkq000408l844ma6irc	Mel	mel	ca	80	\N	2026-11-07 16:26:50.234	f	{}
-cmw6m8y39000508l8hzb8udow	Mel	mel	ca	80	\N	2026-11-07 16:26:50.901	f	{}
-cmw6mzs2i000207l9g07fnjrw	Pomes	pomes	ca	3	\N	2026-11-07 16:47:42.81	f	{}
 cmw6n2mn9000608l8ghwoswx3	Llonganissa	llonganissa	ca	0	\N	2026-11-07 16:49:55.749	f	{}
 cmw6n30hp000308k1ym093hnl	Fuet	fuet	ca	0	\N	2026-11-07 16:50:13.693	f	{}
 cmw6ovdiq000008l0bvbxbyxq	Embutits	embutits	ca	0	\N	2026-11-07 17:40:16.562	f	{}
-cmw6p0bgs000108l0h2j5z3zr	Neteja	neteja	ca	61	\N	2026-11-07 17:44:07.18	f	{}
-cmw6pxcde000008l73wztlv0y	Llet	llet	ca	7	\N	2026-11-07 18:09:48.002	f	{}
-cmw6pzg8q000108l7vc6na3re	Cervesa	cervesa	ca	19	\N	2026-11-07 18:11:26.33	f	{}
 cmw6q1zvg000007l8bm35nkcs	Carquinyolis	carquinyolis	ca	0	\N	2026-11-07 18:13:25.085	f	{}
-cmw6qcoe2000008l3ct9zwr0k	Formatge	formatge	ca	11	\N	2026-11-07 18:21:43.418	f	{}
-cmw6qd6mz000108l31rl0tbqk	carn	carn	ca	16	\N	2026-11-07 18:22:07.067	f	{}
-cmw6qmh8r000107l8eqdabprf	Roba	roba	ca	20	\N	2026-11-07 18:29:20.715	f	{}
-cmw6qmqpc000207l8cqlg9pzk	Vestits	vestits	ca	7	\N	2026-11-07 18:29:32.976	f	{}
-cmw6qmv3b000307l81o4bn03w	Vestits	vestits	ca	7	\N	2026-11-07 18:29:38.663	f	{}
-cmw6qnc4c000407l83z8vulct	Gegants	gegants	ca	1	\N	2026-11-07 18:30:00.732	f	{}
-cmw6rf2gv000008iiucv0oznm	Oli	oli	ca	44	\N	2026-11-07 18:51:34.591	f	{}
-cmw6rghsv000108iirg35iq1v	Oli	oli	ca	44	\N	2026-11-07 18:52:41.119	f	{}
-cmw6roy0l000208iiee3554tn	Oli	oli	ca	44	\N	2026-11-07 18:59:15.381	f	{}
-cmw6rskip000108jmklalky9c	Oli	oli	ca	44	\N	2026-11-07 19:02:04.513	f	{}
-cmw6s3jcs000208jt6msugaym	Oli	oli	ca	44	\N	2026-11-07 19:10:36.22	f	{}
-cmw6skdzn000308jt0r757qim	Iogurt	iogurt	ca	5	\N	2026-11-07 19:23:42.419	f	{}
 cmw6skruu000408jtonjmtqax	Jersei	jersei	ca	0	\N	2026-11-07 19:24:00.39	f	{}
-cmw6sl2uw000208l3etfr1x6b	Gerros	gerros	ca	1	\N	2026-11-07 19:24:14.648	f	{}
-cmw6ssikc000508jtn414o74g	ceramica	ceramica	ca	1	\N	2026-11-07 19:30:01.597	f	{}
-cmw8zwtqd000a07l5pv191mzz	alimentacio	alimentacio	ca	11	\N	2026-11-09 08:24:52.357	f	{}
-cmw931maa000208l81rnygiqt	espelmes	espelmes	es	111	\N	2026-11-09 09:52:34.834	f	{}
-cmw97njkz001907l28s9r48vn	Cacao	cacao	ca	6	\N	2026-11-09 12:01:36.227	f	{}
+cmy9892pu000f08lbsyd1oq3p	Talabot jardinet	talabot jardinet	ca	5	\N	2026-12-29 21:37:45.474	f	{cmvdeurhk000608jw49r1an3u}
 cmw9i1ok4000008kuz506q66g	Mocadors	mocadors	ca	0	\N	2026-11-09 16:52:32.02	f	{}
-cmw9oewb6000108lbk36pnc2h	menjar	menjar	ca	4	\N	2026-11-09 19:50:46.29	f	{}
-cmwab7qry000008l8om4lw9g3	Lactics	lactics	ca	3	\N	2026-11-10 06:29:03.694	f	{}
-cmwajkvl9000108k05tgghtqt	cbd	cbd	ca	1	\N	2026-11-10 10:23:13.389	f	{}
-cmwajlh98000408k075jg23wi	dolor	dolor	ca	2	\N	2026-11-10 10:23:41.468	f	{}
-cmwaka0u8000508k0yyr48yay	Art	art	ca	1	\N	2026-11-10 10:42:46.592	f	{}
 cmwakalhy000708k0ezgkanov	Pintura	pintura	ca	0	\N	2026-11-10 10:43:13.366	f	{}
-cmwal2rgx000208jqlz26qqrm	Cap de setmana	cap de setmana	ca	1	\N	2026-11-10 11:05:07.473	f	{}
 cmwaucy6g000108l53ef1rre0	Ous	ous	ca	0	\N	2026-11-10 15:24:59.272	f	{}
-cmwb5yc87000008l8oqmginol	Cosmetica	cosmetica	ca	13	\N	2026-11-10 20:49:33.031	f	{}
-cmwbtmp4u000208l2tlcuuetg	Tote bag	tote bag	ca	14	\N	2026-11-11 07:52:20.67	f	{}
 cmwc5bjnx000008lb47spi5ri	Formatgues	formatgues	ca	0	\N	2026-11-11 13:19:35.757	f	{}
 cmwc6tffz000207jp7kgzn9e1	Coixi camilla	coixi camilla	ca	0	\N	2026-11-11 14:01:29.711	f	{}
 cmwc6thv1000208jv2zvzye5e	Coixi camilla	coixi camilla	ca	0	\N	2026-11-11 14:01:32.845	f	{}
-cmwc6wkxj000008kzen0n39or	Formatge	formatge	ca	14	\N	2026-11-11 14:03:56.791	f	{}
-cmwc6zje8000308l80qar21fc	Dolços	dolcos	ca	80	\N	2026-11-11 14:06:14.768	f	{}
-cmwc6zp81000408l85zscgyiz	Dolços	dolcos	ca	80	\N	2026-11-11 14:06:22.321	f	{}
 cmwc6zvy7000508l8sg2fcypf	Galetes	galetes	ca	0	\N	2026-11-11 14:06:31.039	f	{}
-cmwc7k2rf000208kzpxlgoh3h	Queso	queso	es	14	\N	2026-11-11 14:22:12.987	f	{}
-cmwc7kvp6000508kzxl6yo2yu	Embutidos	embutidos	es	5	\N	2026-11-11 14:22:50.49	f	{}
-cmwcfmtk1000108jwnnlr30bu	Juguetes	juguetes	es	2	\N	2026-11-11 18:08:17.953	f	{}
-cmwcfocz4000208jwaywfyujn	Miel	miel	es	40	\N	2026-11-11 18:09:29.776	f	{}
-cmwcfpcp9000007l4vnqi8a52	Miel	miel	es	40	\N	2026-11-11 18:10:16.078	f	{}
-cmwcg6ey6000008jrfva5voz6	Formatges	formatges	ca	14	\N	2026-11-11 18:23:32.142	f	{}
 cmwch2y82000308ij8up6w36w	Sudadera	sudadera	ca	0	\N	2026-11-11 18:48:50.114	f	{}
-cmwds11vo000008l05iy8nfd2	dentifric	dentifric	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-12 16:43:03.492	f	{}
-cmwds174n000108l0btoxqv6y	dentífric propolis	dentifric propolis	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-12 16:43:10.295	f	{}
-cmwds1a5m000208l0wnts4erd	propolis	propolis	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-12 16:43:14.219	f	{}
 cmwf0r5l9000308jv16x6ls68	Trufats	trufats	ca	0	\N	2026-11-13 13:35:04.461	f	{}
 cmwf0rdv1000008kzkm70f2ip	Oli trufat	oli trufat	ca	0	\N	2026-11-13 13:35:15.182	f	{}
-cmwfjpc8g000108l3jc6e4o8q	Oli	oli	ca	51	\N	2026-11-13 22:25:32.464	f	{}
-cmwghdqkf000108jsb6guefjq	Llibres	llibres	ca	12	\N	2026-11-14 14:08:18.111	f	{}
-cmwghdqs2000108kzcf6zclok	Llibres	llibres	ca	12	\N	2026-11-14 14:08:18.386	f	{}
-cmwhlnp3t000108l5rljcbo2q	Oli	oli	ca	51	\N	2026-11-15 08:55:47.417	f	{}
 cmwj4khr1000008jmxf6dc9jf	TresVoltes	tresvoltes	ca	0	\N	2026-11-16 10:32:56.797	f	{}
-cmwj4lmq4000108jmrp7e7prl	llibreta	llibreta	ca	10	\N	2026-11-16 10:33:49.901	f	{}
 cmwjbvne5000207lahfs73b50	Pintura	pintura	ca	0	\N	2026-11-16 13:57:34.637	f	{}
-cmwjdsaet000008la2pmwrhoq	agenda	agenda	ca	1	\N	2026-11-16 14:50:57.077	f	{}
 cmwjpricr000308kzzrdutb1z	Emboto	emboto	ca	0	\N	2026-11-16 20:26:16.108	f	{}
-cmwjprrqj000408kza03ktx6g	Embotit	embotit	ca	5	\N	2026-11-16 20:26:28.267	f	{}
 cmwk8erpn000008l4fm1fsr0a	Bateries	bateries	ca	0	\N	2026-11-17 05:08:14.411	f	{}
-cmwl9dogs000007js93vnhaqn	Avellana	avellana	ca	5	\N	2026-11-17 22:23:09.34	f	{}
 cmwl9edci000107jss6v6lii2	Atmella	atmella	ca	0	\N	2026-11-17 22:23:41.586	f	{}
 cmwm21obd000108jmm151j6q9	Vibrational aura carta	vibrational aura carta	en	0	\N	2026-11-18 11:45:38.137	f	{}
-cmwnfvq8k000108jnwjb5585h	Botes d'aigua	botes d'aigua	ca	15	\N	2026-11-19 11:00:41.492	f	{}
-cmwnfx5e7000508jna7nvybwr	Calçat	calcat	ca	2	\N	2026-11-19 11:01:47.791	f	{}
-cmwpk9f32000008k84kk5wudt	talabot	talabot	ca	58	cmpu7a2oe0000l8t232dsj2jq	2026-11-20 22:38:51.038	f	{}
-cmwpkpckb000008l7tkizpkuw	cafe	cafe	ca	1647	cmpu7a2oe0000l8t232dsj2jq	2026-11-20 22:51:14.268	f	{}
-cmwqm1n8n000008l4vwxhdtc6	El Llimonet	el llimonet	ca	1	cmwql4hiv000008l8f6ng7zv6	2026-11-21 16:16:33.768	f	{}
-cmwqmx3wy000008l4up4de5bg	Snacks	snacks	ca	17	\N	2026-11-21 16:41:01.714	f	{}
-cmwr42vjy000007jv5ig7m6uh	Joies	joies	ca	29	\N	2026-11-22 00:41:24.286	f	{}
 cmwrroxdo000207jmsnwfo2bz	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:24.252	f	{}
 cmwrrpl1w000b07jmgc00hvdz	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:54.932	f	{}
 cmwrrpoh4000c07jm7d19jv09	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:59.368	f	{}
 cmws962nr000107l21myeid4o	Botifarra	botifarra	ca	0	\N	2026-11-22 19:51:37.719	f	{}
 cmws96bjm000008icr95gao6v	Botifarra	botifarra	ca	0	\N	2026-11-22 19:51:49.234	f	{}
-cmwtayfvr000507ije8fb0ahm	Ninos	ninos	ca	23	\N	2026-11-23 13:29:27.016	f	{}
 cmwts4yyp000007l7srwypxon	Coixí morenes	coixi morenes	ca	0	\N	2026-11-23 21:30:25.153	f	{}
 cmwts5gzy000108leremvlxbb	Coixí per morenes	coixi per morenes	ca	0	\N	2026-11-23 21:30:48.526	f	{}
-cmwusdmoy000008l9s7yp4i3p	Pastís	pastis	ca	36	\N	2026-11-24 14:24:55.33	f	{}
-cmwwjqed8000208lb9torqsil	Oli	oli	es	60	\N	2026-11-25 19:58:26.876	f	{}
-cmwxt3qe9000008kzagkh8smc	mel	mel	ca	80	\N	2026-11-26 17:08:31.713	f	{}
-cmwxuacn2000107k1rur34anf	Ferro	ferro	ca	16	\N	2026-11-26 17:41:40.094	f	{}
-cmwxvnvh0000007i9pkjg2qit	Patines	patines	es	26	\N	2026-11-26 18:20:10.644	f	{}
-cmwxvqpdp000107jw3bx2vb3e	Galetes	galetes	ca	4	\N	2026-11-26 18:22:22.717	f	{}
-cmwyvfnen000c07jn89iavcdi	salsa picant	salsa picant	ca	14	\N	2026-11-27 11:01:33.119	f	{}
-cmx06iaw6000b08l8n2qza71o	pellets	pellets	ca	1	\N	2026-11-28 08:59:18.822	f	{}
-cmx06jc3z000c08l8mutz1fmf	talabot	talabot	ca	70	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 09:00:07.055	f	{}
 cmx104x4z000308l5ez42c9yk	ashwaghanda	ashwaghanda	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 22:48:42.947	f	{}
-cmx1omgwq000008jmtgcodnc8	Mantas	mantas	ca	12	\N	2026-11-29 10:14:12.506	f	{}
 cmx23grbi000007js85vq8lvz	turro	turro	ca	0	\N	2026-11-29 17:09:40.302	f	{}
-cmx2zcg1b000108js52htl5m7	Alimentació	alimentacio	ca	23	\N	2026-11-30 08:02:06.767	f	{}
-cmx2zci96000408jsdaa7wd84	Alimentació	alimentacio	ca	23	\N	2026-11-30 08:02:09.642	f	{}
-cmx3en60m000007jjzv1glfq3	mantega	mantega	ca	9	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 15:10:21.238	f	{}
-cmx3r5s9z000007jr391t0mab	Lilith joies	lilith joies	ca	17	\N	2026-11-30 21:00:45.287	f	{}
-cmx4cyvth000307let17fj9zm	cava	cava	ca	7	\N	2026-12-01 07:11:14.837	f	{}
-cmx4cz28h000507le822lgr2u	licor	licor	ca	4	\N	2026-12-01 07:11:23.153	f	{}
-cmx4czlp5000807le0m0o26fg	mel de	mel de	ca	80	\N	2026-12-01 07:11:48.377	f	{}
 cmx4pkxb5000007l4vimh498l	Blat de moro escairat	blat de moro escairat	ca	0	\N	2026-12-01 13:04:18.593	f	{}
 cmx4pky4f000107l4p2h9tj1p	Blat de moro escairat	blat de moro escairat	ca	0	\N	2026-12-01 13:04:19.647	f	{}
-cmw6ssox0000608jt504c1s4m	ceramica	ceramica	ca	1	\N	2026-11-07 19:30:09.828	f	{}
-cmw8zxke0000b07l5rh8dj6nd	regals	regals	ca	68	\N	2026-11-09 08:25:26.904	f	{}
-cmw8zyqsd000c07l5c87qao6t	regals	regals	ca	68	\N	2026-11-09 08:26:21.853	f	{}
 cmw98xi8z000408l9ace08ti6	Cava	cava	ca	0	\N	2026-11-09 12:37:20.675	f	{}
 cmw9i6c6e000008l0rc6ermmc	Hortalises	hortalises	ca	0	\N	2026-11-09 16:56:09.254	f	{}
-cmw9p5qso000008l595s3cdzs	Carn	carn	ca	16	\N	2026-11-09 20:11:38.857	f	{}
 cmw9pbz6r000208lbefc3pmee	Fuet	fuet	ca	0	\N	2026-11-09 20:16:29.667	f	{}
-cmwad0n15000008laxf23r7ea	cafe	cafe	ca	15	\N	2026-11-10 07:19:31.481	f	{}
-cmwal278h000008laxcttvwc7	Sortides	sortides	ca	16	\N	2026-11-10 11:04:41.249	f	{}
 cmwaveaf8000208l50cztipuw	Porta tapadores	porta tapadores	ca	0	\N	2026-11-10 15:54:01.412	f	{}
-cmwb6nwa7000008l2zk58rnuk	mel	mel	ca	80	\N	2026-11-10 21:09:25.423	f	{}
-cmwb6pgic000108l84h7zoq88	mel	mel	ca	80	\N	2026-11-10 21:10:38.292	f	{}
-cmwb8ie66000008leesa7kjln	Costura	costura	ca	6	\N	2026-11-10 22:01:07.902	f	{}
-cmwbu2pgt000308l2vgkbrer0	Vi	vi	ca	30	\N	2026-11-11 08:04:47.597	f	{}
 cmwbubuz2000508l2u4o5wrcl	Portafiltre per una cafetera demoka	portafiltre per una cafetera demoka	ca	0	\N	2026-11-11 08:11:54.638	f	{}
 cmwc5d80g000308kww0kp8b3h	Estovalles taules rodones	estovalles taules rodones	ca	0	\N	2026-11-11 13:20:53.968	f	{}
-cmwcgm241000008kx10hu7g2l	Natural	natural	es	145	\N	2026-11-11 18:35:42.001	f	{}
-cmwds1g7w000308l01yzhdcq9	propolis	propolis	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-12 16:43:22.076	f	{}
 cmwf0rgi9000108kz3w3ji79s	Oli trufat	oli trufat	ca	0	\N	2026-11-13 13:35:18.609	f	{}
-cmwfm278k000007ktzho0wab5	Ambientador	ambientador	ca	14	\N	2026-11-13 23:31:31.748	f	{}
-cmwghdt1g000208kzzo9pfj3a	Llibres	llibres	ca	12	\N	2026-11-14 14:08:21.316	f	{}
-cmwhnaj5i000208l51w5x1yu7	Porta	porta	ca	307	\N	2026-11-15 09:41:32.406	f	{}
-cmwhnfxiw000008i7wbbow2dg	Ulleres	ulleres	ca	5	\N	2026-11-15 09:45:44.312	f	{}
 cmwj4r987000108kt5e57s13j	planner	planner	ca	1	\N	2026-11-16 10:38:12.343	f	{}
-cmwjdt726000108laf1r1khgz	agenda	agenda	ca	1	\N	2026-11-16 14:51:39.39	f	{}
-cmwjejmtd000008l088ksmls8	joies	joies	ca	11	\N	2026-11-16 15:12:12.865	f	{}
-cmwjglug9000008lhzyh5bk1j	Ambientador	ambientador	ca	14	\N	2026-11-16 16:09:55.305	f	{}
 cmwjpsj2r000007l5tpv64ikh	Pastisseria	pastisseria	ca	0	\N	2026-11-16 20:27:03.699	f	{}
 cmwjpsy3v000708kzjjo6m2z6	Coca de forner	coca de forner	ca	0	\N	2026-11-16 20:27:23.179	f	{}
 cmwkez6h0000008lab6ytrk9e	Begudes vegetals	begudes vegetals	es	0	\N	2026-11-17 08:12:04.356	f	{}
@@ -31983,22 +31386,14 @@ cmwkezd9n000008jip4lnafi4	Yosoy	yosoy	es	0	\N	2026-11-17 08:12:13.163	f	{}
 cmwkf7pau000408jiz7ijkrys	informatica	informatica	ca	0	\N	2026-11-17 08:18:42.006	f	{}
 cmwkf7ro8000508jiuusry3r6	informatica	informatica	ca	0	\N	2026-11-17 08:18:45.08	f	{}
 cmwkfdn5s000108ldgm9yrwyd	TATAY Banqueta de Baño Lombok	tatay banqueta de bano lombok	ca	0	\N	2026-11-17 08:23:19.168	f	{}
-cmwl9elza000207jsa68g3by9	Taronja	taronja	ca	14	\N	2026-11-17 22:23:52.774	f	{}
 cmwl9f136000307js6a3fls9t	Taronja	taronja	ca	0	\N	2026-11-17 22:24:12.355	f	{}
 cmwl9f3sw000407jsfg13qgsp	Taronja	taronja	ca	0	\N	2026-11-17 22:24:15.872	f	{}
 cmwl9fqnk000507js0qhm1928	Mandarina	mandarina	ca	0	\N	2026-11-17 22:24:45.488	f	{}
 cmwl9fzyh000607jscb3sveou	Tomata	tomata	ca	0	\N	2026-11-17 22:24:57.545	f	{}
-cmwm68gfx000007l962w669v0	Roba	roba	ca	21	\N	2026-11-18 13:42:52.989	f	{}
-cmwm68yce000107l9h34tiaqi	Sabates	sabates	ca	7	\N	2026-11-18 13:43:16.19	f	{}
 cmwnj65mr000008jvajcm4r2u	Tomba	tomba	es	0	\N	2026-11-19 12:32:46.851	f	{}
 cmwnj69f1000108jv6go84vkx	Tombatruites	tombatruites	es	0	\N	2026-11-19 12:32:51.757	f	{}
 cmwnj6asq000208jv9yk4doxm	Tombatruites	tombatruites	es	0	\N	2026-11-19 12:32:53.546	f	{}
-cmwnjrpmn000208l3uym4d3nv	ducha ASCASO	ducha ascaso	ca	1	\N	2026-11-19 12:49:32.543	f	{}
 cmwnjtli3000308jvkdqz2ngh	I.5316	i.5316	ca	0	\N	2026-11-19 12:51:00.507	f	{}
-cmwpzl5se000007l32xepwn4a	Oli	oli	ca	62	\N	2026-11-21 05:47:53.102	f	{}
-cmwqmcgyy000008jw3wm4yavh	dido	dido	ca	10	cmpu7a2oe0000l8t232dsj2jq	2026-11-21 16:24:58.859	f	{}
-cmwqn3kjc000007l8kylegdxz	isokisi	isokisi	ca	58	cmpu7a2oe0000l8t232dsj2jq	2026-11-21 16:46:03.192	f	{}
-cmwr43xln000107jvcxihy11s	Joies	joies	ca	29	\N	2026-11-22 00:42:13.595	f	{}
 cmwrroz89000307jmfhur2k5q	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:26.65	f	{}
 cmwrrp59u000607jmpcajdpr9	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:34.482	f	{}
 cmwrrpfnj000907jm9kprz2hf	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:47.935	f	{}
@@ -32006,343 +31401,100 @@ cmwrrpk7t000a07jmn21ss5o6	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279v
 cmwrrpnpy000008lac9dhm0hp	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:58.39	f	{}
 cmws96d27000108ic2lf5n2dx	Botifarra	botifarra	ca	0	\N	2026-11-22 19:51:51.199	f	{}
 cmws96ev7000207l25xjwp3yh	Botifarra	botifarra	ca	0	\N	2026-11-22 19:51:53.539	f	{}
-cmwtdkmc8000008jrt8d7qx6v	formatge	formatge	ca	14	\N	2026-11-23 14:42:41.048	f	{}
 cmwteu71x000007l5b60euiim	maresme	maresme	ca	0	\N	2026-11-23 15:18:07.413	f	{}
 cmwts5edv000008leg0uneukx	Coixí per morenes	coixi per morenes	ca	0	\N	2026-11-23 21:30:45.139	f	{}
-cmwts6129000208le2b74mtc4	Coixí	coixi	ca	18	\N	2026-11-23 21:31:14.529	f	{}
-cmwutq4n7000108l9wxfhmkrx	Nadal	nadal	ca	26	\N	2026-11-24 15:02:38.083	f	{}
-cmwuts1ih000208l9w9z7s8sm	Infusiones	infusiones	ca	82	\N	2026-11-24 15:04:07.337	f	{}
-cmwwkheyb000008l2icohpfqk	Llimonet	llimonet	es	1	\N	2026-11-25 20:19:27.347	f	{}
-cmwxt6kdy000007k13indengr	mel de farigola	mel de farigola	ca	4	\N	2026-11-26 17:10:43.894	f	{}
 cmwyxh97g000004l568p0q54p	lulu	lulu	ca	0	\N	2026-11-27 11:58:47.26	f	{}
-cmx0dfygf000007lbk27nn6vx	Espelmes	espelmes	ca	169	\N	2026-11-28 12:13:26.703	f	{}
-cmx10r13v000408l5597noxdg	flor de muntanya	flor de muntanya	ca	3	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 23:05:54.524	f	{}
-cmx1u4fb4000008lcvwga2s7r	Restaurants	restaurants	ca	5	\N	2026-11-29 12:48:08.32	f	{}
-cmx23tpnx000107jsn28mn2c8	Hibrew	hibrew	en	19	cmx23qh27000008ju10yte7he	2026-11-29 17:19:44.685	f	{}
-cmx2zci24000308js7hy3ris2	Alimentació	alimentacio	ca	23	\N	2026-11-30 08:02:09.388	f	{}
-cmx3en9sk000107jjckjkwdla	mel	mel	ca	80	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 15:10:26.132	f	{}
-cmx3w00gi000007l9vzmic5yu	oli	oli	ca	76	\N	2026-11-30 23:16:14.034	f	{}
-cmx4cz5zz000607le3o7hcur9	vi	vi	ca	44	\N	2026-12-01 07:11:28.031	f	{}
-cmx4czcwo000707lewrvpva7c	cervesa	cervesa	ca	29	\N	2026-12-01 07:11:36.984	f	{}
 cmx4pl5cm000007jluutbauql	Llonganissa	llonganissa	ca	0	\N	2026-12-01 13:04:29.014	f	{}
-cmx4yt8zk000f08lield2s6r0	kuru-kuru	kuru-kuru	ca	18	\N	2026-12-01 17:22:43.52	f	{}
-cmx533nwa000007l2egowi3kr	Mel	mel	es	80	\N	2026-12-01 19:22:47.866	f	{}
-cmx5sbqxg000008jw333cb1rh	tuga wear	tuga wear	ca	79	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 07:08:55.444	f	{}
-cmx67afpz000007la36q5zlwl	Cervesa	cervesa	ca	29	\N	2026-12-02 14:07:48.503	f	{}
-cmx6a1pt0000107l7qd2qmwo1	agenda	agenda	ca	2	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 15:25:00.517	f	{}
-cmx6c46kb000007jwvawohtjy	cambiador	cambiador	ca	4	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 16:22:54.779	f	{}
-cmx6dpfzp000207jwopbcajwj	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:07:26.389	f	{}
 cmw6u8pz9000308iiwxv69zil	Fuet	fuet	ca	0	\N	2026-11-07 20:10:37.317	f	{}
-cmw6umqth000208jmjkkwhc00	Pollastre	pollastre	ca	14	\N	2026-11-07 20:21:31.589	f	{}
-cmw6v8dq2000008jyem0ogzsh	Fruita	fruita	ca	45	\N	2026-11-07 20:38:21.05	f	{}
-cmw6ve52k000108jya037zb4f	Carn	carn	ca	16	\N	2026-11-07 20:42:49.772	f	{}
-cmw6vf9io000008l0hzop265t	Formatge	formatge	ca	11	\N	2026-11-07 20:43:42.192	f	{}
 cmw6vnwwk000008k2a13ffbc2	Embutits	embutits	ca	0	\N	2026-11-07 20:50:25.748	f	{}
 cmw6vosps000008lc6vr3gbbl	Regals nadal	regals nadal	ca	0	\N	2026-11-07 20:51:06.976	f	{}
-cmw6wf5lm000208jyq6jgghce	Fruta	fruta	es	95	\N	2026-11-07 21:11:36.73	f	{}
-cmw6wqebb000108l05xkykn8o	Clauer	clauer	ca	4	\N	2026-11-07 21:20:21.239	f	{}
-cmw6wra0z000208l0ooshx8ut	Llum	llum	ca	41	\N	2026-11-07 21:21:02.339	f	{}
-cmw6wrris000308l06fppzgbn	Llum	llum	ca	41	\N	2026-11-07 21:21:25.012	f	{}
 cmw6wx6g2000408l0sfaxqts9	Tacho	tacho	es	1	\N	2026-11-07 21:25:37.634	f	{}
-cmw6wy449000508l0anae51sb	Pistacho	pistacho	es	1	\N	2026-11-07 21:26:21.273	f	{}
 cmw6xq5ai000608l0lwk9x5lf	Bolets	bolets	ca	0	\N	2026-11-07 21:48:09.162	f	{}
-cmw6xqgks000708l0a3uz2gsn	Castanyes	castanyes	ca	1	\N	2026-11-07 21:48:23.788	f	{}
 cmw6xwq96000808l0is16eo0p	Jersey	jersey	ca	0	\N	2026-11-07 21:53:16.266	f	{}
-cmw6xx5zr000108lcod5t50iu	Bufanda	bufanda	ca	1	\N	2026-11-07 21:53:36.663	f	{}
-cmw6y0j6g000308jygz7db7b3	Clauer	clauer	ca	4	\N	2026-11-07 21:56:13.72	f	{}
-cmw6y0j8z000408jyeoalm8xe	Clauer	clauer	ca	4	\N	2026-11-07 21:56:13.811	f	{}
-cmw6zk9ap000107jtdo2wiyxo	Bolso	bolso	es	45	\N	2026-11-07 22:39:33.649	f	{}
-cmw6zlh6b000208kzzbmpg8pj	Bolso	bolso	es	45	\N	2026-11-07 22:40:30.515	f	{}
-cmw703izy000008lc72cm3ju0	G	g	ca	84	\N	2026-11-07 22:54:32.686	f	{}
 cmw703opg000108lcuaulqvl5	Fuet	fuet	ca	0	\N	2026-11-07 22:54:40.084	f	{}
 cmw70uowq000008i72f6n2yfp	Mel acàcia	mel acacia	ca	0	\N	2026-11-07 23:15:40.058	f	{}
 cmw71d5d9000308l89ywzwtdz	Santapaciencia	santapaciencia	ca	0	\N	2026-11-07 23:30:01.197	f	{}
-cmw729vro000408l85r4l2ced	Olis	olis	ca	44	\N	2026-11-07 23:55:28.405	f	{}
 cmw73dvje000007lcz3in0waz	Corpinat	corpinat	ca	0	\N	2026-11-08 00:26:34.346	f	{}
 cmw73eaji000107lcvnsifi00	Cava	cava	ca	0	\N	2026-11-08 00:26:53.79	f	{}
 cmw73ecg1000207lcqqo9bsk2	Cava	cava	ca	0	\N	2026-11-08 00:26:56.257	f	{}
 cmw73edpu000307lcp4nib9oj	Cava	cava	ca	0	\N	2026-11-08 00:26:57.906	f	{}
 cmw73eevo000407lcf31yw5ue	Cava	cava	ca	0	\N	2026-11-08 00:26:59.412	f	{}
-cmw772hj7000008jmnovbpc0j	Sal marina	sal marina	ca	3	\N	2026-11-08 02:09:41.443	f	{}
-cmw773lx4000008jpmvcyqsc5	Sal	sal	ca	9	\N	2026-11-08 02:10:33.784	f	{}
 cmw7es3ho000008ld1m8iqatj	Bolets	bolets	ca	0	\N	2026-11-08 05:45:33.612	f	{}
 cmw7es7lc000108ldiwmof0b0	Bolet	bolet	ca	0	\N	2026-11-08 05:45:38.928	f	{}
 cmw7es89i000208ldymfk3ftr	Bolet	bolet	ca	0	\N	2026-11-08 05:45:39.798	f	{}
-cmw7f0cpo000008i3p0c9yf92	Formatge	formatge	ca	11	\N	2026-11-08 05:51:58.812	f	{}
 cmw7f0ds1000108i36jcytw9r	Embutit	embutit	ca	0	\N	2026-11-08 05:52:00.193	f	{}
-cmw7f0qsb000208i3sc2m2zky	Fruita	fruita	ca	45	\N	2026-11-08 05:52:17.051	f	{}
-cmw7f5rzt000308i3rml1kc3u	Formatge	formatge	ca	11	\N	2026-11-08 05:56:11.897	f	{}
-cmw7h0g8m000007l6alem3b0i	Formatges	formatges	ca	11	\N	2026-11-08 06:48:02.615	f	{}
 cmw7hkp4a000008lbev0v1m3e	Judia verde	judia verde	es	0	\N	2026-11-08 07:03:47.242	f	{}
 cmw7hkw2f000008lccwa6aboe	Judía verde	judia verde	es	0	\N	2026-11-08 07:03:56.247	f	{}
 cmw7hkx5d000107l6jvnongvm	Judía verde	judia verde	es	0	\N	2026-11-08 07:03:57.649	f	{}
-cmw7i41yy000008i76rewbmjv	Formatges	formatges	ca	11	\N	2026-11-08 07:18:50.362	f	{}
-cmw7i44m0000108i766zhqevd	Formatges	formatges	ca	11	\N	2026-11-08 07:18:53.784	f	{}
-cmw7i47oo000208i7hxculz07	Formatges	formatges	ca	11	\N	2026-11-08 07:18:57.768	f	{}
-cmw7i49ml000308i7zr1yfm74	Formatges	formatges	ca	11	\N	2026-11-08 07:19:00.285	f	{}
-cmw7i4bl7000408i7tc31weqv	Formatges	formatges	ca	11	\N	2026-11-08 07:19:02.827	f	{}
-cmw7i4c4x000508i782t0246v	Formatges	formatges	ca	11	\N	2026-11-08 07:19:03.537	f	{}
-cmw7i4c9z000608i73pmngnva	Formatges	formatges	ca	11	\N	2026-11-08 07:19:03.719	f	{}
-cmw7i4cyt000708i7a7vh09l7	Formatges	formatges	ca	11	\N	2026-11-08 07:19:04.613	f	{}
-cmw7ijhf4000207l60mk4dco4	Estores	estores	ca	7	\N	2026-11-08 07:30:50.225	f	{}
-cmw7ijqpa000307l6d36kehpm	Catifes	catifes	ca	3	\N	2026-11-08 07:31:02.254	f	{}
-cmw7ijysn000407l6vbfsf95m	Mobles	mobles	ca	23	\N	2026-11-08 07:31:12.743	f	{}
-cmw7iwwrw000008l3xs4hie4x	Mel	mel	ca	80	\N	2026-11-08 07:41:16.653	f	{}
-cmw7iy39g000507l6azzh8f3v	Oli	oli	ca	44	\N	2026-11-08 07:42:11.716	f	{}
-cmw7jtsig000008js6uy2wtrs	Carn	carn	es	16	\N	2026-11-08 08:06:50.777	f	{}
-cmw7jy0q2000108l3rcaikdbe	Taula	taula	ca	4	\N	2026-11-08 08:10:08.043	f	{}
-cmw7jya18000208l3sut4qo04	Cadira	cadira	ca	2	\N	2026-11-08 08:10:20.108	f	{}
-cmw7jykwl000308l34vdgk4un	Espelmes	espelmes	ca	111	\N	2026-11-08 08:10:34.197	f	{}
 cmw7jym0x000408l3zb7vkikq	Oli massatge	oli massatge	ca	0	\N	2026-11-08 08:10:35.649	f	{}
-cmw7jyr6p000508l3sr311f1y	Oli	oli	ca	44	\N	2026-11-08 08:10:42.337	f	{}
-cmw7k0ka3000108jsgqfp21zp	Cosmètica	cosmetica	ca	13	\N	2026-11-08 08:12:06.699	f	{}
-cmw7k2ury000608l38cnpyvkw	Oli	oli	ca	44	\N	2026-11-08 08:13:53.614	f	{}
-cmw7k3y2e000708l30q4zosx7	Catifes	catifes	ca	3	\N	2026-11-08 08:14:44.534	f	{}
-cmw7kkw6z000208jsi8wmil83	Olí	oli	ca	44	\N	2026-11-08 08:27:55.259	f	{}
-cmw7kn25b000308jsw1kk281i	Embotit	embotit	ca	4	\N	2026-11-08 08:29:36.287	f	{}
-cmw7kz2qz000808l30zg1qery	Olí	oli	ca	44	\N	2026-11-08 08:38:56.939	f	{}
-cmw7l0xmy000208jzoum9ui6e	Fruta	fruta	es	95	\N	2026-11-08 08:40:23.626	f	{}
-cmw7l3ko9000908l3ckcr15l4	Olí	oli	ca	44	\N	2026-11-08 08:42:26.793	f	{}
-cmw7ldust000a08l3i3blvel3	Embotits	embotits	ca	4	\N	2026-11-08 08:50:26.477	f	{}
-cmw7le0wm000b08l383j7lyqj	Embotits	embotits	ca	4	\N	2026-11-08 08:50:34.39	f	{}
-cmw7llqb6000008ldscvu8j4b	Ley	ley	ca	7	\N	2026-11-08 08:56:33.906	f	{}
-cmw7lmafw000108ldyr22q45a	Llet	llet	ca	7	\N	2026-11-08 08:56:59.996	f	{}
-cmw7lmo1c000c08l3o8jnam2a	Llet	llet	ca	7	\N	2026-11-08 08:57:17.617	f	{}
 cmw7lu4u1000308jz122kkl1h	Xarcuteria	xarcuteria	ca	0	\N	2026-11-08 09:03:05.977	f	{}
-cmw7m5mi7000208ldufao5jiv	Oli	oli	ca	44	\N	2026-11-08 09:12:02.095	f	{}
-cmw7myye5000008l9b6a10txj	Vins	vins	ca	20	\N	2026-11-08 09:34:50.525	f	{}
-cmw7mzzmj000308ldrc25r30g	Oli	oli	ca	44	\N	2026-11-08 09:35:38.779	f	{}
-cmw7ngp4s000008l76qlydeap	Embotit	embotit	ca	4	\N	2026-11-08 09:48:38.332	f	{}
-cmw7oq8tq000408ldl1rqbiij	Roba	roba	ca	20	\N	2026-11-08 10:24:03.374	f	{}
-cmw7p8wvz000108l9iijogl9w	Samarreta	samarreta	es	2	\N	2026-11-08 10:38:34.367	f	{}
 cmw7p9gex000208l9800dtrup	Samarreta	samarreta	es	0	\N	2026-11-08 10:38:59.673	f	{}
 cmw7pfycl000008l0mh2sf2mk	vino tinto de prades	vino tinto de prades	es	0	\N	2026-11-08 10:44:02.853	f	{}
 cmw7psqvw000108l0fblq0tok	Botes muntanya	botes muntanya	ca	0	cmw7prfvo000108l7rul8eou0	2026-11-08 10:53:59.708	f	{}
 cmw7psz36000008l6ahk98y6x	vino tinto de prades	vino tinto de prades	es	0	\N	2026-11-08 10:54:10.339	f	{}
 cmw7pu44b000108l6q8bfnjfs	vino tinto de prades	vino tinto de prades	es	0	\N	2026-11-08 10:55:03.515	f	{}
-cmw7qhoz3000208l6455pcuk6	Carn	carn	ca	16	\N	2026-11-08 11:13:23.631	f	{}
 cmw7qi9qs000008jmnm84w58y	Pernil dolç	pernil dolc	ca	0	\N	2026-11-08 11:13:50.549	f	{}
 cmw7r0lv0000108jkcfr5zmqn	Ratafia	ratafia	ca	0	\N	2026-11-08 11:28:06.06	f	{}
 cmw7qibyz000108jmsmdq8zpn	Pernil dolç	pernil dolc	ca	0	\N	2026-11-08 11:13:53.435	f	{}
 cmw7qid71000208jmrt9lp1ih	Pernil dolç	pernil dolc	ca	0	\N	2026-11-08 11:13:55.021	f	{}
-cmw7qudlt000308l6frix1la0	Formatges	formatges	ca	11	\N	2026-11-08 11:23:15.425	f	{}
-cmw7qzyxb000008jkgdzpoyju	Oli	oli	ca	44	\N	2026-11-08 11:27:36.335	f	{}
-cmw7r1h6j000408l6q8mezxka	Vermout	vermout	ca	1	\N	2026-11-08 11:28:46.651	f	{}
-cmw8zzheq000d07l5zpzdp29i	regals	regals	ca	68	\N	2026-11-09 08:26:56.354	f	{}
-cmw9b4gwv000008jkrhiy6ahy	cremador	cremador	ca	25	\N	2026-11-09 13:38:44.767	f	{}
-cmw9b5mkx000408jkrsqh9bhc	cremador	cremador	ca	25	\N	2026-11-09 13:39:38.769	f	{}
-cmw9ifrk7000107jvxlwsht5l	Pla	pla	ca	10	cmw9if6kc000208l0sngr7g50	2026-11-09 17:03:29.095	f	{}
-cmw9qbwnq000008k7fgzcqf36	vi	vi	ca	22	\N	2026-11-09 20:44:26.006	f	{}
-cmwadcn63000108laz9l5dsbk	Verdura	verdura	ca	6	\N	2026-11-10 07:28:51.531	f	{}
-cmwal2kv2000108la9au3gc6s	Hotels	hotels	ca	11	\N	2026-11-10 11:04:58.91	f	{}
-cmwal2lx8000208la58owoqb7	Hotels	hotels	ca	11	\N	2026-11-10 11:05:00.285	f	{}
 cmwaypko1000008l8hvuytt25	coametica	coametica	ca	0	\N	2026-11-10 17:26:46.753	f	{}
-cmwb75mi5000208lewu7at06q	Menja	menja	ca	4	\N	2026-11-10 21:23:12.557	f	{}
-cmwb75pq1000308le1f9nu45j	Menja	menja	ca	4	\N	2026-11-10 21:23:16.729	f	{}
-cmwbuah2x000408l2zmp68dgu	sole	sole	ca	10	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 08:10:49.977	f	{}
-cmwc6e64s000107jp8frwwzv1	Vi blanc	vi blanc	ca	3	\N	2026-11-11 13:49:37.804	f	{}
-cmwcgni2s000108kxf45aewp2	Natural	natural	es	145	\N	2026-11-11 18:36:49.348	f	{}
-cmwdvhrin000007l3megikk3y	Sole	sole	ca	28	\N	2026-11-12 18:20:02.063	f	{}
 cmwdvyugg000008icu3big8s2	Jersei nadal	jersei nadal	ca	0	\N	2026-11-12 18:33:19.024	f	{}
-cmwf0vmsq000208kz68nfcu47	Mel	mel	es	81	cmvb37nk5000006k0tab1hw85	2026-11-13 13:38:33.386	f	{}
-cmwf11dwr000a08jvokaa8p8i	Trufats	trufats	ca	1	\N	2026-11-13 13:43:01.803	f	{}
-cmwf17tek000307jtrkva46st	Trufats	trufats	ca	1	\N	2026-11-13 13:48:01.82	f	{}
 cmwf1f7gu000j08jvdujr6k8y	Lescairador	lescairador	ca	0	\N	2026-11-13 13:53:46.638	f	{}
 cmwf1ff1x000l08jvx4twdi61	L'escairador	l'escairador	ca	0	\N	2026-11-13 13:53:56.469	f	{}
 cmwf1fgn1000m08jvysbig9tz	L'escairador	l'escairador	ca	0	\N	2026-11-13 13:53:58.525	f	{}
-cmwf1gfur000p08jvgdhgo9bj	La caseta	la caseta	ca	33	\N	2026-11-13 13:54:44.163	f	{}
-cmwg24f5g000008jsi91md77c	Oli	oli	ca	51	\N	2026-11-14 07:01:09.172	f	{}
-cmwgnhe1t000107l51h3uy0g1	Cafe	cafe	ca	681	\N	2026-11-14 16:59:06.21	f	{}
 cmwhnb8si000308l5q2q5eyw0	Porta corredera	porta corredera	ca	0	\N	2026-11-15 09:42:05.634	f	{}
-cmwhng20z000108i7e5z8mvmq	Ulleres	ulleres	ca	5	\N	2026-11-15 09:45:50.147	f	{}
-cmwhngcof000208i7ce4u3nfd	Ulleres	ulleres	ca	5	\N	2026-11-15 09:46:03.951	f	{}
 cmwj4r9gk000208kt6g7x48t8	agenda catala	agenda catala	ca	1	\N	2026-11-16 10:38:12.644	f	{}
-cmwjdvc3l000208lazx0lfva4	agenda	agenda	ca	1	\N	2026-11-16 14:53:19.233	f	{}
-cmwjejquu000108ler0co1beu	arracades	arracades	ca	4	\N	2026-11-16 15:12:18.102	f	{}
 cmwjejzrt000308ledu5s08ie	collaret	collaret	ca	0	\N	2026-11-16 15:12:29.657	f	{}
 cmwjek72j000108l0ciwtjqqj	quadern	quadern	ca	0	\N	2026-11-16 15:12:39.115	f	{}
-cmwjek87f000608lesg70aion	cafè	cafe	ca	681	\N	2026-11-16 15:12:40.587	f	{}
-cmwjpso05000508kzlemyj72c	Past	past	ca	26	\N	2026-11-16 20:27:10.085	f	{}
-cmwjpso3v000608kztyw5va0t	Past	past	ca	26	\N	2026-11-16 20:27:10.219	f	{}
 cmwkf6i2n000108jiuno2tiqx	pendrive	pendrive	ca	0	\N	2026-11-17 08:17:45.983	f	{}
-cmwl9io2e000008l5247nta7t	Propoleo	propoleo	ca	17	\N	2026-11-17 22:27:02.102	f	{}
 cmwmf374c000008jp753bfk0c	Fruita i verdura	fruita i verdura	ca	0	\N	2026-11-18 17:50:44.173	f	{}
-cmwnjrcxp000008l3266gssy4	DUCHA ASCASO	ducha ascaso	ca	1	\N	2026-11-19 12:49:16.093	f	{}
-cmwnjrh00000108l39ush7pkc	ASCASO	ascaso	ca	76	\N	2026-11-19 12:49:21.36	f	{}
-cmwnjrwif000308l3b1eln4pe	competicion ASCASO	competicion ascaso	ca	1	\N	2026-11-19 12:49:41.463	f	{}
-cmwqf88hg000007jq0ylb3xmd	HiBREW H10A	hibrew h10a	en	2	\N	2026-11-21 13:05:43.924	f	{}
-cmwqmd15b000108jwh8c6r7yq	mosaics	mosaics	ca	8	cmpu7a2oe0000l8t232dsj2jq	2026-11-21 16:25:25.007	f	{}
-cmwrc5ss6000008jjf8vcob2z	Lavanda	lavanda	ca	17	\N	2026-11-22 04:27:37.59	f	{}
 cmwrrp0dd000407jmwsd4zoal	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:28.129	f	{}
 cmwrrp3m7000507jmwy0pm5k6	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:32.335	f	{}
 cmwrrpb16000707jm1y8kux3c	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:41.946	f	{}
 cmwrrpdpa000807jmiq4da8jr	arracades or	arracades or	ca	0	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:45.406	f	{}
-cmwsbt4ef000307l2j69fm9nk	Nadal	nadal	ca	26	cmu0w8aj600000bgm658h1sni	2026-11-22 21:05:32.295	f	{}
 cmwteu2vh000008l8ielmmn21	maresme	maresme	ca	0	\N	2026-11-23 15:18:01.997	f	{}
-cmwttjve2000408jnst4o21ma	Cafe	cafe	ca	1752	\N	2026-11-23 22:09:59.978	f	{}
-cmwuttxg8000308l9umynobtw	Nadal	nadal	ca	26	\N	2026-11-24 15:05:35.384	f	{}
-cmwutu3uv000408l9ay48fdy2	Nadal	nadal	ca	26	\N	2026-11-24 15:05:43.687	f	{}
-cmwx9wktz000007jq5az6w4yp	Vi	vi	ca	43	\N	2026-11-26 08:11:05.207	f	{}
 cmwxvords000007jwnqbx15by	Bambas	bambas	es	0	\N	2026-11-26 18:20:52	f	{}
-cmwyxp2ph000008ijrh1prbae	lulu	lulu	ca	45	cmpu7a2oe0000l8t232dsj2jq	2026-11-27 12:04:52.085	f	{}
 cmwz17c8f000307l0584xj6s7	recambio molinillo solac	recambio molinillo solac	es	0	\N	2026-11-27 13:43:03.087	f	{}
-cmwz17hj6000407l01uq42ahh	recambio molinillo	recambio molinillo	es	80	\N	2026-11-27 13:43:09.954	f	{}
-cmx0g2rs2000007i9tdbjzqhs	Espelma nadal	espelma nadal	es	21	\N	2026-11-28 13:27:10.37	f	{}
-cmx1j63wl000008ihye03763o	MOTXILLES	motxilles	ca	82	\N	2026-11-29 07:41:31.077	f	{}
-cmx1j6br4000108ih8ek28i0c	MOTXILLES	motxilles	ca	82	\N	2026-11-29 07:41:41.249	f	{}
 cmx1j6g5u000208ihsuiicc6n	MOTXILLES	motxilles	ca	0	\N	2026-11-29 07:41:46.963	f	{}
 cmx1j6qz3000508ih1g7b5nxp	MOTXILLES	motxilles	ca	0	\N	2026-11-29 07:42:00.975	f	{}
-cmx1z5l5i000007l9f0zrg6du	encerats	encerats	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-29 15:09:00.63	f	{}
-cmx23uinc000207jscwjv0h0y	Hibrew H10 plus	hibrew h10 plus	en	2	cmx23qh27000008ju10yte7he	2026-11-29 17:20:22.248	f	{}
-cmx32etyk000008lbpvcjmhwb	infantils	infantils	ca	27	cmx30zmf6000007kz0gqt9nau	2026-11-30 09:27:56.972	f	{}
-cmx32jja5000907kzlotk06uv	Joies	joies	ca	64	\N	2026-11-30 09:31:36.413	f	{}
-cmx32kx89000408jtmgkmskxu	puntades	puntades	ca	11	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 09:32:41.145	f	{}
-cmx3han6i000007l8r6vzmv2c	Cervesa	cervesa	ca	29	\N	2026-11-30 16:24:35.802	f	{}
-cmx3hf905000608jv8ce2u3g7	Gerros	gerros	ca	24	\N	2026-11-30 16:28:10.71	f	{}
 cmx3hfowr000708jvtjoeufbz	Deciracio	deciracio	ca	0	\N	2026-11-30 16:28:31.323	f	{}
-cmx3w1a5b000107l97a6ei5qn	pesca	pesca	ca	13	\N	2026-11-30 23:17:13.247	f	{}
-cmx4fgghy000608l1txm0cjhe	Cosmetica natural	cosmetica natural	ca	47	\N	2026-12-01 08:20:54.022	f	{}
-cmx4tskgn000008jy419fj1wr	agenda	agenda	ca	2	\N	2026-12-01 15:02:13.655	f	{}
-cmx4yu245000107jq7v2v4u3e	cafes sole	cafes sole	ca	26	\N	2026-12-01 17:23:21.269	f	{}
 cmx4yu2q1000i08liu2kfgrpi	panera	panera	ca	0	\N	2026-12-01 17:23:22.057	f	{}
-cmx4yyd4d000l08likaanc3ek	cafe colombia	cafe colombia	ca	6	\N	2026-12-01 17:26:42.157	f	{}
-cmx4yydoe000m08li0yotmwvm	cafe especialitat	cafe especialitat	ca	21	\N	2026-12-01 17:26:42.878	f	{}
 cmw7qidyj000308jm3gt9b9s9	Pernil dolç	pernil dolc	ca	0	\N	2026-11-08 11:13:56.011	f	{}
-cmw7satn3000108l50fw4l5ol	Embotit	embotit	ca	4	\N	2026-11-08 12:04:02.319	f	{}
 cmw919w45000307k6n5y77su4	Oli oliva	oli oliva	ca	0	\N	2026-11-09 09:03:01.589	f	{}
-cmw9b59en000208jkcuagpyb0	cremador	cremador	ca	25	\N	2026-11-09 13:39:21.695	f	{}
-cmw9b6wjm000108jsa6h0xnd9	cremador	cremador	ca	25	\N	2026-11-09 13:40:38.338	f	{}
-cmw9ifvwg000208jg0afn0ns8	Pla	pla	ca	10	cmw9if6kc000208l0sngr7g50	2026-11-09 17:03:34.72	f	{}
-cmw9ifwwb000708l0rptuflfa	Pla	pla	ca	10	cmw9if6kc000208l0sngr7g50	2026-11-09 17:03:36.011	f	{}
 cmw9qius6000108l5ohkra5zv	Enciam	enciam	ca	0	\N	2026-11-09 20:49:50.166	f	{}
-cmw9qwxcw000007jyyepsoakh	Oli	oli	ca	44	\N	2026-11-09 21:00:46.689	f	{}
-cmw9qxoq9000107jyyftulkup	Formatge	formatge	ca	11	\N	2026-11-09 21:01:22.161	f	{}
-cmwaegoh1000008jx20d3bo4t	espelma	espelma	ca	102	\N	2026-11-10 07:59:59.461	f	{}
-cmwamytwh000308la5dsdbiz8	Mel	mel	ca	80	\N	2026-11-10 11:58:03.234	f	{}
-cmwaypnoc000108l8rsuv72zk	cosmetica	cosmetica	ca	13	\N	2026-11-10 17:26:50.652	f	{}
-cmwb9vudh000007l07ae7yero	calmacrem	calmacrem	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 22:39:35.045	f	{}
-cmwba0wss000108lejpe91kvz	dolor	dolor	es	3	\N	2026-11-10 22:43:31.468	f	{}
 cmwba0ycg000608leik0ka1af	dolor muscular	dolor muscular	ca	0	\N	2026-11-10 22:43:33.472	f	{}
-cmwba0ytk000808le2did0jg6	CBD	cbd	ca	1	\N	2026-11-10 22:43:34.088	f	{}
-cmwba1ivs000108l2eg020dg8	dolor muscular	dolor muscular	ca	1	\N	2026-11-10 22:44:00.089	f	{}
 cmwba1ji8000308l2hb76z9qi	crema muscular	crema muscular	ca	0	\N	2026-11-10 22:44:00.896	f	{}
 cmwba1k5a000508l2e9tf87vl	dolor articular	dolor articular	ca	0	\N	2026-11-10 22:44:01.726	f	{}
-cmwbuek0f000008kz24pwabtr	Sole	sole	ca	10	\N	2026-11-11 08:14:00.399	f	{}
 cmwc6nixj000108jvog6cofz8	Aceite aromático	aceite aromatico	es	0	\N	2026-11-11 13:56:54.295	f	{}
 cmwc6thbf000307jppd7y0nzg	Coixi camilla	coixi camilla	ca	0	\N	2026-11-11 14:01:32.139	f	{}
 cmwch2l09000608kxvph5aw52	Menstruals	menstruals	ca	0	\N	2026-11-11 18:48:32.985	f	{}
-cmwdvhz7q000107l36iqs21ar	Sole	sole	ca	28	\N	2026-11-12 18:20:12.038	f	{}
-cmwdvlfx3000008jsfdidr233	Sole	sole	ca	28	\N	2026-11-12 18:22:53.655	f	{}
-cmwf109wo000308l5xe8hluxg	Aceite oliva	aceite oliva	ca	30	\N	2026-11-13 13:42:09.96	f	{}
-cmwf1e8ci000i08jvmrcw5ro0	Salsa amb tofona	salsa amb tofona	ca	2	\N	2026-11-13 13:53:01.122	f	{}
 cmwf1fe8v000k08jv5zqw3adf	L'escairador	l'escairador	ca	0	\N	2026-11-13 13:53:55.423	f	{}
 cmwf1fi3g000n08jv92rckqz9	L'escairador	l'escairador	ca	0	\N	2026-11-13 13:54:00.412	f	{}
-cmwf1r5kx000f08kz36kukmas	Trufats	trufats	ca	9	cmwf1ju2p000a08kzl5beuugl	2026-11-13 14:03:04.065	f	{}
-cmwg6pndc000407jt8h4wxdck	Preparat	preparat	es	10	\N	2026-11-14 09:09:38.064	f	{}
-cmwgnirpy000207l5vdqoh78s	Capsules de cafe	capsules de cafe	ca	9	\N	2026-11-14 17:00:10.582	f	{}
-cmwhzlsex000007kwm83deoxx	placa electronica prima latte	placa electronica prima latte	es	3	\N	2026-11-15 15:26:13.017	f	{}
-cmwj4we7a000308ktrv4vvoyi	Formatge	formatge	ca	13	\N	2026-11-16 10:42:12.07	f	{}
 cmwj54pl8000008jv91b58vcv	davantals	davantals	ca	0	\N	2026-11-16 10:48:40.076	f	{}
-cmwjegk2t000008le82xelwa8	cafè	cafe	ca	681	\N	2026-11-16 15:09:49.349	f	{}
-cmwjejr7v000208lenoopy6cu	llibreta	llibreta	ca	10	\N	2026-11-16 15:12:18.571	f	{}
-cmwjek7ev000408le8i92kp48	papereria	papereria	ca	1	\N	2026-11-16 15:12:39.559	f	{}
-cmwjriq80000008l5q8rhcmnc	Roba	roba	ca	21	\N	2026-11-16 21:15:25.632	f	{}
 cmwkf75gi000208ji17bvhnky	informatica	informatica	ca	0	\N	2026-11-17 08:18:16.29	f	{}
 cmwkf77ti000308ji61dwf4pw	informatica	informatica	ca	0	\N	2026-11-17 08:18:19.35	f	{}
 cmwkfaqs4000008ldhq6aocb0	TATAY Banqueta de Baño Lombok	tatay banqueta de bano lombok	ca	0	\N	2026-11-17 08:21:03.892	f	{}
 cmwle9g6m000008l2bubvbybr	Toma Queta	toma queta	es	0	\N	2026-11-18 00:39:50.062	f	{}
-cmwleazlr000408l225yixuhl	Productos	productos	es	141	\N	2026-11-18 00:41:01.887	f	{}
-cmwmijubg000008jmse3mvi3l	Fruites	fruites	ca	57	\N	2026-11-18 19:27:39.58	f	{}
 cmwnjsbt6000408l3khjwbjri	juntan ASCASO	juntan ascaso	ca	0	\N	2026-11-19 12:50:01.29	f	{}
-cmwnjsdzd000508l3xe6pw6la	junta ASCASO	junta ascaso	ca	9	\N	2026-11-19 12:50:04.105	f	{}
-cmwqg05ji000008gxgp3dsjii	talabot	talabot	ca	70	\N	2026-11-21 13:27:26.478	f	{}
-cmwqmu4lp008208jw2stj2psb	espelmes	espelmes	ca	187	cmveackqg000208jw5rq9abbv	2026-11-21 16:38:42.637	f	{}
-cmwqn439r000107l855ox0qu7	Menjar	menjar	ca	5	\N	2026-11-21 16:46:27.471	f	{}
-cmwqoeod1000008l764j5k2t7	Sabo de mans	sabo de mans	ca	26	\N	2026-11-21 17:22:40.981	f	{}
-cmwrig15l000108ju72iqopll	Sign	sign	en	33	\N	2026-11-22 07:23:32.698	f	{}
-cmwrjqqyj000208lbip1r6qag	Sabó de plats	sabo de plats	ca	31	\N	2026-11-22 07:59:52.315	f	{}
-cmwrsn7aj000108l5a5nmmr20	Nonna	nonna	ca	2	\N	2026-11-22 12:09:03.403	f	{}
-cmwsbupjj000407l29vzufdm0	Nadal	nadal	ca	26	cmu0w8aj600000bgm658h1sni	2026-11-22 21:06:46.351	f	{}
-cmwsbuxna000507l229gaswqa	Nadal	nadal	ca	26	cmu0w8aj600000bgm658h1sni	2026-11-22 21:06:56.854	f	{}
 cmwteuf9c000108l8te5aod9d	maresme	maresme	ca	0	\N	2026-11-23 15:18:18.048	f	{}
-cmwttk9ex000508jn6nfjvgd8	Montes del quindío	montes del quindio	ca	1	\N	2026-11-23 22:10:18.153	f	{}
-cmwv0izsd000008k1d0wyi4z6	montes del Quindío	montes del quindio	ca	4	\N	2026-11-24 18:13:02.509	f	{}
-cmwxdpd4b000007k35w4k0tf5	posa gots	posa gots	ca	2	\N	2026-11-26 09:57:27.083	f	{}
-cmwxwf3qz000008im5t4epdl5	Galetes	galetes	ca	4	\N	2026-11-26 18:41:21.083	f	{}
-cmwyxpg1g000108ij5ii4c0bk	lulu	lulu	ca	45	cmpu7a2oe0000l8t232dsj2jq	2026-11-27 12:05:09.364	f	{}
-cmx0g34vv000007jjzrai5u6w	Espelma	espelma	ca	165	\N	2026-11-28 13:27:27.355	f	{}
 cmx1j6iwl000308ihgeecfze0	MOTXILLES	motxilles	ca	0	\N	2026-11-29 07:41:50.517	f	{}
 cmx1j6lxs000408ihcy9tqmdu	MOTXILLES	motxilles	ca	0	\N	2026-11-29 07:41:54.448	f	{}
 cmx1k4wgy000407jpew9yhrfm	ioio	ioio	ca	0	\N	2026-11-29 08:08:34.402	f	{}
 cmx1k4wt3000507jpdnkfjtwi	be10	be10	ca	0	\N	2026-11-29 08:08:34.839	f	{}
 cmx1k4x4v000607jpdc9besn2	som aliment	som aliment	ca	0	\N	2026-11-29 08:08:35.263	f	{}
-cmx1kajwb000e07jpt6mol5hs	medio design	medio design	ca	2	\N	2026-11-29 08:12:58.043	f	{}
 cmx1kakl8000f07jpkotitukj	voltasol	voltasol	ca	0	\N	2026-11-29 08:12:58.94	f	{}
-cmx1zcbru000108igqdjci0eu	Cava	cava	ca	7	\N	2026-11-29 15:14:15.066	f	{}
-cmx1zd170000308ig62k96yyx	encerats	encerats	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-29 15:14:48.012	f	{}
-cmx29q6j7000008ktdgm4hkjc	Cosmètica natural	cosmetica natural	es	25	\N	2026-11-29 20:04:57.62	f	{}
-cmx32fnoo000008jtzhy4a2jx	infantils	infantils	ca	27	cmx30zmf6000007kz0gqt9nau	2026-11-30 09:28:35.496	f	{}
-cmx32k3ow000108jtz29sxz77	Joies	joies	ca	64	\N	2026-11-30 09:32:02.864	f	{}
-cmx32kd08000308jtqjrpq5ht	Joies	joies	ca	64	\N	2026-11-30 09:32:14.936	f	{}
-cmx3hb1bt000107l801mcnx4p	Cervesa	cervesa	ca	29	\N	2026-11-30 16:24:54.137	f	{}
 cmx3hfqu6000808jv2j7vuo9l	Deciracio	deciracio	ca	0	\N	2026-11-30 16:28:33.822	f	{}
-cmx3hfwoh000908jv2p5lp4cn	Decoracio	decoracio	ca	162	\N	2026-11-30 16:28:41.393	f	{}
 cmx4acjwv000007jon3ju0nd0	ksumai	ksumai	ca	0	\N	2026-12-01 05:57:53.743	f	{}
 cmx4acyyn000107joqm1yj589	oli de moringa	oli de moringa	ca	0	\N	2026-12-01 05:58:13.247	f	{}
 cmx4b98pw000108l2vi898z3b	Organitzador roba intetior	organitzador roba intetior	ca	0	\N	2026-12-01 06:23:18.884	f	{}
-cmx4b9hc3000208l2o011vuh0	Cortines	cortines	ca	8	\N	2026-12-01 06:23:30.051	f	{}
-cmw7r1pih000508l6ukmy064u	Vermut	vermut	ca	1	\N	2026-11-08 11:28:57.449	f	{}
 cmw7r1yfk000608l65f1wt30r	Vermut negre	vermut negre	ca	0	\N	2026-11-08 11:29:09.008	f	{}
 cmw7rtcx0000408jml3nod1lp	Sanarretes	sanarretes	ca	0	\N	2026-11-08 11:50:27.492	f	{}
-cmw7rti1c000508jm767iwr6j	Samarretes	samarretes	ca	2	\N	2026-11-08 11:50:34.128	f	{}
-cmw7s4i2u000008l526macorb	Roba	roba	ca	20	\N	2026-11-08 11:59:07.398	f	{}
-cmw7sr29w000008jqou2uewzl	Carn	carn	ca	16	\N	2026-11-08 12:16:40.004	f	{}
-cmw7sxq3j000108jtd1a7ftrc	Pollastre	pollastre	ca	14	\N	2026-11-08 12:21:50.815	f	{}
-cmw7tlu07000208l5y24u20ds	Experiència	experiencia	ca	14	\N	2026-11-08 12:40:35.623	f	{}
-cmw7trnrx000308l51rsk83mh	Tassa	tassa	ca	11	\N	2026-11-08 12:45:07.485	f	{}
-cmw7u8aq0000608l3bkkwidii	Mobles	mobles	ca	23	\N	2026-11-08 12:58:03.72	f	{}
-cmw7u90tf000008jy6x3r28es	Catifes	catifes	ca	3	\N	2026-11-08 12:58:37.539	f	{}
-cmw7u931b000108jy93vyq0mv	Catifes	catifes	ca	3	\N	2026-11-08 12:58:40.415	f	{}
-cmw7u9fna000208jy22d22hd2	Cadires	cadires	ca	3	\N	2026-11-08 12:58:56.758	f	{}
-cmw7u9hho000308jy79rz3dpa	Cadires	cadires	ca	3	\N	2026-11-08 12:58:59.148	f	{}
-cmw7udbnw000708l3oiworkos	Espelmes	espelmes	ca	111	\N	2026-11-08 13:01:58.22	f	{}
-cmw7uemqa000408jy5xwbuwba	Espelmes	espelmes	ca	111	\N	2026-11-08 13:02:59.218	f	{}
-cmw7v72ov000408l53xr3uk8o	Bolso	bolso	ca	45	\N	2026-11-08 13:25:06.271	f	{}
 cmw7v7jlu000508jyu7557ll1	Girela	girela	ca	0	\N	2026-11-08 13:25:28.194	f	{}
 cmw7v7n1k000608jyor8rly5y	Girella	girella	ca	0	\N	2026-11-08 13:25:32.648	f	{}
-cmw7v9mbq000708jy24v66uhk	Bolso	bolso	ca	45	\N	2026-11-08 13:27:05.03	f	{}
-cmw7vafha000808jy05knqa7m	Moneder	moneder	ca	38	\N	2026-11-08 13:27:42.814	f	{}
-cmw7vb551000508l5mhbh1klr	Moneder	moneder	ca	38	\N	2026-11-08 13:28:16.069	f	{}
-cmw7vcwzu000908jygv4lkavh	Gossos	gossos	ca	14	\N	2026-11-08 13:29:38.826	f	{}
-cmw7vgllq000708l55xwzq76g	Embotits	embotits	ca	4	\N	2026-11-08 13:32:30.686	f	{}
-cmw7viewv000007lakt3qaz21	Menjar	menjar	ca	4	\N	2026-11-08 13:33:55.327	f	{}
-cmw7vionm000107lar5lcnvhv	Oli	oli	ca	44	\N	2026-11-08 13:34:07.954	f	{}
-cmw7vjfw9000008leurk76abb	Xocolata	xocolata	ca	12	\N	2026-11-08 13:34:43.257	f	{}
-cmw7vjnjn000c08jymq3dnged	Oli	oli	ca	44	\N	2026-11-08 13:34:53.171	f	{}
-cmw7vk0ku000008l8h3li3ep2	Vins	vins	ca	20	\N	2026-11-08 13:35:10.063	f	{}
 cmw7vt3bp000407la5wc3qdk3	Pots de cuina	pots de cuina	ca	0	\N	2026-11-08 13:42:13.525	f	{}
-cmw7vt90y000507laripk3lq4	Pots	pots	ca	98	\N	2026-11-08 13:42:20.914	f	{}
-cmw7vtl5n000607lag451p1c4	Pots	pots	ca	98	\N	2026-11-08 13:42:36.635	f	{}
-cmw7vtulp000707larhevg93c	Pots	pots	ca	98	\N	2026-11-08 13:42:48.877	f	{}
-cmw7vu19n000807lan5s7wxmz	Pots	pots	ca	98	\N	2026-11-08 13:42:57.515	f	{}
-cmw7vudlo000e08jyj5i6z9ei	Pots	pots	ca	98	\N	2026-11-08 13:43:13.5	f	{}
 cmw7x01zn000708l8gmtf60kj	Calendari	calendari	ca	0	\N	2026-11-08 14:15:38.004	f	{}
 cmw7x03u0000808l8ixspx3le	Calendari	calendari	ca	0	\N	2026-11-08 14:15:40.392	f	{}
-cmw7x145f000908l8jkmnoizk	Cargols	cargols	ca	6	\N	2026-11-08 14:16:27.459	f	{}
-cmw7x6qs3000008l9jdrtg3mc	Avellana	avellana	ca	4	\N	2026-11-08 14:20:50.067	f	{}
-cmw7x7729000a08l8mfzj1lta	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:11.169	f	{}
-cmw7x77vx000c08l8brgz0nr1	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:12.237	f	{}
-cmw7x78g8000008l6pj0h5wfp	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:12.968	f	{}
-cmw7x797y000d08l8cz8i5llj	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:13.966	f	{}
-cmw7x79q6000e08l8tbbn9no3	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:14.622	f	{}
-cmw7x7b0v000f08l8riu8u4r4	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:16.303	f	{}
-cmw7x7bj3000108l6kyng7vx1	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:16.959	f	{}
-cmw7x7d6o000g08l81i68r2l7	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:19.104	f	{}
-cmw7x7ddm000h08l8gxgdbbzk	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:19.354	f	{}
-cmw7xaz31000i08l88g8gmumd	Calçat	calcat	ca	2	\N	2026-11-08 14:24:07.453	f	{}
-cmw7xtek0000j08l8w3u6wgxp	Formatge	formatge	ca	11	\N	2026-11-08 14:38:27.312	f	{}
 cmw7xu8v7000k08l8yfgw9r3t	Formatge	formatge	ca	0	\N	2026-11-08 14:39:06.595	f	{}
-cmw7xu9jp000l08l8o8nn39um	Formatge	formatge	ca	11	\N	2026-11-08 14:39:07.477	f	{}
 cmw7xufm9000208l9oko51fq4	Formatge	formatge	ca	0	\N	2026-11-08 14:39:15.345	f	{}
 cmw7xuvzd000308l90r7nz3ii	Formatge	formatge	ca	0	\N	2026-11-08 14:39:36.553	f	{}
 cmw7xuz1b000408l9yzvegk5h	Formatge	formatge	ca	0	\N	2026-11-08 14:39:40.511	f	{}
@@ -32352,212 +31504,52 @@ cmw7xvcsb000408l6bgbp69md	Formatge	formatge	ca	0	\N	2026-11-08 14:39:58.331	f	{}
 cmw7xveay000508l6e0hbhhpl	Formatge	formatge	ca	0	\N	2026-11-08 14:40:00.298	f	{}
 cmw7xvepq000608l6mr4jq5pj	Formatge	formatge	ca	0	\N	2026-11-08 14:40:00.83	f	{}
 cmw7xvezm000708l6uhzgcs3u	Formatge	formatge	ca	0	\N	2026-11-08 14:40:01.186	f	{}
-cmw7y65cu000908l6q99z8a34	Pa	pa	ca	19	\N	2026-11-08 14:48:21.919	f	{}
-cmw7y6xtl000a08l61wi0b0s3	Cafè	cafe	ca	15	\N	2026-11-08 14:48:58.809	f	{}
 cmw7y7rwa000b07la68srvc9u	Pastisseria	pastisseria	ca	0	\N	2026-11-08 14:49:37.786	f	{}
-cmw7yf4rc000p08l83ehcn8eu	Internacionals	internacionals	ca	4	\N	2026-11-08 14:55:21.048	f	{}
-cmw7yjkan000008jpfrkbui6s	Oli	oli	ca	44	\N	2026-11-08 14:58:47.807	f	{}
-cmw7yjltg000c08l6k62tzree	Oli	oli	ca	44	\N	2026-11-08 14:58:49.78	f	{}
-cmw7yk43c000108jp6lr1hvux	Oli	oli	ca	44	\N	2026-11-08 14:59:13.464	f	{}
-cmw7ym1f5000208jpcq459g92	Arracades	arracades	ca	4	\N	2026-11-08 15:00:43.313	f	{}
-cmw7ymr2u000308jpfqemqyws	Penjoll	penjoll	ca	2	\N	2026-11-08 15:01:16.566	f	{}
-cmw7yneh8000408jp9l0tpt7v	Plat	plat	ca	31	\N	2026-11-08 15:01:46.892	f	{}
-cmw7yov81000508jpbi8urboc	Espelma	espelma	ca	102	\N	2026-11-08 15:02:55.249	f	{}
-cmw7yq2jy000q08l8nahxf7x8	Espelma	espelma	ca	102	\N	2026-11-08 15:03:51.406	f	{}
-cmw7yr6t0000708jpjn4j6l36	Espelma	espelma	ca	102	\N	2026-11-08 15:04:43.572	f	{}
-cmw7ysaap000r08l8meff35qq	Espelma	espelma	ca	102	\N	2026-11-08 15:05:34.753	f	{}
-cmw7yt4dk000s08l8hp476jxm	Espelma	espelma	ca	102	\N	2026-11-08 15:06:13.736	f	{}
-cmw7yv45h000808jpldd7swdl	Espelma	espelma	ca	102	\N	2026-11-08 15:07:46.757	f	{}
-cmw7z0itt000d08l6ez4r6zva	Espelmes	espelmes	ca	111	\N	2026-11-08 15:11:59.057	f	{}
 cmw7z0pqs000808l9fd3llh4b	Espelmes Regal	espelmes regal	ca	0	\N	2026-11-08 15:12:08.02	f	{}
 cmw7z0w9o000e08l6329ykwwe	Espelmes LOT	espelmes lot	ca	0	\N	2026-11-08 15:12:16.476	f	{}
 cmw7z16os000908l9nocfxgr9	Lot espelmes	lot espelmes	ca	0	\N	2026-11-08 15:12:29.98	f	{}
-cmw7z1iiu000908jpyxihyo0u	Talabot	talabot	ca	73	\N	2026-11-08 15:12:45.319	f	{}
-cmw7z1jry000a08jpscb0or7k	Talabot	talabot	ca	73	\N	2026-11-08 15:12:46.942	f	{}
-cmw7z34d1000c08jpenk3be9z	Talabot	talabot	ca	73	\N	2026-11-08 15:14:00.277	f	{}
-cmw7z3ynr000a08l92r5iu8aq	Nous	nous	ca	7	\N	2026-11-08 15:14:39.543	f	{}
 cmw7z5shv000107k1fhe5h8fm	Talabot discovery	talabot discovery	ca	0	\N	2026-11-08 15:16:04.867	f	{}
 cmw7z5zu7000b08l96pcg4yn0	Talabot cube	talabot cube	ca	0	\N	2026-11-08 15:16:14.383	f	{}
-cmw7z64g7000c08l9uma2sp2d	Talabot	talabot	ca	73	\N	2026-11-08 15:16:20.359	f	{}
-cmw7z6bq3000d08l9dhid8l38	Figuera	figuera	ca	9	\N	2026-11-08 15:16:29.787	f	{}
-cmw7zwlx6000108l2bbpz1ys7	Xocolata	xocolata	ca	12	\N	2026-11-08 15:36:56.058	f	{}
-cmw806y3a000008l3j3f9qqln	mel	mel	ca	80	\N	2026-11-08 15:44:58.39	f	{}
 cmw919yhm000407k6de33a32x	Oli oliva	oli oliva	ca	0	\N	2026-11-09 09:03:04.666	f	{}
-cmw9b7fwp000107lagjyxhd69	cremador	cremador	ca	25	\N	2026-11-09 13:41:03.433	f	{}
-cmw9b7qja000308jso4ejytmx	cremador	cremador	ca	25	\N	2026-11-09 13:41:17.206	f	{}
-cmw9b7zd7000408jsv87szth3	vi	vi	ca	22	\N	2026-11-09 13:41:28.651	f	{}
-cmw9ifzrb000808l0cp1eamow	Dutxa	dutxa	ca	26	cmw9if6kc000208l0sngr7g50	2026-11-09 17:03:39.719	f	{}
 cmw9r2ewo000208l595ekx5ux	Fuer	fuer	es	0	\N	2026-11-09 21:05:02.712	f	{}
 cmw9r2lwy000008l2djjny0t9	Fuet	fuet	es	0	\N	2026-11-09 21:05:11.794	f	{}
-cmwaehfr5000008jmvzusu8l7	vegan	vegan	ca	7	\N	2026-11-10 08:00:34.817	f	{}
-cmwaeny0a000008jt7g9o9hxb	espelma	espelma	ca	102	cmwaelwai000608jmrbijce8d	2026-11-10 08:05:38.41	f	{}
-cmwaesctt000108jx2mn625ld	soja	soja	ca	13	cmwaelwai000608jmrbijce8d	2026-11-10 08:09:04.241	f	{}
-cmwan0z2f000508lav05fjl2g	calmacrem	calmacrem	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 11:59:43.239	f	{}
-cmwan2z1k000908lassi31s2e	massatge	massatge	ca	9	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 12:01:16.52	f	{}
-cmwb0go5x000008k074pcilvv	jabon	jabon	es	65	\N	2026-11-10 18:15:50.613	f	{}
-cmwb9zhc7000008l235ivnkzc	espelma	espelma	ca	102	\N	2026-11-10 22:42:24.775	f	{}
-cmwba05bm000108l5cpxra9v6	nadal	nadal	ca	9	\N	2026-11-10 22:42:55.858	f	{}
-cmwba0wh6000008leauiwbq78	dolor	dolor	ca	3	\N	2026-11-10 22:43:31.05	f	{}
-cmwbw1uo3000108kzf9fiphg4	soler	soler	ca	1	cmuqnsrgt000006rqxef7l6c0	2026-11-11 09:00:06.915	f	{}
-cmwc6y170000308jvghrkhoh1	Mel	mel	ca	81	\N	2026-11-11 14:05:04.524	f	{}
-cmwc6zinr000208l89l0h6zfx	Dolços	dolcos	ca	80	\N	2026-11-11 14:06:13.815	f	{}
-cmwcjq660000308joaaihcm4c	Entrades	entrades	ca	17	\N	2026-11-11 20:02:52.728	f	{}
-cmwdvm7uq000207l33ccbkbot	Sole	sole	ca	28	\N	2026-11-12 18:23:29.858	f	{}
-cmwf13n0l000b08jv7mbqvtm4	Trufats	trufats	ca	1	\N	2026-11-13 13:44:46.917	f	{}
-cmwf143up000c08jvjwufg9ce	Trufats	trufats	ca	1	\N	2026-11-13 13:45:08.737	f	{}
-cmwf1clzx000808kz2lkicoil	Trufats	trufats	ca	5	\N	2026-11-13 13:51:45.501	f	{}
 cmwf1d86b000908kz5hxz7x3r	Laumont	laumont	ca	0	\N	2026-11-13 13:52:14.243	f	{}
 cmwf1dyj2000707jtosu0ucy1	Tartufata	tartufata	ca	0	\N	2026-11-13 13:52:48.398	f	{}
-cmwf1ejhg000807jtiupxmigl	Tofona	tofona	ca	5	\N	2026-11-13 13:53:15.556	f	{}
 cmwf1f0eq000907jtb7n0xaj9	Casavella	casavella	ca	0	\N	2026-11-13 13:53:37.49	f	{}
-cmwf1fp6s000o08jvlqx5i8pg	La caseta	la caseta	ca	33	\N	2026-11-13 13:54:09.604	f	{}
-cmwf1gsqr000h07jt9yputq6u	Trufats	trufats	ca	7	\N	2026-11-13 13:55:00.867	f	{}
-cmwg6qk73000108l7vycprpf4	Manteq	manteq	es	8	\N	2026-11-14 09:10:20.607	f	{}
-cmwgogh8o000008jo9kww0a13	Bolso	bolso	es	45	\N	2026-11-14 17:26:23.304	f	{}
 cmwi1exwr000008jt5cpyavah	Ànec	anec	ca	0	\N	2026-11-15 16:16:52.779	f	{}
 cmwi1exwo000008js3h2ou5v6	Ànec	anec	ca	0	\N	2026-11-15 16:16:52.776	f	{}
 cmwi1ezaa000108jsnptpactq	Ànec	anec	ca	0	\N	2026-11-15 16:16:54.562	f	{}
 cmwj5iym1000008l23yf8q2x4	Agenda	agenda	ca	1	cmwi73gex000c07gtqk67205c	2026-11-16 10:59:44.953	f	{}
 cmwj5jwyh000108l21g8siqvn	Agenda	agenda	ca	1	cmwi73gex000c07gtqk67205c	2026-11-16 11:00:29.465	f	{}
-cmwjek7s6000508lejx81q6st	agenda	agenda	ca	1	\N	2026-11-16 15:12:40.038	f	{}
-cmwjrykfl000108l6kj1fouf5	Rajoles	rajoles	es	9	\N	2026-11-16 21:27:44.626	f	{}
-cmwknn26z000007jg62mnw139	Cafè	cafe	ca	681	\N	2026-11-17 12:14:35.483	f	{}
-cmwknoht7000407jgwtlnx0u7	Tamper cafe	tamper cafe	ca	15	\N	2026-11-17 12:15:42.379	f	{}
-cmwle9nnn000108l2mcrv37rw	Tomaquets	tomaquets	es	7	\N	2026-11-18 00:39:59.747	f	{}
 cmwleakdg000208l2gpt3ueo0	caToma Queta	catoma queta	es	0	\N	2026-11-18 00:40:42.148	f	{}
-cmwmjshr8000007jprd2d75wp	Cafetera	cafetera	ca	600	\N	2026-11-18 20:02:22.821	f	{}
-cmwnripfx000007jz40gtlh9y	Solé	sole	ca	28	\N	2026-11-19 16:26:29.325	f	{}
-cmwqgcgu3000107jqaj3xras1	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 13:37:00.987	f	{}
-cmwqsfb0j000008l3d0h1wxys	Regals	regals	es	482	\N	2026-11-21 19:15:08.803	f	{}
-cmwqu4vcx000007l5pz629fcj	Regals	regals	es	482	\N	2026-11-21 20:03:01.185	f	{}
-cmwrigmqh000008lb6ule4rhz	Sign	sign	en	33	\N	2026-11-22 07:24:00.665	f	{}
 cmwrigywn000208juaor2vmys	Escargot	escargot	en	0	\N	2026-11-22 07:24:16.439	f	{}
 cmwriloi2000007jqc4cdrjqq	ayma	ayma	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-11-22 07:27:56.234	f	{}
-cmwrir01f000107jq60wss8du	pica	pica	ca	46	cmpu7a2oe0000l8t232dsj2jq	2026-11-22 07:32:04.467	f	{}
-cmwrjrcpx000408jufaz23s2l	Cereals	cereals	ca	15	\N	2026-11-22 08:00:20.517	f	{}
-cmwrn5hl2000008kwq4w4jqxy	Joies	joies	ca	29	\N	2026-11-22 09:35:18.854	f	{}
-cmwrulsow000007l4rdvpsfz7	Fruta	fruta	es	26	\N	2026-11-22 13:03:57.057	f	{}
-cmwsk1ajw000008jyccglc0yg	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-23 00:55:50.445	f	{}
-cmwtjbyqc000007jkw5l10rl2	Roba dona	roba dona	es	3	\N	2026-11-23 17:23:54.901	f	{}
-cmwu7p6bn000007l5b7uv42ny	Nadal	nadal	ca	26	\N	2026-11-24 04:46:02.051	f	{}
 cmwv88r03000007l9381djt0r	Pebre negra en gra	pebre negra en gra	ca	0	\N	2026-11-24 21:49:01.491	f	{}
-cmwxdph39000107k36r706bis	panot	panot	ca	2	\N	2026-11-26 09:57:32.229	f	{}
-cmwxze07v000007js0a8zrf0x	Ferro	ferro	ca	16	\N	2026-11-26 20:04:28.699	f	{}
-cmwyzlh53000008ia11t4f9hz	Trufats	trufats	ca	9	\N	2026-11-27 12:58:03.399	f	{}
-cmx0g3crl000107i9thy6affv	Espelma Nadal	espelma nadal	ca	21	\N	2026-11-28 13:27:37.569	f	{}
-cmx1jmhbj000007jpptrmqp07	Selector switch	selector switch	en	6	\N	2026-11-29 07:54:14.959	f	{}
-cmx1zclv9000208ig5nc1h9rl	Cava	cava	ca	7	\N	2026-11-29 15:14:28.149	f	{}
-cmx20ln5y000007l5mb35lahe	agost	agost	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-29 15:49:29.351	f	{}
-cmx21dgkf000007l5ye8u4wvx	Espelmes	espelmes	ca	185	\N	2026-11-29 16:11:07.167	f	{}
-cmx29vvcy000008l83qs96zb1	Espelmes	espelmes	ca	185	\N	2026-11-29 20:09:23.075	f	{}
 cmx2axzas000108kt51xcxkc5	Fontirons	fontirons	ca	0	\N	2026-11-29 20:39:01.109	f	{}
-cmx32iti9000807kztyxjwpxf	Joies	joies	ca	64	\N	2026-11-30 09:31:03.009	f	{}
-cmx32kb5s000208jtfkac9iwm	Joies	joies	ca	64	\N	2026-11-30 09:32:12.544	f	{}
 cmx38wkhy000007js1pr2ehtu	turro	turro	ca	0	\N	2026-11-30 12:29:42.214	f	{}
 cmx3jv1lb000b08jvlk2vz7zd	senegal	senegal	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 17:36:26.831	f	{}
-cmx3jv4pz000008igu65lxz0i	oli	oli	ca	66	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 17:36:30.887	f	{}
 cmx4b7xu0000008l2bx464uw7	ksumai	ksumai	ca	0	\N	2026-12-01 06:22:18.121	f	{}
-cmx4iy16r000108lazjgnofx6	espelma	espelma	ca	178	\N	2026-12-01 09:58:32.835	f	{}
 cmx4j1m31000208la6du0oryr	Ratafia	ratafia	ca	0	\N	2026-12-01 10:01:19.885	f	{}
-cmx4jke9w000007jr3reqmlq6	Ksumai	ksumai	ca	9	cmx2a88y2000208l8vyju60lz	2026-12-01 10:15:56.228	f	{}
-cmx4jlwa4000508lavjeg4wqy	Ksumai	ksumai	ca	9	\N	2026-12-01 10:17:06.22	f	{}
-cmx4yt17x000708licjn67mya	cafe	cafe	ca	1756	\N	2026-12-01 17:22:33.453	f	{}
-cmx4yt33r000908li69kh5e8m	mel	mel	ca	80	\N	2026-12-01 17:22:35.896	f	{}
-cmx4yt4j8000a08libdcpn4su	limoncello	limoncello	ca	1	\N	2026-12-01 17:22:37.748	f	{}
 cmx4yu3gm000j08liobxxwsjg	sorteig	sorteig	ca	0	\N	2026-12-01 17:23:23.014	f	{}
-cmx4yyb4v000008lcc95oukn5	cafe gra	cafe gra	ca	60	\N	2026-12-01 17:26:39.584	f	{}
-cmx59wzfd000708l93ue71l3e	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:33:33.529	f	{}
-cmx67cl7c000107lacll09u1u	Cervesa	cervesa	ca	29	\N	2026-12-02 14:09:28.92	f	{}
-cmw808i4a000008lhp8sw81zh	mel	mel	ca	80	\N	2026-11-08 15:46:11.003	f	{}
-cmw808qik000108l3l7l5tgsm	mel	mel	ca	80	\N	2026-11-08 15:46:21.884	f	{}
-cmw80ihtb000208l261c7w5tf	Cervesa sense alcohol	cervesa sense alcohol	ca	1	\N	2026-11-08 15:53:57.167	f	{}
 cmw80l8jo000208lhoczu0dm2	Cca	cca	ca	0	\N	2026-11-08 15:56:05.124	f	{}
 cmw80ldv9000308lhpar9svob	Coca	coca	ca	0	\N	2026-11-08 15:56:12.021	f	{}
 cmw80lf03000408lh520c669c	Coca	coca	ca	0	\N	2026-11-08 15:56:13.491	f	{}
 cmw80llym000508lh7x9mogp5	Pastis de formatge	pastis de formatge	ca	0	\N	2026-11-08 15:56:22.51	f	{}
 cmw92z06l000507k677sidbp1	vendrell	vendrell	es	0	\N	2026-11-09 09:50:32.877	f	{}
 cmw931tdn000308l8j4zpjuwt	espelmes	espelmes	es	0	\N	2026-11-09 09:52:44.027	f	{}
-cmw93x5nf000008k0igeipjxu	Fruita	fruita	ca	45	\N	2026-11-09 10:17:06.267	f	{}
-cmw95iuoh000008l9fblu5zof	Tomàquets	tomaquets	ca	7	\N	2026-11-09 11:01:58.097	f	{}
 cmw9bl8oi000608jkgk32u24l	Caves	caves	ca	0	\N	2026-11-09 13:51:47.25	f	{}
-cmw9cf8n6000708jksmy8wmbd	Verdures	verdures	ca	6	\N	2026-11-09 14:15:06.882	f	{}
 cmw9cq967000607laryt7yayw	Café natural en gra	cafe natural en gra	ca	0	\N	2026-11-09 14:23:40.784	f	{}
 cmw9jdwpc000a08l0aiu3zwok	Estovalles	estovalles	ca	0	\N	2026-11-09 17:30:02.064	f	{}
-cmw9je24p000207jvk0m509mm	drap	drap	ca	5	\N	2026-11-09 17:30:09.097	f	{}
 cmw9jr5sc000208kucy3wr84o	Ratafia	ratafia	es	0	\N	2026-11-09 17:40:20.364	f	{}
 cmw9r2o4k000108l2rioot4uh	Fuet	fuet	es	0	\N	2026-11-09 21:05:14.66	f	{}
-cmw9r8bjd000008l3swqwe61f	Xocolata	xocolata	ca	12	\N	2026-11-09 21:09:38.281	f	{}
-cmw9rpuou000008lfebhxsckt	Llibres	llibres	ca	12	\N	2026-11-09 21:23:16.254	f	{}
-cmw9rrvpd000108l3nwfhcs6q	Sabo solid	sabo solid	ca	3	\N	2026-11-09 21:24:50.881	f	{}
-cmwaei0yc000108jm871echgm	vega	vega	ca	6	\N	2026-11-10 08:01:02.292	f	{}
-cmwaej113000308jm2h8m6wrf	espelma	espelma	ca	102	\N	2026-11-10 08:01:49.047	f	{}
 cmwaenu92000b08jmi1vw9t65	espelma soja	espelma soja	ca	0	cmwaelwai000608jmrbijce8d	2026-11-10 08:05:33.542	f	{}
-cmwan153r000608lajo7n2saz	tòpic	topic	ca	2	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 11:59:51.063	f	{}
-cmwan19xm000708lag5i6037s	esport	esport	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 11:59:57.322	f	{}
-cmwan1fts000808lazwo60580	calmacrem	calmacrem	ca	1	\N	2026-11-10 12:00:04.96	f	{}
-cmwb0he9x000008lbx3lujo0f	jabon	jabon	es	65	cmutnkcgo000004l3j9e55tuy	2026-11-10 18:16:24.453	f	{}
-cmwb2e4o9000008jsvmbja4fu	espelma	espelma	ca	102	\N	2026-11-10 19:09:51.273	f	{}
-cmwb9zsvr000008l5cl6c5h7w	espelma	espelma	ca	102	\N	2026-11-10 22:42:39.735	f	{}
-cmwba0x4t000208len9sh813o	muscular	muscular	ca	3	\N	2026-11-10 22:43:31.901	f	{}
-cmwba0y1n000508leauu9uxpn	articular	articular	es	19	\N	2026-11-10 22:43:33.083	f	{}
-cmwba0z0z000908lerzegj8ut	CBD	cbd	es	1	\N	2026-11-10 22:43:34.356	f	{}
-cmwba1h1c000a08le44hul2ea	dolor	dolor	ca	3	\N	2026-11-10 22:43:57.696	f	{}
-cmwba1hbt000b08le4dqh1upp	dolor	dolor	es	3	\N	2026-11-10 22:43:58.073	f	{}
-cmwba1hlr000c08leq3pcxexk	muscular	muscular	ca	3	\N	2026-11-10 22:43:58.431	f	{}
-cmwba1hvo000d08let0u7iw4b	muscular	muscular	es	3	\N	2026-11-10 22:43:58.788	f	{}
-cmwba1i6a000e08le7s2pq7va	articular	articular	ca	19	\N	2026-11-10 22:43:59.17	f	{}
-cmwba1j7x000208l2we71ha93	dolor muscular	dolor muscular	es	1	\N	2026-11-10 22:44:00.525	f	{}
 cmwba1jt8000408l2u6g0bhtw	crema muscular	crema muscular	es	0	\N	2026-11-10 22:44:01.293	f	{}
 cmwba1kgv000608l2fobqfcro	dolor articular	dolor articular	es	0	\N	2026-11-10 22:44:02.143	f	{}
-cmwbaakdr000g08led1lshdt0	Cardamomo	cardamomo	es	2	\N	2026-11-10 22:51:01.935	f	{}
-cmwbac7xf000j08lex8u8nmp0	Suplemento	suplemento	es	5	\N	2026-11-10 22:52:19.107	f	{}
 cmwbad9zz000k08lelocwbo51	Supplements alimentary	supplements alimentary	es	0	\N	2026-11-10 22:53:08.448	f	{}
-cmwbafnzw000l08lei581dmli	Oli	oli	es	45	\N	2026-11-10 22:54:59.9	f	{}
-cmwbw2a2n000208kzoherr93k	cafè natural	cafe natural	ca	2	cmuqnsrgt000006rqxef7l6c0	2026-11-11 09:00:26.879	f	{}
-cmwc6yjpj000008l80t0sxuiv	Mel	mel	ca	81	\N	2026-11-11 14:05:28.519	f	{}
-cmwc6yv8j000108l8a2m9a5y5	Pa	pa	ca	34	\N	2026-11-11 14:05:43.459	f	{}
-cmwc7k2rc000108kzmzhjxbbk	Queso	queso	es	14	\N	2026-11-11 14:22:12.985	f	{}
-cmwc7ks0i000408kz19xqul1b	Embutidos	embutidos	es	5	\N	2026-11-11 14:22:45.714	f	{}
-cmwcjqi1x000007jpi9wylju8	Activitats	activitats	ca	7	\N	2026-11-11 20:03:08.133	f	{}
 cmwdx20te000007i8khe375gb	Camisa	camisa	ca	0	\N	2026-11-12 19:03:46.85	f	{}
-cmwf1k3ed000q07jt7zg7cnvc	Trufats	trufats	ca	9	cmwf1ju2p000a08kzl5beuugl	2026-11-13 13:57:34.645	f	{}
-cmwg6tvi8000607jt1ruggvg2	Manteq	manteq	es	8	cmwf1ju2p000a08kzl5beuugl	2026-11-14 09:12:55.232	f	{}
-cmwgt3wcp000008kwb22vmu1l	Regals	regals	es	71	\N	2026-11-14 19:36:34.442	f	{}
-cmwgtrcjn000208kwckatfmgs	Alimentacio	alimentacio	ca	17	\N	2026-11-14 19:54:48.515	f	{}
 cmwi1f0vb000108jt3vt9jdj4	Ànec	anec	ca	0	\N	2026-11-15 16:16:56.616	f	{}
-cmwj76n4c000007k13ws8vv10	agenda	agenda	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-16 11:46:09.42	f	{}
-cmwj7f276000307k15e16g9tn	lamina	lamina	ca	10	\N	2026-11-16 11:52:42.21	f	{}
-cmwj7fo7y000607k10gxgioil	samarreta	samarreta	ca	3	\N	2026-11-16 11:53:10.75	f	{}
-cmwj7odzi000008l6zyi9phid	llibreta	llibreta	ca	10	\N	2026-11-16 11:59:57.39	f	{}
-cmwjelgkp000708le6lblbypn	agenda	agenda	ca	1	\N	2026-11-16 15:13:38.089	f	{}
-cmwjssqb6000007jmhckkkwdg	Roba esport	roba esport	ca	1	\N	2026-11-16 21:51:11.922	f	{}
-cmwjssxls000107jmi1dknki8	Roba	roba	ca	21	\N	2026-11-16 21:51:21.376	f	{}
-cmwjt8apq000207jmmje1jnml	espelma	espelma	ca	103	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:03:18.207	f	{}
-cmwknnclo000107jgqhxcn2tw	Cafè molí	cafe moli	ca	124	\N	2026-11-17 12:14:48.972	f	{}
-cmwknnoww000207jg3lb7ptt2	Cafè molinet	cafe molinet	ca	41	\N	2026-11-17 12:15:04.928	f	{}
-cmwknnqn4000307jgjg35rvtg	Cafè molinet	cafe molinet	ca	41	\N	2026-11-17 12:15:07.169	f	{}
-cmwlearfu000308l2ulsx5lts	Productos	productos	es	141	\N	2026-11-18 00:40:51.306	f	{}
-cmwlepz3a000008jvkd0io3l9	Menjar	menjar	ca	4	\N	2026-11-18 00:52:41.062	f	{}
-cmwmnqavl000008kzoohtvs3k	àvia	avia	ca	8	\N	2026-11-18 21:52:39.057	f	{}
-cmwopkisz000008k2umveoe7l	Carn	carn	ca	24	\N	2026-11-20 08:19:40.98	f	{}
-cmwqgd5i9000207jq75rn943y	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 13:37:32.961	f	{}
-cmwqgdnlb000407jq8a18dxjx	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 13:37:56.399	f	{}
-cmwqsq7n3000108l3uvpc88b6	Regals	regals	es	482	\N	2026-11-21 19:23:37.647	f	{}
-cmwqu5am6000007jtc37z56uh	Regals	regals	es	482	\N	2026-11-21 20:03:20.958	f	{}
 cmwqvao5s000107jtfcblem95	Jersei	jersei	ca	0	\N	2026-11-21 20:35:31.408	f	{}
-cmwrirocw000008l0xbh0az27	ayma	ayma	ca	26	cmpu7a2oe0000l8t232dsj2jq	2026-11-22 07:32:35.984	f	{}
-cmwrxt1hv000408jsadzz4gi2	Llenya	llenya	ca	2	\N	2026-11-22 14:33:33.907	f	{}
-cmwsuk5zi000008l9zqq52z1k	nur	nur	ca	2	cmpu7a2oe0000l8t232dsj2jq	2026-11-23 05:50:27.15	f	{}
-cmwsz6wc4000008lbb9t82gv9	Mitjons	mitjons	ca	61	\N	2026-11-23 08:00:06.196	f	{}
-cmwtjhs66000107jkdsa0a6ho	Cafe	cafe	ca	1751	\N	2026-11-23 17:28:26.334	f	{}
-cmwtjv6wr000008jywc6408v9	Café	cafe	ca	1751	\N	2026-11-23 17:38:51.963	f	{}
 cmwud1fau000007lbzqo6atkq	Calmandshine	calmandshine	ca	0	\N	2026-11-24 07:15:31.638	f	{}
-cmwugu33f000407l5uem8vuia	Espelmes	espelmes	ca	168	\N	2026-11-24 09:01:47.691	f	{}
-cmwvt1f2h000007lbongo2nsv	Cafès	cafes	ca	702	\N	2026-11-25 07:31:11.369	f	{}
-cmw808x1j000208l3sj7tkvig	mel	mel	ca	80	\N	2026-11-08 15:46:30.343	f	{}
-cmw80klu6000108lh5jexovbm	Formatge	formatge	ca	11	\N	2026-11-08 15:55:35.694	f	{}
-cmw80ltrx000608lh2y9ea3r9	Samarretes	samarretes	ca	2	\N	2026-11-08 15:56:32.637	f	{}
-cmw813pur000308l3yzu1jkr4	Embotits	embotits	ca	4	\N	2026-11-08 16:10:27.363	f	{}
 cmw81kcsq000308l2pi3gzzol	Neceser	neceser	es	0	\N	2026-11-08 16:23:23.595	f	{}
 cmw83sgwz000008k2aq4hcqps	Jersey	jersey	ca	0	\N	2026-11-08 17:25:41.411	f	{}
 cmw83sl5g000108k2090educp	Jersey	jersey	ca	0	\N	2026-11-08 17:25:46.9	f	{}
@@ -32569,164 +31561,52 @@ cmw83tsig000608k2tysjh9dp	Jersey	jersey	ca	0	\N	2026-11-08 17:26:43.096	f	{}
 cmw83tswa000708k2su1pcs8d	Jersey	jersey	ca	0	\N	2026-11-08 17:26:43.594	f	{}
 cmw83tt2a000808k2f8ozjt75	Jersey	jersey	ca	0	\N	2026-11-08 17:26:43.81	f	{}
 cmw83tt7r000908k272w9nr7u	Jersey	jersey	ca	0	\N	2026-11-08 17:26:44.007	f	{}
-cmw83vvmi000a08k2vjzl0u3h	Alimentacio	alimentacio	ca	11	\N	2026-11-08 17:28:20.442	f	{}
 cmw83xjca000b08k2kn026nso	Il.lustracions	il.lustracions	ca	0	\N	2026-11-08 17:29:37.834	f	{}
-cmw83xrcz000c08k22vbrxove	Vi	vi	ca	22	\N	2026-11-08 17:29:48.227	f	{}
-cmw83xu5v000d08k209pobiag	Espelmes	espelmes	ca	111	\N	2026-11-08 17:29:51.859	f	{}
-cmw83yq9e000007jnbbhsea9s	Espelmes	espelmes	ca	111	\N	2026-11-08 17:30:33.458	f	{}
-cmw83zc94000e08k25lltbh7r	Espelmes	espelmes	ca	111	\N	2026-11-08 17:31:01.96	f	{}
-cmw83zv6i000107jnqimjqfcq	Espelmes	espelmes	ca	111	\N	2026-11-08 17:31:26.49	f	{}
 cmw84ar4w000f08k2t1ygzod5	Neceser	neceser	es	0	\N	2026-11-08 17:39:54.464	f	{}
-cmw84cyvy000008ib1w6fmv9q	Roba	roba	ca	20	\N	2026-11-08 17:41:37.822	f	{}
-cmw86y25e000807jncgvvnx7a	Llibreta	llibreta	ca	10	\N	2026-11-08 18:54:01.058	f	{}
 cmw86ybbu000907jn1gl5kdvw	Motxilla	motxilla	ca	0	\N	2026-11-08 18:54:12.954	f	{}
 cmw874807000108ibe9bl18ls	Senyera	senyera	ca	0	\N	2026-11-08 18:58:48.583	f	{}
-cmw874g4s000208ibiou4cawh	Bandera	bandera	ca	1	\N	2026-11-08 18:58:59.116	f	{}
-cmw88whjr000008kxwm80suq5	formatge	formatge	ca	11	\N	2026-11-08 19:48:46.936	f	{}
-cmw8arlsz000008jjh4ysdb9f	Llet	llet	ca	7	\N	2026-11-08 20:40:58.403	f	{}
-cmw8bciof000007l24de34ses	Cervesa	cervesa	ca	19	\N	2026-11-08 20:57:14.127	f	{}
 cmw8dj5nm000007l9i94iag76	Turrons	turrons	ca	0	\N	2026-11-08 21:58:23.074	f	{}
-cmw8ei2di000108i7cj3xqodh	Portes	portes	ca	119	\N	2026-11-08 22:25:31.783	f	{}
-cmw8esiba000008l90kdmhco2	Samarretes	samarretes	en	2	\N	2026-11-08 22:33:38.999	f	{}
 cmw8g0a8e000208lbckt53ake	Kukibag	kukibag	ca	0	\N	2026-11-08 23:07:41.391	f	{}
 cmw8gphpo000108l9q8sqslcc	Crem ade garrofa	crem ade garrofa	ca	0	\N	2026-11-08 23:27:17.484	f	{}
 cmw8gpmsq000008i93kvih5tt	Crema de garrofa	crema de garrofa	ca	0	\N	2026-11-08 23:27:24.074	f	{}
-cmw8qk1qa000008l2nwsl516x	Gossos	gossos	ca	14	\N	2026-11-09 04:02:59.65	f	{}
 cmw8uchvd000007k0fe8euf35	Cafèçsç	cafecsc	ca	0	\N	2026-11-09 05:49:05.785	f	{}
 cmw8uchza000107k00snr2jip	Cafèç	cafec	ca	0	\N	2026-11-09 05:49:05.926	f	{}
-cmw8uckww000207k07r2nwxju	Cafès	cafes	ca	15	\N	2026-11-09 05:49:09.728	f	{}
-cmw8ufa3f000007kxabb8hmoo	Carn	carn	ca	16	\N	2026-11-09 05:51:15.675	f	{}
-cmw8ufgez000107kxxaab3h07	Fruita	fruita	ca	45	\N	2026-11-09 05:51:23.867	f	{}
-cmw8ug5ih000207kxdrlhoihc	Regals de nadal	regals de nadal	ca	1	\N	2026-11-09 05:51:56.393	f	{}
-cmw8ug68z000307kxfz9fn886	Regals de nadal	regals de nadal	ca	1	\N	2026-11-09 05:51:57.347	f	{}
 cmw8up0ip000307k0kz6ncm24	Cistell bolets	cistell bolets	ca	0	\N	2026-11-09 05:58:49.825	f	{}
 cmw8vr5oa000407k0dvo3h499	Natulim	natulim	es	0	\N	2026-11-09 06:28:29.434	f	{}
-cmw8vrfnc000007jtu80qncip	Carn	carn	es	16	\N	2026-11-09 06:28:42.36	f	{}
-cmw8vrh4n000107jt4ud4oy31	menjar	menjar	ca	4	\N	2026-11-09 06:28:44.279	f	{}
-cmw8vrh7d000207jtap8k0jq2	Carn	carn	es	16	\N	2026-11-09 06:28:44.377	f	{}
-cmw8vs6uu000307jtidr8ktse	Carn	carn	es	16	\N	2026-11-09 06:29:17.622	f	{}
 cmw8vsd1p000407jtokn0p9zz	Vedella	vedella	es	0	\N	2026-11-09 06:29:25.645	f	{}
-cmw930ijb000008l82xk1qe1l	espelmes	espelmes	es	111	\N	2026-11-09 09:51:43.319	f	{}
-cmw931dmo000108l8eqoj8m9v	espelmes	espelmes	es	1	\N	2026-11-09 09:52:23.616	f	{}
-cmw9cfsrb000808jkdfu3jns6	Fruites	fruites	ca	58	\N	2026-11-09 14:15:32.951	f	{}
 cmw9jrt6z000308jgicrsg9s4	Llimoncello	llimoncello	es	0	\N	2026-11-09 17:40:50.699	f	{}
 cmw9kavb7000g07jvnd7qgbhn	Mandarines	mandarines	ca	0	\N	2026-11-09 17:55:39.907	f	{}
-cmw9l6vd8000008jvy6dmnebu	Sabó	sabo	es	62	\N	2026-11-09 18:20:32.972	f	{}
 cmw9lot8d000708kuvgdi1o5b	cava	cava	ca	0	\N	2026-11-09 18:34:30.013	f	{}
 cmw9lpozr000a08kulyw9v9jt	cava	cava	ca	0	\N	2026-11-09 18:35:11.175	f	{}
 cmw9lpqjo000b08kuc44j1ubf	cava	cava	ca	0	\N	2026-11-09 18:35:13.188	f	{}
 cmw9r2pot000208l2ybadmtr5	Fuet	fuet	es	0	\N	2026-11-09 21:05:16.685	f	{}
-cmwaeir4w000208jmufyg2s08	espelma	espelma	ca	102	\N	2026-11-10 08:01:36.224	f	{}
 cmwanw0ii000a08lahc65coct	crema músculs	crema musculs	ca	0	\N	2026-11-10 12:23:51.45	f	{}
-cmwb0i0u5000008jqp08noxbl	jabon	jabon	es	65	cmutnkcgo000004l3j9e55tuy	2026-11-10 18:16:53.693	f	{}
-cmwba0xfx000308le08r3wzkq	muscular	muscular	es	3	\N	2026-11-10 22:43:32.301	f	{}
-cmwba0xqy000408lehn4w344w	articular	articular	ca	19	\N	2026-11-10 22:43:32.698	f	{}
 cmwba0ym8000708lekpgs0yls	dolor muscular	dolor muscular	es	0	\N	2026-11-10 22:43:33.824	f	{}
-cmwba1iht000f08le557cp1tz	articular	articular	es	19	\N	2026-11-10 22:43:59.585	f	{}
-cmwbaazz1000h08leauj6he3t	Vitaminas	vitaminas	es	4	\N	2026-11-10 22:51:22.141	f	{}
 cmwbabyre000i08lergwq4ncu	Complements alimentary	complements alimentary	es	0	\N	2026-11-10 22:52:07.226	f	{}
-cmwbags0k000208l5zhtr70gr	Oli	oli	es	45	\N	2026-11-10 22:55:51.764	f	{}
 cmwbylsj5000007jjt6yffjow	Ma carrons	ma carrons	ca	0	\N	2026-11-11 10:11:36.497	f	{}
 cmwbyveoy000007jwg7vkcyu2	wisku	wisku	ca	0	\N	2026-11-11 10:19:05.122	f	{}
 cmwbyvzz6000108l5iobcgrox	wisku	wisku	ca	0	\N	2026-11-11 10:19:32.706	f	{}
-cmwc7k4az000308kz99jdpapd	Queso	queso	es	14	\N	2026-11-11 14:22:14.987	f	{}
 cmwcjsend000508jok76vmki6	Llibre infantil	llibre infantil	ca	0	\N	2026-11-11 20:04:37.033	f	{}
-cmwe3v98v000008laitszmjz8	espelma	espelma	ca	102	\N	2026-11-12 22:14:28.495	f	{}
-cmwf4huq6000007jyzbbfd9g8	Trufats	trufats	ca	9	cmwf1ju2p000a08kzl5beuugl	2026-11-13 15:19:48.942	f	{}
-cmwg6tw7b000707jtr5ta15b6	Preparat	preparat	es	10	cmwf1ju2p000a08kzl5beuugl	2026-11-14 09:12:56.135	f	{}
-cmwgt5pn5000008jmscd4fdkt	Regals	regals	es	71	\N	2026-11-14 19:37:59.057	f	{}
 cmwgt6swu000208jmpe7ztwut	Jaqueta	jaqueta	ca	0	\N	2026-11-14 19:38:49.95	f	{}
-cmwgt72ly000108kw1jibj4se	Abrig	abrig	ca	3	\N	2026-11-14 19:39:02.518	f	{}
-cmwi4ekq1000008jp8nf5qq46	Espelmes	espelmes	ca	112	\N	2026-11-15 17:40:34.537	f	{}
-cmwj7f1d6000107k1dis6zeyl	agenda	agenda	ca	1	\N	2026-11-16 11:52:41.13	f	{}
-cmwj7fosc000807k1a6xxf5z3	regal	regal	ca	72	\N	2026-11-16 11:53:11.484	f	{}
-cmwjhoj9o000008ldawfm00u5	Agenda	agenda	ca	1	\N	2026-11-16 16:40:00.396	f	{}
-cmwjt88d9000108l468um2qrf	espelma	espelma	ca	103	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:03:15.166	f	{}
-cmwjt8j7w000307jmamsjnf65	espelma	espelma	ca	103	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:03:29.228	f	{}
-cmx6dpg8x000307jwusovinyp	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:07:26.721	f	{}
-cmx6dpguz000407jwrlqu3qwk	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:07:27.515	f	{}
-cmx6dq84w000507jwk24dgdku	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:08:02.864	f	{}
-cmx6dqg0c000607jwsmrq8qj8	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:08:13.068	f	{}
-cmxkt5byz000a08iaokod43j5	Vi	vi	ca	44	\N	2026-12-12 19:28:28.379	f	{}
 cmxkt6w45000108jhihh31sfn	Ratafia	ratafia	ca	0	\N	2026-12-12 19:29:41.141	f	{}
 cmxkt71ty000208jhp2n1eqrq	Ratafia	ratafia	ca	0	\N	2026-12-12 19:29:48.55	f	{}
 cmxlpq9t8000008jvey7j38nh	Alqvimia	alqvimia	ca	0	\N	2026-12-13 10:40:33.068	f	{}
-cmxm5qxfm000007l9xg4mxpfc	Vi	vi	ca	44	\N	2026-12-13 18:08:57.538	f	{}
-cmxm5rl7x000107l9l9ft1t8k	Tomàquet	tomaquet	ca	7	\N	2026-12-13 18:09:28.365	f	{}
 cmxn22fhq000007jsq24ykpyu	tecneplas	tecneplas	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 09:13:41.87	f	{}
-cmxnezjgj000008l60f6w4tce	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:15:22.051	f	{}
-cmxnq6c3h000107js1fms2ujt	casa magi	casa magi	ca	153	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 20:28:34.877	f	{}
-cmxnq7ljk000207js91fv5ud6	magi	magi	ca	173	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 20:29:33.776	f	{}
-cmxol1x4u000007jh1rc0ryba	setas	setas	es	2	\N	2026-12-15 10:52:56.958	f	{}
-cmxqii41f000008lcs624mzn0	Mel	mel	ca	83	\N	2026-12-16 19:17:05.907	f	{}
-cmxqotvm0000008lbxpuflrfp	Grapes	grapes	ca	18	\N	2026-12-16 22:14:12.552	f	{}
-cmxrgexxa000008l2jzntr2qo	Joies	joies	ca	81	\N	2026-12-17 11:06:24.958	f	{}
-cmxs43ir1000007idgnjksxz5	Sabons	sabons	ca	81	\N	2026-12-17 22:09:22.862	f	{}
 cmxt9jquo000008jyp0ckogk6	https://www.cafessole.com/recambios-briel/742-junta-cierre-caldera-briel.html	https://www.cafessole.com/recambios-briel/742-junta-cierre-caldera-briel.html	ca	0	\N	2026-12-18 17:29:44.112	f	{}
 cmxud3rhu000108jmcl7d51ix	junta portafiltro ascaso arc	junta portafiltro ascaso arc	es	0	\N	2026-12-19 11:57:03.09	f	{}
 cmxud4198000208jml8k9t9gf	junta goma ascaso arc	junta goma ascaso arc	es	0	\N	2026-12-19 11:57:15.74	f	{}
-cmxud4z2w000108jpk8nl1p9b	grupo ascaso arc	grupo ascaso arc	es	6	\N	2026-12-19 11:57:59.576	f	{}
-cmxuddcl9000208jpqbawto0s	ascaso arc	ascaso arc	es	27	\N	2026-12-19 12:04:30.333	f	{}
-cmxudedub000007lb1bqu9q0m	ascaso arc	ascaso arc	es	27	\N	2026-12-19 12:05:18.611	f	{}
-cmxuku6fa000008jwlvhkh9pg	santa	santa	ca	27	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:33:32.806	f	{}
-cmxullw2s000408kxdy11fn7p	tierra y tinta	tierra y tinta	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:55:05.764	f	{}
 cmxulm2pj000508kx4630wyw7	atril	atril	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:55:14.359	f	{}
-cmxulnorz000108jt4nadf3gr	bossa tote	bossa tote	ca	77	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:56:29.615	f	{}
-cmxultoqi000508jt1ga603sb	Xampú vibracional verd	xampu vibracional verd	ca	1	\N	2026-12-19 16:01:09.499	f	{}
-cmxulu90l000g08kxmk3cw9qv	Bossa tote negra de cotó, disseny Esencia amb dona, llop, flors i lluna	bossa tote negra de coto, disseny esencia amb dona, llop, flors i lluna	ca	1	\N	2026-12-19 16:01:35.781	f	{}
-cmxulupqf000608lajlh06m81	Sabó sòlid de calèndula	sabo solid de calendula	ca	2	\N	2026-12-19 16:01:57.447	f	{}
-cmxuluw8v000808jtk4o4173d	Gel de bany vibracional violeta	gel de bany vibracional violeta	ca	1	\N	2026-12-19 16:02:05.887	f	{}
-cmxulv0dk000108jnakz2h155	Espelma aromàtica de Nadal Conte de Nadal	espelma aromatica de nadal conte de nadal	ca	2	\N	2026-12-19 16:02:11.24	f	{}
-cmxulvc8c000h08kxvc4j0a30	Cafè Brasil Catuai - Dolç i xocolatat	cafe brasil catuai - dolc i xocolatat	ca	1	\N	2026-12-19 16:02:26.604	f	{}
-cmxulve8x000i08kxipz3b9ca	Llimoncello artesanal de Tossa de Mar 70 cl, El Llimonet de Can Planet	llimoncello artesanal de tossa de mar 70 cl, el llimonet de can planet	ca	1	\N	2026-12-19 16:02:29.217	f	{}
-cmxut25fj000308l6zrl7b9ms	Gel de bany	gel de bany	es	16	\N	2026-12-19 19:23:41.695	f	{}
-cmxut2c8d000408l6vqr5cs1o	Gel de bany vibracional	gel de bany vibracional	es	11	\N	2026-12-19 19:23:50.509	f	{}
-cmxut399s000508l6vyyuau1e	Xampu vibracional	xampu vibracional	es	4	\N	2026-12-19 19:24:33.328	f	{}
-cmxut3osx000608l64syt8mtp	Espelma aromatica nadal	espelma aromatica nadal	es	14	\N	2026-12-19 19:24:53.457	f	{}
-cmxut5kcg000808l6e3a2qag4	Esprai textil	esprai textil	es	8	\N	2026-12-19 19:26:20.992	f	{}
-cmxut5ptd000908l69z3z2ruo	Esprai textil koha	esprai textil koha	es	1	\N	2026-12-19 19:26:28.081	f	{}
 cmxuu439l000208jj4oxq98jb	Vela tala bot	vela tala bot	ca	0	\N	2026-12-19 19:53:11.817	f	{}
-cmxv1hh91000007lc553y68ul	Suport per al mòbil	suport per al mobil	ca	1	\N	2026-12-19 23:19:33.781	f	{}
 cmxvlchmx000007l0wj5lvfp4	Tres voltea	tres voltea	ca	0	\N	2026-12-20 08:35:33.321	f	{}
 cmxvlcjqn000207l0x460lz0y	Tres volteS	tres voltes	ca	0	\N	2026-12-20 08:35:36.047	f	{}
 cmxvlddgw000e08jnld9hgipl	Gel de baby	gel de baby	ca	0	\N	2026-12-20 08:36:14.576	f	{}
-cmxvlfhec000k08jnfpqrkc34	Espelma el jardinet	espelma el jardinet	ca	4	\N	2026-12-20 08:37:52.98	f	{}
-cmxvlhb93000o08jnr445g3t5	Cafe Brasil	cafe brasil	ca	3	\N	2026-12-20 08:39:18.327	f	{}
 cmxvlidtc000r08jn9aqadqj6	Ruga wear	ruga wear	ca	0	\N	2026-12-20 08:40:08.304	f	{}
-cmxvljptt000w08jn6lwndogn	Bossa tote	bossa tote	ca	77	\N	2026-12-20 08:41:10.529	f	{}
 cmxvqd886000308l2om5n09zz	Guarnizione in silicone per HiBREW H10 Plus	guarnizione in silicone per hibrew h10 plus	en	0	\N	2026-12-20 10:56:05.863	f	{}
-cmxvqeise000508l2xs9x411z	HiBREW H10 Plus	hibrew h10 plus	en	2	\N	2026-12-20 10:57:06.206	f	{}
-cmxvrj05t000108jqvphv3dcg	catuai	catuai	ca	1	\N	2026-12-20 11:28:34.961	f	{}
-cmxvrj0mz000208jqsj3jucry	sabó sòlid	sabo solid	ca	16	\N	2026-12-20 11:28:35.58	f	{}
-cmxvrj11n000408jqyopil7rv	agenda	agenda	ca	2	\N	2026-12-20 11:28:36.107	f	{}
-cmxvrj7uo000508jq9h7hfudx	sabó sòlid romaní	sabo solid romani	ca	2	\N	2026-12-20 11:28:44.928	f	{}
-cmxvrli7p000c08jqnrnm4e0w	suport per al mòbil personalitzable	suport per al mobil personalitzable	ca	1	\N	2026-12-20 11:30:31.669	f	{}
-cmxvrlldc000d08jqqjxfdiqt	bossa tote negra de cotó	bossa tote negra de coto	ca	6	\N	2026-12-20 11:30:35.76	f	{}
-cmxvrspcg000f08jqp4v37bmw	Suport mobil personalitzat	suport mobil personalitzat	es	1	\N	2026-12-20 11:36:07.504	f	{}
 cmxw6wadw000008lbl7k4k6qa	Dabons	dabons	ca	0	\N	2026-12-20 18:38:48.98	f	{}
-cmxw6wd4r000108lb51h738qb	Sabons	sabons	ca	81	\N	2026-12-20 18:38:52.539	f	{}
 cmxw6xo13000008jpfojfoh2w	Tres voltes	tres voltes	ca	0	\N	2026-12-20 18:39:53.319	f	{}
-cmxw70dkf000308jp4m4e8ds7	Espelmes	espelmes	ca	193	\N	2026-12-20 18:41:59.727	f	{}
-cmxw71vpb000308lbwon0gncn	Espelmes	espelmes	ca	193	\N	2026-12-20 18:43:09.887	f	{}
-cmxw74sjl000608jpuppvhaqz	Limoncello	limoncello	ca	1	\N	2026-12-20 18:45:25.761	f	{}
 cmxwf777t000008iccd0o8ae9	Camisa	camisa	ca	0	\N	2026-12-20 22:31:15.017	f	{}
-cmxwf7ook000007l8cnkwwi1w	Camiseta	camiseta	ca	78	\N	2026-12-20 22:31:37.652	f	{}
-cmxwis9hk000208jtsg28w7df	vibracional	vibracional	ca	27	\N	2026-12-21 00:11:36.584	f	{}
-cmxwito4w000008jndvm4qbcr	espelma aromàtica de nadal conte	espelma aromatica de nadal conte	ca	2	\N	2026-12-21 00:12:42.224	f	{}
-cmxwiw0lx000008joczj70gw4	wax	wax	ca	155	\N	2026-12-21 00:14:31.701	f	{}
-cmxwixs34000108jntrn1iy5j	koharu	koharu	ca	1	\N	2026-12-21 00:15:53.968	f	{}
 cmxwiyne2000408jnh4to1qix	ksunami	ksunami	ca	0	\N	2026-12-21 00:16:34.538	f	{}
 cmxwj1t0a000a08jne05ffrlz	samarreta derunning	samarreta derunning	ca	0	\N	2026-12-21 00:19:01.786	f	{}
-cmx6dqikz000707jwjdsbfzp4	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:08:16.403	f	{}
-cmx6euscm000807jwcwuzvef9	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:39:35.302	f	{}
-cmx6fvqnm000008lbva7p7erl	Vi	vi	ca	44	\N	2026-12-02 18:08:19.378	f	{}
-cmx6gem81000108lbsq5fl2j5	Vi	vi	ca	44	\N	2026-12-02 18:23:00.097	f	{}
-cmx6gg3s4000208lb4dwgsad0	Vi	vi	ca	44	\N	2026-12-02 18:24:09.508	f	{}
-cmx6jbn4b000007lacjswue3u	Pagesia	pagesia	ca	3	\N	2026-12-02 19:44:40.139	f	{}
-cmx6jgatg000008l6opcka104	ferro	ferro	ca	16	\N	2026-12-02 19:48:17.476	f	{}
-cmx6mrywf000007l8l93c40c8	Lots	lots	ca	53	\N	2026-12-02 21:21:20.751	f	{}
-cmx6rdlz8000008jvnblfyi4r	Sign	sign	en	43	\N	2026-12-02 23:30:08.9	f	{}
-cmx6tv4dn000008l50l341w50	Tortuga	tortuga	es	4	\N	2026-12-03 00:39:45.131	f	{}
 cmx758f6p000008ld8471nyvc	Fuet	fuet	ca	0	\N	2026-12-03 05:58:01.441	f	{}
 cmx758ld3000108ldwr7vxhf0	Botifarra	botifarra	ca	0	\N	2026-12-03 05:58:09.447	f	{}
 cmx758mid000208ldakv7ccav	Botifarra	botifarra	ca	0	\N	2026-12-03 05:58:10.933	f	{}
@@ -32735,508 +31615,97 @@ cmx758w1r000107jtbhwjbq63	Madalenes	madalenes	ca	0	\N	2026-12-03 05:58:23.295	f	
 cmx758wda000207jt00qkz0fh	Madalenes	madalenes	ca	0	\N	2026-12-03 05:58:23.71	f	{}
 cmx758yht000307jtdkx4wdl6	Madalenes	madalenes	ca	0	\N	2026-12-03 05:58:26.465	f	{}
 cmx797kw9000407jtnemokgzg	can gerard	can gerard	ca	0	\N	2026-12-03 07:49:20.65	f	{}
-cmx7lw4rl000008jmyj3ofnec	xumetera	xumetera	ca	16	\N	2026-12-03 13:44:21.537	f	{}
-cmx7ran7a000007jn4lkfhajy	mel la caseta	mel la caseta	ca	32	cmpu7a2oe0000l8t232dsj2jq	2026-12-03 16:15:36.694	f	{}
-cmx7tx78x000008jrr29p4c69	Ulleres	ulleres	ca	12	\N	2026-12-03 17:29:08.337	f	{}
 cmx7txkxo000008kzdg4okcol	Ulleres piscina	ulleres piscina	ca	0	\N	2026-12-03 17:29:26.088	f	{}
-cmx7w5n54000008lbngx2sb0w	Power Espresso 20 Tradizionale Grind	power espresso 20 tradizionale grind	en	4	\N	2026-12-03 18:31:41.416	f	{}
-cmx7w7jq7000108kzkek7j9ii	Power Espresso 20 Tradizionale	power espresso 20 tradizionale	en	22	\N	2026-12-03 18:33:10.303	f	{}
-cmx7xusmk000007l3forsgu4f	Portafilter	portafilter	en	439	\N	2026-12-03 19:19:14.54	f	{}
-cmx7xv736000107l3j8a2livn	Portafilter 51 mm	portafilter 51 mm	en	19	\N	2026-12-03 19:19:33.282	f	{}
-cmx82wg69000007ktt350eoa3	Cosmètics	cosmetics	ca	53	\N	2026-12-03 21:40:29.793	f	{}
-cmx85626l000008jwd7b0gzdn	velas	velas	es	185	\N	2026-12-03 22:43:57.453	f	{}
-cmx85dkom000008jwp0g4t45i	velas	velas	es	185	\N	2026-12-03 22:49:48.022	f	{}
-cmx85enn3000108jwt4nnba88	velas	velas	es	185	\N	2026-12-03 22:50:38.511	f	{}
-cmx85f50m000108jwqdybr9wn	velas	velas	es	185	\N	2026-12-03 22:51:01.03	f	{}
 cmx8lvwes000008l9bw9ci71f	Perfums o colonoes	perfums o colonoes	ca	0	\N	2026-12-04 06:31:56.884	f	{}
 cmx8lw0ag000108l927q1t2go	Perfums o colonies	perfums o colonies	ca	0	\N	2026-12-04 06:32:01.912	f	{}
 cmx8lw1p2000208l9g8sjoycp	Perfums o colonies	perfums o colonies	ca	0	\N	2026-12-04 06:32:03.734	f	{}
 cmx8lw6wj000007iaepni57a3	Colonir	colonir	ca	0	\N	2026-12-04 06:32:10.483	f	{}
 cmx8lw7f3000107iaodvuv8gu	Colonir	colonir	ca	0	\N	2026-12-04 06:32:11.151	f	{}
 cmx8lw8ll000207iaifkcmaoj	Colonir	colonir	ca	0	\N	2026-12-04 06:32:12.681	f	{}
-cmx8lwc2q000307iapqvzpuay	Colonia	colonia	ca	3	\N	2026-12-04 06:32:17.186	f	{}
-cmx8lwknr000407ia6zcjs9g3	Perfum	perfum	ca	160	\N	2026-12-04 06:32:28.311	f	{}
-cmx8lx0c0000308l99yo8vu09	Perfum	perfum	ca	160	\N	2026-12-04 06:32:48.624	f	{}
-cmx8lxhvh000507iadwuwvfwr	Perfum	perfum	ca	160	\N	2026-12-04 06:33:11.357	f	{}
 cmx8sjhup000008l8n92s6y2w	Tio	tio	ca	0	\N	2026-12-04 09:38:15.457	f	{}
-cmx8sjrxu000108l8y60lhfkr	Nadal	nadal	ca	43	\N	2026-12-04 09:38:28.53	f	{}
-cmx8sk78t000208l8ifneegh6	Nadal	nadal	ca	43	\N	2026-12-04 09:38:48.365	f	{}
 cmx8xiiea000008l5aznnfqkp	Llangonissa	llangonissa	ca	0	\N	2026-12-04 11:57:27.586	f	{}
 cmx8xipti000008jsoboueune	Fuet	fuet	ca	0	\N	2026-12-04 11:57:37.207	f	{}
-cmx8xiyna000108jsh4fz4ji9	Alimentació	alimentacio	ca	23	\N	2026-12-04 11:57:48.646	f	{}
-cmx8xjue1000208jscqu3n8hn	Menjar	menjar	ca	20	\N	2026-12-04 11:58:29.785	f	{}
-cmx8xkace000108l5t8u6i0if	Embotit	embotit	ca	5	\N	2026-12-04 11:58:50.462	f	{}
-cmx8xknws000208l5hohp25g2	Alimentació	alimentacio	ca	23	\N	2026-12-04 11:59:08.044	f	{}
-cmx8yl7c5000308l5p8mws7zu	Cecotec Cafelizzia	cecotec cafelizzia	en	33	\N	2026-12-04 12:27:32.837	f	{}
-cmx8yn5bs000408l5ddw1du9u	Cecotec Cafelizzia	cecotec cafelizzia	en	33	\N	2026-12-04 12:29:03.544	f	{}
-cmx94cz8u000008l0pkl4ikel	Trufats	trufats	ca	9	\N	2026-12-04 15:09:06.798	f	{}
-cmx94edjz000108l0a7a7jd8u	turro	turro	ca	2	\N	2026-12-04 15:10:11.999	f	{}
 cmx987uul000007lkmgedmnle	Catanies	catanies	ca	0	\N	2026-12-04 16:57:06.285	f	{}
 cmx98839q000008jvk9mksedf	Catanies	catanies	ca	0	\N	2026-12-04 16:57:17.198	f	{}
-cmx9evu4d000008l85jezon4k	Pell	pell	ca	97	\N	2026-12-04 20:03:42.781	f	{}
-cmx9fj1ul000007liw66ibi52	Limoncelo	limoncelo	ca	1	\N	2026-12-04 20:21:45.885	f	{}
-cmx9fjeak000107liju1pxkjo	Oli	oli	ca	80	\N	2026-12-04 20:22:02.012	f	{}
-cmx9fkffz000008jtwtpz3uo7	Oli	oli	ca	80	\N	2026-12-04 20:22:50.159	f	{}
-cmx9fkvz6000108jtry96hs5z	Oli	oli	ca	80	\N	2026-12-04 20:23:11.586	f	{}
-cmx9fli7t000208jtjgnm3oxl	Oli	oli	ca	80	\N	2026-12-04 20:23:40.409	f	{}
-cmxa1nqzm000007l8uqhnd1mv	Portafiltro cafetera thera compact	portafiltro cafetera thera compact	es	2	\N	2026-12-05 06:41:16.642	f	{}
-cmxal4yqy000308l9dekh11nx	mel	mel	ca	80	\N	2026-12-05 15:46:32.554	f	{}
-cmxaszt5a000008jy0jgen77b	sabates	sabates	ca	8	\N	2026-12-05 19:26:28.942	f	{}
-cmxaszyd1000108jyo1v8dl22	sabates	sabates	ca	8	\N	2026-12-05 19:26:35.701	f	{}
-cmxat044f000208jy66g3zamp	sabates	sabates	ca	8	\N	2026-12-05 19:26:43.167	f	{}
-cmxaxtn4b000008l43glpn3tv	Taronja	taronja	en	42	\N	2026-12-05 21:41:39.275	f	{}
-cmxaxu3on000108l4v1zhja6e	Taronja	taronja	en	42	\N	2026-12-05 21:42:00.743	f	{}
-cmxayl0am000008lcz9f12vkv	Acre	acre	ca	49	\N	2026-12-05 22:02:56.062	f	{}
-cmxayljnl000008jpd0ews8uv	Acre moneder	acre moneder	ca	38	\N	2026-12-05 22:03:21.153	f	{}
-cmxaym2xt000108lc4ym0uxwd	Acre moneder	acre moneder	ca	38	\N	2026-12-05 22:03:46.145	f	{}
-cmxayxtsz000108jplmm8yzwy	Torrons	torrons	ca	2	\N	2026-12-05 22:12:54.179	f	{}
-cmxaz72oo000008le77arf1ld	Nadal	nadal	ca	43	\N	2026-12-05 22:20:05.592	f	{}
-cmxaz7nbl000008l3n7qnpjd0	Nadal	nadal	ca	43	\N	2026-12-05 22:20:32.337	f	{}
-cmxb0hiu7000208lc3fqjad3z	Licor	licor	ca	4	\N	2026-12-05 22:56:12.703	f	{}
-cmxbf5y5i000008l6kf44js10	Neceser	neceser	ca	30	\N	2026-12-06 05:47:06.919	f	{}
-cmxbfy5xz000008lb5o2y76ou	Neceser	neceser	ca	30	\N	2026-12-06 06:09:03.383	f	{}
-cmxbo9sdr000808l5fmawfk83	fruita	fruita	ca	24	\N	2026-12-06 10:02:02.607	f	{}
-cmxbps7vo000008l6g5es5vyn	Vilot	vilot	ca	22	\N	2026-12-06 10:44:22.116	f	{}
-cmxbramei000508jr0mvy55v4	Alimentació	alimentacio	ca	23	\N	2026-12-06 11:26:40.362	f	{}
-cmxbs33u5000007l2mz2zo2uj	Chaqueta pell	chaqueta pell	ca	1	\N	2026-12-06 11:48:49.326	f	{}
-cmxbs340d000107l2wqoelph6	Chaqueta pell	chaqueta pell	ca	1	\N	2026-12-06 11:48:49.549	f	{}
 cmxbs3s34000008iabcqnto6u	Xiqueta pell	xiqueta pell	ca	0	\N	2026-12-06 11:49:20.756	f	{}
 cmxbs4fyv000608jri8ba9ecw	Caçadora pell	cacadora pell	ca	0	\N	2026-12-06 11:49:51.703	f	{}
 cmxbttjej000207l2y538phkb	turró chocolata negra	turro chocolata negra	es	0	\N	2026-12-06 12:37:22.171	f	{}
-cmxbttmsf000007js4mjiyqxq	turró	turro	es	2	\N	2026-12-06 12:37:26.559	f	{}
-cmxbtts2d000107jssynl5qyi	turrón	turron	es	2	\N	2026-12-06 12:37:33.397	f	{}
-cmxbttxm5000207jsbq1q9iws	turrón	turron	es	2	\N	2026-12-06 12:37:40.589	f	{}
-cmxbue764000007lbkcueu9go	mitjons	mitjons	ca	61	\N	2026-12-06 12:53:26.092	f	{}
-cmxc019fg000008l6au8jearw	Llenya	llenya	ca	3	\N	2026-12-06 15:31:20.188	f	{}
-cmxc3d9tc000007l0w9f1fbvs	Mandarines	mandarines	ca	8	\N	2026-12-06 17:04:39.409	f	{}
 cmxc4poiz000008l5g2jb5w66	Tacho	tacho	ca	0	\N	2026-12-06 17:42:17.964	f	{}
-cmxc7q6pl000008l8otk4ycub	Cm6851	cm6851	ca	1	\N	2026-12-06 19:06:40.377	f	{}
-cmxcba253000608i5c2nzm9m0	ÀCre	acre	ca	49	\N	2026-12-06 20:46:06.423	f	{}
-cmxcbatwt000607kzm0yuvv53	ÀCre	acre	ca	49	\N	2026-12-06 20:46:42.413	f	{}
-cmxcbbvwb000707kzyl6uabxx	ÀCre	acre	ca	49	\N	2026-12-06 20:47:31.643	f	{}
-cmxccrwoz000d08i564pstn31	alas de mariposa	alas de mariposa	ca	291	\N	2026-12-06 21:27:58.787	f	{}
-cmxcgiidp000008jq1lf8goui	Jerseis	jerseis	ca	4	\N	2026-12-06 23:12:38.797	f	{}
-cmxczli9t000008l21qw1d6ia	torrons	torrons	ca	2	\N	2026-12-07 08:06:51.329	f	{}
-cmxczlnrz000108l231d5mclx	torrons	torrons	ca	2	\N	2026-12-07 08:06:58.463	f	{}
-cmxczlo7k000208l25zugka7q	torrons	torrons	ca	2	\N	2026-12-07 08:06:59.024	f	{}
-cmxczps6d000008jk2d1x6rjd	formatge	formatge	ca	14	\N	2026-12-07 08:10:10.789	f	{}
-cmxczpsm7000108jkl0hji0tx	torro	torro	ca	2	\N	2026-12-07 08:10:11.359	f	{}
-cmxczpt0j000208jk8kiboqqc	ceramica	ceramica	ca	7	\N	2026-12-07 08:10:11.875	f	{}
-cmxczptfj000308jk3iyhkzfj	torro	torro	ca	2	\N	2026-12-07 08:10:12.415	f	{}
-cmxd002rj000408jkkusqm91v	torrons	torrons	ca	2	\N	2026-12-07 08:18:11.071	f	{}
-cmxd003g9000508jk7lbr43h5	torro	torro	ca	2	\N	2026-12-07 08:18:11.961	f	{}
-cmxd0049z000608jk5fu6xfbm	embotit	embotit	ca	5	\N	2026-12-07 08:18:13.031	f	{}
 cmxd0050k000708jk3uwzh2v2	fuet	fuet	ca	0	\N	2026-12-07 08:18:13.988	f	{}
 cmxd005yk000808jkq5vu3hmb	llonganissa	llonganissa	ca	0	\N	2026-12-07 08:18:15.212	f	{}
-cmxd006ps000908jk8n8ttepi	formatge	formatge	ca	14	\N	2026-12-07 08:18:16.192	f	{}
-cmxd007iw000a08jk04flyq7y	vi	vi	ca	44	\N	2026-12-07 08:18:17.24	f	{}
-cmxd008bs000b08jkiz7acdke	cava	cava	ca	7	\N	2026-12-07 08:18:18.28	f	{}
-cmxd0095i000c08jk8c33p5td	espelma	espelma	ca	178	\N	2026-12-07 08:18:19.35	f	{}
-cmxd009zd000d08jkd417k17f	espelmes	espelmes	ca	185	\N	2026-12-07 08:18:20.425	f	{}
-cmxd00ass000e08jk5v2bkda5	sabo	sabo	ca	157	\N	2026-12-07 08:18:21.484	f	{}
-cmxd00blx000f08jkav6l3nmn	cosmetica	cosmetica	ca	47	\N	2026-12-07 08:18:22.533	f	{}
-cmxd00cd1000g08jkzllhr44p	joia	joia	ca	29	\N	2026-12-07 08:18:23.509	f	{}
-cmxd00d6h000h08jk2bmeggdy	arracades	arracades	ca	25	\N	2026-12-07 08:18:24.569	f	{}
-cmxd00dxl000i08jkm0rj2otz	ceramica	ceramica	ca	7	\N	2026-12-07 08:18:25.545	f	{}
-cmxd00erj000j08jknoyoihpz	mel	mel	ca	80	\N	2026-12-07 08:18:26.623	f	{}
-cmxd00fnh000k08jkdwie1qx3	oli	oli	ca	80	\N	2026-12-07 08:18:27.773	f	{}
-cmxd00gez000l08jkiw1runck	adhesiu	adhesiu	ca	3	\N	2026-12-07 08:18:28.763	f	{}
-cmxd00h98000m08jkceh4okta	samarreta	samarreta	ca	46	\N	2026-12-07 08:18:29.852	f	{}
-cmxd00j6u000n08jkk8qe83yc	regal	regal	ca	706	\N	2026-12-07 08:18:32.358	f	{}
-cmxd00k2j000o08jkxrm0k08h	productes tipics	productes tipics	ca	2	\N	2026-12-07 08:18:33.499	f	{}
-cmxd00kvt000p08jk74xihfn4	nens	nens	ca	51	\N	2026-12-07 08:18:34.553	f	{}
-cmxd00pd3000q08jk6rpk4gwx	torrons	torrons	ca	2	\N	2026-12-07 08:18:40.359	f	{}
-cmxd00pva000r08jknz47dna1	embotit	embotit	ca	5	\N	2026-12-07 08:18:41.014	f	{}
-cmxd00qha000s08jkc6ot30ir	formatge	formatge	ca	14	\N	2026-12-07 08:18:41.806	f	{}
-cmxd00qzr000t08jkki8jbsz4	cava	cava	ca	7	\N	2026-12-07 08:18:42.471	f	{}
-cmxd00rej000u08jk0zrpc1mc	ceramica	ceramica	ca	7	\N	2026-12-07 08:18:43.003	f	{}
-cmxd00s3c000v08jk731tdzki	adhesiu	adhesiu	ca	3	\N	2026-12-07 08:18:43.896	f	{}
-cmxd00skq000w08jkqhdkzlf6	vi	vi	ca	44	\N	2026-12-07 08:18:44.522	f	{}
-cmxd00t0g000x08jkxntzv8yv	formatge	formatge	ca	14	\N	2026-12-07 08:18:45.088	f	{}
-cmxd010re000y08jk1hbjufdc	espelma	espelma	ca	178	\N	2026-12-07 08:18:55.13	f	{}
-cmxd011i8000z08jk6q7womrl	espelmes	espelmes	ca	185	\N	2026-12-07 08:18:56.096	f	{}
-cmxd012cz000308l2rk840wps	arracades	arracades	ca	25	\N	2026-12-07 08:18:57.203	f	{}
-cmxd01338000408l2rby2edmj	collaret	collaret	ca	8	\N	2026-12-07 08:18:58.148	f	{}
-cmxd013us000508l2zc8mekq5	joies	joies	ca	81	\N	2026-12-07 08:18:59.14	f	{}
-cmxd014gm000608l2vb35tkd4	mel	mel	ca	80	\N	2026-12-07 08:18:59.926	f	{}
-cmxd0153f000708l2xdcn2q20	mel artesana	mel artesana	ca	56	\N	2026-12-07 08:19:00.747	f	{}
-cmxd0164z000808l2hfdzfpj3	sabo	sabo	ca	157	\N	2026-12-07 08:19:02.099	f	{}
-cmxd0174w000908l2swkfxqqp	cosmetica natural	cosmetica natural	ca	47	\N	2026-12-07 08:19:03.392	f	{}
-cmxd0198q000a08l2h9j1yglt	crema	crema	ca	285	\N	2026-12-07 08:19:06.122	f	{}
-cmxd01adl000b08l2h2bz9ezg	experiencia	experiencia	ca	31	\N	2026-12-07 08:19:07.593	f	{}
-cmxd01ayr000c08l28wytytd4	tast	tast	ca	79	\N	2026-12-07 08:19:08.355	f	{}
-cmxd01bys000d08l2592jnhn8	mitjons	mitjons	ca	61	\N	2026-12-07 08:19:09.652	f	{}
-cmxd01csm001008jksusakg03	regal original	regal original	ca	93	\N	2026-12-07 08:19:10.726	f	{}
-cmxd01diz001108jkytbbipa1	ceramica	ceramica	ca	7	\N	2026-12-07 08:19:11.675	f	{}
-cmxd01e5f001208jkvu1ntf3k	nens	nens	ca	51	\N	2026-12-07 08:19:12.483	f	{}
-cmxd3a818000e08l2f8d399n4	espelma	espelma	ca	178	\N	2026-12-07 09:50:03.308	f	{}
-cmxd3a8ld000f08l2r21bxqd7	espelma soja	espelma soja	ca	80	\N	2026-12-07 09:50:04.033	f	{}
-cmxd3a95z000g08l2e1l264b6	cera abella	cera abella	ca	27	\N	2026-12-07 09:50:04.775	f	{}
-cmxd3a9r7000h08l2lujo1tfw	sabó	sabo	ca	157	\N	2026-12-07 09:50:05.539	f	{}
-cmxd3aabx000i08l2ddf09t1b	crema natural	crema natural	ca	24	\N	2026-12-07 09:50:06.285	f	{}
-cmxd3aaz6000j08l260j624ev	cosmètica natural	cosmetica natural	ca	47	\N	2026-12-07 09:50:07.122	f	{}
-cmxd3abm9000k08l2qqyxruc5	regal original	regal original	ca	93	\N	2026-12-07 09:50:07.953	f	{}
-cmxd3aj57000l08l2so2e2nb0	espelma	espelma	ca	178	\N	2026-12-07 09:50:17.707	f	{}
-cmxd3at8i000m08l2ie6vilqm	espelma	espelma	ca	178	\N	2026-12-07 09:50:30.786	f	{}
-cmxd3atrs000n08l2ii4j6m9o	espelma	espelma	ca	178	\N	2026-12-07 09:50:31.48	f	{}
-cmxd3aukl000o08l2eychpje1	espelma soja	espelma soja	ca	80	\N	2026-12-07 09:50:32.517	f	{}
-cmxd3av3i000p08l24dwi3r9w	espelma soja	espelma soja	ca	80	\N	2026-12-07 09:50:33.198	f	{}
-cmxd3avmw000008lblp8h33sb	espelma cera abella	espelma cera abella	ca	24	\N	2026-12-07 09:50:33.896	f	{}
-cmxd3aw65000108lbmgqtql1x	espelma cera abella	espelma cera abella	ca	24	\N	2026-12-07 09:50:34.589	f	{}
-cmxd3awov000208lbsu1k9whu	espelma artesana	espelma artesana	ca	140	\N	2026-12-07 09:50:35.263	f	{}
-cmxd3ax6s000308lbflh44tkf	espelma artesana	espelma artesana	ca	140	\N	2026-12-07 09:50:35.908	f	{}
-cmxd3bds0000q08l2g2f4s2vs	espelma	espelma	ca	178	\N	2026-12-07 09:50:57.408	f	{}
-cmxd3be8h000r08l2fic950gs	espelma	espelma	ca	178	\N	2026-12-07 09:50:58.001	f	{}
-cmxd3bepb000s08l20c1ncmjh	espelma soja	espelma soja	ca	80	\N	2026-12-07 09:50:58.607	f	{}
-cmxd3bf7n000t08l2vukqp2q2	espelma soja	espelma soja	ca	80	\N	2026-12-07 09:50:59.267	f	{}
-cmxd3bfne000u08l2nf71c4k9	espelma cera abella	espelma cera abella	ca	24	\N	2026-12-07 09:50:59.834	f	{}
-cmxd3bg2k000v08l295v074nh	espelma cera abella	espelma cera abella	ca	24	\N	2026-12-07 09:51:00.38	f	{}
-cmxd3bgj1000w08l2vpezjpjq	espelma artesana	espelma artesana	ca	140	\N	2026-12-07 09:51:00.973	f	{}
-cmxd3bgzs000x08l283jl6q8c	espelma artesana	espelma artesana	ca	140	\N	2026-12-07 09:51:01.576	f	{}
-cmxd3c3dp000z08l2t4f6atov	regal original	regal original	ca	93	\N	2026-12-07 09:51:30.589	f	{}
-cmxd3c4gg001008l2fsydy2e7	regal	regal	ca	706	\N	2026-12-07 09:51:31.984	f	{}
-cmxd3c570001108l2w76wyanp	regal	regal	ca	706	\N	2026-12-07 09:51:32.94	f	{}
-cmxd3c60b001308l2eckgcivu	joia	joia	ca	29	\N	2026-12-07 09:51:33.995	f	{}
-cmxd3c6th001508l2uru7e6ts	ceràmica	ceramica	ca	7	\N	2026-12-07 09:51:35.045	f	{}
-cmxd3c91i001a08l2kzqwsyrn	mitjons	mitjons	ca	61	\N	2026-12-07 09:51:37.926	f	{}
-cmxd3ca0e000508lbdet03h39	tassa	tassa	ca	80	\N	2026-12-07 09:51:39.182	f	{}
-cmxd3cafe000608lbmizksskz	tassa	tassa	ca	80	\N	2026-12-07 09:51:39.722	f	{}
-cmxd3cbvc000908lby217k38a	taller	taller	ca	216	\N	2026-12-07 09:51:41.592	f	{}
-cmxd3ccei000a08lbk5sehyj3	taller	taller	ca	216	\N	2026-12-07 09:51:42.282	f	{}
-cmxkt63yp000007l86n9r8uh5	Vi	vi	ca	44	\N	2026-12-12 19:29:04.657	f	{}
 cmxktaup2000207l8mkphdk08	Ratafia	ratafia	ca	0	\N	2026-12-12 19:32:45.926	f	{}
 cmxlpri6h000007l8hf7amlt0	Alqvimia	alqvimia	ca	0	\N	2026-12-13 10:41:30.569	f	{}
-cmxm926je000007l20igjwzfy	espelmes	espelmes	ca	185	\N	2026-12-13 19:41:41.402	f	{}
-cmxn23915000008l96168shur	tecneplas	tecneplas	ca	23	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 09:14:20.153	f	{}
-cmxn2bl06000108l9fuxhoelk	tecneplas	tecneplas	ca	23	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 09:20:48.918	f	{}
-cmxnezteh000108l65pznnha8	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:15:34.937	f	{}
 cmxnf07rz000108jv2baddsl2	mel	mel	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:15:53.567	f	{}
-cmxnf0lle000408jv2ydqdawg	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:11.474	f	{}
-cmxodfxut000007jksdik9x81	magp	magp	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:19:54.149	f	{}
-cmxoq00yb000008l0uowss8ta	Mel	mel	es	83	\N	2026-12-15 13:11:26.676	f	{}
-cmxqiin2u000108lcaudvev95	Mel la caseta	mel la caseta	ca	32	\N	2026-12-16 19:17:30.582	f	{}
 cmxqoujbs000008ifm2pvc2wx	Desodorant solid	desodorant solid	ca	0	\N	2026-12-16 22:14:43.288	f	{}
-cmxriorjy000008l5vnqdh53m	Ratafia	ratafia	ca	1	\N	2026-12-17 12:10:02.494	f	{}
-cmxsp78af000008lbh6uvwwwx	Fusta	fusta	ca	179	\N	2026-12-18 08:00:07.863	f	{}
-cmxu1312h000007jv5ptzymv1	group head	group head	en	136	\N	2026-12-19 06:20:33.449	f	{}
-cmxu14jvt000208l1ujyjb8g4	group head	group head	en	136	\N	2026-12-19 06:21:44.489	f	{}
-cmxud46rp000308jmyr4cqgy8	junta ascaso arc	junta ascaso arc	es	2	\N	2026-12-19 11:57:22.885	f	{}
-cmxullrl2000308kxzastxnry	tierra y tinta	tierra y tinta	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:54:59.943	f	{}
-cmxultgww000308jtjn0i5fp1	Sabó sòlid de calèndula	sabo solid de calendula	ca	2	\N	2026-12-19 16:00:59.36	f	{}
-cmxultiyq000408jti8bd5cjt	Sabó sòlid de Lavanda	sabo solid de lavanda	ca	5	\N	2026-12-19 16:01:02.018	f	{}
-cmxultmsg000c08kxcx2iqi7b	Gel de bany vibracional violeta	gel de bany vibracional violeta	ca	1	\N	2026-12-19 16:01:06.976	f	{}
-cmxultwlb000e08kx6w8ii4lp	Esprai tèxtil Koharu 250ml vegà	esprai textil koharu 250ml vega	ca	1	\N	2026-12-19 16:01:19.679	f	{}
-cmxulu6zo000308la7auba739	Samarreta de running de màniga llarga Santa’s Run Club d’home	samarreta de running de maniga llarga santa’s run club d’home	ca	1	\N	2026-12-19 16:01:33.156	f	{}
-cmxulub7w000408lal81ymvcr	Suport per al mòbil personalitzable, atril negre amb làmines blaves i daurades	suport per al mobil personalitzable, atril negre amb lamines blaves i daurades	ca	1	\N	2026-12-19 16:01:38.636	f	{}
-cmxuluu1g000808lak3y31z3a	Agenda de 3 anys 2027-2029 en català, TresVoltes	agenda de 3 anys 2027-2029 en catala, tresvoltes	ca	1	\N	2026-12-19 16:02:03.028	f	{}
-cmxulv29t000208jn9w3h5u8d	Wax melt Sota la Figuera	wax melt sota la figuera	ca	4	\N	2026-12-19 16:02:13.697	f	{}
-cmxulv45n000308jnxtvl3lqv	Espelma aromàtica El Jardinet de l'Àvia	espelma aromatica el jardinet de l'avia	ca	4	\N	2026-12-19 16:02:16.139	f	{}
-cmxulv65g000408jnr1ivsfnk	Esprai tèxtil Koharu 250ml vegà	esprai textil koharu 250ml vega	ca	1	\N	2026-12-19 16:02:18.724	f	{}
-cmxulv8ay000508jnhocqm1dt	Oli de moringa facial i corporal Ksumai 53, aroma cítric i vainilla (100 ml)	oli de moringa facial i corporal ksumai 53, aroma citric i vainilla (100 ml)	ca	4	\N	2026-12-19 16:02:21.514	f	{}
-cmxulva96000608jnb9ylefmu	Oli de moringa facial i corporal Ksumai 53, aroma cítric i vainilla (30 ml)	oli de moringa facial i corporal ksumai 53, aroma citric i vainilla (30 ml)	ca	4	\N	2026-12-19 16:02:24.042	f	{}
-cmxulvgal000908lac1vo3x5r	Samarreta de running de màniga llarga Santa’s Run Club d’home	samarreta de running de maniga llarga santa’s run club d’home	ca	1	\N	2026-12-19 16:02:31.869	f	{}
-cmxulvic3000a08la9yhg7fyz	Bossa tote negra de cotó, disseny Esencia amb dona, llop, flors i lluna	bossa tote negra de coto, disseny esencia amb dona, llop, flors i lluna	ca	1	\N	2026-12-19 16:02:34.515	f	{}
-cmxut4qio000708l6bygffeb5	Wax melt	wax melt	es	78	\N	2026-12-19 19:25:42.336	f	{}
-cmxut7lrb000007lbg4mjikih	Cafe brasil catuai	cafe brasil catuai	es	1	\N	2026-12-19 19:27:56.135	f	{}
-cmxut7wqv000107lbh6z5fqdi	Llimoncello	llimoncello	es	1	\N	2026-12-19 19:28:10.375	f	{}
-cmxut8zj7000308jwfsjc2jdm	Suport mobil personalitzat	suport mobil personalitzat	es	1	\N	2026-12-19 19:29:00.643	f	{}
-cmxut9bw1000408jw6kax49fd	Tote bag	tote bag	es	78	\N	2026-12-19 19:29:16.657	f	{}
 cmxutsgc1000607lb02cp5fkw	samarreta personalitzable	samarreta personalitzable	ca	0	\N	2026-12-19 19:44:08.881	f	{}
-cmxuu21qp000008jrqkea0b4e	Vibra	vibra	ca	54	\N	2026-12-19 19:51:36.53	f	{}
-cmxuu22yp000108jrjvd1cbo6	Vibra	vibra	ca	54	\N	2026-12-19 19:51:38.113	f	{}
-cmxuu35t6000008jjfnoq01o3	Vibra	vibra	ca	54	\N	2026-12-19 19:52:28.459	f	{}
-cmxuu54ns000007lccp9ol1tt	Vela talabot	vela talabot	ca	58	\N	2026-12-19 19:54:00.28	f	{}
-cmxuu6tet000108l3cnjlwl1j	talabot	talabot	ca	70	\N	2026-12-19 19:55:19.013	f	{}
-cmxuu6tw7000208l3qgzrpxl3	talabot	talabot	ca	70	\N	2026-12-19 19:55:19.639	f	{}
-cmxuudpac000508l393eyrrtg	3 talabot conte	3 talabot conte	ca	2	\N	2026-12-19 20:00:40.26	f	{}
-cmxuufkxj000108jv6qts00db	Cafetera	cafetera	ca	1596	\N	2026-12-19 20:02:07.927	f	{}
 cmxuuhsey000507lchwd466nu	Camiseta salut	camiseta salut	ca	0	\N	2026-12-19 20:03:50.938	f	{}
 cmxuuk20t000807lc7clbjqjx	bossa salut	bossa salut	ca	0	\N	2026-12-19 20:05:36.701	f	{}
-cmxuuk5ww000907lczkxqwft5	bossa	bossa	ca	384	\N	2026-12-19 20:05:41.744	f	{}
-cmxv1hp0d000107lc2urkuxur	Bossa tote negra de cotó	bossa tote negra de coto	ca	6	\N	2026-12-19 23:19:43.837	f	{}
-cmxv1i109000207lc3g5m8i40	Santa	santa	ca	27	\N	2026-12-19 23:19:59.385	f	{}
-cmxv1i9hs000307lch28suais	vibracional	vibracional	ca	27	\N	2026-12-19 23:20:10.384	f	{}
-cmxv1jv6d000007lbcsg4zkp3	Koharu	koharu	ca	1	\N	2026-12-19 23:21:25.141	f	{}
 cmxvlchuk000107l04fsyq4ws	Tres voltea	tres voltea	ca	0	\N	2026-12-20 08:35:33.596	f	{}
-cmxvlcs3z000d08jnwdjrkm45	Tresvoltes	tresvoltes	ca	1	\N	2026-12-20 08:35:46.895	f	{}
-cmxvlden0000f08jnd3c1mfqn	Gel de bany	gel de bany	ca	16	\N	2026-12-20 08:36:16.092	f	{}
-cmxvldx83000g08jnh2cp4e5u	Xampu violeta	xampu violeta	ca	1	\N	2026-12-20 08:36:40.179	f	{}
-cmxvledb8000h08jnt5b4s5wh	Espelma aromàtica	espelma aromatica	ca	109	\N	2026-12-20 08:37:01.028	f	{}
-cmxvlenuc000i08jno9pvt102	Espelma aromàtica de Nadal	espelma aromatica de nadal	ca	14	\N	2026-12-20 08:37:14.676	f	{}
-cmxvlf3tf000j08jnezg7p23b	Wax melt	wax melt	ca	78	\N	2026-12-20 08:37:35.379	f	{}
-cmxd3br8j000008l34rl2z2ew	sabó	sabo	ca	157	\N	2026-12-07 09:51:14.852	f	{}
-cmxd3bths000508l3gb27q7is	bàlsam	balsam	ca	5	\N	2026-12-07 09:51:17.776	f	{}
-cmxd3btwp000608l3pzklx065	desodorant natural	desodorant natural	ca	2	\N	2026-12-07 09:51:18.313	f	{}
-cmxd3bubg000708l3nigd15xr	desodorant natural	desodorant natural	ca	2	\N	2026-12-07 09:51:18.844	f	{}
-cmxd3buri000808l3xrbbwjkt	xampú sòlid	xampu solid	ca	8	\N	2026-12-07 09:51:19.422	f	{}
-cmxd3bvw3000a08l3fh6aywba	cosmètica natural	cosmetica natural	ca	47	\N	2026-12-07 09:51:20.883	f	{}
-cmxd3c2u9000y08l2k98gkqea	regal original	regal original	ca	93	\N	2026-12-07 09:51:29.889	f	{}
-cmxd3c5m1001208l2ranf51mg	joia	joia	ca	29	\N	2026-12-07 09:51:33.481	f	{}
-cmxd3c6f8001408l2zfui0qdz	ceràmica	ceramica	ca	7	\N	2026-12-07 09:51:34.532	f	{}
-cmxd3c78t001608l2upo6hk7b	llibre	llibre	ca	24	\N	2026-12-07 09:51:35.597	f	{}
-cmxd3c7mz001708l2a5b5sebk	llibre	llibre	ca	24	\N	2026-12-07 09:51:36.107	f	{}
-cmxd3c82e001808l2w4tgfx44	amigurumi	amigurumi	ca	130	\N	2026-12-07 09:51:36.662	f	{}
-cmxd3c8k6001908l28vx6xzzo	amigurumi	amigurumi	ca	130	\N	2026-12-07 09:51:37.302	f	{}
-cmxd3c9ix000408lb2sh8ocew	mitjons	mitjons	ca	61	\N	2026-12-07 09:51:38.553	f	{}
-cmxd3cauz000708lb6f3v4v1b	experiència	experiencia	ca	31	\N	2026-12-07 09:51:40.283	f	{}
-cmxd3cbb9000808lb9nktdp28	experiència	experiencia	ca	31	\N	2026-12-07 09:51:40.869	f	{}
 cmxkt7pkc000b08iaw4oyfaa3	Ratafia	ratafia	ca	0	\N	2026-12-12 19:30:19.308	f	{}
 cmxktauea000107l8izno2ull	Ratafia	ratafia	ca	0	\N	2026-12-12 19:32:45.538	f	{}
-cmxlrncyn000008l71nqukquo	Bebe	bebe	ca	161	\N	2026-12-13 11:34:16.415	f	{}
-cmxmthjau000008jni6n0bwhv	Cecotec	cecotec	en	164	\N	2026-12-14 05:13:30.123	f	{}
 cmxmtlnbq000108jnp03c1ir2	Cecotec Cumbia Cafelizzia 790	cecotec cumbia cafelizzia 790	en	0	\N	2026-12-14 05:16:41.942	f	{}
-cmxn2nkhk000008lh7cng1297	Vibra	vibra	ca	53	cmxn2msv0000107jsm3rc680n	2026-12-14 09:30:08.12	f	{}
-cmxnezyzf000008jv631b66dm	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:15:42.171	f	{}
-cmxnf09sk000208jvugqbgab6	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:15:56.18	f	{}
-cmxnf0f1s000308jvkvz5dvyc	mel	mel	ca	43	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:02.992	f	{}
-cmxnf0n4y000508jveh3bh5q3	mel	mel	ca	32	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:13.474	f	{}
-cmxnf0p7n000608jvh7xh94bg	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:16.163	f	{}
-cmxnf19wf000708jvhbyenfev	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:42.975	f	{}
-cmxnf1d0p000808jv2p06qf6g	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:47.017	f	{}
-cmxoeja4t000008jpi4spw84a	tecneplas	tecneplas	ca	25	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:50:29.645	f	{}
-cmxor6skt000007kxxo3qpid9	tuga wear	tuga wear	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 13:44:42.03	f	{}
-cmxqijwao000208lc80tmasiq	Mel la caseta	mel la caseta	ca	32	\N	2026-12-16 19:18:29.184	f	{}
-cmxqikdbk000308lct9rd6oem	Mel la caseta	mel la caseta	ca	32	\N	2026-12-16 19:18:51.248	f	{}
-cmxqouopy000108ifrbp4sq2k	Desodorant	desodorant	ca	2	\N	2026-12-16 22:14:50.278	f	{}
-cmxqowiuy000208ifzwc18s6t	Estovalles	estovalles	ca	12	\N	2026-12-16 22:16:15.994	f	{}
-cmxriosdb000108l5yllnkb0a	Ratafia	ratafia	ca	1	\N	2026-12-17 12:10:03.552	f	{}
 cmxss8ka1000008jse3r1tbpk	Morcillas	morcillas	ca	0	\N	2026-12-18 09:25:08.905	f	{}
-cmxssb0cn000d08jskgyhokq5	Bosses	bosses	ca	394	\N	2026-12-18 09:27:03.047	f	{}
-cmxssbxio000007l4774qcys4	Bosses	bosses	ca	394	\N	2026-12-18 09:27:46.032	f	{}
-cmxu13nt5000008l5mw4d6v1b	group head	group head	en	136	\N	2026-12-19 06:21:02.921	f	{}
-cmxugpanm000007jz5ol9mxmd	Alimentación	alimentacion	ca	32	\N	2026-12-19 13:37:46.546	f	{}
-cmxugpxkt000107jz80xj1i6o	Alimentació	alimentacio	ca	33	\N	2026-12-19 13:38:16.253	f	{}
 cmxugqckp000207jzipkzeybi	Alimentació	alimentacio	ca	0	\N	2026-12-19 13:38:35.689	f	{}
-cmxujv0yj000108kxj8r2tu1d	Sabó sòlid de Romaní	sabo solid de romani	ca	2	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:06:12.763	f	{}
-cmxujvnn4000208kxcgivvasz	agenda tresvoltes	agenda tresvoltes	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:06:42.16	f	{}
-cmxumplyz000007kz9wmqjdic	Nadal	nadal	ca	70	\N	2026-12-19 16:25:58.907	f	{}
-cmxums7fm000307kzsckz7qxs	Pack espelmes	pack espelmes	ca	38	\N	2026-12-19 16:28:00.034	f	{}
-cmxutr2yh000507lb3s6s4ewa	Salut i força	salut i forca	ca	2	\N	2026-12-19 19:43:04.889	f	{}
-cmxvjymdt000008jzwpjai4aq	Sabó sòlid Romaní Dido	sabo solid romani dido	ca	2	\N	2026-12-20 07:56:46.673	f	{}
-cmxvjysmo000008jrhzhm2usw	Sabó sòlid Lavanda Dido	sabo solid lavanda dido	ca	3	\N	2026-12-20 07:56:54.768	f	{}
 cmxvjyuqc000208jz821ko2dw	Agenda 3 anys 2027-2029 Tres Voltes	agenda 3 anys 2027-2029 tres voltes	ca	0	\N	2026-12-20 07:56:57.492	f	{}
 cmxvjywgp000008jnqxmwyr7t	Agenda Tres Voltes	agenda tres voltes	ca	0	\N	2026-12-20 07:56:59.737	f	{}
 cmxvjyyam000108jn7aq0gd4j	Tres Voltes	tres voltes	ca	0	\N	2026-12-20 07:57:02.11	f	{}
-cmxvjyzvu000208jnm2k6ap74	Agenda 2027	agenda 2027	ca	1	\N	2026-12-20 07:57:04.17	f	{}
-cmxvjz81q000508jn6w1uf8gh	Espelma aromàtica Nadal Talabot	espelma aromatica nadal talabot	ca	11	\N	2026-12-20 07:57:14.75	f	{}
 cmxvjzge9000308jrmgksrab4	Oli de moringa Kumai	oli de moringa kumai	ca	0	\N	2026-12-20 07:57:25.569	f	{}
 cmxvjzmmk000608jr4rkf34jv	Limoncello El Llimonet de Can Planas	limoncello el llimonet de can planas	ca	0	\N	2026-12-20 07:57:33.645	f	{}
 cmxvjzuyf000708jnl41r94n2	Bossa tote negra cotó Salut i Força	bossa tote negra coto salut i forca	ca	0	\N	2026-12-20 07:57:44.439	f	{}
-cmxvlfv1o000l08jnn9ed8ln4	Esprai tèxtil	esprai textil	ca	8	\N	2026-12-20 08:38:10.668	f	{}
-cmxvlgfth000m08jn4e763yyu	Oli de moringa	oli de moringa	ca	4	\N	2026-12-20 08:38:37.589	f	{}
-cmxvlgq1f000n08jnlrnnwco1	Oli de moringa facial i corporal	oli de moringa facial i corporal	ca	4	\N	2026-12-20 08:38:50.835	f	{}
-cmxvliv8f000u08jn59wnrt02	Samarreta de running	samarreta de running	ca	43	\N	2026-12-20 08:40:30.879	f	{}
 cmxvqedy5000408l2rfs2km3n	Guarnizione in silicone per HiBREW H10 Plus	guarnizione in silicone per hibrew h10 plus	en	0	\N	2026-12-20 10:56:59.933	f	{}
-cmxvrizqv000308l6866afk8d	limoncello	limoncello	ca	1	\N	2026-12-20 11:28:34.423	f	{}
-cmxvrj10c000308jqf1iz74ax	vibracional	vibracional	ca	27	\N	2026-12-20 11:28:36.06	f	{}
-cmxvrjqed000808jqmv2tbfff	agenda 2027-2029	agenda 2027-2029	ca	1	\N	2026-12-20 11:29:08.965	f	{}
-cmxvrk9s0000a08jqtlpsluom	Ksumai 53	ksumai 53	ca	4	\N	2026-12-20 11:29:34.08	f	{}
-cmxvrkxyc000508l6iykjrv2v	Sota la Figuera	sota la figuera	ca	6	\N	2026-12-20 11:30:05.412	f	{}
-cmxvrlehg000b08jqbn96f302	samarreta running màniga llarga	samarreta running maniga llarga	ca	18	\N	2026-12-20 11:30:26.836	f	{}
-cmxw6xtin000108jpppm38ibo	Agenda	agenda	ca	2	\N	2026-12-20 18:40:00.432	f	{}
-cmxw7111p000208lbwy2k4abp	Espelmes	espelmes	ca	193	\N	2026-12-20 18:42:30.157	f	{}
-cmxw722qy000408lb7ptat1fw	Wax melt	wax melt	ca	78	\N	2026-12-20 18:43:19.018	f	{}
-cmxw72nx6000508lbw5ijb3wj	Spray textil	spray textil	ca	9	\N	2026-12-20 18:43:46.458	f	{}
-cmxw73iko000408jph8mkofqx	Oli facial i corporal	oli facial i corporal	ca	4	\N	2026-12-20 18:44:26.184	f	{}
-cmxw746l3000508jpczpb850o	Cafe brasil catuai	cafe brasil catuai	ca	1	\N	2026-12-20 18:44:57.303	f	{}
 cmxw76q4z000908jpkyjid5qc	Bossa salut i força	bossa salut i forca	ca	0	\N	2026-12-20 18:46:55.955	f	{}
-cmxwf7ap4000108icwpwijv5e	Camiseta	camiseta	ca	78	\N	2026-12-20 22:31:19.528	f	{}
-cmxd3brs8000108l39bw56n3p	sabó	sabo	ca	157	\N	2026-12-07 09:51:15.56	f	{}
-cmxd3bs8e000208l3i51t728l	crema facial	crema facial	ca	10	\N	2026-12-07 09:51:16.142	f	{}
-cmxd3bsod000308l34v4etgeu	crema facial	crema facial	ca	10	\N	2026-12-07 09:51:16.717	f	{}
-cmxd3bt3j000408l3l6xj3z01	bàlsam	balsam	ca	5	\N	2026-12-07 09:51:17.263	f	{}
-cmxd3bv65000908l3zihleeq8	xampú sòlid	xampu solid	ca	8	\N	2026-12-07 09:51:19.949	f	{}
-cmxd3bwce000b08l31roisy06	cosmètica natural	cosmetica natural	ca	47	\N	2026-12-07 09:51:21.47	f	{}
-cmxd3bwrq000c08l3iizj3fn7	oli corporal	oli corporal	ca	6	\N	2026-12-07 09:51:22.022	f	{}
-cmxd3bx72000d08l3von26xel	oli corporal	oli corporal	ca	6	\N	2026-12-07 09:51:22.574	f	{}
-cmxd3kurq000008lg5n8k3rts	ÀCre	acre	ca	49	\N	2026-12-07 09:58:19.334	f	{}
-cmxd49jx5000008jys154yyz8	ÀCre	acre	ca	49	\N	2026-12-07 10:17:31.673	f	{}
-cmxd4eyka000008jssixuuuwm	ÀCre	acre	ca	49	\N	2026-12-07 10:21:43.93	f	{}
-cmxd6znqt000008l5gedra35o	lots	lots	ca	53	\N	2026-12-07 11:33:48.917	f	{}
-cmxd6zydc000108l5hmdixkdk	lots de nadal	lots de nadal	ca	12	\N	2026-12-07 11:34:02.688	f	{}
 cmxdc2dd8000008lbfqxx0swx	Rovellons	rovellons	ca	0	\N	2026-12-07 13:55:53.516	f	{}
 cmxdffcu2000c08jjoi09g7fn	Tan Panxus	tan panxus	ca	0	cmxdel0ut000608jjybvbdaiq	2026-12-07 15:29:58.202	f	{}
 cmxdkoqy0000008l80nre9qjj	Waxmely	waxmely	ca	0	\N	2026-12-07 17:57:14.472	f	{}
 cmxdkorkn000208l74klu206o	Waxmel	waxmel	ca	0	\N	2026-12-07 17:57:15.288	f	{}
 cmxdkosw1000308l79orvjzne	Waxmel	waxmel	ca	0	\N	2026-12-07 17:57:16.993	f	{}
 cmxdkoucr000408l7llqtrvf4	WaxmelT	waxmelt	ca	0	\N	2026-12-07 17:57:18.891	f	{}
-cmxdkox6b000508l7c5ll3a73	Wax melt	wax melt	ca	78	\N	2026-12-07 17:57:22.547	f	{}
-cmxdkvwg6000108l86nfosvvy	Group shower screen for Create Thera Retro, Easy and Classic	group shower screen for create thera retro, easy and classic	en	1	\N	2026-12-07 18:02:48.198	f	{}
-cmxdmbm9u000008l0mi7l3x5b	Alvocats	alvocats	ca	4	\N	2026-12-07 18:43:01.122	f	{}
-cmxdr3ep8000007l45sabik24	Quadres	quadres	es	29	\N	2026-12-07 20:56:36.141	f	{}
-cmxdsxagw000008l62j3kqpeq	Llimonet	llimonet	es	1	\N	2026-12-07 21:47:49.952	f	{}
-cmxdtsp8k000108l66g0vbafl	pitaia	pitaia	ca	1	cmxbnh2sj000007kzptlm2aeg	2026-12-07 22:12:15.428	f	{}
-cmxdtxc8f000607jo4cyz837k	pitaia	pitaia	ca	1	cmxbnh2sj000007kzptlm2aeg	2026-12-07 22:15:51.855	f	{}
-cmxdtywx1000j07l4lh40o9mi	pitaia	pitaia	ca	1	cmxbnh2sj000007kzptlm2aeg	2026-12-07 22:17:05.317	f	{}
-cmxei2a2b000008l4mt1hkvo2	pitaia	pitaia	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-08 09:31:33.107	f	{}
-cmxewmxap000007jq6ozp54ap	Embutidos	embutidos	es	5	\N	2026-12-08 16:19:30.961	f	{}
-cmxewn833000107jqxet933dz	Embutido	embutido	es	5	\N	2026-12-08 16:19:44.943	f	{}
-cmxewnin5000207jqwej7bs3d	Comida	comida	es	32	\N	2026-12-08 16:19:58.625	f	{}
-cmxewod6e000307jq8vfyafdx	Carne	carne	es	27	\N	2026-12-08 16:20:38.198	f	{}
-cmxewpbhm000008iiy0sue9q6	Carne	carne	es	27	\N	2026-12-08 16:21:22.667	f	{}
-cmxf9uua1000007jv7mm3rc5e	Carn	carn	es	33	\N	2026-12-08 22:29:35.305	f	{}
-cmxf9wuu5000107jv79s8e440	Meñ	men	ca	59	\N	2026-12-08 22:31:09.341	f	{}
-cmxf9ww61000207jv5x5jd03n	Mel	mel	ca	82	\N	2026-12-08 22:31:11.065	f	{}
 cmxfaylt5000008i7s3x191fd	Legal	legal	ca	0	\N	2026-12-08 23:00:30.57	f	{}
 cmxfksua2000008lejwx8d633	Tocinerias	tocinerias	ca	0	\N	2026-12-09 03:35:57.77	f	{}
 cmxfkt6gp000108levc1gslin	Charcuterias	charcuterias	ca	0	\N	2026-12-09 03:36:13.561	f	{}
 cmxfktj5z000208lekylshch9	Carnicas	carnicas	ca	0	\N	2026-12-09 03:36:30.023	f	{}
-cmxfnlju4000008l8zaaqw9yv	Menjar	menjar	ca	20	\N	2026-12-09 04:54:16.492	f	{}
 cmxfnlz40000108l87tsp15qi	Mel crua	mel crua	ca	0	\N	2026-12-09 04:54:36.288	f	{}
-cmxfnm5bg000208l8av00migd	Mel	mel	ca	82	\N	2026-12-09 04:54:44.332	f	{}
-cmxftftgx000008js8rywxz5b	Zapatos	zapatos	es	7	\N	2026-12-09 07:37:46.738	f	{}
-cmxftfwgj000108jsd40jp42i	Tots	tots	es	613	\N	2026-12-09 07:37:50.611	f	{}
-cmxftgkkl000208jsd1n24ajy	Samarreta	samarreta	es	46	\N	2026-12-09 07:38:21.861	f	{}
 cmxfthmgh000308js6igdn67c	Samarreta sujitsu	samarreta sujitsu	es	0	\N	2026-12-09 07:39:10.961	f	{}
 cmxfthu4j000408jsl5kwmy26	Samarreta sujitsu	samarreta sujitsu	es	0	\N	2026-12-09 07:39:20.899	f	{}
 cmxfthz7x000508jsa2ewbc77	Samarreta sujitsu	samarreta sujitsu	es	0	\N	2026-12-09 07:39:27.501	f	{}
 cmxftijoj000007lcc5desiog	Licores i destilats	licores i destilats	es	0	\N	2026-12-09 07:39:54.02	f	{}
 cmxftirjx000107lc1qy59e3w	Licors i destilats	licors i destilats	es	0	\N	2026-12-09 07:40:04.221	f	{}
-cmxftixqy000008jvg0wx7ed4	Miel	miel	es	42	\N	2026-12-09 07:40:12.25	f	{}
 cmxftj9vx000108jv3cvj7xpf	Licor d herbes	licor d herbes	es	0	\N	2026-12-09 07:40:27.981	f	{}
 cmxftjbcf000208jv0xsyyryu	Licor d herbes	licor d herbes	es	0	\N	2026-12-09 07:40:29.871	f	{}
 cmxftlijb000008leoftojs1y	Miel cruda	miel cruda	es	0	\N	2026-12-09 07:42:12.503	f	{}
-cmxfv61rg000207lcohc0mhsy	Judias	judias	es	1	\N	2026-12-09 08:26:10.156	f	{}
-cmxfv6ikb000308jv3a0cmrdz	Alimentacion	alimentacion	es	22	\N	2026-12-09 08:26:31.931	f	{}
-cmxfv6mj2000408jv9uwbkn9p	Alimentacion	alimentacion	es	22	\N	2026-12-09 08:26:37.07	f	{}
-cmxfv6o9x000508jvod9m06fm	Alimentacion	alimentacion	es	22	\N	2026-12-09 08:26:39.333	f	{}
-cmxfv7g2f000008l5whzwtf3p	Verduras	verduras	es	10	\N	2026-12-09 08:27:15.351	f	{}
-cmxfv8619000608jv9zvfib1s	Verduras	verduras	es	9	\N	2026-12-09 08:27:49.005	f	{}
-cmxfv86o0000708jvsqnu73ur	Verduras	verduras	es	9	\N	2026-12-09 08:27:49.824	f	{}
 cmxfv8q2g000808jvn5e44ilm	Verduras	verduras	es	0	\N	2026-12-09 08:28:14.968	f	{}
 cmxfw8cip000108l5wxim75i6	Miel cruda	miel cruda	es	0	\N	2026-12-09 08:55:57.026	f	{}
-cmxfwzxum000008jpk1jvgqq0	Verdura	verdura	ca	10	\N	2026-12-09 09:17:24.382	f	{}
-cmxfyw40r000008jpqlqgy2yu	lactics	lactics	ca	3	\N	2026-12-09 10:10:24.987	f	{}
-cmxfywcgr000108jpvkfwjh52	làctics	lactics	ca	3	\N	2026-12-09 10:10:35.932	f	{}
-cmxfz9x05000007kux608xto2	JUNTA PORTAFILTRO GAGGIA CLASSIC	junta portafiltro gaggia classic	en	2	\N	2026-12-09 10:21:09.077	f	{}
-cmxg0c969000008kwo2ct843l	Fruita	fruita	ca	25	\N	2026-12-09 10:50:57.777	f	{}
-cmxg3x97l000007l9y5fyd4oe	Fruita	fruita	ca	25	\N	2026-12-09 12:31:16.449	f	{}
-cmxg3xn18000107l9urfy98m3	Fruita	fruita	ca	25	\N	2026-12-09 12:31:34.364	f	{}
-cmxg81ssl000008l8es7nb3y7	Cebes	cebes	ca	2	\N	2026-12-09 14:26:46.917	f	{}
-cmxg8239b000108l8fgqbinp2	Cebes	cebes	ca	2	\N	2026-12-09 14:27:00.479	f	{}
-cmxg82c93000208l8h4pj1m6s	Bròquil	broquil	ca	2	\N	2026-12-09 14:27:12.135	f	{}
-cmxgc8fty000908l8jtj0byk2	Festa major	festa major	ca	8	\N	2026-12-09 16:23:55.175	f	{}
-cmxgd3c3t000007kzrg49upbm	Cervesa	cervesa	ca	29	\N	2026-12-09 16:47:56.681	f	{}
-cmxgdx8gq000008kur0lskena	Libros	libros	es	110	\N	2026-12-09 17:11:11.642	f	{}
-cmxgfo3dk000607jw43a24qie	Oli	oli	ca	80	\N	2026-12-09 18:00:04.376	f	{}
-cmxgfoefj000008lc0o59jy2x	Oli	oli	ca	80	\N	2026-12-09 18:00:18.704	f	{}
-cmxgg2c2l000008jurqgy45q5	Verdures	verdures	ca	10	\N	2026-12-09 18:11:08.829	f	{}
-cmxgl67wm000007l887syld23	Ous	ous	ca	4	\N	2026-12-09 20:34:08.134	f	{}
-cmxgl6mai000008l7q6p57cc9	Huevos	huevos	ca	4	\N	2026-12-09 20:34:26.778	f	{}
-cmxgl6om5000108l7w080jfx8	Huevos	huevos	ca	4	\N	2026-12-09 20:34:29.789	f	{}
-cmxgl6q4w000208l7ibpf57h3	Huevos	huevos	ca	4	\N	2026-12-09 20:34:31.76	f	{}
-cmxgl6qsg000308l7xw1z45vb	Huevos	huevos	ca	4	\N	2026-12-09 20:34:32.608	f	{}
-cmxgl6r17000408l7jdwtsswq	Huevos	huevos	ca	4	\N	2026-12-09 20:34:32.924	f	{}
-cmxgl6r9u000508l7ntz1rvxr	Huevos	huevos	ca	4	\N	2026-12-09 20:34:33.234	f	{}
-cmxku7d82000c08iauzgpqj6a	Bo	bo	ca	4	\N	2026-12-12 19:58:02.93	f	{}
-cmxlu3f70000007l20fx6s2fl	Cervesa	cervesa	ca	29	\N	2026-12-13 12:42:45.036	f	{}
 cmxmtlr6u000208jnmmqotlnr	Cecotec Cumbia 790	cecotec cumbia 790	en	0	\N	2026-12-14 05:16:46.95	f	{}
-cmxmtlvy2000308jne8435m3e	Cecotec 790	cecotec 790	en	26	\N	2026-12-14 05:16:53.114	f	{}
 cmxmtqi7q000708jntrjkh9qz	Cecotec 790	cecotec 790	en	0	\N	2026-12-14 05:20:28.599	f	{}
-cmxmtqzpq000808jnzpsgov0t	Cecotec 790	cecotec 790	en	26	\N	2026-12-14 05:20:51.278	f	{}
-cmxn8m0cb000008jnbh7jpj8x	productes de coure	productes de coure	ca	1	\N	2026-12-14 12:16:53.051	f	{}
 cmxn8nr73000108jnk85do5sg	productes de coure	productes de coure	ca	0	\N	2026-12-14 12:18:14.511	f	{}
 cmxn8nv8m000208jnr0uux1mu	productes de coure	productes de coure	ca	0	\N	2026-12-14 12:18:19.75	f	{}
-cmxnfwr2u000008l29pt7ppn4	acre	acre	ca	49	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:41:11.574	f	{}
-cmxoejgmp000108jpvlku1p1d	tecneplas	tecneplas	ca	25	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:50:38.065	f	{}
-cmxoemudt000308jp1em0edro	tecneplas	tecneplas	ca	25	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:53:15.857	f	{}
-cmxpc5ip1000008l5p7gvqozb	Formatge	formatge	ca	28	\N	2026-12-15 23:31:34.501	f	{}
-cmxpc6hs3000108l5pj8k4cdb	Formatge	formatge	ca	28	\N	2026-12-15 23:32:19.971	f	{}
-cmxqjxla5000008jmum4mjqw7	Lili	lili	ca	17	\N	2026-12-16 19:57:07.709	f	{}
-cmxqozxw5000108lbk0dpwgd9	Mantel	mantel	ca	13	\N	2026-12-16 22:18:55.445	f	{}
-cmxrpoy7e000008l5grus16c1	Lulu joies	lulu joies	ca	45	\N	2026-12-17 15:26:08.426	f	{}
-cmxrpt7w8000208l532gyyn31	Lulu joies	lulu joies	ca	45	\N	2026-12-17 15:29:27.608	f	{}
 cmxss8mr6000108jsqw7ku8b0	Morcillas	morcillas	ca	0	\N	2026-12-18 09:25:12.114	f	{}
-cmxss90o7000208jsynczyy59	Motxilles	motxilles	ca	140	\N	2026-12-18 09:25:30.151	f	{}
-cmxss9v8n000408js65axunph	Motxilles	motxilles	ca	140	\N	2026-12-18 09:26:09.767	f	{}
 cmxssadck000608jsu7flovh0	Bosses tèrmiques	bosses termiques	ca	0	\N	2026-12-18 09:26:33.236	f	{}
 cmxssafnb000708jstaprdr18	Bosses tèrmiques	bosses termiques	ca	0	\N	2026-12-18 09:26:36.215	f	{}
 cmxssaj22000a08jsyehomndk	Bosses tèrmiques	bosses termiques	ca	0	\N	2026-12-18 09:26:40.634	f	{}
-cmxsscekx000e08js2dgm31dr	Ronyonera	ronyonera	ca	31	\N	2026-12-18 09:28:08.145	f	{}
-cmxu13x6h000008l1pxflyun4	group head	group head	en	136	\N	2026-12-19 06:21:15.065	f	{}
-cmxu14c0f000108l1ik807kgw	group head	group head	en	136	\N	2026-12-19 06:21:34.287	f	{}
 cmxugqjn0000307jzdg18b834	Alimentació	alimentacio	ca	0	\N	2026-12-19 13:38:44.844	f	{}
 cmxugr4k7000807jzpm4n49k6	Alimentació	alimentacio	ca	0	\N	2026-12-19 13:39:11.959	f	{}
-cmxumrd74000107kztx8m4qy6	Nadal	nadal	ca	70	\N	2026-12-19 16:27:20.848	f	{}
-cmxumrt2n000207kzbepv4l3w	Pack espelmes	pack espelmes	ca	38	\N	2026-12-19 16:27:41.423	f	{}
-cmxutyig2000008l3bbd2l22w	Ksumai	ksumai	ca	9	\N	2026-12-19 19:48:51.554	f	{}
-cmxuu3fwt000108jjrvybyc5k	Cafetera	cafetera	ca	1596	\N	2026-12-19 19:52:41.549	f	{}
-cmxuu4dsy000308jj4wqicn67	Vela talabot	vela talabot	ca	58	\N	2026-12-19 19:53:25.474	f	{}
-cmxuukgq2000208jvvnnjoltn	bossa	bossa	ca	384	\N	2026-12-19 20:05:55.754	f	{}
-cmxuuo0xd000b07lc0fwujcmz	Agenda de 3 anys	agenda de 3 anys	es	1	\N	2026-12-19 20:08:41.905	f	{}
-cmxuuoatu000c07lcywme0bxl	Agenda de 3 anys	agenda de 3 anys	es	1	\N	2026-12-19 20:08:54.738	f	{}
-cmxuuoq9f000d07lc92e4aqln	Gel de baño vibracional	gel de bano vibracional	es	11	\N	2026-12-19 20:09:14.739	f	{}
-cmxuupe41000e07lc6bbuhdh3	vibracional	vibracional	es	27	\N	2026-12-19 20:09:45.649	f	{}
-cmxuuvcit000808jvofzkl0iu	Café Brasil	cafe brasil	es	3	\N	2026-12-19 20:14:23.526	f	{}
-cmxuuvw4q000908jvo2op071a	Limoncello	limoncello	es	1	\N	2026-12-19 20:14:48.938	f	{}
-cmxuuwhab000a08jvc03drgf2	Samarreta	samarreta	es	77	\N	2026-12-19 20:15:16.355	f	{}
-cmxuvcoae000k07lcpki0tme4	Sabo solid de romani de dido	sabo solid de romani de dido	ca	2	\N	2026-12-19 20:27:51.926	f	{}
 cmxuvf92h000m07lcmjte5nnx	Agrnda 3 voltas	agrnda 3 voltas	ca	0	\N	2026-12-19 20:29:52.169	f	{}
 cmxuvfdyr000n07lc7d1oih22	Agenda 3 voltas	agenda 3 voltas	ca	0	\N	2026-12-19 20:29:58.515	f	{}
 cmxuvfrj1000p07lcg2097oz4	Agenda 2026-2029	agenda 2026-2029	ca	0	\N	2026-12-19 20:30:16.093	f	{}
-cmxuvizpl000w07lcx3z9psxy	Xampu	xampu	ca	13	\N	2026-12-19 20:32:46.665	f	{}
 cmxuvjwuz000x07lck0u8nku2	Espelma aromatica de badal	espelma aromatica de badal	ca	0	\N	2026-12-19 20:33:29.627	f	{}
-cmxvjyqa2000108jzxtvdwcz7	Sabó sòlid Calèndula Dido	sabo solid calendula dido	ca	1	\N	2026-12-20 07:56:51.722	f	{}
-cmxvjz30l000308jn5pp7085f	Gel de bany vibracional violeta Vibra	gel de bany vibracional violeta vibra	ca	1	\N	2026-12-20 07:57:08.229	f	{}
-cmxvjz5nj000408jngxpc6cfe	Xampú vibracional verd Vibra	xampu vibracional verd vibra	ca	1	\N	2026-12-20 07:57:11.647	f	{}
-cmxvjzal2000608jnpzi0p7yx	Wax melt Sota la Figuera Talabot	wax melt sota la figuera talabot	ca	4	\N	2026-12-20 07:57:18.038	f	{}
-cmxvjzc88000108jru3dahfz6	Espelma aromàtica El Jardinet de l'Àvia Talabot	espelma aromatica el jardinet de l'avia talabot	ca	4	\N	2026-12-20 07:57:20.168	f	{}
-cmxvlhvw0000q08jnb27rbrfe	El llimonet de	el llimonet de	ca	1	\N	2026-12-20 08:39:45.072	f	{}
 cmxvliijj000s08jnla9kcqtt	Tugawear	tugawear	ca	0	\N	2026-12-20 08:40:14.431	f	{}
 cmxvlikcr000t08jnxgu6cypf	Tugawear	tugawear	ca	0	\N	2026-12-20 08:40:16.779	f	{}
-cmxvljexw000v08jn559nbwxh	Suport per a movil	suport per a movil	ca	1	\N	2026-12-20 08:40:56.42	f	{}
-cmxvljvrn000x08jncbvzr9al	Bossa tote negra de cotó	bossa tote negra de coto	ca	6	\N	2026-12-20 08:41:18.227	f	{}
-cmxvlkcyz000y08jnbnii726s	Salut i força	salut i forca	ca	2	\N	2026-12-20 08:41:40.523	f	{}
-cmxvlkdsl000z08jn1ut33h1p	Salut i força	salut i forca	ca	2	\N	2026-12-20 08:41:41.589	f	{}
-cmxvm408r000008kziz4pdvls	Salut i força	salut i forca	ca	2	\N	2026-12-20 08:56:57.147	f	{}
-cmxvrip89000008l50oas1mwh	koharu	koharu	ca	1	\N	2026-12-20 11:28:20.793	f	{}
-cmxvriz3l000008jq5p2cevec	salut i força	salut i forca	ca	2	\N	2026-12-20 11:28:33.585	f	{}
-cmxvrizk5000008l6rtjcvlxt	running	running	ca	86	\N	2026-12-20 11:28:34.181	f	{}
-cmxvrizka000108l645hb0uyr	Talabot	talabot	ca	70	\N	2026-12-20 11:28:34.186	f	{}
-cmxvrizkt000208l6mmuh5ad5	moringa	moringa	ca	6	\N	2026-12-20 11:28:34.205	f	{}
-cmxvrjp5i000608jqo8ctj6p1	sabó sòlid calèndula	sabo solid calendula	ca	2	\N	2026-12-20 11:29:07.35	f	{}
-cmxvrjpqz000708jqh4ro2jz8	sabó sòlid lavanda	sabo solid lavanda	ca	5	\N	2026-12-20 11:29:08.123	f	{}
-cmxvrjv3x000908jqohfq3zob	gel de bany vibracional violeta	gel de bany vibracional violeta	ca	1	\N	2026-12-20 11:29:15.069	f	{}
-cmxvrkrmy000408l6s1245ji8	Conte de Nadal	conte de nadal	ca	13	\N	2026-12-20 11:29:57.227	f	{}
-cmxvrl1fw000608l6hq1pu3bt	Jardinet de l'Àvia	jardinet de l'avia	ca	5	\N	2026-12-20 11:30:09.932	f	{}
-cmxvrlp0f000e08jqcifj1pp2	limoncello	limoncello	ca	1	\N	2026-12-20 11:30:40.479	f	{}
-cmxvt24k4000008juydtplqoc	Mel	mel	ca	84	\N	2026-12-20 12:11:26.74	f	{}
 cmxvt3ctl000208l1nw09damk	Mel del erm	mel del erm	ca	0	\N	2026-12-20 12:12:24.105	f	{}
 cmxvt3ju6000308l1maqk7z81	Erm	erm	ca	0	\N	2026-12-20 12:12:33.198	f	{}
-cmxw6ziqp000208jpacfc3eds	Gel de bany	gel de bany	ca	16	\N	2026-12-20 18:41:19.777	f	{}
-cmxw75irt000708jps1njdpe2	Samarreta de running	samarreta de running	ca	43	\N	2026-12-20 18:45:59.753	f	{}
-cmxw768yy000808jpo3sw9woh	Suport per mobil	suport per mobil	ca	1	\N	2026-12-20 18:46:33.706	f	{}
-cmxgl6rh6000608l7ufdaqxh9	Huevos	huevos	ca	4	\N	2026-12-09 20:34:33.498	f	{}
-cmxgnsoc3000008jnnpiorkad	Lot Nadal	lot nadal	ca	12	\N	2026-12-09 21:47:35.091	f	{}
-cmxgnvshj000008l3s5n9ug8v	Agenda 2027	agenda 2027	ca	1	\N	2026-12-09 21:50:00.439	f	{}
-cmxh51n1e000008jp5yp5z1ww	Agenda	agenda	ca	2	\N	2026-12-10 05:50:26.786	f	{}
 cmxh54ko2000007jec490fppe	Ashwaghanda	ashwaghanda	ca	0	\N	2026-12-10 05:52:43.683	f	{}
 cmxh54ylw000107je3ox892ta	Ashwaghanda	ashwaghanda	ca	0	\N	2026-12-10 05:53:01.748	f	{}
-cmxh55uri000108jpbar4m4gt	Flor de muntanya	flor de muntanya	ca	12	\N	2026-12-10 05:53:43.422	f	{}
-cmxh5wxya000208jpw5x6w56b	Cosmetica	cosmetica	ca	47	\N	2026-12-10 06:14:47.266	f	{}
-cmxh625yw000807jeog9b6vz1	Cosmetica	cosmetica	ca	47	cmxh604lx000207jezwivqe2s	2026-12-10 06:18:50.936	f	{}
-cmxh62qsx000907jejgsg95s2	Cosmetica	cosmetica	ca	47	cmxh604lx000207jezwivqe2s	2026-12-10 06:19:17.937	f	{}
-cmxh644mi000208l9r10vdlc8	Cosmetica	cosmetica	ca	47	cmxh604lx000207jezwivqe2s	2026-12-10 06:20:22.506	f	{}
 cmxh69yb2000a07jetjsudlzl	Dentrific	dentrific	ca	0	cmxh604lx000207jezwivqe2s	2026-12-10 06:24:54.254	f	{}
-cmxh6a9eb000308l9fk0aej91	Desodorant	desodorant	ca	2	cmxh604lx000207jezwivqe2s	2026-12-10 06:25:08.627	f	{}
-cmxh6jp7s000408l9aiaveh9x	Desodorant	desodorant	ca	2	cmxh604lx000207jezwivqe2s	2026-12-10 06:32:29.032	f	{}
 cmxh9kwxe000007l9qfd93p52	Dentrific	dentrific	ca	0	cmxh604lx000207jezwivqe2s	2026-12-10 07:57:24.53	f	{}
 cmxh9kx4f000107l9g5t45fjg	Dentrific	dentrific	ca	0	cmxh604lx000207jezwivqe2s	2026-12-10 07:57:24.783	f	{}
-cmxh9l1vh000207l99vrmd1hg	Cosmetica	cosmetica	ca	47	cmxh604lx000207jezwivqe2s	2026-12-10 07:57:30.941	f	{}
-cmxha6z9l000008l5wkrb50wv	Frutas y verduras	frutas y verduras	es	1	\N	2026-12-10 08:14:33.993	f	{}
-cmxhbkqzw000008jse4honef8	Formatge	formatge	ca	14	\N	2026-12-10 08:53:16.076	f	{}
-cmxhbv3qc000007k0cq1r0wjt	Fruita	fruita	ca	25	\N	2026-12-10 09:01:19.141	f	{}
 cmxhbv5nf000107k0le7mia4z	ascaso 3112	ascaso 3112	en	0	\N	2026-12-10 09:01:21.627	f	{}
 cmxhbvb5g000207k0xow87n6d	ascaso i-3112	ascaso i-3112	en	0	\N	2026-12-10 09:01:28.756	f	{}
 cmxhbvdzo000307k0pri75vhu	ascaso i-3112	ascaso i-3112	en	0	\N	2026-12-10 09:01:32.436	f	{}
-cmxhbvic7000407k0r7bhpxhl	ascas	ascas	en	195	\N	2026-12-10 09:01:38.071	f	{}
-cmxhbvr4m000507k0vk5jwchc	Fruita	fruita	ca	25	\N	2026-12-10 09:01:49.462	f	{}
 cmxhcdfso000607k0s981zmpj	FITTING TEE M 1/8“R - H 1/8“G + H 1/8“G	fitting tee m 1/8“r - h 1/8“g + h 1/8“g	en	0	\N	2026-12-10 09:15:34.584	f	{}
 cmxhcdhhd000007lgxvxbyj7n	FITTING TEE M 1/8“R - H 1/8“G + H 1/8“G	fitting tee m 1/8“r - h 1/8“g + h 1/8“g	en	0	\N	2026-12-10 09:15:36.769	f	{}
 cmxhcdix4000107lglbce9kq8	FITTING TEE M 1/8“R - H 1/8“G + H 1/8“G	fitting tee m 1/8“r - h 1/8“g + h 1/8“g	en	0	\N	2026-12-10 09:15:38.632	f	{}
 cmxhcdlm1000008k5m0ope8ww	FITTING TEE M 1/8“R - H 1/8“G + H 1/8“G	fitting tee m 1/8“r - h 1/8“g + h 1/8“g	en	0	\N	2026-12-10 09:15:42.121	f	{}
 cmxhd8mmt000108k5eh7sgnj5	FITTING VOLUMETRIC CONTROL 1/8“-1/8“	fitting volumetric control 1/8“-1/8“	en	0	\N	2026-12-10 09:39:49.781	f	{}
-cmxhfm3ir000008kxwo6wjjkq	Frutas y verduras	frutas y verduras	es	1	\N	2026-12-10 10:46:17.427	f	{}
 cmxhgitv2000008l324dnvgpa	accesorioa maquina mini moka m363	accesorioa maquina mini moka m363	es	0	cmxhgi12q000108kxxwpd7859	2026-12-10 11:11:44.558	f	{}
 cmxhgjn61000008lg8qc3iahs	accesorioa maquina mini moka m363	accesorioa maquina mini moka m363	es	0	cmxhgi12q000108kxxwpd7859	2026-12-10 11:12:22.537	f	{}
 cmxhgjrp6000108lgojeqwduk	accesorio maquina mini moka m363	accesorio maquina mini moka m363	es	0	cmxhgi12q000108kxxwpd7859	2026-12-10 11:12:28.41	f	{}
@@ -33245,392 +31714,109 @@ cmxhgjyq3000308lgzlknuljr	accesorio maquina mini moka m363	accesorio maquina min
 cmxhgk4nl000408lg8zw89whf	maquina mini moka m363	maquina mini moka m363	es	0	cmxhgi12q000108kxxwpd7859	2026-12-10 11:12:45.201	f	{}
 cmxhgk7o9000508lglthim9kx	maquina mini moka m363	maquina mini moka m363	es	0	cmxhgi12q000108kxxwpd7859	2026-12-10 11:12:49.113	f	{}
 cmxhif452000608lgjpfpvfyb	Miel cruda	miel cruda	es	0	\N	2026-12-10 12:04:50.486	f	{}
-cmxhklbd2000008jtfw0oc0k7	rawly	rawly	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-12-10 13:05:39.014	f	{}
-cmxhkrwep000008l6jc23rtdt	rawly	rawly	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-12-10 13:10:46.225	f	{}
-cmxhkyef1000108jtrsg4ja75	rawly	rawly	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-12-10 13:15:49.501	f	{}
-cmxhmgm7t000108l64ukivfsp	Bròquil	broquil	ca	2	\N	2026-12-10 13:57:59.033	f	{}
 cmxhsm9k3000008lb7jbd7anb	Hibrew h11	hibrew h11	es	0	\N	2026-12-10 16:50:20.259	f	{}
-cmxhsmcbn000108lbl0frwq4x	Hibrew	hibrew	es	19	\N	2026-12-10 16:50:23.843	f	{}
-cmxhsn9t9000008icgyziyij3	Hibrew	hibrew	es	19	\N	2026-12-10 16:51:07.246	f	{}
 cmxhw00em000708icgq692xrg	Fuet	fuet	ca	0	\N	2026-12-10 18:25:00.431	f	{}
 cmxhw0lb6000008lboj7jcvzi	Estelada	estelada	ca	0	\N	2026-12-10 18:25:27.522	f	{}
 cmxhwdzfu000808iciff54f22	Estelada	estelada	ca	0	\N	2026-12-10 18:35:52.362	f	{}
 cmxhwe65y000908ic4a2759jg	Estelada	estelada	ca	0	\N	2026-12-10 18:36:01.078	f	{}
-cmxhzfbj9000007l8ou2ser5y	Pebrots	pebrots	es	13	\N	2026-12-10 20:00:53.542	f	{}
-cmxhzheuv000107l8evstg4kw	lleida	lleida	en	2	\N	2026-12-10 20:02:31.159	f	{}
 cmxhzv2jn000008jv0sd0v7vi	Tacho	tacho	en	0	\N	2026-12-10 20:13:08.387	f	{}
-cmxi074q4000008l03eqyp4fr	pin glasses	pin glasses	en	1	\N	2026-12-10 20:22:31.084	f	{}
-cmxi15xc9000608l8n6bqwbrz	cafè	cafe	ca	1758	\N	2026-12-10 20:49:34.473	f	{}
 cmxi16hn8000207l8dqd36iwm	barretina	barretina	ca	0	\N	2026-12-10 20:50:00.788	f	{}
 cmxi16yo0000307l8ozl0yawp	Oli baro de maials	oli baro de maials	en	0	\N	2026-12-10 20:50:22.848	f	{}
 cmxi17pr7000008lc0act50em	Dreesmann	dreesmann	ca	0	\N	2026-12-10 20:50:57.955	f	{}
-cmxi17wst000108lc1bmjam7y	Madre	madre	ca	25	\N	2026-12-10 20:51:07.085	f	{}
-cmxi1821u000407l82dpkzcq0	Madre	madre	ca	25	\N	2026-12-10 20:51:13.89	f	{}
-cmxi1efh6000507l8laqoiukh	Talabot	talabot	ca	70	\N	2026-12-10 20:56:11.226	f	{}
-cmxi1iinp000008jmxiw3bo44	Canviador nadó	canviador nado	ca	1	\N	2026-12-10 20:59:21.974	f	{}
 cmxi1j583000208lc5bkzxii4	Merce rodoreda	merce rodoreda	es	0	\N	2026-12-10 20:59:51.219	f	{}
 cmxi2jtn1000308lcsi6dfeeg	Fuet	fuet	en	0	\N	2026-12-10 21:28:22.477	f	{}
-cmxi3e1i2000608lcdcbkfgr5	Nadal	nadal	en	43	\N	2026-12-10 21:51:52.346	f	{}
-cmxi3eck6000008igks4yzfzg	Nadal	nadal	en	43	\N	2026-12-10 21:52:06.678	f	{}
 cmxi3eoc9000108igh3bwyvq2	Mitjó nadal	mitjo nadal	en	0	\N	2026-12-10 21:52:21.945	f	{}
-cmxi3eubx000008kymir4l5k3	Sock	sock	en	64	\N	2026-12-10 21:52:29.709	f	{}
 cmxi3f259000108kyqa6stcb6	Sock Christmas	sock christmas	en	0	\N	2026-12-10 21:52:39.837	f	{}
-cmxi3sv8e000008k3vgprjgwe	oli	oli	ca	80	\N	2026-12-10 22:03:24.062	f	{}
 cmxi3vyu0000208igaapslbwy	salseoh	salseoh	en	0	\N	2026-12-10 22:05:48.696	f	{}
 cmxi3w6ap000308ig0gl5vimt	salseoh	salseoh	en	0	\N	2026-12-10 22:05:58.369	f	{}
 cmxi3w7g1000408ig3yzodxjx	salseoh	salseoh	en	0	\N	2026-12-10 22:05:59.857	f	{}
 cmxi3w8da000508ign83qx1mg	salseoh	salseoh	en	0	\N	2026-12-10 22:06:01.054	f	{}
 cmxi3wcaz000608ig2owy32bv	salseoh	salseoh	en	0	\N	2026-12-10 22:06:06.155	f	{}
-cmxi3wvz5000708igkg0usms8	mel	mel	ca	82	\N	2026-12-10 22:06:31.649	f	{}
 cmxi534rp000208kyc0kj0tww	La paissa	la paissa	ca	0	\N	2026-12-10 22:39:22.597	f	{}
 cmxku81bm000d08iaeg0u961z	Acr	acr	ca	0	\N	2026-12-12 19:58:34.162	f	{}
-cmxkuidal000f08iar35mfd5n	Bos	bos	ca	3	\N	2026-12-12 20:06:36.237	f	{}
-cmxkuk2j6000108l3wsoziief	Àcre	acre	ca	49	\N	2026-12-12 20:07:55.602	f	{}
-cmxlu3fkl000107l2i4agg6oy	Cervesa	cervesa	ca	29	\N	2026-12-13 12:42:45.525	f	{}
-cmxmtox81000408jno8rf154f	Cecotec 790	cecotec 790	en	26	\N	2026-12-14 05:19:14.737	f	{}
 cmxn8nxwu000308jntk25z4qp	productes de coure	productes de coure	ca	0	\N	2026-12-14 12:18:23.214	f	{}
 cmxn8o1mv000508jnwgo64euh	productes de coure	productes de coure	ca	0	\N	2026-12-14 12:18:28.039	f	{}
-cmxnh7geg000008l2ijggzsua	oli d'oliva verge	oli d'oliva verge	ca	21	\N	2026-12-14 16:17:30.568	f	{}
-cmxoejhyf000208jpfzy8rsol	tecneplas	tecneplas	ca	25	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:50:39.783	f	{}
-cmxoimsci000008l9uudlfbtn	Nur	nur	ca	2	\N	2026-12-15 09:45:11.682	f	{}
-cmxoimue4000108l97nmzsxzz	Nur	nur	ca	2	\N	2026-12-15 09:45:14.332	f	{}
-cmxpc73b4000208l54cr98jlp	Casa magí	casa magi	ca	153	\N	2026-12-15 23:32:47.872	f	{}
-cmxpc9c82000208k0roy288vv	Casa magí	casa magi	ca	153	\N	2026-12-15 23:34:32.738	f	{}
-cmxqjyh81000108jmcisq057t	Breville Prima Latte II	breville prima latte ii	en	4	\N	2026-12-16 19:57:49.105	f	{}
-cmxqlily4000508l0sgynkbm9	Embutido	embutido	ca	27	\N	2026-12-16 20:41:27.965	f	{}
-cmxqluaff000007ig3fhv2mny	Ratafia	ratafia	ca	1	\N	2026-12-16 20:50:32.907	f	{}
-cmxqlw1hd000107igfaxstog0	Cervesa	cervesa	ca	29	\N	2026-12-16 20:51:54.625	f	{}
 cmxqp10dz000308ifgbxv4rzr	Jersei llana	jersei llana	ca	0	\N	2026-12-16 22:19:45.335	f	{}
 cmxqp15cz000408ifs1qyilit	Jersey llana	jersey llana	ca	0	\N	2026-12-16 22:19:51.779	f	{}
-cmxqp18xl000508ifjtamhsbj	Jersey	jersey	ca	24	\N	2026-12-16 22:19:56.409	f	{}
-cmxrpqfto000108l5ngh04iem	Lulu joies	lulu joies	ca	45	\N	2026-12-17 15:27:17.916	f	{}
-cmxss9f7s000308jsn5oldgb2	Motxilles	motxilles	ca	140	\N	2026-12-18 09:25:49	f	{}
-cmxssa4t1000508jsbk3q0nta	Motxilles	motxilles	ca	140	\N	2026-12-18 09:26:22.165	f	{}
 cmxssah9h000808js6bwp5a6t	Bosses tèrmiques	bosses termiques	ca	0	\N	2026-12-18 09:26:38.309	f	{}
 cmxssaiai000908jsyejn11cu	Bosses tèrmiques	bosses termiques	ca	0	\N	2026-12-18 09:26:39.642	f	{}
 cmxssajn2000b08js9mdpqgoi	Bosses tèrmiques	bosses termiques	ca	0	\N	2026-12-18 09:26:41.39	f	{}
 cmxssasxr000c08jslznugrwg	tèrmiques	termiques	ca	0	\N	2026-12-18 09:26:53.439	f	{}
-cmxu143zu000008k52cqdqgjv	group head	group head	en	136	\N	2026-12-19 06:21:23.898	f	{}
 cmxugqtr5000407jzzg597fu8	Alimentació	alimentacio	ca	0	\N	2026-12-19 13:38:57.953	f	{}
 cmxugqzan000507jzpe4yd197	Alimentació	alimentacio	ca	0	\N	2026-12-19 13:39:05.135	f	{}
 cmxugr167000607jzxki1zdbr	Alimentació	alimentacio	ca	0	\N	2026-12-19 13:39:07.567	f	{}
 cmxugr3mi000707jzp32qftlu	Alimentació	alimentacio	ca	0	\N	2026-12-19 13:39:10.746	f	{}
-cmxuhhoci000007l3aw0ye4u8	Salut i força	salut i forca	ca	1	\N	2026-12-19 13:59:50.658	f	{}
-cmxujw6oh000108iclwzz0r8e	champu verd	champu verd	ca	2	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:07:06.833	f	{}
-cmxupjvnq000008jpg6jvd0m0	Cafeteras	cafeteras	es	1596	\N	2026-12-19 17:45:30.374	f	{}
-cmxuplecr000008l0se5zitof	Portafiltro Ascaso	portafiltro ascaso	es	42	\N	2026-12-19 17:46:41.259	f	{}
-cmxuqr3nz000608jpyc8dnj7w	Hibrew h10A	hibrew h10a	en	2	\N	2026-12-19 18:19:06.959	f	{}
-cmxuu6b3f000107lc55o2vkoo	talabot	talabot	ca	70	\N	2026-12-19 19:54:55.275	f	{}
-cmxuu8r9v000308l3rh4emqbc	talabot jardinet	talabot jardinet	ca	5	\N	2026-12-19 19:56:49.556	f	{}
-cmxuucz1e000408l3br7771rb	talabot conte	talabot conte	ca	11	\N	2026-12-19 20:00:06.242	f	{}
-cmxuuffdt000008jvqtiv56wc	talabot conte	talabot conte	ca	11	\N	2026-12-19 20:02:00.737	f	{}
-cmxuug2td000207lcpyacm2jb	Cafetera	cafetera	ca	1596	\N	2026-12-19 20:02:31.105	f	{}
-cmxuugrft000307lch9ufgeqs	Cafetera	cafetera	ca	1596	\N	2026-12-19 20:03:03.017	f	{}
-cmxuuh21r000407lcybdtc1a1	Cafetera	cafetera	ca	1596	\N	2026-12-19 20:03:16.767	f	{}
 cmxuujpxp000607lcc4p7tfgf	Camiseta salut	camiseta salut	ca	0	\N	2026-12-19 20:05:21.037	f	{}
-cmxuujuoa000707lc0ema8hre	Suport i bossa	suport i bossa	ca	8	\N	2026-12-19 20:05:27.178	f	{}
-cmxuukvau000308jvm2h14ads	bossa	bossa	ca	384	\N	2026-12-19 20:06:14.646	f	{}
 cmxuuq1y2000f07lciopweao8	Espelta aromática	espelta aromatica	es	0	\N	2026-12-19 20:10:16.538	f	{}
-cmxuurfs4000j07lcv5o2skkx	Aromática	aromatica	es	150	\N	2026-12-19 20:11:21.124	f	{}
-cmxuus1ph000508jvbw28nj9d	Aromática el Jardinet	aromatica el jardinet	es	4	\N	2026-12-19 20:11:49.541	f	{}
-cmxuusnl9000608jvf1jq7jwd	Esprai textil	esprai textil	es	8	\N	2026-12-19 20:12:17.901	f	{}
-cmxuut5rl000708jvvc8uw8q0	Olí de moringa	oli de moringa	es	4	\N	2026-12-19 20:12:41.457	f	{}
-cmxuuxhw1000d08jvf3s5q570	Suport Per al Mobil	suport per al mobil	es	1	\N	2026-12-19 20:16:03.793	f	{}
-cmxuuxzd8000e08jv81gvuspa	Bossa tote	bossa tote	es	77	\N	2026-12-19 20:16:26.444	f	{}
-cmxvjzdz7000208jrvorjmb1h	Esprai tèxtil Koharu Frambuesa Llimona	esprai textil koharu frambuesa llimona	ca	1	\N	2026-12-20 07:57:22.435	f	{}
-cmxvotf15000008l2ijrhi2jz	Marcs	marcs	ca	294	\N	2026-12-20 10:12:41.945	f	{}
 cmxvplxmb000208l251tc4ruq	Guarnizione in silicone per HiBREW H10 Plus	guarnizione in silicone per hibrew h10 plus	en	0	\N	2026-12-20 10:34:52.403	f	{}
-cmxvt0a0b000008l1lv6mybwh	Formatge	formatge	ca	28	\N	2026-12-20 12:10:00.492	f	{}
-cmxvt4cof000608l1lniyjhrt	Mel de romani	mel de romani	ca	9	\N	2026-12-20 12:13:10.575	f	{}
 cmxvtlhhf000108l3ymwjlwe1	Sant pere de vilamajor	sant pere de vilamajor	ca	0	\N	2026-12-20 12:26:29.955	f	{}
-cmxw76y78000a08jptwzx18jd	Bossa	bossa	ca	384	\N	2026-12-20 18:47:06.404	f	{}
-cmxwf7tnh000107l8hk3dabca	Camiseta	camiseta	ca	78	\N	2026-12-20 22:31:44.093	f	{}
-cmxwix14a000308jt9wsgle72	el jardinet	el jardinet	ca	5	\N	2026-12-21 00:15:19.018	f	{}
-cmxwiyps5000508jnsa151n1j	ksumai	ksumai	ca	9	\N	2026-12-21 00:16:37.638	f	{}
-cmxwiyv2g000608jnwxp6ptu8	oli ksumai	oli ksumai	ca	4	\N	2026-12-21 00:16:44.488	f	{}
-cmxwizxcz000708jnbo7wuodx	café	cafe	ca	1767	\N	2026-12-21 00:17:34.115	f	{}
-cmxwj0203000808jnaopkyjrc	café brasil	cafe brasil	ca	3	\N	2026-12-21 00:17:40.131	f	{}
-cmxwj1uvp000b08jn7nv3fwk2	samarreta de running	samarreta de running	ca	43	\N	2026-12-21 00:19:04.213	f	{}
-cmxwj21og000408jtzg2v48t2	samarreta de running	samarreta de running	ca	43	\N	2026-12-21 00:19:13.024	f	{}
-cmxwj37or000508jtrwr9q0mg	suport per al	suport per al	ca	92	\N	2026-12-21 00:20:07.467	f	{}
-cmxwj3ufw000d08jny3wzjd9t	bossa tote	bossa tote	ca	77	\N	2026-12-21 00:20:36.956	f	{}
-cmxwj49k0000e08jn69inszvu	bossa tote de cotó, disseny	bossa tote de coto, disseny	ca	10	\N	2026-12-21 00:20:56.544	f	{}
-cmxwj4svf000f08jnpf75nypg	salu i força	salu i forca	ca	3	\N	2026-12-21 00:21:21.579	f	{}
-cmxwj4whj000g08jn4vbygdfx	salut i força	salut i forca	ca	2	\N	2026-12-21 00:21:26.263	f	{}
-cmxwj54va000h08jnkkmz89v8	bossa tote	bossa tote	ca	77	\N	2026-12-21 00:21:37.126	f	{}
-cmxwj5c8w000008lb46izqmit	bossa tote	bossa tote	ca	77	\N	2026-12-21 00:21:46.688	f	{}
-cmxwj5j4d000108lbhbr0sxoc	bossa tote	bossa tote	ca	77	\N	2026-12-21 00:21:55.597	f	{}
-cmxwj5put000608jtimj86gqt	bossa tote	bossa tote	ca	77	\N	2026-12-21 00:22:04.325	f	{}
-cmxx8ugvx000008lcd09uxqpa	weimaraner	weimaraner	ca	70	cmpu7a2oe0000l8t232dsj2jq	2026-12-21 12:21:09.501	f	{}
 cmxi53b1g000308kyefg0ka4a	La païssa	la paissa	ca	0	\N	2026-12-10 22:39:30.724	f	{}
 cmxi5sd6k000008jyfml82x0d	Urbanauta	urbanauta	en	0	\N	2026-12-10 22:58:59.9	f	{}
-cmxi5smaj000108jyljnuuzql	Backpack	backpack	en	122	\N	2026-12-10 22:59:11.707	f	{}
-cmxi5sv32000008juv4c81rmo	Backpack	backpack	en	122	\N	2026-12-10 22:59:23.102	f	{}
-cmxi5t1me000108ju63sqr480	Backpack	backpack	en	122	\N	2026-12-10 22:59:31.574	f	{}
 cmxi5w12h000208jy7afchx93	Pokémon	pokemon	en	0	\N	2026-12-10 23:01:50.825	f	{}
 cmxi5w61a000208jud9v2jgf7	Nintendo	nintendo	en	0	\N	2026-12-10 23:01:57.262	f	{}
 cmxi5w78t000308juae6r5sg2	Nintendo	nintendo	en	0	\N	2026-12-10 23:01:58.829	f	{}
-cmxi6w2k5000008l01tf1djpp	Salsa	salsa	es	18	\N	2026-12-10 23:29:52.373	f	{}
-cmxi75mt4000008jnvwjn5b84	Cava	cava	en	7	\N	2026-12-10 23:37:18.52	f	{}
-cmxi76krm000108l02hud0xny	Wine	wine	en	24	\N	2026-12-10 23:38:02.531	f	{}
 cmxi87pby000108jnfxn8dqvz	Prades	prades	en	0	\N	2026-12-11 00:06:54.718	f	{}
-cmxi96u0e000208jnbaohblya	Coffee	coffee	en	677	\N	2026-12-11 00:34:13.743	f	{}
-cmxilog0k000007ku2r4ixkfo	Mel	mel	ca	82	\N	2026-12-11 06:23:50.804	f	{}
-cmxilogyf000107kuvs85qchw	Mel	mel	ca	82	\N	2026-12-11 06:23:52.023	f	{}
-cmxim7xuh000008l8xjkejydk	Coffee	coffee	en	677	\N	2026-12-11 06:39:00.377	f	{}
-cmxinpj84000207ku65u9nz9q	Alimentació	alimentacio	ca	23	\N	2026-12-11 07:20:40.852	f	{}
-cmxinpjeb000307kudjana2i7	Alimentació	alimentacio	ca	23	\N	2026-12-11 07:20:41.075	f	{}
-cmxinpzoo000007l7rk5fdw4j	Fruita	fruita	ca	43	\N	2026-12-11 07:21:02.185	f	{}
-cmxinsxxr000407kuvy4ti37v	Miro	miro	ca	1	\N	2026-12-11 07:23:19.887	f	{}
-cmxint53u000507kutixpqux1	Vermut	vermut	ca	1	\N	2026-12-11 07:23:29.178	f	{}
 cmxio4bwr000007jvdq4bqc1o	Llençadora	llencadora	ca	0	\N	2026-12-11 07:32:11.211	f	{}
-cmxio4oyp000107jv761kcwx8	Samarreta	samarreta	ca	46	\N	2026-12-11 07:32:28.129	f	{}
-cmxio56t1000207jvx39p8kn9	Samarreta	samarreta	ca	46	\N	2026-12-11 07:32:51.253	f	{}
-cmxio5spd000307jv9t87josr	Feec	feec	ca	5	\N	2026-12-11 07:33:19.633	f	{}
 cmxipd47g000007jpwk3rycd1	Nike tn	nike tn	en	0	\N	2026-12-11 08:07:00.748	f	{}
 cmxipd6h1000107jppv2k7hl7	Nike	nike	en	0	\N	2026-12-11 08:07:03.685	f	{}
 cmxipd8kp000207jploqumrxz	Nike	nike	en	0	\N	2026-12-11 08:07:06.409	f	{}
 cmxipd8l2000307jpop8utjjj	Nike	nike	en	0	\N	2026-12-11 08:07:06.422	f	{}
 cmxipd8pr000407jp0mxxu7fe	Nike	nike	en	0	\N	2026-12-11 08:07:06.591	f	{}
 cmxipd9o2000507jp4y8atl63	Nike	nike	en	0	\N	2026-12-11 08:07:07.826	f	{}
-cmxiqo6g4000007l5sw2t7kj4	Nur	nur	ca	2	\N	2026-12-11 08:43:36.485	f	{}
-cmxir98j3000607jptd3zs97k	One piece	one piece	en	326	\N	2026-12-11 08:59:58.959	f	{}
-cmxirogdo000707jpbaa0ctqo	Taronja xocolata	taronja xocolata	es	2	\N	2026-12-11 09:11:48.972	f	{}
 cmxirosph000807jpean6a910	Taronja vermella	taronja vermella	es	0	\N	2026-12-11 09:12:04.949	f	{}
 cmxirovq5000907jpebmrqrvu	Taronja vermella	taronja vermella	es	0	\N	2026-12-11 09:12:08.861	f	{}
 cmxis70o3000a07jpc9ud3k42	Interruptor làmpada	interruptor lampada	ca	0	\N	2026-12-11 09:26:15.075	f	{}
 cmxis7neh000b07jppiw5n71u	Tapes de suro per pots vidre	tapes de suro per pots vidre	ca	0	\N	2026-12-11 09:26:44.537	f	{}
-cmxit8jh2000007i7fsd89hkj	Mel	mel	ca	82	\N	2026-12-11 09:55:25.718	f	{}
-cmxix72xu000008kzgrhi39zg	Carolina reaper	carolina reaper	en	5	\N	2026-12-11 11:46:16.098	f	{}
 cmxj41kmj000008l8z1yibhtc	Estelada	estelada	ca	0	\N	2026-12-11 14:57:56.396	f	{}
-cmxj437u4000108l8ave39juz	Mel	mel	ca	82	\N	2026-12-11 14:59:13.132	f	{}
-cmxj43rfh000208l8806mij9k	Mel	mel	ca	82	\N	2026-12-11 14:59:38.525	f	{}
-cmxj5i141000008k1anclxd56	Aliments	aliments	ca	46	\N	2026-12-11 15:38:43.873	f	{}
-cmxj5isce000108k1zwwxfewo	Aliments	aliments	ca	46	\N	2026-12-11 15:39:19.166	f	{}
-cmxj6lzk9000208k1t2xi7fdu	Vi	vi	ca	44	\N	2026-12-11 16:09:48.105	f	{}
-cmxj6nfgb000308k1qrbhc2gi	Vi	vi	ca	44	\N	2026-12-11 16:10:55.355	f	{}
-cmxj6qtld000008jtleqhdw6g	guants	guants	ca	5	\N	2026-12-11 16:13:33.649	f	{}
-cmxj6r844000108jttft2anjy	Bufanda	bufanda	ca	9	\N	2026-12-11 16:13:52.468	f	{}
-cmxj6rqjx000208jtxl8qe6ci	Bufanda	bufanda	ca	9	\N	2026-12-11 16:14:16.365	f	{}
-cmxj79bv1000308jtaceyxlqc	Bosses	bosses	ca	350	\N	2026-12-11 16:27:57.133	f	{}
-cmxj79v8x000008iffc8rq58l	Bosses	bosses	ca	350	\N	2026-12-11 16:28:22.258	f	{}
-cmxj79vum000508k1xke9ui7x	Bosses	bosses	ca	350	\N	2026-12-11 16:28:23.039	f	{}
-cmxj7avsp000608k1cvkvj40n	Bolso	bolso	ca	269	\N	2026-12-11 16:29:09.625	f	{}
-cmxj7b30p000708k11yod2omw	Bolso grande	bolso grande	ca	55	\N	2026-12-11 16:29:18.985	f	{}
 cmxj7v383000808k1t8gxdngh	bitlles catalanes	bitlles catalanes	ca	0	\N	2026-12-11 16:44:52.371	f	{}
 cmxj7v7sn000908k124ldv5zt	bitlles catalanes	bitlles catalanes	ca	0	\N	2026-12-11 16:44:58.295	f	{}
 cmxj7ves7000a08k1gcda0tig	bitlles catalanes	bitlles catalanes	ca	0	\N	2026-12-11 16:45:07.351	f	{}
-cmxj97yab000b08k12wfmtlw5	bossa barcelona	bossa barcelona	ca	7	\N	2026-12-11 17:22:52.115	f	{}
-cmxj98c35000c08k1l4vzmm6y	bolso barcelona	bolso barcelona	ca	3	\N	2026-12-11 17:23:10.001	f	{}
-cmxj98hb9000d08k19h9tnzx5	barcelona	barcelona	ca	197	\N	2026-12-11 17:23:16.773	f	{}
 cmxjbqkui000008l2dyobqbb0	tio	tio	ca	0	\N	2026-12-11 18:33:20.394	f	{}
 cmxjbql94000108l2d8z1khnp	tió	tio	ca	0	\N	2026-12-11 18:33:20.92	f	{}
 cmxjbqlrv000208l2su3frybj	tió de nadal	tio de nadal	ca	0	\N	2026-12-11 18:33:21.595	f	{}
 cmxjbqm75000308l2n7q7xj13	caganer	caganer	ca	0	\N	2026-12-11 18:33:22.145	f	{}
-cmxjbqmlv000408l27n2kc8s6	pessebre	pessebre	ca	1	\N	2026-12-11 18:33:22.675	f	{}
-cmxjbqn4y000508l24wozw45m	nadal	nadal	ca	43	\N	2026-12-11 18:33:23.362	f	{}
-cmxjbqnlg000608l263kg3sil	torró	torro	ca	2	\N	2026-12-11 18:33:23.956	f	{}
 cmxjbqo09000708l2atwt8jnj	neules	neules	ca	0	\N	2026-12-11 18:33:24.489	f	{}
 cmxjbqvps000808l2n1jksapy	caga	caga	ca	0	\N	2026-12-11 18:33:34.48	f	{}
 cmxjbqw60000908l2rhxj22kf	barretina	barretina	ca	0	\N	2026-12-11 18:33:35.064	f	{}
-cmxjbqwmx000a08l2duckrf6d	xocolata	xocolata	ca	24	\N	2026-12-11 18:33:35.673	f	{}
-cmxjbqx4p000b08l2rn0boilm	conte	conte	ca	114	\N	2026-12-11 18:33:36.313	f	{}
-cmxjbqxkt000c08l2x1x3fhc4	joguina	joguina	ca	1	\N	2026-12-11 18:33:36.893	f	{}
-cmxjbqy39000d08l2pd5futq1	regal nadal	regal nadal	ca	42	\N	2026-12-11 18:33:37.557	f	{}
-cmxjbqyi5000e08l2g6o5vc0l	catalanet	catalanet	ca	1	\N	2026-12-11 18:33:38.093	f	{}
-cmxjbqyws000f08l2rfywqg8o	galetes	galetes	ca	5	\N	2026-12-11 18:33:38.62	f	{}
-cmxjbqzef000g08l2hd0svjst	fusta	fusta	ca	179	\N	2026-12-11 18:33:39.255	f	{}
-cmxjbqzt6000h08l2s37x3mpr	manta	manta	ca	12	\N	2026-12-11 18:33:39.786	f	{}
 cmxjbr077000i08l2lnohia9e	llibre infantil	llibre infantil	ca	0	\N	2026-12-11 18:33:40.291	f	{}
-cmxjbr0pc000j08l22lsue6ah	carbó	carbo	ca	19	\N	2026-12-11 18:33:40.944	f	{}
 cmxjbr13o000k08l2axrct88j	ratafia	ratafia	ca	0	\N	2026-12-11 18:33:41.46	f	{}
-cmxjbr1jf000l08l2wg7q3gvt	mitjons	mitjons	ca	61	\N	2026-12-11 18:33:42.027	f	{}
-cmxjburl6000m08l2bbopbyie	mel	mel	ca	82	\N	2026-12-11 18:36:35.754	f	{}
-cmxjc0zin000n08l2h8k2blmh	ametlles	ametlles	ca	18	\N	2026-12-11 18:41:25.967	f	{}
-cmxjc0zyn000o08l2etpvj1f1	avellanes	avellanes	ca	13	\N	2026-12-11 18:41:26.543	f	{}
-cmxjc10ep000p08l2d99vrcd2	fruits secs	fruits secs	ca	24	\N	2026-12-11 18:41:27.121	f	{}
-cmxjc10v0000q08l20s7t38le	mel	mel	ca	82	\N	2026-12-11 18:41:27.708	f	{}
-cmxjc11bl000r08l2y4a9m9uv	caramels	caramels	ca	18	\N	2026-12-11 18:41:28.305	f	{}
-cmxjc11rb000s08l28ovibbyw	llaminadures	llaminadures	ca	15	\N	2026-12-11 18:41:28.871	f	{}
-cmxjc12p3000u08l2q7k7qh7f	cacau	cacau	ca	33	\N	2026-12-11 18:41:30.087	f	{}
-cmxjc135n000v08l2prr3hbsq	amigurumi	amigurumi	ca	130	\N	2026-12-11 18:41:30.683	f	{}
-cmxjc13ko000w08l2qfz4mzys	conte infantil	conte infantil	ca	3	\N	2026-12-11 18:41:31.224	f	{}
-cmxjc146h000x08l2lzsjl0qy	llibre	llibre	ca	24	\N	2026-12-11 18:41:32.01	f	{}
-cmxjc14n6000y08l2u727b42e	joc	joc	ca	113	\N	2026-12-11 18:41:32.61	f	{}
 cmxjc151i000z08l2lb79orhv	puzle	puzle	ca	0	\N	2026-12-11 18:41:33.126	f	{}
-cmxjc16rz001308l2efa3z5hg	cava	cava	ca	7	\N	2026-12-11 18:41:35.375	f	{}
-cmxjd7kxn001908l2e2acz04d	Estovalles	estovalles	ca	12	\N	2026-12-11 19:14:33.275	f	{}
-cmxkui5y6000e08ial3vuab4v	Bo	bo	ca	4	\N	2026-12-12 20:06:26.718	f	{}
-cmxkuj8u0000008l38dld8yr7	Àcre	acre	ca	49	\N	2026-12-12 20:07:17.112	f	{}
-cmxlx4v2p000008jp2lg7449u	Vi negre	vi negre	ca	9	\N	2026-12-13 14:07:51.121	f	{}
-cmxmtpvhj000508jnlvswugt1	Cecotec 790	cecotec 790	en	26	\N	2026-12-14 05:19:59.143	f	{}
-cmxmtq09j000608jnqtng9nrz	Cecotec 790	cecotec 790	en	26	\N	2026-12-14 05:20:05.335	f	{}
 cmxn8nzyj000408jn3m2hf1ep	productes de coure	productes de coure	ca	0	\N	2026-12-14 12:18:25.867	f	{}
-cmxnl2usb000007l0oaivfmgl	C304	c304	ca	9	\N	2026-12-14 18:05:54.395	f	{}
-cmxoj2dfl000007jtyz4yo9qp	Pilota de carn	pilota de carn	ca	1	\N	2026-12-15 09:57:18.85	f	{}
-cmxpc80k6000008k0zcnypmdh	Casa magí	casa magi	ca	153	\N	2026-12-15 23:33:30.966	f	{}
-cmxpc8vjm000108k0czdtnhzc	Casa magí	casa magi	ca	153	\N	2026-12-15 23:34:11.122	f	{}
-cmxqlk0kg000608l068guxgwv	Embutido	embutido	ca	27	\N	2026-12-16 20:42:33.568	f	{}
-cmxqxumhc000007l80cw09fly	Jersey	jersey	ca	24	\N	2026-12-17 02:26:43.92	f	{}
-cmxrvfqx9000007k1q9tuzll2	mitjons	mitjons	ca	62	cmpu7a2oe0000l8t232dsj2jq	2026-12-17 18:06:56.782	f	{}
-cmxrvgln7000207k1zrm1rsvx	mitjons	mitjons	ca	62	cmpu7a2oe0000l8t232dsj2jq	2026-12-17 18:07:36.595	f	{}
-cmxsy3rrk000008kw3in2xpqq	joguines	joguines	ca	6	\N	2026-12-18 12:09:23.024	f	{}
-cmxsy43b1000108kwij0ebjt0	infantil	infantil	ca	80	\N	2026-12-18 12:09:37.981	f	{}
-cmxu89n9c000008k3n4a4ssz9	Moneder	moneder	ca	56	\N	2026-12-19 09:41:39.456	f	{}
-cmxujus4j000008kxwp97n3aw	sabo solid	sabo solid	ca	16	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:06:01.315	f	{}
-cmxujvw0h000008ic8ijwukbp	gel bany violeta	gel bany violeta	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:06:53.01	f	{}
-cmxujwe6h000208ico1ld1yxi	conte nadal taronja	conte nadal taronja	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:07:16.553	f	{}
 cmxupk571000108jpp4rn3648	Braq	braq	es	0	\N	2026-12-19 17:45:42.733	f	{}
-cmxupkabz000208jpolimqzu4	Brazo café	brazo cafe	es	1	\N	2026-12-19 17:45:49.391	f	{}
-cmxupl8z7000408jpy80jl9hn	Portafiltro Ascaso	portafiltro ascaso	es	42	\N	2026-12-19 17:46:34.291	f	{}
-cmxupmqrt000508jpl5yunddw	Portafiltro Ascaso	portafiltro ascaso	es	42	\N	2026-12-19 17:47:44.009	f	{}
 cmxut1mto000108l6y12l81n3	Agenda tres voltes	agenda tres voltes	es	0	\N	2026-12-19 19:23:17.58	f	{}
-cmxut43q9000008jw1q2hdo7h	Espelma aromatica nadal	espelma aromatica nadal	es	14	\N	2026-12-19 19:25:12.801	f	{}
-cmxut46kf000108jwa31uwsvm	Espelma aromatica jardinet	espelma aromatica jardinet	es	4	\N	2026-12-19 19:25:16.479	f	{}
-cmxuulpuu000408jj5a9fdcfh	Sabo	sabo	es	202	\N	2026-12-19 20:06:54.246	f	{}
-cmxuum1ue000408jveo0lg3bi	Sabo solid	sabo solid	es	16	\N	2026-12-19 20:07:09.782	f	{}
-cmxuund7y000a07lc8zw6dxd2	Sabo solid de lavanda	sabo solid de lavanda	es	5	\N	2026-12-19 20:08:11.182	f	{}
-cmxuuqbcr000g07lcs11ogmf1	Espelma aromática	espelma aromatica	es	109	\N	2026-12-19 20:10:28.731	f	{}
 cmxuuqt0o000h07lcb30k8gf0	Sax	sax	es	0	\N	2026-12-19 20:10:51.624	f	{}
-cmxuur06v000i07lcn3xq04ec	Wax	wax	es	155	\N	2026-12-19 20:11:00.919	f	{}
-cmxuuwqa9000b08jvmx4b3ufx	Samarreta de running	samarreta de running	es	43	\N	2026-12-19 20:15:28.017	f	{}
-cmxuuxbpu000c08jv0w5osmp2	Suport Per	suport per	es	92	\N	2026-12-19 20:15:55.794	f	{}
 cmxuvfg0g000o07lclp5uemc2	Agenda 3 voltas	agenda 3 voltas	ca	0	\N	2026-12-19 20:30:01.168	f	{}
 cmxuvgz6w000r07lconwnhsb4	Gel de vany violeta	gel de vany violeta	ca	0	\N	2026-12-19 20:31:12.68	f	{}
 cmxuvh86b000s07lcmfvwe6bb	Vuvracional	vuvracional	ca	0	\N	2026-12-19 20:31:24.323	f	{}
 cmxuvhl30000t07lcyautcmg4	Vivabrional	vivabrional	ca	0	\N	2026-12-19 20:31:41.052	f	{}
 cmxuvhmqq000u07lc07w9t3o6	Vivabrional	vivabrional	ca	0	\N	2026-12-19 20:31:43.202	f	{}
-cmxuvhuyn000v07lcr4zhlsev	Gel de bany	gel de bany	ca	16	\N	2026-12-19 20:31:53.855	f	{}
-cmxuvk5yd000y07lcvaipbcum	Espelma aromatica de nadal	espelma aromatica de nadal	ca	14	\N	2026-12-19 20:33:41.413	f	{}
 cmxuvnfr2001107lc9wv1s9pd	Max melt sota l fig	max melt sota l fig	ca	0	\N	2026-12-19 20:36:14.078	f	{}
 cmxuvpjzt000f08jvvorxc2sq	Soarytexril koharu	soarytexril koharu	ca	0	\N	2026-12-19 20:37:52.889	f	{}
 cmxuvqqb2000i08jvvtgxelui	Soaray textil koharu	soaray textil koharu	ca	0	\N	2026-12-19 20:38:47.726	f	{}
-cmxuvqzo1000j08jvqktd5g3q	Spray  textil koharu	spray textil koharu	ca	1	\N	2026-12-19 20:38:59.857	f	{}
 cmxuvvojf000p08jvtahiz4uq	Lomoncello	lomoncello	ca	0	\N	2026-12-19 20:42:38.715	f	{}
 cmxuvwzv0000s08jvhijg1rnn	Samarreta de runing	samarreta de runing	ca	0	\N	2026-12-19 20:43:40.044	f	{}
 cmxuvx3r5000v08jvzal7x5bg	Samarreta de runing	samarreta de runing	ca	0	\N	2026-12-19 20:43:45.089	f	{}
-cmxuvxj2e000w08jvdt5lq313	Samarreta de running de maniga...	samarreta de running de maniga...	ca	39	\N	2026-12-19 20:44:04.934	f	{}
-cmxv1k1z3000008l3dn7r9r07	Sota la Figuera	sota la figuera	ca	6	\N	2026-12-19 23:21:33.951	f	{}
-cmxvjzico000408jr727kqz1o	moringa	moringa	ca	6	\N	2026-12-20 07:57:28.104	f	{}
-cmxvjzkun000508jrsbw9230w	Cafè Brasil Catuai Tairongo	cafe brasil catuai tairongo	ca	1	\N	2026-12-20 07:57:31.343	f	{}
-cmxvjzoc4000008lbe1zxfkmr	Limoncello	limoncello	ca	1	\N	2026-12-20 07:57:35.86	f	{}
-cmxvjzqlj000108lbt4sq9v23	Samarreta running Santa's Club Tuga Wear	samarreta running santa's club tuga wear	ca	2	\N	2026-12-20 07:57:38.791	f	{}
-cmxvjzsqh000208lb6ezo4530	Suport per al mòbil personalitzable Salut i Força	suport per al mobil personalitzable salut i forca	ca	1	\N	2026-12-20 07:57:41.561	f	{}
-cmxvk0317000708jr4m1nmp34	Bossa tote negra de cotó, disseny...	bossa tote negra de coto, disseny...	ca	6	\N	2026-12-20 07:57:54.907	f	{}
-cmxvk04a8000808jrga4l75li	Sabó sòlid de Romaní	sabo solid de romani	ca	2	\N	2026-12-20 07:57:56.528	f	{}
-cmxvk0b08000408lbq7fztoem	Oli de moringa facial i corporal Ksumai 53 100 ml	oli de moringa facial i corporal ksumai 53 100 ml	ca	2	\N	2026-12-20 07:58:05.24	f	{}
-cmxvox7rl000108l2e6ulrxys	Marcs	marcs	ca	294	\N	2026-12-20 10:15:39.153	f	{}
-cmxvoxl3o000007l9j86xtmd4	Quadres	quadres	ca	29	\N	2026-12-20 10:15:56.436	f	{}
-cmxvt2r5s000108l1lcjidu28	Mel	mel	ca	84	\N	2026-12-20 12:11:56.032	f	{}
 cmxvt3wbd000408l13xcy2bq2	Sant pere de vilamajor	sant pere de vilamajor	ca	0	\N	2026-12-20 12:12:49.369	f	{}
 cmxvt3xep000508l1525v5009	Sant pere de vilamajor	sant pere de vilamajor	ca	0	\N	2026-12-20 12:12:50.785	f	{}
-cmxvtlgg5000008l3owg7609x	Mel de romani	mel de romani	ca	9	\N	2026-12-20 12:26:28.614	f	{}
-cmxw9fuki000007jqarsir4ay	Posos	posos	es	84	\N	2026-12-20 19:50:00.834	f	{}
-cmxwiqzqm000008jtpns4y3iz	sabó sòlid	sabo solid	ca	16	\N	2026-12-21 00:10:37.294	f	{}
 cmxwiygws000208jn0trji089	ksunami	ksunami	ca	0	\N	2026-12-21 00:16:26.141	f	{}
 cmxwiyn6m000308jng6i3rmxe	ksunami	ksunami	ca	0	\N	2026-12-21 00:16:34.27	f	{}
-cmxjc12a2000t08l26i85i171	bombons	bombons	ca	5	\N	2026-12-11 18:41:29.546	f	{}
 cmxjc15ia001008l2zamrums5	titella	titella	ca	0	\N	2026-12-11 18:41:33.73	f	{}
-cmxjc15xx001108l2q91addsr	peluix	peluix	ca	62	\N	2026-12-11 18:41:34.293	f	{}
 cmxjc16cz001208l24q0pqvc1	melmelada	melmelada	ca	0	\N	2026-12-11 18:41:34.835	f	{}
-cmxjc176r001408l25nozv01l	vi dolç	vi dolc	ca	1	\N	2026-12-11 18:41:35.907	f	{}
 cmxjcdx2g001808l2go0p0c2z	tecneplas	tecneplas	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-12-11 18:51:29.32	f	{}
-cmxjdj25d000008l5hwx2nuz5	kuru kuru	kuru kuru	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-12-11 19:23:28.801	f	{}
-cmxkuitqs000g08ia1icrhofs	Àcre	acre	ca	49	\N	2026-12-12 20:06:57.556	f	{}
-cmxly1hsq000008jx3trqyy4u	Vi negre	vi negre	ca	9	\N	2026-12-13 14:33:13.562	f	{}
-cmxmxsqij000608l5660g0xhj	CE7141	ce7141	es	12	\N	2026-12-14 07:14:11.131	f	{}
-cmxncanhe000208jmrbhc2r85	Sink bathroom	sink bathroom	ca	21	\N	2026-12-14 14:00:01.635	f	{}
-cmxno8c03000107l0mepmmwps	magi	magi	ca	24	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 19:34:08.835	f	{}
-cmxnph0ya000808l8loi1bzqx	Dosificador	dosificador	es	36	\N	2026-12-14 20:08:54.034	f	{}
-cmxnph8vd000a08l8lckcp4ip	Dosificador	dosificador	es	36	\N	2026-12-14 20:09:04.297	f	{}
-cmxnq84q9000208l5cxl111mi	magi	magi	ca	173	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 20:29:58.641	f	{}
-cmxnqf7zs000108juv8iq2cya	magi	magi	ca	173	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 20:35:29.464	f	{}
 cmxoj2pod000208l9qxjjmvek	Gambes	gambes	ca	0	\N	2026-12-15 09:57:34.717	f	{}
-cmxqcr0j9000007jncaptqhjt	Joies	joies	ca	81	\N	2026-12-16 16:36:03.574	f	{}
-cmxqmwrl1000708l0q8b7l9to	Carne	carne	es	72	\N	2026-12-16 21:20:28.069	f	{}
-cmxqnxfar000108lelzzmi8x2	cartera	cartera	ca	26	\N	2026-12-16 21:48:58.419	f	{}
-cmxr6xqar000008lejlluc9yj	joies	joies	ca	81	\N	2026-12-17 06:41:05.379	f	{}
-cmxr6yte8000008jq13cy0w4t	roba esport	roba esport	ca	3	\N	2026-12-17 06:41:56.048	f	{}
 cmxr72jlg000208leu4293exf	cecotec cefelizzia	cecotec cefelizzia	en	0	\N	2026-12-17 06:44:49.972	f	{}
 cmxr72ln7000308lewfpl78qu	cecotec cefelizzia	cecotec cefelizzia	en	0	\N	2026-12-17 06:44:52.627	f	{}
-cmxrvg58k000107k1qnezeehl	mitjons	mitjons	ca	62	cmpu7a2oe0000l8t232dsj2jq	2026-12-17 18:07:15.332	f	{}
-cmxsy6f3l000208kw0nqqy4n4	menjar	menjar	ca	57	\N	2026-12-18 12:11:26.577	f	{}
-cmxu8bn7q000908l34ecxu4wx	Moneder	moneder	ca	56	\N	2026-12-19 09:43:12.71	f	{}
-cmxu8bwn9000a08l33w7v1mp2	Moneder	moneder	ca	56	\N	2026-12-19 09:43:24.933	f	{}
-cmxu8s0yl000007lk1l3c7wb4	Cafè	cafe	ca	1758	\N	2026-12-19 09:55:57.021	f	{}
-cmxujwuqa000308ic4vxebv3u	wax melt	wax melt	ca	78	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:07:38.002	f	{}
-cmxujxv9d000008l7megvha61	ksumai 53	ksumai 53	ca	4	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:08:25.345	f	{}
-cmxujzgm3000108l7um4ju48v	tairongo	tairongo	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:09:39.675	f	{}
-cmxujzs0x000508ic2cv8musn	llimonet	llimonet	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:09:54.465	f	{}
-cmxuk0cbf000208l7wl8ksb2e	tierra y tinta	tierra y tinta	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:10:20.763	f	{}
-cmxulne8h000008jt8ptjakos	tierra y tinta	tierra y tinta	ca	99	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:56:15.953	f	{}
-cmxulob81000208jtcm9hvjtm	atril	atril	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:56:58.705	f	{}
-cmxulowmj000908kxuogg1q86	atril	atril	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:57:26.443	f	{}
-cmxultej2000a08kx38m9u8x9	Sabó sòlid de Romaní	sabo solid de romani	ca	2	\N	2026-12-19 16:00:56.27	f	{}
-cmxultkxn000b08kxaelqw6r9	Agenda de 3 anys 2027-2029 en català, TresVoltes	agenda de 3 anys 2027-2029 en catala, tresvoltes	ca	1	\N	2026-12-19 16:01:04.571	f	{}
-cmxultqok000608jtrmw4we8i	Espelma aromàtica de Nadal Conte de Nadal	espelma aromatica de nadal conte de nadal	ca	2	\N	2026-12-19 16:01:12.02	f	{}
-cmxultslv000708jtwzhnq8h2	Wax melt Sota la Figuera	wax melt sota la figuera	ca	4	\N	2026-12-19 16:01:14.515	f	{}
-cmxultuo1000d08kx06eutoyd	Espelma aromàtica El Jardinet de l'Àvia	espelma aromatica el jardinet de l'avia	ca	4	\N	2026-12-19 16:01:17.185	f	{}
-cmxultyi3000f08kxpp89xp1e	Oli de moringa facial i corporal Ksumai 53, aroma cítric i vainilla (100 ml)	oli de moringa facial i corporal ksumai 53, aroma citric i vainilla (100 ml)	ca	4	\N	2026-12-19 16:01:22.155	f	{}
-cmxulu0jm000008law1m8itss	Oli de moringa facial i corporal Ksumai 53, aroma cítric i vainilla (30 ml)	oli de moringa facial i corporal ksumai 53, aroma citric i vainilla (30 ml)	ca	4	\N	2026-12-19 16:01:24.802	f	{}
-cmxulu2u5000108laqgnpfdoo	Cafè Brasil Catuai - Dolç i xocolatat	cafe brasil catuai - dolc i xocolatat	ca	1	\N	2026-12-19 16:01:27.774	f	{}
-cmxulu4qu000208lavv6vxcjf	Llimoncello artesanal de Tossa de Mar 70 cl, El Llimonet de Can Planet	llimoncello artesanal de tossa de mar 70 cl, el llimonet de can planet	ca	1	\N	2026-12-19 16:01:30.246	f	{}
-cmxulunmt000508la1yl4jsio	Sabó sòlid de Romaní	sabo solid de romani	ca	2	\N	2026-12-19 16:01:54.725	f	{}
-cmxulurvj000708la5tfarcof	Sabó sòlid de Lavanda	sabo solid de lavanda	ca	5	\N	2026-12-19 16:02:00.223	f	{}
-cmxuluy8z000008jnmjf2fhqi	Xampú vibracional verd	xampu vibracional verd	ca	1	\N	2026-12-19 16:02:08.483	f	{}
-cmxulvkam000b08lacte55l5d	Suport per al mòbil personalitzable, atril negre amb làmines blaves i daurades	suport per al mobil personalitzable, atril negre amb lamines blaves i daurades	ca	1	\N	2026-12-19 16:02:37.054	f	{}
-cmxupkhsk000308jpjcw5qx36	Brazo café	brazo cafe	es	1	\N	2026-12-19 17:45:59.06	f	{}
-cmxuvdyh8000l07lcw6o1oh3a	Sabo Dido	sabo dido	ca	5	\N	2026-12-19 20:28:51.788	f	{}
-cmxuvfw8s000q07lcq2pcci2t	Agenda 2027-2029	agenda 2027-2029	ca	1	\N	2026-12-19 20:30:22.204	f	{}
-cmxuvljfi000z07lcllwjoxce	Espelma aromatica de nadal	espelma aromatica de nadal	ca	14	\N	2026-12-19 20:34:45.534	f	{}
-cmxuvm6n7001007lci9imgozi	Espelma aromatica del jardinet	espelma aromatica del jardinet	ca	4	\N	2026-12-19 20:35:15.619	f	{}
 cmxuvnp39001207lcpiuw72me	Max melt	max melt	ca	0	\N	2026-12-19 20:36:26.181	f	{}
-cmxuvu5ea000m08jvvdc5xt8q	Cafe brasil	cafe brasil	ca	3	\N	2026-12-19 20:41:27.25	f	{}
 cmxuvvgcd000o08jvr70wlcdo	Lomoncelko de tossa	lomoncelko de tossa	ca	0	\N	2026-12-19 20:42:28.093	f	{}
 cmxuvyj9o000x08jvdjfksej2	Supoet per al movil	supoet per al movil	ca	0	\N	2026-12-19 20:44:51.852	f	{}
-cmxuvyyea000y08jv4ayopf48	Suport per al mobil personalitzable, at...	suport per al mobil personalitzable, at...	ca	1	\N	2026-12-19 20:45:11.458	f	{}
-cmxvjzwow000808jnrr68dte8	Bossa tote	bossa tote	ca	77	\N	2026-12-20 07:57:46.688	f	{}
-cmxvjzyqc000308lbz95qvs9t	Salut i Força	salut i forca	ca	2	\N	2026-12-20 07:57:49.332	f	{}
-cmxvk0grb000508lbku0zb5r6	Llimoncello artesanal de Tossa de Mar	llimoncello artesanal de tossa de mar	ca	1	\N	2026-12-20 07:58:12.695	f	{}
-cmxvpnsis000008l2hmzrjqhn	H10 plus	h10 plus	en	2	\N	2026-12-20 10:36:19.108	f	{}
-cmxvvz17l000008jjpa9tr643	pedraforca	pedraforca	ca	2	\N	2026-12-20 13:33:01.281	f	{}
-cmxw9fwb3000107jq48lhncge	Posos	posos	es	84	\N	2026-12-20 19:50:03.087	f	{}
-cmxwirn26000108jt4t0kl2uc	agenda	agenda	ca	2	\N	2026-12-21 00:11:07.518	f	{}
-cmxwiwagi000108jobhhc9ll2	wax melt sota	wax melt sota	ca	6	\N	2026-12-21 00:14:44.466	f	{}
-cmxwj0zit000908jn4qlgjnui	llimoncello	llimoncello	ca	1	\N	2026-12-21 00:18:23.573	f	{}
-cmxwj3dzp000c08jne7omt43y	suport per al móbil	suport per al mobil	ca	1	\N	2026-12-21 00:20:15.637	f	{}
-cmxwj67e3000708jt75r7fdht	salut i força	salut i forca	ca	2	\N	2026-12-21 00:22:27.051	f	{}
-cmxjc17my001508l2h704ejgf	figues	figues	ca	16	\N	2026-12-11 18:41:36.49	f	{}
 cmxjc182a001608l20sohisbh	neula	neula	ca	0	\N	2026-12-11 18:41:37.042	f	{}
-cmxjc18h2001708l2los3pllx	galeta	galeta	ca	1	\N	2026-12-11 18:41:37.574	f	{}
 cmxjfpoo6000008jsnn51pg69	Comida para roedores	comida para roedores	es	0	\N	2026-12-11 20:24:37.158	f	{}
 cmxjfpsv2000108js074ensyb	Comida para roedores	comida para roedores	es	0	\N	2026-12-11 20:24:42.59	f	{}
 cmxjfq8qq000208js8wpzzx8k	menjar Per rusegadors	menjar per rusegadors	es	0	\N	2026-12-11 20:25:03.17	f	{}
-cmxjfqmz1000008l3mm70s0tn	Roba dona	roba dona	es	4	\N	2026-12-11 20:25:21.613	f	{}
-cmxjfrnnn000308js2g7khb6s	Mikados	mikados	es	1	\N	2026-12-11 20:26:09.155	f	{}
-cmxjh7qcm000408jsx46nvuwj	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:06:38.758	f	{}
-cmxjh8fyd000508jsr7ulk0w2	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:07:11.941	f	{}
-cmxjh8obz000008lcdntq06nh	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:07:22.8	f	{}
-cmxjh972k000108lcbklh1kxq	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:07:47.084	f	{}
-cmxjh9e2r000208lcdawbnrdn	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:07:56.163	f	{}
-cmxjh9ki1000108l3xj91q17a	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:08:04.489	f	{}
 cmxjiid2u000007lbxkbj0g01	Centre de fisio	centre de fisio	ca	0	\N	2026-12-11 21:42:54.39	f	{}
 cmxk23ex3000007jzn8tq30i1	Argolla	argolla	ca	0	\N	2026-12-12 06:51:09.255	f	{}
-cmxk23mjj000107jzaacsnq9s	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:19.135	f	{}
-cmxk23u9p000207jz8jy3yw3c	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:29.149	f	{}
-cmxk240hr000307jziscvgkrf	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:37.215	f	{}
-cmxk245zn000407jzpfkss1g1	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:44.339	f	{}
-cmxk24cth000507jz8b8lsod4	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:53.189	f	{}
-cmxk24yp2000608l6wheeq6tc	Tovallo	tovallo	ca	77	\N	2026-12-12 06:52:21.542	f	{}
-cmxk5sukr000008l7t8n93svc	Llenya	llenya	ca	3	\N	2026-12-12 08:34:54.795	f	{}
-cmxkca8bo000008l5tdxb8rbk	cafe	cafe	ca	1758	\N	2026-12-12 11:36:23.46	f	{}
-cmxkfnaj1000007jwt0jjfevy	cafes sole	cafes sole	ca	26	cmpu7a2oe0000l8t232dsj2jq	2026-12-12 13:10:31.693	f	{}
 cmxklojd4000007jlo6oshpnd	slipons	slipons	en	0	\N	2026-12-12 15:59:27.496	f	{}
 cmxklomp3000008jrpd9c8ie4	pantuflas	pantuflas	en	0	\N	2026-12-12 15:59:31.815	f	{}
-cmxklopxw000108jrpe5y7yl1	zapatillas	zapatillas	en	3	\N	2026-12-12 15:59:36.02	f	{}
-cmxkpfd2i000007ifcdrepk8d	Nadal	nadal	ca	43	\N	2026-12-12 17:44:17.898	f	{}
-cmxkpgfm6000107ifpopbdfmc	Nadal	nadal	ca	43	\N	2026-12-12 17:45:07.854	f	{}
-cmxkpj4d7000008l379s6sbup	Lots	lots	ca	55	\N	2026-12-12 17:47:13.243	f	{}
 cmxkt37qw000008jhlgk0ykxx	Ratafies	ratafies	ca	0	\N	2026-12-12 19:26:49.593	f	{}
 cmxkt3eq0000008ia5y6nhraz	Ratafia	ratafia	ca	0	\N	2026-12-12 19:26:58.632	f	{}
 cmxkt3u4k000108ia2rf69ybz	Ratafia	ratafia	ca	0	\N	2026-12-12 19:27:18.596	f	{}
@@ -33642,104 +31828,35 @@ cmxkt4noj000608ia1euu4km4	Ratafia	ratafia	ca	0	\N	2026-12-12 19:27:56.9	f	{}
 cmxkt4y9h000708ia1hn09ane	Ratafia	ratafia	ca	0	\N	2026-12-12 19:28:10.613	f	{}
 cmxkt51cx000808iayviejio6	Ratafia	ratafia	ca	0	\N	2026-12-12 19:28:14.625	f	{}
 cmxkt53bb000908iagev259mc	Ratafia	ratafia	ca	0	\N	2026-12-12 19:28:17.159	f	{}
-cmxlnmdzr000008l9l6jhu7h9	Cervesa	cervesa	ca	29	\N	2026-12-13 09:41:32.631	f	{}
-cmxlnng41000108l9vy0rm0p2	Cervesa sense alcohol amb llimona natural	cervesa sense alcohol amb llimona natural	ca	1	\N	2026-12-13 09:42:22.033	f	{}
-cmxm4kiad000007jjdqanvu2p	Especias	especias	es	151	\N	2026-12-13 17:35:58.357	f	{}
-cmxmy74rq000608l9p1s7s9m5	Verdures	verdures	ca	10	\N	2026-12-14 07:25:22.79	f	{}
-cmxncazq4000008lfxnegumm6	Sink bathroom 48”	sink bathroom 48”	ca	21	\N	2026-12-14 14:00:17.5	f	{}
-cmxnpdnav000608l8s6h8ojq7	Motor molinillo	motor molinillo	es	23	\N	2026-12-14 20:06:16.375	f	{}
-cmxnpgs58000708l8l99m1o9u	Dosificador	dosificador	es	36	\N	2026-12-14 20:08:42.62	f	{}
-cmxnph8g3000908l8q52svg3f	Dosificador	dosificador	es	36	\N	2026-12-14 20:09:03.747	f	{}
-cmxnpha88000b08l8a2mhzwsv	Motor molinillo	motor molinillo	es	23	\N	2026-12-14 20:09:06.056	f	{}
-cmxoj319c000107jt5p1ovrry	Cinturon	cinturon	ca	8	\N	2026-12-15 09:57:49.728	f	{}
 cmxqfa09m000008lbjus0jwl1	Giura	giura	ca	0	\N	2026-12-16 17:46:48.922	f	{}
-cmxqnx0j8000008lepmu1ykv5	cartera	cartera	ca	26	\N	2026-12-16 21:48:39.285	f	{}
 cmxr72cwt000108le1zohwvge	Ese cecotec cefelizzia	ese cecotec cefelizzia	en	0	\N	2026-12-17 06:44:41.309	f	{}
-cmxs3h76z000007jqquoedfnb	Ascaso dream gasket	ascaso dream gasket	en	3	\N	2026-12-17 21:52:01.452	f	{}
-cmxsy6qsd000008l9qdu0nd71	decoració	decoracio	ca	210	\N	2026-12-18 12:11:41.726	f	{}
-cmxucu20g000008jmu8b8rn1t	recambios ascaso arc	recambios ascaso arc	es	25	\N	2026-12-19 11:49:30.16	f	{}
-cmxud4thq000008jpwom7ccau	grupo ascaso arc	grupo ascaso arc	es	6	\N	2026-12-19 11:57:52.334	f	{}
-cmxujx6zx000408icqv8wja3x	jardinet	jardinet	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:07:53.901	f	{}
-cmxujxi4h000008jp7h7u4yja	esprai textil	esprai textil	ca	8	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:08:08.321	f	{}
-cmxut0nqo000008l6nj80r6e5	Sabó sòlid	sabo solid	es	16	\N	2026-12-19 19:22:32.112	f	{}
-cmxut1rkz000208l6zw9ipub3	Agenda tres	agenda tres	es	1	\N	2026-12-19 19:23:23.747	f	{}
-cmxut66sh000a08l6ocwjj93k	Oli moringa facial	oli moringa facial	es	4	\N	2026-12-19 19:26:50.081	f	{}
-cmxut8a9b000207lbz1adcnmt	Tuga weat	tuga weat	es	27	\N	2026-12-19 19:28:27.887	f	{}
 cmxut8cah000307lbcwbmhfet	Tuga weae	tuga weae	es	0	\N	2026-12-19 19:28:30.521	f	{}
-cmxut8d80000407lblp45ul98	Tuga wear	tuga wear	es	82	\N	2026-12-19 19:28:31.728	f	{}
-cmxut8jho000208jwrvrc7u2g	Tuga wear	tuga wear	es	82	\N	2026-12-19 19:28:39.852	f	{}
-cmxuvo8la001307lc1vu2m57w	Wax  melt	wax melt	ca	78	\N	2026-12-19 20:36:51.454	f	{}
 cmxuvpz1o000g08jvy015d5n3	Sprayr texril koharu	sprayr texril koharu	ca	0	\N	2026-12-19 20:38:12.396	f	{}
 cmxuvqcue000h08jvpxwnqj1l	Sprayr textil koharu	sprayr textil koharu	ca	0	\N	2026-12-19 20:38:30.278	f	{}
 cmxuvrx9v000k08jv4bbk9qdv	Oli de moringa facil	oli de moringa facil	ca	0	\N	2026-12-19 20:39:43.411	f	{}
-cmxuvs6xk000l08jv1va5dk0t	Oli de moringa	oli de moringa	ca	4	\N	2026-12-19 20:39:55.928	f	{}
 cmxuvv6mx000n08jvqfvwkhfy	Lomoncelko	lomoncelko	ca	0	\N	2026-12-19 20:42:15.513	f	{}
-cmxuvw6w7000q08jvol4lcrbe	Llimoncello	llimoncello	ca	1	\N	2026-12-19 20:43:02.503	f	{}
 cmxuvwu7f000r08jvd7uyrahr	Samarret de runing	samarret de runing	ca	0	\N	2026-12-19 20:43:32.715	f	{}
 cmxuvx0ml000t08jvdz2cmqdo	Samarreta de runing	samarreta de runing	ca	0	\N	2026-12-19 20:43:41.037	f	{}
 cmxuvx1yc000u08jvfdgpqy1t	Samarreta de runing	samarreta de runing	ca	0	\N	2026-12-19 20:43:42.756	f	{}
-cmxuvzpas000z08jvvc21rduc	Bossa tote negra de cotó, disseny...	bossa tote negra de coto, disseny...	ca	6	\N	2026-12-19 20:45:46.324	f	{}
-cmxvlbtke000b08jn2t84vucs	Dido jabón sólido	dido jabon solido	ca	5	\N	2026-12-20 08:35:02.126	f	{}
 cmxvlcmbs000c08jn604feo6r	Tres voltes	tres voltes	ca	0	\N	2026-12-20 08:35:39.4	f	{}
 cmxvlhsw7000p08jnhequ1rtp	El llimonet de ca	el llimonet de ca	ca	0	\N	2026-12-20 08:39:41.191	f	{}
-cmxx8yq2c000008kzpe8scl1i	llimona	llimona	es	36	\N	2026-12-21 12:24:28.02	f	{}
-cmxx8yrdq000108kzskcaud4h	llimona	llimona	es	36	\N	2026-12-21 12:24:29.726	f	{}
-cmxx97463000108lcuhuczhud	sabons solids	sabons solids	es	16	\N	2026-12-21 12:30:59.547	f	{}
-cmxx97t8h000208lcw877dxnx	agenda	agenda	es	2	\N	2026-12-21 12:31:32.033	f	{}
-cmxx984nb000308lccyjmxmod	gel	gel	es	58	\N	2026-12-21 12:31:46.823	f	{}
 cmxx98bvc000408lcdr18bzno	cahmpu	cahmpu	es	0	\N	2026-12-21 12:31:56.184	f	{}
-cmxx98ekm000508lc3optrler	champu	champu	es	13	\N	2026-12-21 12:31:59.686	f	{}
-cmxx991yf000608lchit4a7qc	espelma	espelma	es	186	\N	2026-12-21 12:32:29.991	f	{}
-cmxx99otl000008kxx6l5vau4	espelma aromatica de nadal	espelma aromatica de nadal	es	14	\N	2026-12-21 12:32:59.626	f	{}
-cmxx9a0lo000708lcr6dd5p6f	espelma aromatica	espelma aromatica	ca	109	\N	2026-12-21 12:33:14.892	f	{}
-cmxx9a2c8000808lcwqiju8dl	espelma aromatica nadal	espelma aromatica nadal	ca	14	\N	2026-12-21 12:33:17.144	f	{}
-cmxx9a6y4000908lcifjpbxl9	espelma aromatica nadal conte de	espelma aromatica nadal conte de	ca	2	\N	2026-12-21 12:33:23.116	f	{}
-cmxx9amd1000a08lcqvsnmxvx	wax melt sota	wax melt sota	ca	6	\N	2026-12-21 12:33:43.093	f	{}
 cmxx9b11o000b08lcp8endhtk	espelma jardinet de lavia	espelma jardinet de lavia	ca	0	\N	2026-12-21 12:34:02.124	f	{}
-cmxx9b34g000c08lcukegzwa8	espelma jardinet de	espelma jardinet de	ca	4	\N	2026-12-21 12:34:04.816	f	{}
 cmxx9d5bc000108kxsx8w7149	esprasi textil	esprasi textil	ca	0	\N	2026-12-21 12:35:40.968	f	{}
-cmxx9d91h000208kxh573iu0z	esprai textil	esprai textil	ca	8	\N	2026-12-21 12:35:45.797	f	{}
 cmxx9ddm4000308kxezk0yllf	esprai textilkoharu	esprai textilkoharu	ca	0	\N	2026-12-21 12:35:51.724	f	{}
-cmxx9dibx000408kxseukv9pu	esprai textil koha	esprai textil koha	ca	1	\N	2026-12-21 12:35:57.837	f	{}
 cmxx9dxhl000508kxmpvpy08f	oli facil i corporal	oli facil i corporal	ca	0	\N	2026-12-21 12:36:17.481	f	{}
-cmxx9e0cd000608kx3lydgy0l	oli facial i corporal	oli facial i corporal	ca	4	\N	2026-12-21 12:36:21.181	f	{}
-cmxx9fdfi000708kxyn5m7c84	cafe brasil	cafe brasil	ca	3	\N	2026-12-21 12:37:24.798	f	{}
-cmxx9g8m8000d08lcghsbfus4	llimonet	llimonet	ca	1	\N	2026-12-21 12:38:05.216	f	{}
 cmxx9goch000808kxk5no7c91	tugawear	tugawear	ca	0	\N	2026-12-21 12:38:25.601	f	{}
-cmxx9gqmd000908kx9k2t4u1l	tuga wear	tuga wear	ca	82	\N	2026-12-21 12:38:28.549	f	{}
 cmxx9h43t000e08lcmrorpmmu	samarreta esportiva de nadal	samarreta esportiva de nadal	ca	0	\N	2026-12-21 12:38:46.025	f	{}
 cmxx9h9ly000f08lc2v7l6v9c	samarreta de running esportiva de nadal	samarreta de running esportiva de nadal	ca	0	\N	2026-12-21 12:38:53.158	f	{}
-cmxx9hd5e000g08lcvjp7epiq	samarreta de running	samarreta de running	ca	43	\N	2026-12-21 12:38:57.746	f	{}
-cmxx9hhc5000h08lccx80lkaf	samarreta de running de maniga llarga	samarreta de running de maniga llarga	ca	18	\N	2026-12-21 12:39:03.173	f	{}
-cmxx9i43x000i08lc3khqkh0l	suport per a mobil	suport per a mobil	ca	1	\N	2026-12-21 12:39:32.685	f	{}
-cmxx9iep2000j08lcn5kylfcv	bossa tote negra	bossa tote negra	ca	8	\N	2026-12-21 12:39:46.406	f	{}
 cmxx9iujt000a08kxi0r1kjab	bossa tote negra de coto salut i força	bossa tote negra de coto salut i forca	ca	0	\N	2026-12-21 12:40:06.953	f	{}
 cmxx9ix1q000b08kxa1hpfsjw	bossa tote negra de coto salut i	bossa tote negra de coto salut i	ca	0	\N	2026-12-21 12:40:10.19	f	{}
-cmxx9izsk000c08kx8y4x1uzv	bossa tote negra de	bossa tote negra de	ca	8	\N	2026-12-21 12:40:13.748	f	{}
-cmxxnlw9e000007lb9l001mxe	Girona	girona	ca	30	\N	2026-12-21 19:14:23.762	f	{}
-cmxxnlzcd000107lbe3wwz7dc	Girona	girona	ca	30	\N	2026-12-21 19:14:27.758	f	{}
-cmxxovmlo000008l75k507sl5	Girona	girona	ca	30	\N	2026-12-21 19:49:57.42	f	{}
-cmxxr9jqr000008lbbucrzcek	Minimoka	minimoka	en	265	\N	2026-12-21 20:56:46.131	f	{}
-cmxxs8232000008iapjbswc6x	Fruita	fruita	ca	57	\N	2026-12-21 21:23:36.207	f	{}
-cmxxs84ja000108iayf88nr8z	Fruita	fruita	ca	57	\N	2026-12-21 21:23:39.382	f	{}
-cmxxulo0d000008l3azqfp8ri	Menjar	menjar	ca	57	\N	2026-12-21 22:30:10.381	f	{}
-cmxxulv3j000108l35up2uy9v	Menjar	menjar	ca	57	\N	2026-12-21 22:30:19.567	f	{}
 cmxxvxkkp000007jy7zqie9az	CM6866	cm6866	es	0	\N	2026-12-21 23:07:25.418	f	{}
-cmxy7sgxb000008lcaavjw2ij	Menjar	menjar	ca	57	\N	2026-12-22 04:39:22.799	f	{}
-cmxy7tel8000108lchb466wnw	Menjar	menjar	ca	57	\N	2026-12-22 04:40:06.428	f	{}
-cmxy7ucd3000208lcc663mu25	Menjar	menjar	ca	57	\N	2026-12-22 04:40:50.2	f	{}
 cmrejr9m4000004jmv5mxd6ku	comissions de venda	comissions de venda	ca	0	\N	2026-07-10 06:20:44.524	f	{}
 cmrejregv000104jm4xpw5u0x	comission	comission	ca	0	\N	2026-07-10 06:20:50.815	f	{}
 cmrejrht7000204jm0ajahg4l	comissions	comissions	ca	0	\N	2026-07-10 06:20:55.147	f	{}
-cmxygx41a000007l9eeoetqj0	Suport Fusta 20	suport fusta 20	ca	3	\N	2026-12-22 08:54:55.918	f	{}
 cmxyvpmoz000007kziqm5wotm	2.17Arquitectura	2.17arquitectura	ca	0	\N	2026-12-22 15:49:01.091	f	{}
-cmxz9ikg1000008ld0m6vgkpy	Restaurant	restaurant	ca	5	cmxz9dhdq000008jyj7mtnqhv	2026-12-22 22:15:26.209	f	{}
-cmxzq6jq7000008jp9w25kvcl	Bicicleta	bicicleta	ca	9	\N	2026-12-23 06:01:58.879	f	{}
-cmxzq7mir000108jp8z2wh984	Serraller	serraller	ca	12	\N	2026-12-23 06:02:49.155	f	{}
 cmxztcrqi000007le57r9sxrs	nike	nike	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-12-23 07:30:48.042	f	{}
 cmxzth6yw000607l23bsm2dnd	tres voltes	tres voltes	ca	0	cmpu7a2oe0000l8t232dsj2jq	2026-12-23 07:34:14.408	f	{}
-cmxzth9ch000707l2z5gc5z0k	tresvoltes	tresvoltes	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-23 07:34:17.489	f	{}
-cmxztiv7k000e07l2ol1kgyql	tres voltes	tres voltes	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-23 07:35:32.48	f	{}
 cmxzz5wc6000007l34qbcwkdr	rerportatge fotografíc	rerportatge fotografic	ca	0	\N	2026-12-23 10:13:25.11	f	{}
 cmxzz626o000107l32gudqsw9	rerportatge fotografíc	rerportatge fotografic	ca	0	\N	2026-12-23 10:13:32.688	f	{}
 cmxzz67wx000207l37ev8o7r9	rerportatge fotografíc	rerportatge fotografic	ca	0	\N	2026-12-23 10:13:40.113	f	{}
@@ -33747,17 +31864,10 @@ cmxzz691w000307l3ot78nzo0	rerportatge fotografíc	rerportatge fotografic	ca	0	\N
 cmxzz9rp4000007l8mij5g9e0	psicologia	psicologia	es	0	\N	2026-12-23 10:16:25.72	f	{}
 cmxzz9wb7000107l8c1b75wm0	psicoleg	psicoleg	es	0	\N	2026-12-23 10:16:31.699	f	{}
 cmxzz9zp2000008le76654br9	psicologia	psicologia	es	0	\N	2026-12-23 10:16:36.087	f	{}
-cmy034s9j000008jw3bzl03qn	Camises	camises	ca	96	\N	2026-12-23 12:04:31.64	f	{}
-cmy035h3e000008jnz3luh3yp	Camises	camises	ca	96	\N	2026-12-23 12:05:03.818	f	{}
 cmy0808rt000008kxt7j3l4v7	Castelldefels	castelldefels	ca	0	\N	2026-12-23 14:20:57.833	f	{}
 cmy080cha000108kxbrwjx9r1	Castelldefels	castelldefels	ca	0	\N	2026-12-23 14:21:02.638	f	{}
 cmy0c1g5z000008jviafe8qjf	Finques	finques	ca	0	\N	2026-12-23 16:13:52.537	f	{}
-cmy0jhue7000508jmg8e3wku6	Olis essencials	olis essencials	ca	41	\N	2026-12-23 19:42:34.783	f	{}
-cmy0k2khw000108jmqapp0e4t	Olis essencials	olis essencials	ca	41	\N	2026-12-23 19:58:41.732	f	{}
-cmy0nve0h000008jkk9oz4yb5	Mel	mel	ca	84	\N	2026-12-23 21:45:05.201	f	{}
-cmy0q1dys000008kx9ciyzrjj	Vi	vi	ca	54	\N	2026-12-23 22:45:44.308	f	{}
 cmy0rkcbr000008k19oyrkuih	Finques	finques	ca	0	\N	2026-12-23 23:28:28.263	f	{}
-cmy18i35x000008jzluykevg3	Olis essencials	olis essencials	ca	41	\N	2026-12-24 07:22:36.553	f	{}
 cmy18ka95000108jzsi60ohez	Vilanova I la Geltrú	vilanova i la geltru	ca	0	\N	2026-12-24 07:24:19.049	f	{}
 cmy18ksp9000208jzmghwftqn	La llacuna	la llacuna	ca	0	\N	2026-12-24 07:24:42.957	f	{}
 cmy18kvdk000308jz5do3gjk5	La llacuna	la llacuna	ca	0	\N	2026-12-24 07:24:46.424	f	{}
@@ -33766,68 +31876,15 @@ cmy18m0i5000608jzssjiqevf	La llacuna	la llacuna	ca	0	\N	2026-12-24 07:25:39.725	
 cmy19n4hl000008jkvzdn2h7j	Cuadros pirogravados	cuadros pirogravados	es	0	\N	2026-12-24 07:54:31.161	f	{}
 cmy19og4y000108jkq3bizfof	Oli ecencials	oli ecencials	es	0	\N	2026-12-24 07:55:32.914	f	{}
 cmy19oq16000007jz9q609ovb	Oli humificador	oli humificador	es	0	\N	2026-12-24 07:55:45.739	f	{}
-cmy19prhl000208jkug7im7b7	Nadal	nadal	es	70	\N	2026-12-24 07:56:34.281	f	{}
-cmy19vwyb000808jzglo1gn91	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:21.299	f	{}
-cmy19w0jw000a08jzbznqqmtb	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:25.964	f	{}
+cmy19prhl000208jkug7im7b7	Nadal	nadal	es	70	\N	2026-12-24 07:56:34.281	t	{cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmxre4lsy000308l8mmar4a1n,cmvf45woi000608i3j2edq9ve,cmxni3f7g000408l20lhy71dn,cmun1w1c8000304jyitxai684,cmww3xj6w000308jvj7qi0vdl,cmxkghiaa000707jsuzhyc54k,cmx1wbo25000308jn6keh9xza}
+cmy19vwyb000808jzglo1gn91	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:21.299	t	{cmtt5e5ni000504jpg4lzgr78,cmxhclu9h000308jngmxxlh8b,cmx33aqbf000408lbw4oufmim,cmsq9vcg3000504ii72boaqr9,cmww3xj6w000308jvj7qi0vdl,cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmx4wq6r2000308list5rabx5}
+cmy19w0jw000a08jzbznqqmtb	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:25.964	t	{cmtt5e5ni000504jpg4lzgr78,cmxhclu9h000308jngmxxlh8b,cmx33aqbf000408lbw4oufmim,cmsq9vcg3000504ii72boaqr9,cmww3xj6w000308jvj7qi0vdl,cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmx4wq6r2000308list5rabx5}
 cmy19oti2000107jzdbew5lus	Oli humificador	oli humificador	es	0	\N	2026-12-24 07:55:50.234	f	{}
 cmy19oxk0000207jzae2qhxpd	Oli humificador	oli humificador	es	0	\N	2026-12-24 07:55:55.488	f	{}
-cmy19p3r2000307jz4e2vtzp8	Oli	oli	es	91	\N	2026-12-24 07:56:03.518	f	{}
-cmy19vmud000708jz6idbcy0c	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:08.197	f	{}
-cmy19vxtt000908jzb22a4jv4	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:22.433	f	{}
 cmy1dkyqq000008jj98glges9	ARQUITECTURA	arquitectura	ca	0	\N	2026-12-24 09:44:48.866	f	{}
-cmy1fqxtj000007kuvwp1wiig	Piles	piles	ca	5	\N	2026-12-24 10:45:26.84	f	{}
 cmy1mmdh7000008jsvyws7zpk	Tomacas	tomacas	ca	0	\N	2026-12-24 13:57:51.163	f	{}
-cmy1mml25000108js1f6p4ej0	Tomates	tomates	ca	30	\N	2026-12-24 13:58:00.989	f	{}
-cmy2wmjhi000008ile4yeuisp	Cafè	cafe	ca	1768	\N	2026-12-25 11:25:41.287	f	{}
-cmy2wn17p000008kzrfqwbjiy	Cafè	cafe	ca	1768	\N	2026-12-25 11:26:04.261	f	{}
-cmy2wnnax000108kznplgu6dl	Cafè	cafe	ca	1768	\N	2026-12-25 11:26:32.889	f	{}
-cmy2wnnt3000108ilvpi5s70m	Cafè	cafe	ca	1768	\N	2026-12-25 11:26:33.543	f	{}
-cmy2wyegz000208kz72l4ewe4	GRUPO CECOTEC POWER ESPRESSO 20 BARISTA AROMAX	grupo cecotec power espresso 20 barista aromax	es	2	\N	2026-12-25 11:34:54.659	f	{}
 cmy368iuu000008l0ktp1ma97	Reybar blanc	reybar blanc	ca	0	\N	2026-12-25 15:54:43.446	f	{}
-cmy368pt1000108l0e4u5jvw3	Xocolata blanca	xocolata blanca	ca	1	\N	2026-12-25 15:54:52.454	f	{}
-cmy368ym6000208l0807sei36	Xocolata a la tassa	xocolata a la tassa	ca	7	\N	2026-12-25 15:55:03.87	f	{}
-cmy37q77w000008l3fxeue3sx	portafiltro Cecotec Barista Aromax	portafiltro cecotec barista aromax	es	4	\N	2026-12-25 16:36:27.789	f	{}
-cmy38nwhg000108l36w7lb6p5	Briel ES	briel es	en	56	\N	2026-12-25 17:02:40.18	f	{}
-cmy38pwhs000208l3vfa7kcjk	Briel ES	briel es	en	56	\N	2026-12-25 17:04:13.504	f	{}
-cmy38swip000008jq9lhgksx8	Briel ES	briel es	en	56	\N	2026-12-25 17:06:33.505	f	{}
-cmy3ayd7x000008letemdxeis	Portafiltro cafetera Solac taste slim	portafiltro cafetera solac taste slim	ca	8	\N	2026-12-25 18:06:47.661	f	{}
 cmy3ayveq000108levbaylyxr	Portafiltro cafetera Solac taste slim no presurizado	portafiltro cafetera solac taste slim no presurizado	ca	0	\N	2026-12-25 18:07:11.234	f	{}
-cmy3j8c4p000007jp4irzqs3q	Minimoka	minimoka	es	265	\N	2026-12-25 21:58:29.737	f	{}
-cmy3j94l0000107jp1l902acz	Minimoka	minimoka	es	265	\N	2026-12-25 21:59:06.612	f	{}
-cmy3j9ao0000207jpdapma9pg	Minimoka	minimoka	es	265	\N	2026-12-25 21:59:14.496	f	{}
-cmy3j9hk4000307jpsqit6nc5	Minimoka	minimoka	es	265	\N	2026-12-25 21:59:23.428	f	{}
-cmy3j9pa8000407jp33tf6m9y	Minimoka	minimoka	es	265	\N	2026-12-25 21:59:33.44	f	{}
-cmy3j9ypz000507jpcriyq8y9	Minimoka	minimoka	es	265	\N	2026-12-25 21:59:45.671	f	{}
-cmy44h903000008l29h0mgaui	sabó sòlid Dido	sabo solid dido	ca	5	\N	2026-12-26 07:53:17.523	f	{}
-cmy44hji5000008jk8ggur5xz	agenda 3 anys 2027-2029	agenda 3 anys 2027-2029	ca	1	\N	2026-12-26 07:53:31.134	f	{}
-cmy44hl9g000108jk29f2h8bn	vibracional	vibracional	ca	27	\N	2026-12-26 07:53:33.412	f	{}
-cmy44hn50000208jk6axbvy4r	talabot	talabot	ca	70	\N	2026-12-26 07:53:35.844	f	{}
-cmy44ho2q000308jk30f97g4z	catuai	catuai	ca	1	\N	2026-12-26 07:53:37.058	f	{}
-cmy44hpsz000408jk58ew9yhc	llimoncello tossa	llimoncello tossa	ca	1	\N	2026-12-26 07:53:39.299	f	{}
-cmy44hrnq000008l8mj9b609g	santa run club	santa run club	ca	2	\N	2026-12-26 07:53:41.702	f	{}
-cmy44hth4000108l8f7xsofaa	suport mòbil personalitzable	suport mobil personalitzable	ca	1	\N	2026-12-26 07:53:44.056	f	{}
-cmy44iq39000208l8snn30797	conte de nadal	conte de nadal	ca	13	\N	2026-12-26 07:54:26.325	f	{}
-cmy44iqpl000308l8h9ex7gea	jardinet	jardinet	ca	5	\N	2026-12-26 07:54:27.129	f	{}
-cmy44iqw4000408l8r7wwbbos	koharu	koharu	ca	1	\N	2026-12-26 07:54:27.364	f	{}
-cmy44is5j000508l82jcqqg1d	ksumai	ksumai	ca	9	\N	2026-12-26 07:54:28.999	f	{}
-cmy44is8k000508jkja897df5	bossa tote negra	bossa tote negra	ca	8	\N	2026-12-26 07:54:29.108	f	{}
-cmy44j8cc000108l26hg1s8eu	ksumai	ksumai	ca	9	\N	2026-12-26 07:54:49.98	f	{}
-cmy44j98n000208l23yezynqa	bossa tote negra	bossa tote negra	ca	8	\N	2026-12-26 07:54:51.143	f	{}
-cmy44ja0b000608jkg21vnn8b	conte de nadal espelma	conte de nadal espelma	ca	2	\N	2026-12-26 07:54:52.139	f	{}
-cmy44jak9000708jklostfn89	jardinet	jardinet	ca	5	\N	2026-12-26 07:54:52.857	f	{}
-cmy4dbafc000008l5mmscdwxn	Breville	breville	es	55	\N	2026-12-26 12:00:35.976	f	{}
-cmy4dbeui000108l5iuvz4e4a	Breville	breville	es	55	\N	2026-12-26 12:00:41.706	f	{}
-cmy4dcge2000008jstvo923vj	Breville vcf125	breville vcf125	es	5	\N	2026-12-26 12:01:30.362	f	{}
-cmy4oxzwm000008k7reuuw8lz	Fuer	fuer	ca	157	\N	2026-12-26 17:26:11.206	f	{}
-cmy4oyhke000108k79s071hy2	Fuet	fuet	ca	1	\N	2026-12-26 17:26:34.094	f	{}
-cmy4oyhpf000008jvl29csne0	Fuet	fuet	ca	1	\N	2026-12-26 17:26:34.275	f	{}
-cmy4oyhqf000208k7ac7fo1ph	Fuet	fuet	ca	1	\N	2026-12-26 17:26:34.311	f	{}
-cmy4oyil5000008k1cdu2s5jr	Fuet	fuet	ca	1	\N	2026-12-26 17:26:35.417	f	{}
-cmy4oyitu000007js2b4ftn65	Fuet	fuet	ca	1	\N	2026-12-26 17:26:35.73	f	{}
-cmy4ozbia000108jvkd62bncr	Verdures	verdures	ca	21	\N	2026-12-26 17:27:12.898	f	{}
-cmy4oze0d000208jvwigc7g6r	Verdures	verdures	ca	21	\N	2026-12-26 17:27:16.141	f	{}
-cmy4oze0i000308jvgfb2n8aw	Verdures	verdures	ca	21	\N	2026-12-26 17:27:16.146	f	{}
-cmy4oze69000408jvfk41j1v4	Verdures	verdures	ca	21	\N	2026-12-26 17:27:16.353	f	{}
 cmy4x8w05000008jye4838d9v	portafiltro Solac Taste Slim	portafiltro solac taste slim	es	8	\N	2026-12-26 21:18:36.293	f	{cmwabumzb000c08l5qg9pp7e4}
 cmy4xopam000108jy6fu8uwlk	Tres Voltes	tres voltes	ca	1	\N	2026-12-26 21:30:54.094	f	{cmwi73gfs000f07gt0ofk54p6}
 cmy4xouzt000208jy1510qzfu	Komorebi	komorebi	ca	44	\N	2026-12-26 21:31:01.481	f	{cmveacks3000808jwogg6z0kj}
@@ -33894,6 +31951,2045 @@ cmy7jneut000308kxpc4mrb7h	Perfum	perfum	ca	201	\N	2026-12-28 17:21:17.813	f	{cmv
 cmy7jnwy0000408kxjcw5a0kz	Perfum	perfum	ca	201	\N	2026-12-28 17:21:41.256	f	{cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmumzn74i000504l6rajo6gsl,cmy5s3nu6000007l8wyekvlbq,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
 cmy7ket6y000002kafpbb0fc1	Collar	collar	ca	42	\N	2026-12-28 17:42:36.107	f	{cmx33aqbf000408lbw4oufmim,cmwyu0vpk000707jnh7b6l3i2,cmtt5e5ni000504jpg4lzgr78,cmx4wq6r2000308list5rabx5}
 cmy7osnml000008l6q6g7b6he	Farina	farina	ca	1	\N	2026-12-28 19:45:20.541	f	{cmwyqhrwi000307jpxky3q1ug}
+cmy8bv657000608l3hrzqd0xt	Fregalls	fregalls	ca	2	cmy8bmxat000008l3tgvv9kkw	2026-12-29 06:31:09.019	f	{cmx3hu0pk000507l8uur87y3v,cmwabumzb000c08l5qg9pp7e4}
+cmy8bvp6f000708l365rogv7g	Friita	friita	ca	0	cmy8bmxat000008l3tgvv9kkw	2026-12-29 06:31:33.687	f	{}
+cmy8bvywa000808l3pvdfqe2c	Fruita	fruita	ca	58	cmy8bmxat000008l3tgvv9kkw	2026-12-29 06:31:46.282	f	{cmwabumzb000c08l5qg9pp7e4,cmxgrh609000307l0jbad91q6,cmx561mjx000307jyu2ebehh6,cmxre4lsy000308l8mmar4a1n,cmveacks3000808jwogg6z0kj,cmta0ytwc000504joj757a11g,cmw2eb3h2000808l4gduephaq,cmumzn74i000504l6rajo6gsl}
+cmy8ce0zh000007l3i1ohc2ne	Cafe	cafe	es	1772	\N	2026-12-29 06:45:48.797	f	{cmta0ytwc000504joj757a11g,cmwabumzb000c08l5qg9pp7e4,cmxdb5eo3000308i4ljs0c1bl,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmy5s3nu6000007l8wyekvlbq}
+cmy8cewe2000008jnxdm5uxgn	Cafe	cafe	es	1772	\N	2026-12-29 06:46:29.498	f	{cmta0ytwc000504joj757a11g,cmwabumzb000c08l5qg9pp7e4,cmy5s3nu6000007l8wyekvlbq,cmu400wnd000804l46nzu9ujl,cmwtjno6o000507jk2tmtlq1k,cmxwcqjnv000308lbd3tjogmv}
+cmy8cfa8m000107l3ox829wah	Cafe	cafe	es	1772	\N	2026-12-29 06:46:47.447	f	{cmwabumzb000c08l5qg9pp7e4}
+cmy8cfben000108jnvygpj1mv	Cafe	cafe	es	1772	\N	2026-12-29 06:46:48.959	f	{cmwabumzb000c08l5qg9pp7e4}
+cmy8cg5qi000207l3hcmp0p5z	Pernil en dulce	pernil en dulce	es	0	\N	2026-12-29 06:47:28.267	f	{}
+cmw8wolen000407kxt8k7rtvh	Fruita	fruita	ca	45	\N	2026-11-09 06:54:29.471	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w}
+cmw9cg427000307lay8lqztpf	Fruites	fruites	ca	58	\N	2026-11-09 14:15:47.599	t	{cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmqmvftzu000504jxy963ldl9,cmtmtvvcf000504l2a133x04p,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad,cmveacks3000808jwogg6z0kj}
+cmw9s51de000008jvu0w22ggy	Cafe	cafe	ca	15	\N	2026-11-09 21:35:04.754	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmu400wnd000804l46nzu9ujl,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmsq9vcg3000504ii72boaqr9}
+cmwaejakf000408jmtxa3b7ag	espelma	espelma	ca	102	\N	2026-11-10 08:02:01.407	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwaejcr2000508jmaap3yzyy	espelma	espelma	ca	102	\N	2026-11-10 08:02:04.238	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwb1zjyn000108l31frn5g79	lava	lava	ca	1	\N	2026-11-10 18:58:31.248	t	{cmutnkcio000604l30ke9ahad,cmsq2qfh9000504jor63lbyxz,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmtttwq1d000504joleuz8k9q}
+cmwbqznpr000108jmkxv6rd70	cafe	cafe	ca	289	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 06:38:26.511	t	{cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmu400wnd000804l46nzu9ujl,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmsq9vcg3000504ii72boaqr9}
+cmwbr039i000208l9pvy45mu1	cafe	cafe	ca	289	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 06:38:46.662	t	{cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmu400wnd000804l46nzu9ujl,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmsq9vcg3000504ii72boaqr9}
+cmwc7u9s6000408jvrcsxudka	Alvocats	alvocats	ca	2	\N	2026-11-11 14:30:08.646	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmt76tzum000504jw9uxs78na}
+cmwc8irb8000008jpflz81e3z	Oli	oli	ca	50	\N	2026-11-11 14:49:11.108	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmwc9jozz000008l6d883ranq	Comida	comida	es	12	\N	2026-11-11 15:17:54.383	t	{cmveacks3000808jwogg6z0kj,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q,cmsfp9jqk000a04lam2x5k8c6,cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmwabumzb000c08l5qg9pp7e4}
+cmwe4bvrp000008jurz7b1fnf	Crema facial	crema facial	ca	6	\N	2026-11-12 22:27:24.181	t	{cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w}
+cmwgt6enf000108jme3ixw1gp	Regals	regals	es	71	\N	2026-11-14 19:38:31.467	t	{cmu48zg1j000804latnnz8suj,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16}
+cmwi5vz45000607gt5ensbn78	cafe	cafe	ca	681	\N	2026-11-15 18:22:05.957	t	{cmwabumzb000c08l5qg9pp7e4,cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g}
+cmwj7f1vp000207k1ta3jky1v	cafe	cafe	ca	681	\N	2026-11-16 11:52:41.797	t	{cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u}
+cmwj7fnl6000407k1mkyo1ra7	sole	sole	ca	28	\N	2026-11-16 11:53:09.93	t	{cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmsfp9jqk000a04lam2x5k8c6}
+cmwj7fnx0000507k10pdsrsne	afuera	afuera	ca	10	\N	2026-11-16 11:53:10.356	t	{cmu5df56z000504jsvxlxuzav,cmvdeurhk000608jw49r1an3u}
+cmwjlvumh000008l0qhujse2k	Festucs	festucs	ca	1	\N	2026-11-16 18:37:40.169	t	{cmvdeurhk000608jw49r1an3u}
+cmwjteb8q000208l42adm7sst	àvia	avia	ca	8	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:07:58.826	t	{cmvdeurhk000608jw49r1an3u,cmuoevn7h000604l6tvjg76ky,cmwabumzb000c08l5qg9pp7e4}
+cmwknoja8000007l52m2nw2va	Tamper cafe	tamper cafe	ca	15	\N	2026-11-17 12:15:44.288	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwknphk1000207l5npflis1l	Hibrew h10 plus	hibrew h10 plus	ca	2	\N	2026-11-17 12:16:28.705	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwmtn8vm000008l36a5db2sf	Cava	cava	ca	4	\N	2026-11-19 00:38:14.195	t	{cmtttwq1d000504joleuz8k9q,cmtt5e5ni000504jpg4lzgr78,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmurd9yox000605p5oxvp9x16}
+cmwopkk48000007l5wd1mhjuo	Carn	carn	ca	24	\N	2026-11-20 08:19:42.68	t	{cmtttwq1d000504joleuz8k9q,cmvb37nm5000606k04r27atac,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy,cmtuipd97000504ih65dt77q5,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmwqgd6us000307jqjmaigdaq	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 13:37:34.708	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9}
+cmwrjp7xl000108lb9nzh3vpt	Sabó	sabo	ca	141	\N	2026-11-22 07:58:41.001	t	{cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmwryzl2z000008ju5hnqy79k	Art	art	ca	79	\N	2026-11-22 15:06:38.843	t	{cmv14u3pv000604juyxk38678,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmvjevfn3000607jklupgg325,cmsq9vcg3000504ii72boaqr9}
+cmwryzprw000008k2mcmzr8we	Art	art	ca	79	\N	2026-11-22 15:06:44.924	t	{cmv14u3pv000604juyxk38678,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmvjevfn3000607jklupgg325,cmsq9vcg3000504ii72boaqr9}
+cmwsvjk3n000008l5gxg4sz5p	Cafe	cafe	ca	1751	\N	2026-11-23 06:17:58.403	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmwtm5mir000a07jkklerhwm6	de finca	de finca	ca	4	cmpu7a2oe0000l8t232dsj2jq	2026-11-23 18:42:57.987	t	{cmwtjno6o000507jk2tmtlq1k,cmsfp9jqk000a04lam2x5k8c6}
+cmwud1jvg000008jv2xcm4hf9	Cremador	cremador	ca	53	\N	2026-11-24 07:15:37.564	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmwvt2dyn000007l8s8lntamn	Cafès	cafes	ca	702	\N	2026-11-25 07:31:56.591	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u}
+cmwxfhl4u000007i6f6vf40tg	Alimentació	alimentacio	ca	23	\N	2026-11-26 10:47:23.455	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwy409ri000008lbu5s8qvl4	Art	art	es	85	\N	2026-11-26 22:13:45.966	t	{cmv14u3pv000604juyxk38678,cmwabumzb000c08l5qg9pp7e4,cmww3xj6w000308jvj7qi0vdl}
+cmwy440r7000408lbnac0djw4	Quadres	quadres	es	17	\N	2026-11-26 22:16:40.915	t	{cmv14u3pv000604juyxk38678,cmszywj3r000504k3hsrpz7a0,cmwabumzb000c08l5qg9pp7e4}
+cmwz16ij1000007l0lf0a1lb5	molinillo	molinillo	es	135	\N	2026-11-27 13:42:24.589	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwz183qj000507l0mafrkumn	recambio molinillo	recambio molinillo	es	80	\N	2026-11-27 13:43:38.731	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx21dyxz000107l5ccc5wp41	Espelmes	espelmes	ca	185	\N	2026-11-29 16:11:30.983	t	{cmuoevn7h000604l6tvjg76ky,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost}
+cmx29wvsr000108l895eej8e0	Espelmes	espelmes	ca	185	\N	2026-11-29 20:10:10.299	t	{cmuoevn7h000604l6tvjg76ky,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost}
+cmx33olcr000007l4630w9jlq	galletes	galletes	ca	7	\N	2026-11-30 10:03:31.995	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmx1wbo25000308jn6keh9xza}
+cmx3jvdty000108igb4m6w26w	oli d'oliva	oli d'oliva	ca	32	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 17:36:42.694	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmwyqhrwi000307jpxky3q1ug,cmutnkcio000604l30ke9ahad}
+cmx4blzkc000008i6o8gzxyrd	ksumai	ksumai	ca	9	cmpu7a2oe0000l8t232dsj2jq	2026-12-01 06:33:13.548	t	{cmx2a88z7000508l84oosijfx}
+cmx4cmutj000007jsyinzysmo	P	p	ca	110	\N	2026-12-01 07:01:53.671	t	{cmv14u3pv000604juyxk38678,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmx33aqbf000408lbw4oufmim,cmwyqhrwi000307jpxky3q1ug,cmszywj3r000504k3hsrpz7a0,cmx3hu0pk000507l8uur87y3v,cmu3ryyjw000504l5hlnyg2n6,cmx0s7b1k000308jp2vaoke4y}
+cmx4j1tro000308la5vuvqa1a	Cervesa	cervesa	ca	29	\N	2026-12-01 10:01:29.844	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy}
+cmx4yt25t000808lik30wwfrb	cervesa	cervesa	ca	29	\N	2026-12-01 17:22:34.673	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy}
+cmx4yt5j3000b08li7zz0m56f	ginebra	ginebra	ca	1	\N	2026-12-01 17:22:39.039	t	{cmqmvftzu000504jxy963ldl9}
+cmx4yt6bn000c08lijmz0pdep	espelma	espelma	ca	178	\N	2026-12-01 17:22:40.067	t	{cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmx5a8exo000808l91lc4lszs	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:42:26.844	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx5a9ccm000908l9crga4off	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:43:10.151	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx5aa88m000a08l9jnlasvlx	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:43:51.478	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx5ahsv1000c08l9qqom7314	Cecotec Power Espresso 20 grind	cecotec power espresso 20 grind	es	12	\N	2026-12-01 22:49:44.797	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx5vf3ds000008ibn81ukdea	meu taller	meu taller	ca	204	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 08:35:30.401	t	{cmx561mjx000307jyu2ebehh6}
+cmx5x3yyr000h08ibiqtdb3jd	taller	taller	ca	233	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 09:22:50.691	t	{cmx561mjx000307jyu2ebehh6,cmwyu0vpk000707jnh7b6l3i2}
+cmx67telt000207la5d7ygp0o	nonna	nonna	ca	33	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 14:22:33.521	t	{cmsq9vcg3000504ii72boaqr9}
+cmx67tjv7000307la5i3bf2ga	nonna	nonna	ca	33	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 14:22:40.34	t	{cmsq9vcg3000504ii72boaqr9}
+cmx6ax3ek000007l5a995bqcd	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-12-02 15:49:24.476	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy}
+cmx6dgw4s000107jwda4ljv65	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:00:47.405	t	{cmx33aqbf000408lbw4oufmim}
+cmw94doey000008jqt1ftzgpv	Formatges	formatges	ca	11	\N	2026-11-09 10:29:57.082	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw9dy6xg000008l1jyfvu106	Etiquetes	etiquetes	ca	13	\N	2026-11-09 14:57:50.74	t	{cmtmtvvcf000504l2a133x04p,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw9dy889000108l14bob79v2	Etiquetes	etiquetes	ca	13	\N	2026-11-09 14:57:52.425	t	{cmtmtvvcf000504l2a133x04p,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw9k9cxj000d07jvvg31dybg	Fruites	fruites	ca	58	\N	2026-11-09 17:54:29.431	t	{cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmqmvftzu000504jxy963ldl9,cmtmtvvcf000504l2a133x04p,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad,cmveacks3000808jwogg6z0kj}
+cmw9kb5kq000h07jvxii4bhe0	Fruita	fruita	ca	45	\N	2026-11-09 17:55:53.21	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w}
+cmw9s5xop000108jvve5de5t5	Llana	llana	ca	17	\N	2026-11-09 21:35:46.633	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmwb3p0ag000008jyt8cqinef	Carn	carn	ca	16	\N	2026-11-10 19:46:18.424	t	{cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmtuipd97000504ih65dt77q5,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmwbqzxtw000008l9davr4zns	cafe	cafe	ca	289	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 06:38:39.62	t	{cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmu400wnd000804l46nzu9ujl,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmsq9vcg3000504ii72boaqr9}
+cmwbr05fu000308l99uc27biw	cafe	cafe	ca	289	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 06:38:49.482	t	{cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmu400wnd000804l46nzu9ujl,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmsq9vcg3000504ii72boaqr9}
+cmwc8hiq5000708jv2l5q4lfw	Roba	roba	ca	21	\N	2026-11-11 14:48:13.325	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmwek7jyq000008icfrrw6mk5	Joguines	joguines	ca	2	\N	2026-11-13 05:51:56.114	t	{cmtt5e5ni000504jpg4lzgr78}
+cmwemh4g0000008l3vx9ldxfu	iberital	iberital	ca	88	\N	2026-11-13 06:55:21.792	t	{cmwabumzb000c08l5qg9pp7e4}
+cmweo04x8000008l6iuuyn748	vi	vi	ca	29	\N	2026-11-13 07:38:08.492	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4}
+cmwf5k99i000307jyqm2w512g	Fruita	fruita	ca	12	\N	2026-11-13 15:49:40.711	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmw2eb3h2000808l4gduephaq,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w}
+cmwgdw7zw000108jsbn959vaz	Tubo de retorno izquierdo del grupo para Iberital IB7	tubo de retorno izquierdo del grupo para iberital ib7	es	2	\N	2026-11-14 12:30:42.044	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwgts9cx000008i91oaoifpx	Formatges	formatges	ca	13	\N	2026-11-14 19:55:31.041	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmwi5yvj7000807gtq8g96zks	cafe	cafe	ca	681	\N	2026-11-15 18:24:21.283	t	{cmwabumzb000c08l5qg9pp7e4,cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g}
+cmwj7xpn5000008jipeanzi7q	Oli	oli	ca	51	\N	2026-11-16 12:07:12.401	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy}
+cmwj7yasr000907k1y3pkd0ip	Oli cosmetica	oli cosmetica	ca	9	\N	2026-11-16 12:07:39.819	t	{cmutnkcio000604l30ke9ahad,cmurd9yox000605p5oxvp9x16,cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy,cmw977xhr000608jptto1aobr}
+cmwjlwebe000108l022utshcs	Formatges	formatges	ca	13	\N	2026-11-16 18:38:05.69	t	{cmsfp9jqk000a04lam2x5k8c6,cmw2eb3h2000808l4gduephaq,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy}
+cmwjti1as000608l33mvzn687	àvia	avia	ca	8	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:10:52.564	t	{cmvdeurhk000608jw49r1an3u,cmuoevn7h000604l6tvjg76ky,cmwabumzb000c08l5qg9pp7e4}
+cmwknp3qz000107l5bx1mcqid	Accesori cafe	accesori cafe	ca	2	\N	2026-11-17 12:16:10.811	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwn4yo58000308l53yoyqr7b	Tomaquet	tomaquet	ca	7	\N	2026-11-19 05:55:02.972	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6}
+cmwou9mu4000008jp4un7hcv6	engranaje	engranaje	es	2	\N	2026-11-20 10:31:11.069	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwqgecn6000108gxzwf9lru8	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 13:38:28.866	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9}
+cmwb4fkzi000008l2p9qsw3rs	Bolso	bolso	ca	45	\N	2026-11-10 20:06:58.302	t	{cmszywj3r000504k3hsrpz7a0}
+cmwrjpw4d000308ju44gsiztb	Sabó	sabo	ca	141	\N	2026-11-22 07:59:12.35	t	{cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmws46qaz001707l5iknnphot	pel·let	pellet	ca	121	cmpu7a2oe0000l8t232dsj2jq	2026-11-22 17:32:10.283	t	{cmwqpuaym000308l6qvois9hv}
+cmws4ik6e001b07l5fmfx5qyp	pellet	pellet	ca	1	\N	2026-11-22 17:41:22.214	t	{cmwqpuaym000308l6qvois9hv}
+cmwsvsuy6000008l2aabebr2u	nur	nur	ca	2	\N	2026-11-23 06:25:12.366	t	{cmuoevn7h000604l6tvjg76ky}
+cmwt0815e000007k0wvre7m75	cafè	cafe	ca	1751	\N	2026-11-23 08:28:58.706	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmwtm5rh2000b07jk7n3hdbw1	de finca	de finca	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-23 18:43:04.406	t	{cmwtjno6o000507jk2tmtlq1k,cmsfp9jqk000a04lam2x5k8c6}
+cmwto6aku000207jslbbzs96h	vermut	vermut	ca	1	\N	2026-11-23 19:39:28.398	t	{cmtmtvvcf000504l2a133x04p}
+cmwto6jch000308l3avn1rqw8	espelma	espelma	ca	164	\N	2026-11-23 19:39:39.761	t	{cmvdeurhk000608jw49r1an3u,cmvb37nm5000606k04r27atac,cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmumzn74i000504l6rajo6gsl}
+cmwto7zp0000507js4xr6h3gp	anell	anell	ca	183	\N	2026-11-23 19:40:47.604	t	{cmtt5e5ni000504jpg4lzgr78,cmwabumzb000c08l5qg9pp7e4}
+cmwugu0oc000307l5j55fzlhb	espelmes	espelmes	ca	168	\N	2026-11-24 09:01:44.556	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmuoevn7h000604l6tvjg76ky,cmutnkcio000604l30ke9ahad}
+cmwujd5y8000008l8q6h59buh	Oli d oliva verge extra	oli d oliva verge extra	ca	21	\N	2026-11-24 10:12:37.088	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmschno2s000504i9u18et026}
+cmwvvl823000008l5cbo0sum7	double Breville Barista Max VCF126X	double breville barista max vcf126x	en	3	\N	2026-11-25 08:42:34.635	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwxhx9pt000008l5mdsshjre	eje cafetero	eje cafetero	es	4	\N	2026-11-26 11:55:34.385	t	{cmwtjno6o000507jk2tmtlq1k}
+cmwy413cv000008jw3dp0oj9o	Pintura	pintura	es	3	\N	2026-11-26 22:14:24.32	t	{cmv14u3pv000604juyxk38678}
+cmwy42yfe000108lb96jxkgxx	Prints	prints	es	79	\N	2026-11-26 22:15:51.242	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmv14u3pv000604juyxk38678}
+cmwy43vp8000308lb2csrjgfa	Prints	prints	es	79	\N	2026-11-26 22:16:34.364	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmv14u3pv000604juyxk38678}
+cmx0jt28t000007l9xciy7smp	Escalfador	escalfador	ca	12	\N	2026-11-28 15:11:35.837	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx1kaj7z000c07jp7mhs6o99	qui mana	qui mana	ca	4	\N	2026-11-29 08:12:57.167	t	{cmu3ryyjw000504l5hlnyg2n6,cmtuipd97000504ih65dt77q5,cmsq9vcg3000504ii72boaqr9}
+cmx21ek72000207l5ysgzt4oz	Espelmes	espelmes	ca	185	\N	2026-11-29 16:11:58.526	t	{cmuoevn7h000604l6tvjg76ky,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost}
+cmx2ufk7e000007l034fl5o1v	Espelmes	espelmes	ca	185	\N	2026-11-30 05:44:34.058	t	{cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmufpbpez000504jvim1xuoet,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmvf45woi000608i3j2edq9ve,cmutnkcio000604l30ke9ahad}
+cmx33owhx000008jv9901yvzd	galeta	galeta	ca	1	\N	2026-11-30 10:03:46.437	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx35tbbk000008lbrc61lhtw	Arnica flor de muntanya	arnica flor de muntanya	ca	1	\N	2026-11-30 11:03:11.504	t	{cmx0s7b1k000308jp2vaoke4y}
+cmx3jvk35000208ig404fi9sr	oli d'oliva	oli d'oliva	ca	32	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 17:36:50.801	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmwyqhrwi000307jpxky3q1ug,cmutnkcio000604l30ke9ahad}
+cmvzugoxs000508kz7vxl4mrm	Gel de bany	gel de bany	ca	11	\N	2026-11-02 22:42:25.984	t	{cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy}
+cmvzuh0pm000608kzq9yveh56	Sabo	sabo	ca	62	\N	2026-11-02 22:42:41.242	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u}
+cmvzuhehp000708kzn4bhsa1n	Sabo	sabo	ca	62	\N	2026-11-02 22:42:59.101	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u}
+cmvzui45x000808kzkgp1yd3i	Sabo	sabo	ca	62	\N	2026-11-02 22:43:32.373	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u}
+cmvzuihv8000908kze2jrye3h	Sabo	sabo	ca	62	\N	2026-11-02 22:43:50.132	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u}
+cmw0f88mk000008l35pr3cmpj	Sabo	sabo	ca	62	\N	2026-11-03 08:23:43.532	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmsq2qfh9000504jor63lbyxz}
+cmw0iljmm000008l0ibu37gyy	mel	mel	ca	69	\N	2026-11-03 09:58:03.166	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmufpbpez000504jvim1xuoet}
+cmw0iloc4000108l0m05aen24	mel	mel	ca	69	\N	2026-11-03 09:58:09.268	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmufpbpez000504jvim1xuoet}
+cmw0iltmc000208l0lc2juuu0	mel	mel	ca	69	\N	2026-11-03 09:58:16.116	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmufpbpez000504jvim1xuoet}
+cmw0iml3i000308l0xh0ufyt2	mel	mel	ca	69	\N	2026-11-03 09:58:51.726	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmufpbpez000504jvim1xuoet}
+cmw0o6cjs000008jjea4lci9n	Sabo	sabo	ca	62	\N	2026-11-03 12:34:11.848	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmsq2qfh9000504jor63lbyxz}
+cmw0r5ju7000108jps76glg33	Mel	mel	ca	71	cmpu7a2oe0000l8t232dsj2jq	2026-11-03 13:57:33.487	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmufpbpez000504jvim1xuoet}
+cmw1ugn41000008l2k7f5gvd1	Samarreta	samarreta	ca	2	\N	2026-11-04 08:17:55.969	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw1x4m2f000308l24fvgu10k	Formatges	formatges	es	11	\N	2026-11-04 09:32:33.591	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy}
+cmw1x7hsc000008jshhd7ppaj	Bolsos	bolsos	ca	70	\N	2026-11-04 09:34:48.015	t	{cmszywj3r000504k3hsrpz7a0}
+cmw1x94r8000108jsyor1n2pa	Bolsos	bolsos	ca	70	\N	2026-11-04 09:36:04.436	t	{cmszywj3r000504k3hsrpz7a0}
+cmw1x9oix000208jsivrv8htg	Bolsos	bolsos	ca	70	\N	2026-11-04 09:36:30.057	t	{cmszywj3r000504k3hsrpz7a0}
+cmw24hmbl000007l2p2l9vve1	Pa	pa	ca	19	\N	2026-11-04 12:58:37.761	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmuoevn7h000604l6tvjg76ky,cmvb37nm5000606k04r27atac,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0,cmtttwq1d000504joleuz8k9q,cmumzn74i000504l6rajo6gsl,cmsq9vcg3000504ii72boaqr9}
+cmw24hu42000107l2737b2sqp	Pa	pa	ca	19	\N	2026-11-04 12:58:47.858	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmuoevn7h000604l6tvjg76ky,cmvb37nm5000606k04r27atac,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0,cmtttwq1d000504joleuz8k9q,cmumzn74i000504l6rajo6gsl,cmsq9vcg3000504ii72boaqr9}
+cmw26ez6j000008juitp83nqc	Advent	advent	ca	5	\N	2026-11-04 13:52:33.692	t	{cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj,cmu400wnd000804l46nzu9ujl}
+cmw28akql000008lbuz92qxb3	Sense gluten	sense gluten	ca	4	\N	2026-11-04 14:45:07.581	t	{cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy}
+cmw2bbyf0000007l6am37ouy7	mel	mel	ca	80	\N	2026-11-04 16:10:10.812	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmw2bc9kg000008i4kn83xat0	mel	mel	ca	80	\N	2026-11-04 16:10:25.264	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmw2bcqzk000108i4v5i0rvzg	mel la caseta	mel la caseta	ca	32	\N	2026-11-04 16:10:47.84	t	{cmvf45woi000608i3j2edq9ve}
+cmw2bd0g0000208i4ez2vyq5l	mel la caseta	mel la caseta	ca	32	\N	2026-11-04 16:11:00.096	t	{cmvf45woi000608i3j2edq9ve}
+cmw2q2fz0000008l8wps2ikak	Roba	roba	es	20	\N	2026-11-04 23:02:41.245	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmw3fq8g9000007jmjfnr7lkb	Bol	bol	ca	3	\N	2026-11-05 11:01:01.641	t	{cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmun1w1c8000304jyitxai684}
+cmw3fr5xk000407jmao35s0fa	Decorat	decorat	ca	23	\N	2026-11-05 11:01:45.032	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw3fu1z0000507jmklqqbphw	Ciment	ciment	ca	7	\N	2026-11-05 11:03:59.868	t	{cmvdeurhk000608jw49r1an3u}
+cmw3reckf000007jq8zn4no21	Mitjons	mitjons	ca	2	\N	2026-11-05 16:27:42.495	t	{cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmw3xpmt1000008jsa165ssbz	Vins	vins	ca	20	\N	2026-11-05 19:24:26.677	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p}
+cmw42opt0000007l52gkbk8c5	Xampu	xampu	ca	7	\N	2026-11-05 21:43:41.988	t	{cmt76tzum000504jw9uxs78na,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy}
+cmw4lq9sp000008jpxwtvwgt3	Llibres	llibres	ca	12	\N	2026-11-06 06:36:47.257	t	{cmtt5e5ni000504jpg4lzgr78,cmu5df56z000504jsvxlxuzav,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmw4lqgbd000008js7cebwrax	Llibres	llibres	ca	12	\N	2026-11-06 06:36:55.705	t	{cmtt5e5ni000504jpg4lzgr78,cmu5df56z000504jsvxlxuzav,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmw4lv7ye000108jsojotlig7	Vi ranci	vi ranci	ca	4	\N	2026-11-06 06:40:38.15	t	{cmsfp9jqk000a04lam2x5k8c6}
+cmw4lyblg000007l39rr30t0q	Bolso	bolso	ca	45	\N	2026-11-06 06:43:02.836	t	{cmszywj3r000504k3hsrpz7a0}
+cmw8y8xpi000008l7etjmtmlm	Fils	fils	ca	17	\N	2026-11-09 07:38:18.15	t	{cmu17ltw7000504l191l8596j,cmtt5e5ni000504jpg4lzgr78,cmu3ryyjw000504l5hlnyg2n6,cmveacks3000808jwogg6z0kj}
+cmw94f0g0000108l98zcfvxn7	Fruita	fruita	ca	45	\N	2026-11-09 10:30:59.329	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w}
+cmw9dy94q000208l18nt9urgz	Etiquetes	etiquetes	ca	13	\N	2026-11-09 14:57:53.594	t	{cmtmtvvcf000504l2a133x04p,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw9n4hxl000007l52xlh47s5	Llar	llar	ca	31	\N	2026-11-09 19:14:41.481	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl}
+cmwafvfk7000308lathn39g84	Ecológico	ecologico	ca	33	\N	2026-11-10 08:39:27.367	t	{cmsfp9jqk000a04lam2x5k8c6,cmtttwq1d000504joleuz8k9q,cmu3ryyjw000504l5hlnyg2n6,cmqmvftzu000504jxy963ldl9,cmutnkcio000604l30ke9ahad}
+cmwafyuas000508laqqqz6r5v	Festuc	festuc	ca	1	\N	2026-11-10 08:42:06.436	t	{cmvdeurhk000608jw49r1an3u}
+cmwafyzzb000108l5ntls799l	Pistacho	pistacho	ca	1	\N	2026-11-10 08:42:13.799	t	{cmvdeurhk000608jw49r1an3u}
+cmwafz18p000208l55pc79a2t	Pistach	pistach	ca	1	\N	2026-11-10 08:42:15.433	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmwb3p0he000108jyv7q42k92	Carn	carn	ca	16	\N	2026-11-10 19:46:18.674	t	{cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmtuipd97000504ih65dt77q5,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmwb4e18r000308jyr6cbrx5k	Moneder	moneder	ca	38	\N	2026-11-10 20:05:46.059	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmwb4ex2y000008lehr06sbu8	Moneder	moneder	ca	38	\N	2026-11-10 20:06:27.322	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmwb4ggqw000108l2bfheaxzh	Bolso	bolso	ca	45	\N	2026-11-10 20:07:39.464	t	{cmszywj3r000504k3hsrpz7a0}
+cmwbr00mr000108l95o15fs89	cafe	cafe	ca	289	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 06:38:43.251	t	{cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmu400wnd000804l46nzu9ujl,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmsq9vcg3000504ii72boaqr9}
+cmwc25i6s000108l779syeeyh	Formatge	formatge	ca	14	\N	2026-11-11 11:50:55.06	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq}
+cmwc8hsr5000808jvz275bv25	Oli	oli	ca	50	\N	2026-11-11 14:48:26.321	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmwc8j3gi000108jp2kcfedcz	Carn	carn	ca	17	\N	2026-11-11 14:49:26.85	t	{cmtuipd97000504ih65dt77q5,cmtttwq1d000504joleuz8k9q,cmw2eb3h2000808l4gduephaq,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmwc8k4g7000408jpzwjm2a19	Formatge	formatge	ca	14	\N	2026-11-11 14:50:14.791	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq}
+cmwemhdtz000008lfo3z57195	iberital	iberital	ca	88	\N	2026-11-13 06:55:33.959	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwemk2w5000008l6dqgbdcac	cafe	cafe	ca	681	\N	2026-11-13 06:57:39.749	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u}
+cmwgewm5g000008i9fp2raqim	Formatge	formatge	ca	13	\N	2026-11-14 12:59:00.004	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmwgxvt84000008jtpkkik17v	Cafe	cafe	ca	681	\N	2026-11-14 21:50:15.22	t	{cmta0ytwc000504joj757a11g,cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl}
+cmwi6j2vs000408jmoskftjlo	alvocat	alvocat	ca	2	\N	2026-11-15 18:40:03.928	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmt76tzum000504jw9uxs78na}
+cmwj7yafl000208jiiv2coutl	Oli cosmetica	oli cosmetica	ca	9	\N	2026-11-16 12:07:39.345	t	{cmutnkcio000604l30ke9ahad,cmurd9yox000605p5oxvp9x16,cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy,cmw977xhr000608jptto1aobr}
+cmwjm9wdf000008icvgffl27z	Vi	vi	ca	29	\N	2026-11-16 18:48:35.619	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4}
+cmwjv9k3x000008l7k3tib5eg	arròs	arros	ca	4	\N	2026-11-16 23:00:16.27	t	{cmutnkcio000604l30ke9ahad,cmtuipd97000504ih65dt77q5,cmveacks3000808jwogg6z0kj,cmwabumzb000c08l5qg9pp7e4}
+cmwkpt3x0000307l5dwcp30ip	Oli	oli	es	51	\N	2026-11-17 13:15:16.884	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy}
+cmwlubsii000008jm1s17fjvg	Aixetes	aixetes	es	42	\N	2026-11-18 08:09:33.21	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwp5nmi9000008l8fj3z1xur	Compak	compak	ca	4	\N	2026-11-20 15:49:59.601	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwqi9wai000008l8l81m84yr	Alimentació	alimentacio	ca	23	\N	2026-11-21 14:31:00.282	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwqwmd9g000008l54t6f4fvo	Regals	regals	es	482	\N	2026-11-21 21:12:36.772	t	{cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve}
+cmwqwnnji000208l5iur6t46c	Regals	regals	es	482	\N	2026-11-21 21:13:36.75	t	{cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve}
+cmws48ax8001807l5cnnrr2ji	pellet	pellet	ca	1	\N	2026-11-22 17:33:23.66	t	{cmwqpuaym000308l6qvois9hv}
+cmws48b9s001907l5wrf785r3	pellet	pellet	ca	1	\N	2026-11-22 17:33:24.112	t	{cmwqpuaym000308l6qvois9hv}
+cmws4ikiw001c07l5brfnj252	pellet	pellet	ca	1	\N	2026-11-22 17:41:22.664	t	{cmwqpuaym000308l6qvois9hv}
+cmws4ikwa001d07l530hiuzod	pellet	pellet	ca	1	\N	2026-11-22 17:41:23.146	t	{cmwqpuaym000308l6qvois9hv}
+cmwsvswx9000108l2go0d1hh5	nur	nur	ca	2	\N	2026-11-23 06:25:14.925	t	{cmuoevn7h000604l6tvjg76ky}
+cmwsz7add000108lbe3nd6fro	Mitjons	mitjons	ca	61	\N	2026-11-23 08:00:24.385	t	{cmv14u3pv000604juyxk38678}
+cmwsz7gkq000208lb5a6wn9p9	Mitjons	mitjons	ca	61	\N	2026-11-23 08:00:32.426	t	{cmv14u3pv000604juyxk38678}
+cmwt0dt56000008id5xw7laua	cafè	cafe	ca	1	\N	2026-11-23 08:33:28.266	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmwtm5t91000c07jkk2rvhpuv	de finca	de finca	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-23 18:43:06.709	t	{cmwtjno6o000507jk2tmtlq1k,cmsfp9jqk000a04lam2x5k8c6}
+cmwto5acq000007jsmcj45dik	mel	mel	ca	80	\N	2026-11-23 19:38:41.45	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet}
+cmwto8kng000607jsww0hzrvk	espelma	espelma	ca	164	\N	2026-11-23 19:41:14.764	t	{cmvdeurhk000608jw49r1an3u,cmvb37nm5000606k04r27atac,cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmumzn74i000504l6rajo6gsl}
+cmwugutht000507l5o8b14m3x	espelma nadal	espelma nadal	ca	20	\N	2026-11-24 09:02:21.905	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmwwgbxrh000007lbqchwwem2	ferro	ferro	ca	16	\N	2026-11-25 18:23:13.325	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwxp6iq9000107k7jurhvc52	Ferro	ferro	ca	16	\N	2026-11-26 15:18:43.281	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwxp6q5j000307k7wlnhfr9d	Ferro	ferro	ca	16	\N	2026-11-26 15:18:52.904	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwy41h8u000108jwbjwjtti1	Quadres	quadres	es	17	\N	2026-11-26 22:14:42.318	t	{cmv14u3pv000604juyxk38678,cmszywj3r000504k3hsrpz7a0,cmwabumzb000c08l5qg9pp7e4}
+cmwy43ipd000208lbf13awhw1	Prints	prints	es	79	\N	2026-11-26 22:16:17.521	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmv14u3pv000604juyxk38678}
+cmx06ddc3000008l2o4ut1nud	pe·let	pelet	ca	3	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 08:55:28.707	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx06i8h7000508l8uhkkqr77	pel·let	pellet	ca	108	\N	2026-11-28 08:59:15.691	t	{cmwqpuaym000308l6qvois9hv}
+cmx06i9dj000708l89ao4fq6m	pel‧let	pel‧let	ca	108	\N	2026-11-28 08:59:16.855	t	{cmwqpuaym000308l6qvois9hv}
+cmx06ialv000a08l8pz5la4hh	pel·lets	pellets	ca	108	\N	2026-11-28 08:59:18.451	t	{cmwqpuaym000308l6qvois9hv}
+cmx1kh6ug000h07jpu0ce2d9y	Batidora	batidora	ca	1	\N	2026-11-29 08:18:07.72	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx21tri3000907l5g9v2zap0	Pa	pa	ca	66	\N	2026-11-29 16:23:47.835	t	{cmwabumzb000c08l5qg9pp7e4,cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmuoevn7h000604l6tvjg76ky,cmw2eb3h2000808l4gduephaq,cmveacks3000808jwogg6z0kj,cmvb37nm5000606k04r27atac,cmszywj3r000504k3hsrpz7a0,cmx1wbo25000308jn6keh9xza,cmtt5e5ni000504jpg4lzgr78,cmx0s7b1k000308jp2vaoke4y}
+cmx21tt6k000a07l5a09c14aq	Pa	pa	ca	66	\N	2026-11-29 16:23:50.012	t	{cmwabumzb000c08l5qg9pp7e4,cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmuoevn7h000604l6tvjg76ky,cmw2eb3h2000808l4gduephaq,cmveacks3000808jwogg6z0kj,cmvb37nm5000606k04r27atac,cmszywj3r000504k3hsrpz7a0,cmx1wbo25000308jn6keh9xza,cmtt5e5ni000504jpg4lzgr78,cmx0s7b1k000308jp2vaoke4y}
+cmx2wdi40000107l3lcfnp3vz	Espelmes	espelmes	ca	185	\N	2026-11-30 06:38:57.264	t	{cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmufpbpez000504jvim1xuoet,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmvf45woi000608i3j2edq9ve,cmutnkcio000604l30ke9ahad}
+cmx3a2lg5000007jwxb824lzb	lover mut	lover mut	ca	2	\N	2026-11-30 13:02:22.997	t	{cmtmtvvcf000504l2a133x04p}
+cmw4lz6kf000107l34ftw9dn9	Bolso	bolso	ca	45	\N	2026-11-06 06:43:42.975	t	{cmszywj3r000504k3hsrpz7a0}
+cmw4n8qsj000008jucpmlmzht	Cargols	cargols	es	6	\N	2026-11-06 07:19:08.708	t	{cmvjevfn3000607jklupgg325}
+cmw4nd31r000007lbafphr44q	SAMARRETA	samarreta	ca	2	\N	2026-11-06 07:22:31.215	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw4nd6kc000107lbyo29jg1j	SAMARRET	samarret	ca	2	\N	2026-11-06 07:22:35.772	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw4nd8ox000207lb9kyuml26	SAMARRET	samarret	ca	2	\N	2026-11-06 07:22:38.53	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw4ngnod000008jm1oxbrysb	DRAC	drac	ca	1	\N	2026-11-06 07:25:17.917	t	{cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmw4ngwkk000208jm96xia5dg	SANT	sant	ca	3	\N	2026-11-06 07:25:29.444	t	{cmtt5e5ni000504jpg4lzgr78,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy}
+cmw4p3kzn000008l58oxc4w1t	Embotits	embotits	ca	4	\N	2026-11-06 08:11:07.139	t	{cmschno2s000504i9u18et026}
+cmw4p75od000107i5p17ncj6y	Sabates	sabates	ca	7	\N	2026-11-06 08:13:53.917	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmveacks3000808jwogg6z0kj}
+cmw4pi2nj000207i5a4jvzgun	Fustes	fustes	ca	61	\N	2026-11-06 08:22:23.215	t	{cmtt5e5ni000504jpg4lzgr78,cmvjevfn3000607jklupgg325,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj}
+cmw4pipke000308jmzxbbmlm5	Fustes	fustes	ca	61	\N	2026-11-06 08:22:52.91	t	{cmtt5e5ni000504jpg4lzgr78,cmvjevfn3000607jklupgg325,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj}
+cmw4qonzv000307i5ui7tlats	Sabates	sabates	ca	7	\N	2026-11-06 08:55:30.427	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmveacks3000808jwogg6z0kj}
+cmw4r1efw000408jm8ypaso67	Formatge	formatge	ca	11	\N	2026-11-06 09:05:24.572	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw4r28i6000608jmhr015fqw	Vi	vi	ca	22	\N	2026-11-06 09:06:03.534	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q}
+cmw4ranjf000008i8zwj6niap	Mel	mel	ca	80	\N	2026-11-06 09:12:36.267	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw4rarnk000108l5rq8qa21z	Mel	mel	ca	80	\N	2026-11-06 09:12:41.6	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw4rpyff000007jkvyxxfssx	Formatge	formatge	ca	11	\N	2026-11-06 09:24:30.219	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw4rum9b000107jk2wj9n4o1	Roba	roba	ca	20	\N	2026-11-06 09:28:07.727	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0}
+cmw4rv42o000208l5emggayzj	Sabo	sabo	ca	62	\N	2026-11-06 09:28:30.816	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtt5e5ni000504jpg4lzgr78,cmsq2qfh9000504jor63lbyxz}
+cmw4rv4r1000308l5di0mc3fe	Sabo	sabo	ca	62	\N	2026-11-06 09:28:31.693	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtt5e5ni000504jpg4lzgr78,cmsq2qfh9000504jor63lbyxz}
+cmw4rvmg0000408l5o86voji2	Sabo	sabo	ca	62	\N	2026-11-06 09:28:54.624	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtt5e5ni000504jpg4lzgr78,cmsq2qfh9000504jor63lbyxz}
+cmw4rvy4b000508l5rrmxlqmh	Sabo	sabo	ca	62	\N	2026-11-06 09:29:09.755	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtt5e5ni000504jpg4lzgr78,cmsq2qfh9000504jor63lbyxz}
+cmw4sm2p3000608l5ubjemjfi	Roba	roba	ca	20	\N	2026-11-06 09:49:28.743	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0}
+cmw4sn6ht000008lbo46jxpz0	Espelma	espelma	ca	102	\N	2026-11-06 09:50:20.322	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmumzn74i000504l6rajo6gsl}
+cmw4so4a9000108lb71wtcnoi	tomaquets	tomaquets	ca	7	\N	2026-11-06 09:51:04.113	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026}
+cmw4sok4u000208lbagtjl42k	Espelma	espelma	ca	102	\N	2026-11-06 09:51:24.654	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmumzn74i000504l6rajo6gsl}
+cmw4su40e000308lblyhfo4a8	Espelma	espelma	ca	102	\N	2026-11-06 09:55:43.694	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmumzn74i000504l6rajo6gsl}
+cmw4svbsx000008l4r6594tt2	Espelma	espelma	ca	102	\N	2026-11-06 09:56:40.449	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmumzn74i000504l6rajo6gsl}
+cmw4svqcr000108l4xi2s96rb	Espelma	espelma	ca	102	\N	2026-11-06 09:56:59.307	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmumzn74i000504l6rajo6gsl}
+cmw4tvkdy000507jk4zqo7ayd	Alimentació	alimentacio	ca	11	\N	2026-11-06 10:24:51.19	t	{cmtuipd97000504ih65dt77q5}
+cmw4uqvs9000008jpho5wotlr	Tomaquet	tomaquet	es	7	\N	2026-11-06 10:49:12.297	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026}
+cmw4usn92000608lbzjp6e1v6	Mobils	mobils	ca	18	\N	2026-11-06 10:50:34.55	t	{cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0}
+cmw4ut0rb000708lbue56qbv1	Iogurts	iogurts	ca	5	\N	2026-11-06 10:50:52.055	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw4vt60f000008l0e4pw59i7	Oli	oli	ca	44	\N	2026-11-06 11:18:58.479	t	{cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmtmtvvcf000504l2a133x04p,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw4vuoqz000008l6akal3tbw	Oli	oli	ca	44	\N	2026-11-06 11:20:09.419	t	{cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmtmtvvcf000504l2a133x04p,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw4vwosa000208l6nw98byey	Formatge	formatge	ca	11	\N	2026-11-06 11:21:42.778	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw4vxbwo000808lbupqgswou	Verdura	verdura	ca	6	\N	2026-11-06 11:22:12.744	t	{cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w}
+cmw4vxcm8000908lbgret971o	Verdura	verdura	ca	6	\N	2026-11-06 11:22:13.664	t	{cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w}
+cmw4wjn5z000308lb6zmciuo1	Roba	roba	ca	20	\N	2026-11-06 11:39:33.767	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0}
+cmw4wju8f000608lbmasf4pkw	Roba	roba	ca	20	\N	2026-11-06 11:39:42.927	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0}
+cmw4wxw09000008l00p1vg2t0	Bolsos	bolsos	es	70	\N	2026-11-06 11:50:38.409	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmun1w1c8000304jyitxai684}
+cmw4wyry4000108l0ckt9pcpk	Bolsos	bolsos	es	70	\N	2026-11-06 11:51:19.804	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmun1w1c8000304jyitxai684}
+cmw4wzhl8000208l0eze7zvpu	Bolsos	bolsos	es	70	\N	2026-11-06 11:51:53.036	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmun1w1c8000304jyitxai684}
+cmw4xritw000708lbq40mhcth	Sabó	sabo	ca	62	\N	2026-11-06 12:13:41.012	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtt5e5ni000504jpg4lzgr78,cmsq2qfh9000504jor63lbyxz}
+cmw4y5h4r000008jvrd4vvchf	Espelmes	espelmes	ca	111	\N	2026-11-06 12:24:31.995	t	{cmvdeurhk000608jw49r1an3u,cmutnkcio000604l30ke9ahad,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw4y65j0000108jv0zr4b13h	Roba de llit	roba de llit	ca	2	\N	2026-11-06 12:25:03.613	t	{cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na}
+cmw4y764x000308l0ysvqn0gz	Neteja	neteja	ca	61	\N	2026-11-06 12:25:51.058	t	{cmsq2qfh9000504jor63lbyxz,cmtuipd97000504ih65dt77q5,cmutnkcio000604l30ke9ahad}
+cmw4yzif6000108jylaizu29g	Carn	carn	ca	16	\N	2026-11-06 12:47:53.346	t	{cmvb37nm5000606k04r27atac,cmtuipd97000504ih65dt77q5,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmw4zlwli000408jvabehq19x	Frutas	frutas	es	95	\N	2026-11-06 13:05:18.15	t	{cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmqmvftzu000504jxy963ldl9,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w,cmsq9vcg3000504ii72boaqr9}
+cmw4zuh3a000108l64g2h2dfy	Fruita	fruita	ca	45	\N	2026-11-06 13:11:57.958	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmqmvftzu000504jxy963ldl9,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl}
+cmw4zxgky000208l6keylz03k	Begudes	begudes	ca	4	\N	2026-11-06 13:14:17.266	t	{cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmw50hqk6000408l6txhtmqmc	Fruita	fruita	ca	45	\N	2026-11-06 13:30:03.319	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmqmvftzu000504jxy963ldl9,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl}
+cmw50kips000108jn5h5vpruo	Xocolat	xocolat	ca	12	cmw50jcf5000007l3va2vivxq	2026-11-06 13:32:13.12	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj}
+cmw50lxkm000807l3znc6bleh	Sabates	sabates	ca	7	cmw50jcf5000007l3va2vivxq	2026-11-06 13:33:19.031	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmveacks3000808jwogg6z0kj}
+cmw514wao000608l6zx3o6gvr	Regals de nadal	regals de nadal	ca	1	\N	2026-11-06 13:48:03.84	t	{cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
+cmw514yxc000708l66gt4h4vm	Regals de nadal	regals de nadal	ca	1	\N	2026-11-06 13:48:07.248	t	{cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
+cmw519r6z000108jx8tb8oy5z	3d	3d	ca	1	\N	2026-11-06 13:51:50.507	t	{cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0}
+cmw51r83z000208jn3x8duimu	Regals	regals	ca	68	\N	2026-11-06 14:05:25.583	t	{cmu48zg1j000804latnnz8suj,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmtt5e5ni000504jpg4lzgr78,cmurd9yox000605p5oxvp9x16}
+cmw51uagf000308jnl2srtscd	Fruta	fruta	es	95	\N	2026-11-06 14:07:48.591	t	{cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmqmvftzu000504jxy963ldl9,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w,cmsq9vcg3000504ii72boaqr9}
+cmw52likp000108kxx9cfzpp9	Cadira	cadira	ca	2	\N	2026-11-06 14:28:58.825	t	{cmt76tzum000504jw9uxs78na}
+cmw52msxm000208kxb8sedryw	Aceite	aceite	es	44	\N	2026-11-06 14:29:58.906	t	{cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmtmtvvcf000504l2a133x04p,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw52yz2f000907l368f5rypc	mel	mel	ca	80	\N	2026-11-06 14:39:26.727	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw53iaix000307il9v5hajn6	Samarretes	samarretes	ca	2	\N	2026-11-06 14:54:28.041	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw53ltrh000408kxtn8e0i5h	Fruits secs	fruits secs	ca	3	\N	2026-11-06 14:57:12.941	t	{cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad,cmqmvftzu000504jxy963ldl9,cmvdeurhk000608jw49r1an3u,cmtmtvvcf000504l2a133x04p,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w}
+cmw53m75s000008l9i2uwxu3t	clauer	clauer	ca	4	\N	2026-11-06 14:57:30.304	t	{cmun1w1c8000304jyitxai684,cmtt5e5ni000504jpg4lzgr78}
+cmw53ocat000608kxu9vt6xjp	arracades	arracades	ca	4	\N	2026-11-06 14:59:10.277	t	{cmu17ltw7000504l191l8596j,cmtt5e5ni000504jpg4lzgr78}
+cmw53s0zp000407il9xdkrz98	Roba	roba	es	20	\N	2026-11-06 15:02:02.245	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmw53sac6000b07l3dj7o4zbm	Roba	roba	es	20	\N	2026-11-06 15:02:14.358	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmw55j2t6000708kxulj1o908	Carn	carn	ca	16	\N	2026-11-06 15:51:03.93	t	{cmvb37nm5000606k04r27atac,cmtuipd97000504ih65dt77q5,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmw55slwo000208l95mq0mm0b	Castanyes	castanyes	ca	1	\N	2026-11-06 15:58:28.584	t	{cmuoevn7h000604l6tvjg76ky}
+cmw55t161000308l9undb2wry	Castañas	castanas	ca	1	\N	2026-11-06 15:58:48.361	t	{cmuoevn7h000604l6tvjg76ky}
+cmw55t1x5000408l9pb47h67g	Castañas	castanas	ca	1	\N	2026-11-06 15:58:49.337	t	{cmuoevn7h000604l6tvjg76ky}
+cmw55tsga000508l9p355uvqp	Castañas	castanas	ca	1	\N	2026-11-06 15:59:23.722	t	{cmuoevn7h000604l6tvjg76ky}
+cmw55upm1000008icq0jir517	Castañas	castanas	ca	1	\N	2026-11-06 16:00:06.697	t	{cmuoevn7h000604l6tvjg76ky}
+cmw560hpb000008jmv7w0dw58	Sabates	sabates	ca	7	\N	2026-11-06 16:04:36.383	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmveacks3000808jwogg6z0kj}
+cmw560lnv000108jma3avw07g	Sabates	sabates	ca	7	\N	2026-11-06 16:04:41.515	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmveacks3000808jwogg6z0kj}
+cmw56u2by000308jmuogfu72v	Espelmes	espelmes	ca	111	\N	2026-11-06 16:27:36.142	t	{cmvdeurhk000608jw49r1an3u,cmutnkcio000604l30ke9ahad,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw56uwav000008jvv4yors72	Espelmes	espelmes	ca	111	\N	2026-11-06 16:28:14.983	t	{cmvdeurhk000608jw49r1an3u,cmutnkcio000604l30ke9ahad,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw57pp3x000b08ick11txs78	Verduras	verduras	ca	6	cmw57ltnx000608icokjo63df	2026-11-06 16:52:11.997	t	{cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w}
+cmw57qcg0000c08ic0mlw2n51	Roba	roba	ca	20	cmw57ltnx000608icokjo63df	2026-11-06 16:52:42.24	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0}
+cmw57quzm000308l6qsfbv14f	Castañas	castanas	ca	1	\N	2026-11-06 16:53:06.274	t	{cmuoevn7h000604l6tvjg76ky}
+cmw57qvhr000408l6y658k9bl	Castanyes	castanyes	ca	1	\N	2026-11-06 16:53:06.927	t	{cmuoevn7h000604l6tvjg76ky}
+cmw5a31u4000208jviidf2kt9	Tomàquet	tomaquet	ca	7	\N	2026-11-06 17:58:34.252	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026}
+cmw5a3e7n000108lfvwrlnvkr	Cervesa	cervesa	ca	19	\N	2026-11-06 17:58:50.291	t	{cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy}
+cmw5a4fbk000208lff1kit6dr	Mel	mel	ca	80	\N	2026-11-06 17:59:38.384	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw5b50d1000008jyq6ngqjni	Menjar	menjar	ca	4	\N	2026-11-06 18:28:05.269	t	{cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmschno2s000504i9u18et026,cmu74eks0000504jzncojsx3w}
+cmw5baiog000807jsr6tuafz3	Carteres	carteres	ca	5	\N	2026-11-06 18:32:22.288	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy}
+cmw5baoyr000907jsn568bfw3	Sabates	sabates	ca	7	\N	2026-11-06 18:32:30.435	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmveacks3000808jwogg6z0kj}
+cmw5bbgng000008l6ckzourms	Roba	roba	ca	20	\N	2026-11-06 18:33:06.316	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0}
+cmw5bere1000108jyr6nlikjm	oli	oli	ca	44	\N	2026-11-06 18:35:40.202	t	{cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmtmtvvcf000504l2a133x04p,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw5bqerb000a07js8rc332mq	Carn	carn	ca	16	\N	2026-11-06 18:44:43.703	t	{cmvb37nm5000606k04r27atac,cmtuipd97000504ih65dt77q5,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmw5cf4qu000008kz6v95vdde	Cervesa	cervesa	es	19	\N	2026-11-06 19:03:57.126	t	{cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy}
+cmw5ch6k5000b07jsgxjqk66u	Carns	carns	ca	57	\N	2026-11-06 19:05:32.789	t	{cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q,cmtuipd97000504ih65dt77q5,cmu5df56z000504jsvxlxuzav,cmurd9yox000605p5oxvp9x16,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj}
+cmw5chn5d000108kzgiwcx5ti	Carnes	carnes	ca	16	\N	2026-11-06 19:05:54.289	t	{cmvb37nm5000606k04r27atac,cmtuipd97000504ih65dt77q5,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78}
+cmw5chot4000208kzu40g6b6z	Carnes	carnes	ca	16	\N	2026-11-06 19:05:56.44	t	{cmvb37nm5000606k04r27atac,cmtuipd97000504ih65dt77q5,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78}
+cmw5cjlqf000008lbcdnzyj91	Comida	comida	es	12	\N	2026-11-06 19:07:25.767	t	{cmtttwq1d000504joleuz8k9q,cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmschno2s000504i9u18et026,cmu74eks0000504jzncojsx3w}
+cmw5ckg57000308kzr1p6ogmd	Comida	comida	es	12	\N	2026-11-06 19:08:05.179	t	{cmtttwq1d000504joleuz8k9q,cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmschno2s000504i9u18et026,cmu74eks0000504jzncojsx3w}
+cmw5crfz1000408kzqrkfupwt	Carnes	carnes	ca	16	\N	2026-11-06 19:13:31.549	t	{cmvb37nm5000606k04r27atac,cmtuipd97000504ih65dt77q5,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78}
+cmw5crnzu000708kzfszpf3u2	Formatges	formatges	ca	11	\N	2026-11-06 19:13:41.946	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw5crr3y000808kzy9q0cx0t	mel	mel	ca	80	\N	2026-11-06 19:13:45.982	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw5csawu000c07js23r7wez9	Carn	carn	ca	16	\N	2026-11-06 19:14:11.646	t	{cmvb37nm5000606k04r27atac,cmtuipd97000504ih65dt77q5,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmw5csleo000d07jsjldbp87x	sabons	sabons	ca	65	\N	2026-11-06 19:14:25.248	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtt5e5ni000504jpg4lzgr78,cmsq2qfh9000504jor63lbyxz}
+cmw5d8s9o000008ia673jwdz9	Menjar	menjar	ca	4	\N	2026-11-06 19:27:00.637	t	{cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmschno2s000504i9u18et026,cmu74eks0000504jzncojsx3w}
+cmw5dbto7000108lbhb17wp5z	Oli	oli	ca	44	\N	2026-11-06 19:29:22.423	t	{cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmtmtvvcf000504l2a133x04p,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw5dgtky000207icct5xnj5s	Moneder	moneder	ca	38	\N	2026-11-06 19:33:15.586	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw5di12g000307ica9bqe9ks	Moneder	moneder	ca	38	\N	2026-11-06 19:34:11.944	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw5e5s23000008jstnwjld72	Roba	roba	ca	20	\N	2026-11-06 19:52:40.011	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0}
+cmw5eeld9000108jscy0t1pwq	Perfum	perfum	ca	38	\N	2026-11-06 19:59:31.245	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw5eex83000208js7zoqqg79	Perfum	perfum	ca	38	\N	2026-11-06 19:59:46.611	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw5efyjc000308js11qb808r	Alimentacion	alimentacion	es	11	\N	2026-11-06 20:00:34.968	t	{cmtuipd97000504ih65dt77q5}
+cmw5eg9yw000608js8reg3o0q	Alimentacion	alimentacion	es	11	\N	2026-11-06 20:00:49.784	t	{cmtuipd97000504ih65dt77q5}
+cmw8ycmp7000207l53vd0izng	Fils	fils	ca	17	\N	2026-11-09 07:41:10.507	t	{cmu17ltw7000504l191l8596j,cmtt5e5ni000504jpg4lzgr78,cmu3ryyjw000504l5hlnyg2n6,cmveacks3000808jwogg6z0kj}
+cmw8z73ta000007k6n1mc4vib	Oli	oli	es	44	\N	2026-11-09 08:04:52.366	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmw95j130000108k0h664true	Tomàquets	tomaquets	ca	7	\N	2026-11-09 11:02:06.396	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026}
+cmw95jgyk000108l9pb61156d	cerveses	cerveses	es	20	\N	2026-11-09 11:02:26.972	t	{cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy}
+cmw95wo9p000108l7lyr6eppk	cafe	cafe	ca	15	\N	2026-11-09 11:12:42.974	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmu400wnd000804l46nzu9ujl,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmsq9vcg3000504ii72boaqr9}
+cmwa95bgj000108lii3ub5283	Bar	bar	ca	6	\N	2026-11-10 05:31:11.3	t	{cmutnkcio000604l30ke9ahad,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy}
+cmwaa4xzi000008l79vi3qcaw	Bolsos	bolsos	ca	70	\N	2026-11-10 05:58:53.454	t	{cmszywj3r000504k3hsrpz7a0}
+cmwafwosk000408lazoqxsda3	Ecológico	ecologico	ca	33	\N	2026-11-10 08:40:25.988	t	{cmsfp9jqk000a04lam2x5k8c6,cmtttwq1d000504joleuz8k9q,cmu3ryyjw000504l5hlnyg2n6,cmqmvftzu000504jxy963ldl9,cmutnkcio000604l30ke9ahad}
+cmwatizqa000008l5c766czfv	calmacrem	calmacrem	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 15:01:41.602	t	{cmw977xhr000608jptto1aobr}
+cmwb56lyn000108lewcsmtj99	Roba	roba	ca	21	\N	2026-11-10 20:27:59.279	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmwb56oik000308l2pbjapqyh	Roba	roba	ca	21	\N	2026-11-10 20:28:02.588	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmwb56pwx000608l20nsk5e18	Roba	roba	ca	21	\N	2026-11-10 20:28:04.401	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmwxp6odb000207k7f0vkahxt	Ferro	ferro	ca	16	\N	2026-11-26 15:18:50.592	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwbrlvkd000008jxvcsnt2uz	Oli	oli	ca	50	\N	2026-11-11 06:55:43.117	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmwc46l71000008l3xjkeat0z	cafe	cafe	ca	289	\N	2026-11-11 12:47:44.845	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g}
+cmwcd3xh3000007l0ckv4gjpc	Vi	vi	ca	30	\N	2026-11-11 16:57:37.335	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmwabumzb000c08l5qg9pp7e4}
+cmwcd7hw7000008l913smhlpu	Roba	roba	ca	21	\N	2026-11-11 17:00:23.767	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmwceu07d000008laetsf5rco	Oli	oli	ca	50	\N	2026-11-11 17:45:53.545	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmwdo01sk000108l3a44ib45l	Oli	oli	ca	50	\N	2026-11-12 14:50:18.26	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy}
+cmwdo2odv000008lfd8kqrwjo	Oli	oli	ca	50	\N	2026-11-12 14:52:20.851	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy}
+cmwdo35e4000108lf8jse3iyt	Oli	oli	ca	50	\N	2026-11-12 14:52:42.892	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy}
+cmwdo3gw2000208lfcj4i41tr	Cafetera	cafetera	ca	600	\N	2026-11-12 14:52:57.794	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwemhn7v000108lf45rmbowx	iberital	iberital	ca	88	\N	2026-11-13 06:55:46.123	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwhiubgg000007jvv293phxt	Jocs	jocs	ca	21	\N	2026-11-15 07:36:57.472	t	{cmt76tzum000504jw9uxs78na,cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmu17ltw7000504l191l8596j}
+cmwhivu61000207jv6gpfbfbb	Bufanda	bufanda	ca	1	\N	2026-11-15 07:38:08.377	t	{cmtt5e5ni000504jpg4lzgr78}
+cmwhj0wbz000008jok8328iqd	Clauer	clauer	ca	6	\N	2026-11-15 07:42:04.463	t	{cmtt5e5ni000504jpg4lzgr78,cmun1w1c8000304jyitxai684}
+cmwjm9xvh000208l0opluwxb0	Vi	vi	ca	29	\N	2026-11-16 18:48:37.565	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4}
+cmwjmaruy000008ibmfd4hm7v	Verdura	verdura	ca	6	\N	2026-11-16 18:49:16.426	t	{cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w}
+cmwjmixot000108icpu1mb0b4	Vi	vi	ca	29	\N	2026-11-16 18:55:37.229	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4}
+cmwjmnu05000208icenod8mt0	Vi	vi	ca	29	\N	2026-11-16 18:59:25.733	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4}
+cmwjmxbbk000308icrl66syo0	Decoració	decoracio	ca	7	\N	2026-11-16 19:06:48.08	t	{cmtt5e5ni000504jpg4lzgr78,cmu3ryyjw000504l5hlnyg2n6,cmvf45woi000608i3j2edq9ve,cmsq9vcg3000504ii72boaqr9,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmu5df56z000504jsvxlxuzav,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmuoevn7h000604l6tvjg76ky}
+cmwjv9rho000108l7bq608zhp	pasta	pasta	ca	4	\N	2026-11-16 23:00:25.836	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q,cmtt5e5ni000504jpg4lzgr78,cmurd9yox000605p5oxvp9x16,cmsq9vcg3000504ii72boaqr9}
+cmwksyfvh000007l0j93zesd5	Oli cosmetica	oli cosmetica	ca	9	\N	2026-11-17 14:43:24.509	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmurd9yox000605p5oxvp9x16,cmt76tzum000504jw9uxs78na,cmw977xhr000608jptto1aobr}
+cmwlucm2o000007l836j9xlo7	Aixetes lavabo	aixetes lavabo	es	21	\N	2026-11-18 08:10:11.52	t	{cmsq2qfh9000504jor63lbyxz}
+cmwn8l3cf000208leq2lvl8ah	Cafè en gra	cafe en gra	ca	23	\N	2026-11-19 07:36:27.951	t	{cmwabumzb000c08l5qg9pp7e4,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl}
+cmwn8ouc8000107l2taetg8tv	Cafè en gra	cafe en gra	ca	23	\N	2026-11-19 07:39:22.904	t	{cmwabumzb000c08l5qg9pp7e4,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl}
+cmwpcimxb000008jpr5efljev	Drap	drap	ca	15	\N	2026-11-20 19:02:04.175	t	{cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmu3ryyjw000504l5hlnyg2n6}
+cmwqi9xvy000108l806gxlarm	Alimentació	alimentacio	ca	23	\N	2026-11-21 14:31:02.351	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwqwn56q000108l5cly8jpws	Regals	regals	es	482	\N	2026-11-21 21:13:12.962	t	{cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve}
+cmwrn9mjq000008l5mwzfc02k	Oli d'oliva verge extra	oli d'oliva verge extra	ca	21	\N	2026-11-22 09:38:31.91	t	{cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmsfp9jqk000a04lam2x5k8c6,cmutnkcio000604l30ke9ahad,cmschno2s000504i9u18et026}
+cmwt4qd2g000108l65m5qu925	Oli d oliva verge extra	oli d oliva verge extra	ca	21	\N	2026-11-23 10:35:12.424	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmschno2s000504i9u18et026}
+cmwto5de8000107jscj6b92o9	mel	mel	ca	80	\N	2026-11-23 19:38:45.392	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet}
+cmwto6ctv000307jsh4b09xen	ceramica	ceramica	ca	7	\N	2026-11-23 19:39:31.315	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4}
+cmwugvjs1000607l5dssymnw1	Espelma Nadal	espelma nadal	ca	20	\N	2026-11-24 09:02:55.969	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmwwgc6fc000107lbck0micbc	ferro	ferro	ca	2	\N	2026-11-25 18:23:24.553	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwxpfwcl000108jqo97mayvw	Ferro	ferro	ca	16	\N	2026-11-26 15:26:00.837	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwxqs1iz000208jq9332e7hc	Ferro	ferro	ca	16	\N	2026-11-26 16:03:27.035	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwy4vqo1000007jqr7bw8ysb	Espumador	espumador	ca	1	\N	2026-11-26 22:38:14.209	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx06ia1q000308l25mvoemmy	pel-let	pel-let	ca	108	\N	2026-11-28 08:59:17.726	t	{cmveacks3000808jwogg6z0kj,cmutnkcio000604l30ke9ahad,cmumzn74i000504l6rajo6gsl,cmszywj3r000504k3hsrpz7a0,cmun1w1c8000304jyitxai684,cmtt5e5ni000504jpg4lzgr78,cmtmtvvcf000504l2a133x04p,cmww3xj6w000308jvj7qi0vdl}
+cmx06iabi000908l8yl9nlot2	pellet	pellet	ca	1	\N	2026-11-28 08:59:18.078	t	{cmwqpuaym000308l6qvois9hv}
+cmx0tcm2f000108l9v27ri51q	molinet	molinet	ca	136	\N	2026-11-28 19:38:44.535	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx2xdjd6000108jtosab5gx6	Ascaso steel duo plus	ascaso steel duo plus	ca	3	\N	2026-11-30 07:06:58.506	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx3oarl6000008jqnr5u8cbc	kuru	kuru	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 19:40:38.827	t	{cmx3hu0pk000507l8uur87y3v}
+cmx4cyut9000207leinblr65m	vermut	vermut	ca	1	\N	2026-12-01 07:11:13.533	t	{cmtmtvvcf000504l2a133x04p}
+cmx4j3i4j000408laeye98vlr	complements alimentaris	complements alimentaris	ca	10	\N	2026-12-01 10:02:48.067	t	{cmx2a88z7000508l84oosijfx,cmx0s7b1k000308jp2vaoke4y,cmssm8wtj000504jqj714t0qy}
+cmx4yt7db000d08li774bv06q	xocolata blanca	xocolata blanca	ca	1	\N	2026-12-01 17:22:41.423	t	{cmwyqhrwi000307jpxky3q1ug}
+cmx4yt8c1000e08liwjtv0gwx	kuru	kuru	ca	18	\N	2026-12-01 17:22:42.673	t	{cmx3hu0pk000507l8uur87y3v}
+cmx4yt9xu000g08lium35fuih	vi	vi	ca	44	\N	2026-12-01 17:22:44.754	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4}
+cmx4ytatg000007jqsh1lipmp	oli	oli	ca	80	\N	2026-12-01 17:22:45.892	t	{cmwyqhrwi000307jpxky3q1ug,cmtmtvvcf000504l2a133x04p,cmx2a88z7000508l84oosijfx,cmsfp9jqk000a04lam2x5k8c6,cmx1r9g6n000408jm229l1ost,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16}
+cmx4yu149000h08liibyh899y	cafe sole	cafe sole	ca	55	\N	2026-12-01 17:23:19.977	t	{cmwabumzb000c08l5qg9pp7e4}
+cmw5epyhn000808js8gpbpqn5	Bosses	bosses	ca	59	\N	2026-11-06 20:08:21.467	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmtuipd97000504ih65dt77q5}
+cmw5f51zh000007l69llno1sp	Embotits	embotits	ca	4	\N	2026-11-06 20:20:05.837	t	{cmschno2s000504i9u18et026}
+cmw5f5r3r000307l693qsehfb	vi	vi	ca	22	\N	2026-11-06 20:20:38.391	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q}
+cmw5f6npx000908js8k4n3zw7	vi	vi	ca	22	\N	2026-11-06 20:21:20.661	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q}
+cmw5f8kgt000108jpbycd36f8	Roba	roba	ca	20	\N	2026-11-06 20:22:49.757	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0}
+cmw5f99k7000408jpola5rizm	Embotits	embotits	ca	4	\N	2026-11-06 20:23:22.279	t	{cmschno2s000504i9u18et026}
+cmw5g1nry000808jp8lf4lg2k	Finestres	finestres	ca	8	cmw5fzbv0000008l5eu1e87kb	2026-11-06 20:45:27.07	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmvjevfn3000607jklupgg325,cmsq9vcg3000504ii72boaqr9}
+cmw5g2hm1000a08jscqjr951o	Portes	portes	ca	119	cmw5fzbv0000008l5eu1e87kb	2026-11-06 20:46:05.737	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmszywj3r000504k3hsrpz7a0,cmveacks3000808jwogg6z0kj}
+cmw5gpts5000b08jshqsgxoge	Llet	llet	ca	7	\N	2026-11-06 21:04:14.598	t	{cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmveacks3000808jwogg6z0kj}
+cmw5hdlrx000c08js335uizg1	Mel	mel	ca	80	\N	2026-11-06 21:22:43.966	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw5hed4t000008l5e17gxbly	Mel	mel	ca	80	\N	2026-11-06 21:23:19.421	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw5hga54000108l5fx3mnbmg	Iogurt	iogurt	ca	5	\N	2026-11-06 21:24:48.856	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw5hgbj8000208l57z5lwglg	Iogurt	iogurt	ca	5	\N	2026-11-06 21:24:50.66	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw5hw8my000b08jpdu20tswi	Formatge	formatge	ca	11	\N	2026-11-06 21:37:13.402	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw5i8ewp000308l5edpw47eu	Formatges	formatges	ca	11	\N	2026-11-06 21:46:41.401	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw5izuwv000108jv1gml203p	Moneder	moneder	ca	38	\N	2026-11-06 22:08:01.855	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw5j74qg000208jvdcysp00v	Mel	mel	ca	80	\N	2026-11-06 22:13:41.176	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw5kal6h000308jz175svlvs	Vins	vins	ca	20	\N	2026-11-06 22:44:22.074	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p}
+cmw5oq0es000108l58hia1z4l	Formatge	formatge	ca	11	\N	2026-11-07 00:48:20.117	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw5xnf5g000008k07e045lq3	Oli	oli	ca	44	\N	2026-11-07 04:58:15.796	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw60c9vk000007jvfiq4k4yz	Pollastre	pollastre	ca	14	\N	2026-11-07 06:13:34.592	t	{cmtuipd97000504ih65dt77q5,cmu74eks0000504jzncojsx3w}
+cmw60foxf000107jvmy2l7dqd	Iogurt	iogurt	ca	5	\N	2026-11-07 06:16:14.067	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw6eyoeq000808jtp4ypatce	Vermouth	vermouth	ca	1	\N	2026-11-07 13:02:54.482	t	{cmtmtvvcf000504l2a133x04p}
+cmw60ksln000008jnv6o97oye	Carnes	carnes	ca	16	\N	2026-11-07 06:20:12.107	t	{cmtuipd97000504ih65dt77q5,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78}
+cmw60n4et000108kw9roquuc8	Joies	joies	ca	11	\N	2026-11-07 06:22:00.725	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60nglk000208kwujeg84yd	Joies	joies	ca	11	\N	2026-11-07 06:22:16.52	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60ni8c000308kwa7v4iype	Joies	joies	ca	11	\N	2026-11-07 06:22:18.636	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60njaj000307jvjdvi64ab	Joies	joies	ca	11	\N	2026-11-07 06:22:20.011	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60njdt000408kwqhk024y3	Joies	joies	ca	11	\N	2026-11-07 06:22:20.129	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60nk28000407jvfw6wln95	Joies	joies	ca	11	\N	2026-11-07 06:22:21.008	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60nlmx000507jvvyhb57fo	Roba	roba	ca	20	\N	2026-11-07 06:22:23.049	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw60ur0v000008lck1bvuba0	Joies	joies	ca	11	\N	2026-11-07 06:27:56.623	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60usny000108lc1awkk9ek	Joies	joies	ca	11	\N	2026-11-07 06:27:58.75	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60ussm000208lcu334n9ia	Joies	joies	ca	11	\N	2026-11-07 06:27:58.918	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60usvj000308lcidjv3jug	Joies	joies	ca	11	\N	2026-11-07 06:27:59.023	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60utfz000408lcy02ld2wq	Joies	joies	ca	11	\N	2026-11-07 06:27:59.759	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw60uu4o000508lcqccrcqww	Joies	joies	ca	11	\N	2026-11-07 06:28:00.648	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmw613091000708lcjiue6fwp	Bebè	bebe	ca	9	\N	2026-11-07 06:34:21.829	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw613hfl000808lcj0b6kykd	Nadó	nado	ca	18	\N	2026-11-07 06:34:44.097	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na}
+cmw61ppk9000007jhjjizhfyf	Roba	roba	ca	20	\N	2026-11-07 06:52:01.066	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw61q7jy000107jhtkqtw1vy	Menjar	menjar	ca	4	\N	2026-11-07 06:52:24.382	t	{cmveacks3000808jwogg6z0kj,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w}
+cmw61qgpd000207jhcx8cw0sy	Menjar	menjar	ca	4	\N	2026-11-07 06:52:36.241	t	{cmveacks3000808jwogg6z0kj,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w}
+cmw6236qb000607jvwb669td6	Samarreta	samarreta	ca	2	\N	2026-11-07 07:02:29.844	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw623reo000307jhzgf7h40v	Roba	roba	ca	20	\N	2026-11-07 07:02:56.64	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw62aag4000708kw4p98a8li	Aceite	aceite	es	44	\N	2026-11-07 07:08:01.252	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw62yu08000007k1b2gsnql6	Mitjons	mitjons	ca	2	\N	2026-11-07 07:27:06.344	t	{cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmw638efe000407jhjou4gzo1	Embotits	embotits	ca	4	\N	2026-11-07 07:34:32.714	t	{cmschno2s000504i9u18et026}
+cmw63cnh8000507jh72qsr4x9	xocolat	xocolat	ca	12	\N	2026-11-07 07:37:51.068	t	{cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmqmvftzu000504jxy963ldl9,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj}
+cmw63gqvl000107k1ohem35bl	Roba	roba	ca	20	\N	2026-11-07 07:41:02.097	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw63i5i9000007jztz7sqom4	Pollastre	pollastre	ca	14	\N	2026-11-07 07:42:07.713	t	{cmtuipd97000504ih65dt77q5,cmu74eks0000504jzncojsx3w}
+cmw63iumj000607jh26j0tl36	Roba	roba	ca	20	\N	2026-11-07 07:42:40.267	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw63tg7q000108iiyqiv6jy4	Mel	mel	ca	80	\N	2026-11-07 07:50:54.806	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmw63zzu9000307k1gpbgcfku	Samarreta	samarreta	ca	2	\N	2026-11-07 07:56:00.177	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw64rdie000807jh05udeltd	Frutas	frutas	es	95	\N	2026-11-07 08:17:17.606	t	{cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl,cmsq9vcg3000504ii72boaqr9}
+cmw65biv2000907k1s1m8t74f	Vela	vela	es	106	\N	2026-11-07 08:32:57.662	t	{cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmufpbpez000504jvim1xuoet,cmuoevn7h000604l6tvjg76ky}
+cmw65bw08000208iiqapt47ey	Vela	vela	es	106	\N	2026-11-07 08:33:14.696	t	{cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmufpbpez000504jvim1xuoet,cmuoevn7h000604l6tvjg76ky}
+cmw65dysw000907jh350qh1ud	Vela	vela	es	106	\N	2026-11-07 08:34:51.633	t	{cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmufpbpez000504jvim1xuoet,cmuoevn7h000604l6tvjg76ky}
+cmw65egj6000008jkcb38jb4u	Vela	vela	es	106	\N	2026-11-07 08:35:14.61	t	{cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmufpbpez000504jvim1xuoet,cmuoevn7h000604l6tvjg76ky}
+cmw65oro7000b07k1evrnq15g	Queso	queso	es	11	\N	2026-11-07 08:43:15.608	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw6612lx000c07k154txh252	Oli	oli	ca	44	\N	2026-11-07 08:52:49.653	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw66205r000d07k1tmcak5tj	Oli	oli	ca	44	\N	2026-11-07 08:53:33.135	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw6625wn000108l0tdefd8ej	Oli	oli	ca	44	\N	2026-11-07 08:53:40.583	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw663qh7000f07k1kd5lzm14	Mel	mel	ca	80	\N	2026-11-07 08:54:53.899	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmw67bzo3000208jkojsqwt1y	Vi	vi	es	22	\N	2026-11-07 09:29:18.675	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q}
+cmw67cav3000308jktvqs20md	Sabates	sabates	ca	7	\N	2026-11-07 09:29:33.183	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmveacks3000808jwogg6z0kj}
+cmw67cl9w000408jkvce6yzyb	Calçat	calcat	ca	2	\N	2026-11-07 09:29:46.676	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw8z5syz000108l8t50kbrdj	Oli	oli	es	44	\N	2026-11-09 08:03:51.659	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmw8zex2i000107k682jn6yen	Vinagre	vinagre	es	2	\N	2026-11-09 08:10:56.874	t	{cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmw95mctb000008l7hqv9455j	Espelmes	espelmes	ca	111	\N	2026-11-09 11:04:41.567	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmumzn74i000504l6rajo6gsl,cmuoevn7h000604l6tvjg76ky,cmveacks3000808jwogg6z0kj,cmutnkcio000604l30ke9ahad}
+cmw95w0wf000008k4l0cebbdb	cafe	cafe	ca	15	\N	2026-11-09 11:12:12.687	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmu400wnd000804l46nzu9ujl,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmsq9vcg3000504ii72boaqr9}
+cmwaa5ptu000208lip8app36n	Bolsos	bolsos	ca	70	\N	2026-11-10 05:59:29.538	t	{cmszywj3r000504k3hsrpz7a0}
+cmwahprkg000008l8m9mpvcil	Anxoves	anxoves	ca	3	\N	2026-11-10 09:31:02.224	t	{cmschno2s000504i9u18et026}
+cmwajf617000008l74mzrlkhz	Ecológico	ecologico	ca	33	\N	2026-11-10 10:18:46.987	t	{cmsfp9jqk000a04lam2x5k8c6,cmtttwq1d000504joleuz8k9q,cmu3ryyjw000504l5hlnyg2n6,cmqmvftzu000504jxy963ldl9,cmutnkcio000604l30ke9ahad}
+cmwajkoyv000008k0ad5zjatn	cbd	cbd	ca	1	\N	2026-11-10 10:23:04.807	t	{cmw977xhr000608jptto1aobr}
+cmwatwd60000008l8g8cvyky4	Wax melt	wax melt	ca	53	\N	2026-11-10 15:12:05.544	t	{cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj}
+cmwatwudw000108l8elc0i5hq	Wax melt	wax melt	ca	53	\N	2026-11-10 15:12:27.86	t	{cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj}
+cmwb56m0o000208l2l6h1bk19	Roba	roba	ca	21	\N	2026-11-10 20:27:59.352	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmwb56pa1000508l2lgmqmr7m	Roba	roba	ca	21	\N	2026-11-10 20:28:03.577	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmwb56qup000708l2o4f1mr9j	Roba	roba	ca	21	\N	2026-11-10 20:28:05.617	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmwb579lr000908l2qi1otad7	Mitjons	mitjons	ca	2	\N	2026-11-10 20:28:29.919	t	{cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmwbrmkmu000108jx30c7fi1y	Oli	oli	ca	50	\N	2026-11-11 06:56:15.606	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmwbry3i7000207lbsbj6gqnw	Molinos	molinos	es	50	\N	2026-11-11 07:05:13.279	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwcdwqe3000107l0sf0dit1u	Mel	mel	ca	81	\N	2026-11-11 17:20:01.179	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet}
+cmwdnx325000208l6l57kyiab	Vi	vi	ca	30	\N	2026-11-12 14:47:59.933	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmwabumzb000c08l5qg9pp7e4}
+cmwdo5b7x000408l6lnwpd918	Cafe	cafe	ca	289	\N	2026-11-12 14:54:23.757	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl}
+cmwdo5puj000508l68zs0b8ig	Cafe	cafe	ca	289	\N	2026-11-12 14:54:42.715	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl}
+cmwetxauj000307iby1mhtb9e	Oli d'oliva	oli d'oliva	ca	29	\N	2026-11-13 10:23:53.899	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmschno2s000504i9u18et026,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmwhiuxjn000107jvoan7rpd0	Regals	regals	es	71	\N	2026-11-15 07:37:26.099	t	{cmu48zg1j000804latnnz8suj,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmwj0k9hw000208l2y7j06pyf	MEL	mel	ca	81	\N	2026-11-16 08:40:47.636	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmwjmhtea000308l0q569etox	Vi	vi	ca	29	\N	2026-11-16 18:54:45.011	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4}
+cmwkzfz3f000008kzinohyf6y	Trufats	trufats	ca	9	\N	2026-11-17 17:45:00.267	t	{cmvb37nm5000606k04r27atac}
+cmwkzghp4000108kz75tvyz5s	Trufats	trufats	ca	9	\N	2026-11-17 17:45:24.376	t	{cmvb37nm5000606k04r27atac}
+cmwlx12bh000008ic5jhisif9	Productos	productos	es	141	\N	2026-11-18 09:25:11.55	t	{cmszywj3r000504k3hsrpz7a0,cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve,cmschno2s000504i9u18et026,cmtt5e5ni000504jpg4lzgr78}
+cmwnfvmiq000008jnpo8lf3f8	Botes d'aigua	botes d'aigua	ca	15	\N	2026-11-19 11:00:36.674	t	{cmtt5e5ni000504jpg4lzgr78,cmwabumzb000c08l5qg9pp7e4,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy}
+cmwqia1bf000008l0lup83dvi	Alimentació	alimentacio	ca	23	\N	2026-11-21 14:31:06.795	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwqia26w000108l02r44ht3v	Alimentació	alimentacio	ca	23	\N	2026-11-21 14:31:07.928	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwqiwm7r000007jiruiyziue	Vi	vi	es	43	\N	2026-11-21 14:48:40.311	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmwabumzb000c08l5qg9pp7e4}
+cmwqy03bf000008l8amrdo183	Lavanda	lavanda	ca	17	\N	2026-11-21 21:51:16.683	t	{cmutnkcio000604l30ke9ahad,cmumzn74i000504l6rajo6gsl,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmurd9yox000605p5oxvp9x16}
+cmwrrol5k000007jmwp2fhsw9	arracades or	arracades or	ca	1	cmt7oks2a000004k1k3279vzc	2026-11-22 11:42:08.408	t	{cmtt5e5ni000504jpg4lzgr78}
+cmws5v1q9001f07l5ep542asu	Escultura	escultura	ca	4	\N	2026-11-22 18:19:04.449	t	{cmsq9vcg3000504ii72boaqr9}
+cmwto66gz000208l3f0luwoab	formatge	formatge	ca	14	\N	2026-11-23 19:39:23.075	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmwto6ewp000107l93s8ompos	llana	llana	ca	15	\N	2026-11-23 19:39:34.01	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmun1w1c8000304jyitxai684,cmveacks3000808jwogg6z0kj}
+cmwto6gxb000407jsvvz54pwj	xocolata	xocolata	ca	15	\N	2026-11-23 19:39:36.623	t	{cmumzn74i000504l6rajo6gsl,cmwabumzb000c08l5qg9pp7e4,cmqmvftzu000504jxy963ldl9,cmta0ytwc000504joj757a11g,cmu74eks0000504jzncojsx3w,cmwtjno6o000507jk2tmtlq1k,cmveacks3000808jwogg6z0kj}
+cmwto91an000207l9dz0pisot	anell	anell	ca	183	\N	2026-11-23 19:41:36.335	t	{cmtt5e5ni000504jpg4lzgr78,cmwabumzb000c08l5qg9pp7e4}
+cmwulymxj000008l280jqr212	Oli d oliva verge extra	oli d oliva verge extra	ca	21	\N	2026-11-24 11:25:18.104	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmschno2s000504i9u18et026}
+cmwwgchw9000207lb63lk7rdt	ferro	ferro	ca	16	\N	2026-11-25 18:23:39.417	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwwgcjvm000007i3vp3ua9mf	ferro	ferro	ca	2	\N	2026-11-25 18:23:41.986	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwxp6vue000008jqwxn9gacm	Ferro	ferro	ca	16	\N	2026-11-26 15:19:00.278	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwysbi6g000008lg75tra9u0	quins pebrots	quins pebrots	ca	8	cmpu7a2oe0000l8t232dsj2jq	2026-11-27 09:34:20.872	t	{cmwyqhrwi000307jpxky3q1ug}
+cmx06dk6d000108l8bbfk5457	pellet	pellet	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 08:55:37.573	t	{cmwqpuaym000308l6qvois9hv}
+cmx06e3bn000308l8y0p3xuv9	pellet	pellet	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 08:56:02.387	t	{cmwqpuaym000308l6qvois9hv}
+cmx06fa9n000108l2xr4mmoxd	pellet	pellet	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 08:56:58.043	t	{cmwqpuaym000308l6qvois9hv}
+cmx06hw1s000408l8cwt5p5nl	pel·let	pellet	ca	108	\N	2026-11-28 08:58:59.584	t	{cmwqpuaym000308l6qvois9hv}
+cmx06i8t5000208l2xy60t8u8	pel.let	pel.let	ca	108	\N	2026-11-28 08:59:16.121	t	{cmwqpuaym000308l6qvois9hv}
+cmx104pbp000108l5ixbpc78q	flor de	flor de	ca	97	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 22:48:32.822	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmszywj3r000504k3hsrpz7a0,cmsfp9jqk000a04lam2x5k8c6,cmtttwq1d000504joleuz8k9q,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmx1ne6eg000008laev20kcs4	Art	art	es	87	\N	2026-11-29 09:39:46.024	t	{cmv14u3pv000604juyxk38678,cmwabumzb000c08l5qg9pp7e4,cmww3xj6w000308jvj7qi0vdl}
+cmx1nez2p000308iidbksnw2l	Quadres	quadres	es	22	\N	2026-11-29 09:40:23.185	t	{cmv14u3pv000604juyxk38678,cmszywj3r000504k3hsrpz7a0,cmwyu0vpk000707jnh7b6l3i2,cmwabumzb000c08l5qg9pp7e4}
+cmx21qyvm000507l5nxcbtk6b	xocolates	xocolates	ca	22	\N	2026-11-29 16:21:37.426	t	{cmwyqhrwi000307jpxky3q1ug,cmumzn74i000504l6rajo6gsl,cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmx1wbo25000308jn6keh9xza,cmx1r9g6n000408jm229l1ost,cmqmvftzu000504jxy963ldl9,cmwtjno6o000507jk2tmtlq1k,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj}
+cmwl7a5qq000008l4zcb7ch5p	Xocolata	xocolata	es	12	\N	2026-11-17 21:24:25.875	t	{cmumzn74i000504l6rajo6gsl,cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj}
+cmx2xt7ln000208jtgxjnnl6o	Espelmes	espelmes	ca	185	\N	2026-11-30 07:19:09.755	t	{cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmufpbpez000504jvim1xuoet,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmvf45woi000608i3j2edq9ve,cmutnkcio000604l30ke9ahad}
+cmw6899se000808jkf2kbs6em	Lots	lots	ca	18	\N	2026-11-07 09:55:11.438	t	{cmvf45woi000608i3j2edq9ve,cmsfp9jqk000a04lam2x5k8c6,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmu74eks0000504jzncojsx3w,cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmw68qrf1000908jk2mrh1vby	Sabates	sabates	ca	7	\N	2026-11-07 10:08:47.437	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmveacks3000808jwogg6z0kj}
+cmw68ytoq000a08jkxodvrz2r	Roba	roba	ca	20	\N	2026-11-07 10:15:03.626	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw6abx6h000108jvng4v9b4y	Olives	olives	ca	31	\N	2026-11-07 10:53:14.297	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad,cmtttwq1d000504joleuz8k9q}
+cmw9ha2du000008jglv98qf7c	Nadal	nadal	ca	9	\N	2026-11-09 16:31:03.571	t	{cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9}
+cmwab78ov000508l5s5v198ug	Carn	carn	ca	16	\N	2026-11-10 06:28:40.255	t	{cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmtuipd97000504ih65dt77q5,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmwab7mi3000008jpl2whfucx	Carn	carn	ca	16	\N	2026-11-10 06:28:58.155	t	{cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmtuipd97000504ih65dt77q5,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmwajkaq2000108jqdc30nw6l	calmacrem	calmacrem	ca	1	\N	2026-11-10 10:22:46.346	t	{cmw977xhr000608jptto1aobr}
+cmwajl53n000208k097osyjsm	muscular	muscular	ca	2	\N	2026-11-10 10:23:25.715	t	{cmtuipd97000504ih65dt77q5,cmw977xhr000608jptto1aobr}
+cmwajlawf000308k0fl3i0lc3	articular	articular	ca	18	\N	2026-11-10 10:23:33.231	t	{cmtuipd97000504ih65dt77q5,cmw977xhr000608jptto1aobr}
+cmwatx9h6000108jyfsujoa6n	Wax melt	wax melt	ca	53	\N	2026-11-10 15:12:47.418	t	{cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj}
+cmwb56p1k000408l2vsdig14a	Roba	roba	ca	21	\N	2026-11-10 20:28:03.272	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmwbrwv6e000208jxjig82ztu	Oli	oli	ca	50	\N	2026-11-11 07:04:15.83	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmwbrxu96000007lbikdywnll	Molino	molino	es	3	cmwabumwr000608l5dckc42h3	2026-11-11 07:05:01.29	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwc575ur000008kw3nxt4qxw	Sole	sole	ca	10	\N	2026-11-11 13:16:11.235	t	{cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmsfp9jqk000a04lam2x5k8c6}
+cmwcdypbr000008l2pqj628rc	Mel de farigola	mel de farigola	ca	1	\N	2026-11-11 17:21:33.111	t	{cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmwdo70nx000007lb8gw9c7of	Embotits	embotits	ca	5	\N	2026-11-12 14:55:43.389	t	{cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmwetx95g000207ibwqqukayb	Oli d'oliva	oli d'oliva	ca	29	\N	2026-11-13 10:23:51.7	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmschno2s000504i9u18et026,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmwfjnyw3000008l3b70jmswg	Oli essencial	oli essencial	ca	24	\N	2026-11-13 22:24:28.515	t	{cmurd9yox000605p5oxvp9x16,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad,cmt76tzum000504jw9uxs78na,cmw977xhr000608jptto1aobr,cmveacks3000808jwogg6z0kj}
+cmwghced8000008kzalfj87sa	Llibres	llibres	ca	12	\N	2026-11-14 14:07:15.645	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmwghcxd2000008jsj6hd2h7s	Llibres	llibres	ca	12	\N	2026-11-14 14:07:40.262	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmwghdqtv000208js3qllapju	Llibres	llibres	ca	12	\N	2026-11-14 14:08:18.451	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmwhivyla000307jv2xpmf3ak	Regals	regals	es	71	\N	2026-11-15 07:38:14.11	t	{cmu48zg1j000804latnnz8suj,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmwhix720000607jvcjpok6ho	Oli oliva verge extra	oli oliva verge extra	ca	21	\N	2026-11-15 07:39:11.736	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmschno2s000504i9u18et026}
+cmwhix9ue000707jv2xm4dldf	Oli oliva verge extra	oli oliva verge extra	ca	21	\N	2026-11-15 07:39:15.35	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmschno2s000504i9u18et026}
+cmwjoi38z000208kzuwd83l0r	Regals	regals	es	72	\N	2026-11-16 19:50:57.011	t	{cmvdeurhk000608jw49r1an3u,cmu48zg1j000804latnnz8suj,cmvf45woi000608i3j2edq9ve,cmtt5e5ni000504jpg4lzgr78,cmsz4btib000504jo28yu4wx0,cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6}
+cmwjoo5qv000008l65wqi8cyi	llibres	llibres	ca	13	\N	2026-11-16 19:55:40.183	t	{cmtt5e5ni000504jpg4lzgr78,cmu5df56z000504jsvxlxuzav,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmwi73gfs000f07gt0ofk54p6,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmwm21hm4000008jmnwzeappm	Vibrational aura	vibrational aura	en	12	\N	2026-11-18 11:45:29.452	t	{cmt76tzum000504jw9uxs78na}
+cmwnfvg3h000008l17rcotwed	Botes d'aigua	botes d'aigua	ca	15	\N	2026-11-19 11:00:28.349	t	{cmtt5e5ni000504jpg4lzgr78,cmwabumzb000c08l5qg9pp7e4,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy}
+cmwnfwwf4000308jnpk28ffwm	Calçat	calcat	ca	2	\N	2026-11-19 11:01:36.16	t	{cmtt5e5ni000504jpg4lzgr78}
+cmwnfwyte000408jnwpolb0xj	Calçat	calcat	ca	2	\N	2026-11-19 11:01:39.266	t	{cmtt5e5ni000504jpg4lzgr78}
+cmwpdxy7k000208jvkot3phlz	trufats	trufats	ca	9	cmpu7a2oe0000l8t232dsj2jq	2026-11-20 19:41:58.256	t	{cmvb37nm5000606k04r27atac}
+cmwqkga9x000008i60xxs3jc4	Tomate	tomate	es	7	\N	2026-11-21 15:31:57.573	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6}
+cmwqkgkqy000108i6nbq1li4o	Tomaquet	tomaquet	es	7	\N	2026-11-21 15:32:11.147	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6}
+cmwqlw9ik000007l562f2vmfo	Licors	licors	ca	4	cmwql4hiv000008l8f6ng7zv6	2026-11-21 16:12:22.7	t	{cmwabumzb000c08l5qg9pp7e4,cmwql4hkn000308l8lcd344lz,cmqmvftzu000504jxy963ldl9,cmu400wnd000804l46nzu9ujl}
+cmwqmx1ar001q07jqes24o1db	Snacks	snacks	ca	17	\N	2026-11-21 16:40:58.323	t	{cmtuipd97000504ih65dt77q5,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmwqynsh3000008jy4fqp48bn	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 22:09:42.375	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9}
+cmwto9p7x000707jskwuhkthz	anell	anell	ca	183	\N	2026-11-23 19:42:07.341	t	{cmtt5e5ni000504jpg4lzgr78,cmwabumzb000c08l5qg9pp7e4}
+cmwum1s8f000007ld81wamf8y	Carn	carn	ca	28	\N	2026-11-24 11:27:44.943	t	{cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmtuipd97000504ih65dt77q5,cmw2eb3h2000808l4gduephaq,cmu74eks0000504jzncojsx3w,cmv14u3pv000604juyxk38678,cmtt5e5ni000504jpg4lzgr78}
+cmwxp7rd2000407k7xc0wf2g0	Ferro	ferro	ca	16	\N	2026-11-26 15:19:41.126	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwysruef000307jnouk75865	Pebrots	pebrots	ca	13	\N	2026-11-27 09:47:03.207	t	{cmwyqhrwi000307jpxky3q1ug,cmu74eks0000504jzncojsx3w}
+cmx06i9ow000808l8bbsr5qs5	pel•let	pel•let	ca	108	\N	2026-11-28 08:59:17.264	t	{cmwqpuaym000308l6qvois9hv}
+cmx1nzzeu000108lajxis4qo6	Mel	mel	ca	80	\N	2026-11-29 09:56:43.398	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmx22k0oq000f07l5ulzu3u4c	crema	crema	es	183	\N	2026-11-29 16:44:12.794	t	{cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4,cmt76tzum000504jw9uxs78na,cmw977xhr000608jptto1aobr,cmumzn74i000504l6rajo6gsl,cmx1r9g6n000408jm229l1ost,cmvb37nm5000606k04r27atac,cmx1wbo25000308jn6keh9xza,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmutnkcio000604l30ke9ahad,cmtttwq1d000504joleuz8k9q,cmveacks3000808jwogg6z0kj}
+cmx2zce83000008js8qrrwkqy	Alimentació	alimentacio	ca	23	\N	2026-11-30 08:02:04.419	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmx2zcgxt000208jsjhyn0qkq	Alimentació	alimentacio	ca	23	\N	2026-11-30 08:02:07.937	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmx3csdj1000007jtswzu6b71	lilith	lilith	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 14:18:25.022	t	{cmx33aqbf000408lbw4oufmim}
+cmx3r2sac000007l5mtwmc7z9	Lilith joies	lilith joies	ca	17	cmx33aqa2000108lbkxxhwobj	2026-11-30 20:58:25.332	t	{cmx33aqbf000408lbw4oufmim}
+cmx4cyqd7000107le71lvn56r	mel	mel	ca	80	\N	2026-12-01 07:11:07.771	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmx4m03p5000008l573ttc524	mel	mel	ca	80	\N	2026-12-01 11:24:08.249	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmx4yybvu000108lcgch98gpa	cafe etiopia	cafe etiopia	ca	1	\N	2026-12-01 17:26:40.554	t	{cmta0ytwc000504joj757a11g}
+cmx4yycec000k08li78h1ms9o	cafe brasil	cafe brasil	ca	3	\N	2026-12-01 17:26:41.22	t	{cmta0ytwc000504joj757a11g,cmu400wnd000804l46nzu9ujl,cmwabumzb000c08l5qg9pp7e4}
+cmx533xe0000107l2tdfi0tj2	Mel	mel	es	80	\N	2026-12-01 19:23:00.168	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmx5ac02o000007kw07y2wg3r	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:45:14.208	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx5adnei000b08l96n23q43o	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:46:31.098	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx5x79dg000i08ibpn9entha	Embotits	embotits	ca	5	\N	2026-12-02 09:25:24.148	t	{cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmx69mya0000007l7wamuav6b	Mantas	mantas	ca	12	\N	2026-12-02 15:13:31.656	t	{cmtt5e5ni000504jpg4lzgr78,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmx6b9h1u000008l0iom6xs7b	samarreta	samarreta	ca	46	\N	2026-12-02 15:59:02.034	t	{cmw2eb3h2000808l4gduephaq,cmx4wq6r2000308list5rabx5}
+cmw68yyuu000408l0d2se42dm	Roba	roba	ca	20	\N	2026-11-07 10:15:10.326	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw68yzrg000b08jkdc212m54	Roba	roba	ca	20	\N	2026-11-07 10:15:11.501	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw68z1co000508l0vd22w0jf	Roba	roba	ca	20	\N	2026-11-07 10:15:13.561	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw6csb8j000008kxnp1jwukk	Jaquetes	jaquetes	ca	2	\N	2026-11-07 12:01:58.243	t	{cmveacks3000808jwogg6z0kj}
+cmw6edpjo000008l84phxj19f	Roba	roba	ca	20	\N	2026-11-07 12:46:36.18	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw6efw3s000508jtibkx29zc	Joguines	joguines	ca	2	\N	2026-11-07 12:48:17.992	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw6etz44000108jje3gkqn6g	Vi	vi	es	22	\N	2026-11-07 12:59:15.076	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q}
+cmw6ews1q000208jjetnqen7x	Vi	vi	ca	22	\N	2026-11-07 13:01:25.886	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q}
+cmw6eyzgu000908jticth5rua	Mel	mel	ca	80	\N	2026-11-07 13:03:08.814	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmw6f0zyo000408jjmnarzz7n	Mel	mel	ca	80	\N	2026-11-07 13:04:42.768	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmw6f1mka000508jjro6gkgyi	Mel	mel	ca	80	\N	2026-11-07 13:05:12.058	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmw6f2ioz000308jv15jbynnr	Mel	mel	ca	80	\N	2026-11-07 13:05:53.699	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmw6f3ick000308l8op2vla8y	Tazas	tazas	ca	7	\N	2026-11-07 13:06:39.908	t	{cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmu400wnd000804l46nzu9ujl}
+cmw6f4e0q000408jvjdfcjnap	Tazas	tazas	ca	7	\N	2026-11-07 13:07:20.954	t	{cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmu400wnd000804l46nzu9ujl}
+cmw6f5ead000108l5kmq4lh86	Infusiones	infusiones	ca	24	\N	2026-11-07 13:08:07.957	t	{cmu48zg1j000804latnnz8suj,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy}
+cmw6f5zoz000208l5b2peyujy	Ropa	ropa	ca	38	\N	2026-11-07 13:08:35.699	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw6fjpoc000608jjn9za8yrp	Spray	spray	ca	35	\N	2026-11-07 13:19:15.9	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na}
+cmw6fkrnc000308l5zrqfc77c	Spray	spray	ca	35	\N	2026-11-07 13:20:05.112	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na}
+cmw6fmt0d000408l5rc4mknip	Comida	comida	es	12	\N	2026-11-07 13:21:40.189	t	{cmtttwq1d000504joleuz8k9q,cmsfp9jqk000a04lam2x5k8c6,cmtt5e5ni000504jpg4lzgr78,cmschno2s000504i9u18et026,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w}
+cmw6glcju000108lewgpmkmo9	Carn	carn	ca	16	\N	2026-11-07 13:48:31.818	t	{cmtuipd97000504ih65dt77q5,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmw6gpgvr000308le6sfgcsx3	Bossa	bossa	ca	40	\N	2026-11-07 13:51:44.055	t	{cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0,cmu48zg1j000804latnnz8suj}
+cmw6gpl46000408le9lnyrk8i	Bossa	bossa	ca	40	\N	2026-11-07 13:51:49.542	t	{cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0,cmu48zg1j000804latnnz8suj}
+cmw6gr948000008jymlgbdvxo	Pa	pa	ca	19	\N	2026-11-07 13:53:07.305	t	{cmtt5e5ni000504jpg4lzgr78,cmschno2s000504i9u18et026,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmuoevn7h000604l6tvjg76ky,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmszywj3r000504k3hsrpz7a0,cmumzn74i000504l6rajo6gsl,cmtttwq1d000504joleuz8k9q,cmsq9vcg3000504ii72boaqr9}
+cmw6h4cc4000208jqzphnipil	Fruita	fruita	ca	45	\N	2026-11-07 14:03:18.004	t	{cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl}
+cmw6henea000008l0obhg63sg	Oli	oli	ca	44	\N	2026-11-07 14:11:18.898	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw6i3qhr000007lbt39097lt	Peix	peix	ca	3	\N	2026-11-07 14:30:49.312	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac,cmu74eks0000504jzncojsx3w}
+cmw6ilt26000408l07312ykd6	xampu	xampu	ca	7	\N	2026-11-07 14:44:52.446	t	{cmutnkcio000604l30ke9ahad,cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy}
+cmw6iqbod000708l5oo677yjx	sabo cos	sabo cos	ca	1	\N	2026-11-07 14:48:23.197	t	{cmutnkcio000604l30ke9ahad,cmtt5e5ni000504jpg4lzgr78,cmtttwq1d000504joleuz8k9q,cmqmvftzu000504jxy963ldl9,cmu400wnd000804l46nzu9ujl}
+cmw6iz2sf000608l09i6wtbo5	Aromik	aromik	ca	14	\N	2026-11-07 14:55:11.583	t	{cmtttwq1d000504joleuz8k9q}
+cmw6iz847000708l0bdo0015u	Samarreta	samarreta	ca	2	\N	2026-11-07 14:55:18.487	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw6izlqr000a08l5vhy12hr4	castanya	castanya	ca	1	\N	2026-11-07 14:55:36.147	t	{cmuoevn7h000604l6tvjg76ky}
+cmw6iznu1000b08l5v2nki7uv	Aromik	aromik	ca	14	\N	2026-11-07 14:55:38.857	t	{cmtttwq1d000504joleuz8k9q}
+cmw6jf99n000007lcgjwl3rxz	Llar	llar	ca	31	\N	2026-11-07 15:07:46.475	t	{cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmw6jfyrj000107lcgd1dc137	Llar	llar	ca	31	\N	2026-11-07 15:08:19.519	t	{cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmw6jgind000207lcsvsxrqni	Decoració	decoracio	ca	6	\N	2026-11-07 15:08:45.289	t	{cmu3ryyjw000504l5hlnyg2n6,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmufpbpez000504jvim1xuoet,cmutnkcio000604l30ke9ahad}
+cmw6jgjou000307lcrcvrzsbe	Decoració	decoracio	ca	6	\N	2026-11-07 15:08:46.638	t	{cmu3ryyjw000504l5hlnyg2n6,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmufpbpez000504jvim1xuoet,cmutnkcio000604l30ke9ahad}
+cmw6jkx2f000a08l06jyl9yhk	Flors	flors	es	40	\N	2026-11-07 15:12:10.599	t	{cmtt5e5ni000504jpg4lzgr78,cmsfp9jqk000a04lam2x5k8c6,cmtttwq1d000504joleuz8k9q,cmszywj3r000504k3hsrpz7a0,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmt76tzum000504jw9uxs78na}
+cmw6jt5i2000b08l0r7ewabid	Cafe	cafe	ca	15	\N	2026-11-07 15:18:34.779	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmu400wnd000804l46nzu9ujl,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmsq9vcg3000504ii72boaqr9}
+cmw6ki46m000a08jq3n6erttl	Decoracio	decoracio	ca	6	\N	2026-11-07 15:37:59.47	t	{cmu3ryyjw000504l5hlnyg2n6,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmufpbpez000504jvim1xuoet,cmutnkcio000604l30ke9ahad}
+cmw6kzxif000208l81tji1hv5	Espelmes	espelmes	ca	111	\N	2026-11-07 15:51:50.632	t	{cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmufpbpez000504jvim1xuoet,cmuoevn7h000604l6tvjg76ky,cmutnkcio000604l30ke9ahad}
+cmw6l49ke000107l9lvnjvmc2	Fruita	fruita	ca	45	\N	2026-11-07 15:55:12.878	t	{cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl}
+cmw6m0f93000008k1cez92t1q	Llet	llet	ca	7	\N	2026-11-07 16:20:13.239	t	{cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac,cmveacks3000808jwogg6z0kj,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u}
+cmw6m0xi5000108k1enjazneh	Llet	llet	ca	7	\N	2026-11-07 16:20:36.893	t	{cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac,cmveacks3000808jwogg6z0kj,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u}
+cmw6m8xkq000408l844ma6irc	Mel	mel	ca	80	\N	2026-11-07 16:26:50.234	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmw6m8y39000508l8hzb8udow	Mel	mel	ca	80	\N	2026-11-07 16:26:50.901	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmw6mzs2i000207l9g07fnjrw	Pomes	pomes	ca	3	\N	2026-11-07 16:47:42.81	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmsq9vcg3000504ii72boaqr9}
+cmw6p0bgs000108l0h2j5z3zr	Neteja	neteja	ca	61	\N	2026-11-07 17:44:07.18	t	{cmsq2qfh9000504jor63lbyxz,cmutnkcio000604l30ke9ahad,cmu3ryyjw000504l5hlnyg2n6,cmt76tzum000504jw9uxs78na}
+cmw6pxcde000008l73wztlv0y	Llet	llet	ca	7	\N	2026-11-07 18:09:48.002	t	{cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac,cmveacks3000808jwogg6z0kj,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u}
+cmw6pzg8q000108l7vc6na3re	Cervesa	cervesa	ca	19	\N	2026-11-07 18:11:26.33	t	{cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy}
+cmw6qcoe2000008l3ct9zwr0k	Formatge	formatge	ca	11	\N	2026-11-07 18:21:43.418	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw6qd6mz000108l31rl0tbqk	carn	carn	ca	16	\N	2026-11-07 18:22:07.067	t	{cmtuipd97000504ih65dt77q5,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmw6qmh8r000107l8eqdabprf	Roba	roba	ca	20	\N	2026-11-07 18:29:20.715	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw6qmqpc000207l8cqlg9pzk	Vestits	vestits	ca	7	\N	2026-11-07 18:29:32.976	t	{cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj,cmtmtvvcf000504l2a133x04p}
+cmw6qmv3b000307l81o4bn03w	Vestits	vestits	ca	7	\N	2026-11-07 18:29:38.663	t	{cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj,cmtmtvvcf000504l2a133x04p}
+cmw6qnc4c000407l83z8vulct	Gegants	gegants	ca	1	\N	2026-11-07 18:30:00.732	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw6rf2gv000008iiucv0oznm	Oli	oli	ca	44	\N	2026-11-07 18:51:34.591	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw6rghsv000108iirg35iq1v	Oli	oli	ca	44	\N	2026-11-07 18:52:41.119	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw6roy0l000208iiee3554tn	Oli	oli	ca	44	\N	2026-11-07 18:59:15.381	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw6rskip000108jmklalky9c	Oli	oli	ca	44	\N	2026-11-07 19:02:04.513	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw6s3jcs000208jt6msugaym	Oli	oli	ca	44	\N	2026-11-07 19:10:36.22	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmw6skdzn000308jt0r757qim	Iogurt	iogurt	ca	5	\N	2026-11-07 19:23:42.419	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw6sl2uw000208l3etfr1x6b	Gerros	gerros	ca	1	\N	2026-11-07 19:24:14.648	t	{cmssm8wtj000504jqj714t0qy}
+cmw6ssikc000508jtn414o74g	ceramica	ceramica	ca	1	\N	2026-11-07 19:30:01.597	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy}
+cmw8zwtqd000a07l5pv191mzz	alimentacio	alimentacio	ca	11	\N	2026-11-09 08:24:52.357	t	{cmtuipd97000504ih65dt77q5}
+cmw931maa000208l81rnygiqt	espelmes	espelmes	es	111	\N	2026-11-09 09:52:34.834	t	{cmufpbpez000504jvim1xuoet,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw97njkz001907l28s9r48vn	Cacao	cacao	ca	6	\N	2026-11-09 12:01:36.227	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmta0ytwc000504joj757a11g}
+cmw9oewb6000108lbk36pnc2h	menjar	menjar	ca	4	\N	2026-11-09 19:50:46.29	t	{cmschno2s000504i9u18et026,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w}
+cmwab7qry000008l8om4lw9g3	Lactics	lactics	ca	3	\N	2026-11-10 06:29:03.694	t	{cmutnkcio000604l30ke9ahad}
+cmwajkvl9000108k05tgghtqt	cbd	cbd	ca	1	\N	2026-11-10 10:23:13.389	t	{cmw977xhr000608jptto1aobr}
+cmwajlh98000408k075jg23wi	dolor	dolor	ca	2	\N	2026-11-10 10:23:41.468	t	{cmt76tzum000504jw9uxs78na,cmw977xhr000608jptto1aobr,cmveacks3000808jwogg6z0kj}
+cmwaka0u8000508k0yyr48yay	Art	art	ca	1	\N	2026-11-10 10:42:46.592	t	{cmveacks3000808jwogg6z0kj,cmvjevfn3000607jklupgg325,cmsq9vcg3000504ii72boaqr9}
+cmwal2rgx000208jqlz26qqrm	Cap de setmana	cap de setmana	ca	1	\N	2026-11-10 11:05:07.473	t	{cmtuipd97000504ih65dt77q5,cmsfp9jqk000a04lam2x5k8c6}
+cmwb5yc87000008l8oqmginol	Cosmetica	cosmetica	ca	13	\N	2026-11-10 20:49:33.031	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmt76tzum000504jw9uxs78na,cmurd9yox000605p5oxvp9x16,cmw977xhr000608jptto1aobr}
+cmwbtmp4u000208l2tlcuuetg	Tote bag	tote bag	ca	14	\N	2026-11-11 07:52:20.67	t	{cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0,cmtuipd97000504ih65dt77q5,cmu48zg1j000804latnnz8suj}
+cmwc6wkxj000008kzen0n39or	Formatge	formatge	ca	14	\N	2026-11-11 14:03:56.791	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq}
+cmwc6zje8000308l80qar21fc	Dolços	dolcos	ca	80	\N	2026-11-11 14:06:14.768	t	{cmta0ytwc000504joj757a11g,cmuoevn7h000604l6tvjg76ky,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad,cmveacks3000808jwogg6z0kj}
+cmwc6zp81000408l85zscgyiz	Dolços	dolcos	ca	80	\N	2026-11-11 14:06:22.321	t	{cmta0ytwc000504joj757a11g,cmuoevn7h000604l6tvjg76ky,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad,cmveacks3000808jwogg6z0kj}
+cmwc7k2rf000208kzpxlgoh3h	Queso	queso	es	14	\N	2026-11-11 14:22:12.987	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq}
+cmwc7kvp6000508kzxl6yo2yu	Embutidos	embutidos	es	5	\N	2026-11-11 14:22:50.49	t	{cmw2eb3h2000808l4gduephaq,cmschno2s000504i9u18et026}
+cmwcfmtk1000108jwnnlr30bu	Juguetes	juguetes	es	2	\N	2026-11-11 18:08:17.953	t	{cmtt5e5ni000504jpg4lzgr78}
+cmwcfocz4000208jwaywfyujn	Miel	miel	es	40	\N	2026-11-11 18:09:29.776	t	{cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet,cmssm8wtj000504jqj714t0qy}
+cmwcfpcp9000007l4vnqi8a52	Miel	miel	es	40	\N	2026-11-11 18:10:16.078	t	{cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet,cmssm8wtj000504jqj714t0qy}
+cmwcg6ey6000008jrfva5voz6	Formatges	formatges	ca	14	\N	2026-11-11 18:23:32.142	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq}
+cmwds11vo000008l05iy8nfd2	dentifric	dentifric	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-12 16:43:03.492	t	{cmssm8wtj000504jqj714t0qy}
+cmwds174n000108l0btoxqv6y	dentífric propolis	dentifric propolis	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-12 16:43:10.295	t	{cmssm8wtj000504jqj714t0qy}
+cmwds1a5m000208l0wnts4erd	propolis	propolis	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-12 16:43:14.219	t	{cmssm8wtj000504jqj714t0qy}
+cmwfjpc8g000108l3jc6e4o8q	Oli	oli	ca	51	\N	2026-11-13 22:25:32.464	t	{cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmt76tzum000504jw9uxs78na}
+cmwghdqkf000108jsb6guefjq	Llibres	llibres	ca	12	\N	2026-11-14 14:08:18.111	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmwghdqs2000108kzcf6zclok	Llibres	llibres	ca	12	\N	2026-11-14 14:08:18.386	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmwhlnp3t000108l5rljcbo2q	Oli	oli	ca	51	\N	2026-11-15 08:55:47.417	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwj4lmq4000108jmrp7e7prl	llibreta	llibreta	ca	10	\N	2026-11-16 10:33:49.901	t	{cmszywj3r000504k3hsrpz7a0}
+cmwjdsaet000008la2pmwrhoq	agenda	agenda	ca	1	\N	2026-11-16 14:50:57.077	t	{cmwi73gfs000f07gt0ofk54p6}
+cmwjprrqj000408kza03ktx6g	Embotit	embotit	ca	5	\N	2026-11-16 20:26:28.267	t	{cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmwl9dogs000007js93vnhaqn	Avellana	avellana	ca	5	\N	2026-11-17 22:23:09.34	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmwnfvq8k000108jnwjb5585h	Botes d'aigua	botes d'aigua	ca	15	\N	2026-11-19 11:00:41.492	t	{cmtt5e5ni000504jpg4lzgr78,cmwabumzb000c08l5qg9pp7e4,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy}
+cmwnfx5e7000508jna7nvybwr	Calçat	calcat	ca	2	\N	2026-11-19 11:01:47.791	t	{cmtt5e5ni000504jpg4lzgr78}
+cmwpk9f32000008k84kk5wudt	talabot	talabot	ca	58	cmpu7a2oe0000l8t232dsj2jq	2026-11-20 22:38:51.038	t	{cmvdeurhk000608jw49r1an3u}
+cmwpkpckb000008l7tkizpkuw	cafe	cafe	ca	1647	cmpu7a2oe0000l8t232dsj2jq	2026-11-20 22:51:14.268	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g}
+cmwqm1n8n000008l4vwxhdtc6	El Llimonet	el llimonet	ca	1	cmwql4hiv000008l8f6ng7zv6	2026-11-21 16:16:33.768	t	{cmwql4hkn000308l8lcd344lz}
+cmwqmx3wy000008l4up4de5bg	Snacks	snacks	ca	17	\N	2026-11-21 16:41:01.714	t	{cmtuipd97000504ih65dt77q5,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmwr42vjy000007jv5ig7m6uh	Joies	joies	ca	29	\N	2026-11-22 00:41:24.286	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmufpbpez000504jvim1xuoet,cmt76tzum000504jw9uxs78na,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj}
+cmwtayfvr000507ije8fb0ahm	Ninos	ninos	ca	23	\N	2026-11-23 13:29:27.016	t	{cmtt5e5ni000504jpg4lzgr78,cmwabumzb000c08l5qg9pp7e4,cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmw977xhr000608jptto1aobr}
+cmwusdmoy000008l9s7yp4i3p	Pastís	pastis	ca	36	\N	2026-11-24 14:24:55.33	t	{cmumzn74i000504l6rajo6gsl,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmwabumzb000c08l5qg9pp7e4,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwwjqed8000208lb9torqsil	Oli	oli	es	60	\N	2026-11-25 19:58:26.876	t	{cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6}
+cmwxt3qe9000008kzagkh8smc	mel	mel	ca	80	\N	2026-11-26 17:08:31.713	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet}
+cmwxuacn2000107k1rur34anf	Ferro	ferro	ca	16	\N	2026-11-26 17:41:40.094	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwxvnvh0000007i9pkjg2qit	Patines	patines	es	26	\N	2026-11-26 18:20:10.644	t	{cmsiutxii000504joynhtbi7b}
+cmwxvqpdp000107jw3bx2vb3e	Galetes	galetes	ca	4	\N	2026-11-26 18:22:22.717	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u}
+cmwyvfnen000c07jn89iavcdi	salsa picant	salsa picant	ca	14	\N	2026-11-27 11:01:33.119	t	{cmwyqhrwi000307jpxky3q1ug,cmu74eks0000504jzncojsx3w}
+cmx06iaw6000b08l8n2qza71o	pellets	pellets	ca	1	\N	2026-11-28 08:59:18.822	t	{cmwqpuaym000308l6qvois9hv}
+cmx06jc3z000c08l8mutz1fmf	talabot	talabot	ca	70	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 09:00:07.055	t	{cmvdeurhk000608jw49r1an3u}
+cmx1omgwq000008jmtgcodnc8	Mantas	mantas	ca	12	\N	2026-11-29 10:14:12.506	t	{cmtt5e5ni000504jpg4lzgr78,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmx2zcg1b000108js52htl5m7	Alimentació	alimentacio	ca	23	\N	2026-11-30 08:02:06.767	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmx2zci96000408jsdaa7wd84	Alimentació	alimentacio	ca	23	\N	2026-11-30 08:02:09.642	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmx3en60m000007jjzv1glfq3	mantega	mantega	ca	9	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 15:10:21.238	t	{cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmx2a88z7000508l84oosijfx,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmx3r5s9z000007jr391t0mab	Lilith joies	lilith joies	ca	17	\N	2026-11-30 21:00:45.287	t	{cmx33aqbf000408lbw4oufmim}
+cmx4cyvth000307let17fj9zm	cava	cava	ca	7	\N	2026-12-01 07:11:14.837	t	{cmtt5e5ni000504jpg4lzgr78,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q,cmurd9yox000605p5oxvp9x16,cmveacks3000808jwogg6z0kj,cmqmvftzu000504jxy963ldl9}
+cmx4cz28h000507le822lgr2u	licor	licor	ca	4	\N	2026-12-01 07:11:23.153	t	{cmwabumzb000c08l5qg9pp7e4,cmwql4hkn000308l8lcd344lz,cmqmvftzu000504jxy963ldl9,cmu400wnd000804l46nzu9ujl}
+cmx4czlp5000807le0m0o26fg	mel de	mel de	ca	80	\N	2026-12-01 07:11:48.377	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw6ssox0000608jt504c1s4m	ceramica	ceramica	ca	1	\N	2026-11-07 19:30:09.828	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy}
+cmw8zxke0000b07l5rh8dj6nd	regals	regals	ca	68	\N	2026-11-09 08:25:26.904	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmsz4btib000504jo28yu4wx0}
+cmw8zyqsd000c07l5c87qao6t	regals	regals	ca	68	\N	2026-11-09 08:26:21.853	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmsz4btib000504jo28yu4wx0}
+cmw9p5qso000008l595s3cdzs	Carn	carn	ca	16	\N	2026-11-09 20:11:38.857	t	{cmtuipd97000504ih65dt77q5,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmwad0n15000008laxf23r7ea	cafe	cafe	ca	15	\N	2026-11-10 07:19:31.481	t	{cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmu400wnd000804l46nzu9ujl,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026,cmsq9vcg3000504ii72boaqr9}
+cmwal278h000008laxcttvwc7	Sortides	sortides	ca	16	\N	2026-11-10 11:04:41.249	t	{cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmtuipd97000504ih65dt77q5,cmsq9vcg3000504ii72boaqr9}
+cmwb6nwa7000008l2zk58rnuk	mel	mel	ca	80	\N	2026-11-10 21:09:25.423	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmwb6pgic000108l84h7zoq88	mel	mel	ca	80	\N	2026-11-10 21:10:38.292	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmwb8ie66000008leesa7kjln	Costura	costura	ca	6	\N	2026-11-10 22:01:07.902	t	{cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0}
+cmwbu2pgt000308l2vgkbrer0	Vi	vi	ca	30	\N	2026-11-11 08:04:47.597	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmwabumzb000c08l5qg9pp7e4}
+cmwcgm241000008kx10hu7g2l	Natural	natural	es	145	\N	2026-11-11 18:35:42.001	t	{cmvf45woi000608i3j2edq9ve,cmutnkcio000604l30ke9ahad,cmtuipd97000504ih65dt77q5,cmwabumzb000c08l5qg9pp7e4}
+cmwds1g7w000308l01yzhdcq9	propolis	propolis	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-12 16:43:22.076	t	{cmssm8wtj000504jqj714t0qy}
+cmwfm278k000007ktzho0wab5	Ambientador	ambientador	ca	14	\N	2026-11-13 23:31:31.748	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9,cmumzn74i000504l6rajo6gsl}
+cmwghdt1g000208kzzo9pfj3a	Llibres	llibres	ca	12	\N	2026-11-14 14:08:21.316	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmwhnaj5i000208l51w5x1yu7	Porta	porta	ca	307	\N	2026-11-15 09:41:32.406	t	{cmtt5e5ni000504jpg4lzgr78,cmwabumzb000c08l5qg9pp7e4,cmszywj3r000504k3hsrpz7a0,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmw2eb3h2000808l4gduephaq}
+cmwhnfxiw000008i7wbbow2dg	Ulleres	ulleres	ca	5	\N	2026-11-15 09:45:44.312	t	{cmtt5e5ni000504jpg4lzgr78,cmu74eks0000504jzncojsx3w}
+cmwjdt726000108laf1r1khgz	agenda	agenda	ca	1	\N	2026-11-16 14:51:39.39	t	{cmwi73gfs000f07gt0ofk54p6}
+cmwjejmtd000008l088ksmls8	joies	joies	ca	11	\N	2026-11-16 15:12:12.865	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmufpbpez000504jvim1xuoet,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj}
+cmwjglug9000008lhzyh5bk1j	Ambientador	ambientador	ca	14	\N	2026-11-16 16:09:55.305	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9,cmumzn74i000504l6rajo6gsl}
+cmwl9elza000207jsa68g3by9	Taronja	taronja	ca	14	\N	2026-11-17 22:23:52.774	t	{cmt76tzum000504jw9uxs78na,cmumzn74i000504l6rajo6gsl,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmsq2qfh9000504jor63lbyxz,cmufpbpez000504jvim1xuoet,cmutnkcio000604l30ke9ahad,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9}
+cmwm68gfx000007l962w669v0	Roba	roba	ca	21	\N	2026-11-18 13:42:52.989	t	{cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0}
+cmwm68yce000107l9h34tiaqi	Sabates	sabates	ca	7	\N	2026-11-18 13:43:16.19	t	{cmt76tzum000504jw9uxs78na,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj}
+cmwnjrpmn000208l3uym4d3nv	ducha ASCASO	ducha ascaso	ca	1	\N	2026-11-19 12:49:32.543	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwpzl5se000007l32xepwn4a	Oli	oli	ca	62	\N	2026-11-21 05:47:53.102	t	{cmtmtvvcf000504l2a133x04p,cmurd9yox000605p5oxvp9x16,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmutnkcio000604l30ke9ahad,cmt76tzum000504jw9uxs78na}
+cmwqmcgyy000008jw3wm4yavh	dido	dido	ca	10	cmpu7a2oe0000l8t232dsj2jq	2026-11-21 16:24:58.859	t	{cmutnkcio000604l30ke9ahad}
+cmwqn3kjc000007l8kylegdxz	isokisi	isokisi	ca	58	cmpu7a2oe0000l8t232dsj2jq	2026-11-21 16:46:03.192	t	{cmv14u3pv000604juyxk38678}
+cmwr43xln000107jvcxihy11s	Joies	joies	ca	29	\N	2026-11-22 00:42:13.595	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmufpbpez000504jvim1xuoet,cmt76tzum000504jw9uxs78na,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj}
+cmwtdkmc8000008jrt8d7qx6v	formatge	formatge	ca	14	\N	2026-11-23 14:42:41.048	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmwts6129000208le2b74mtc4	Coixí	coixi	ca	18	\N	2026-11-23 21:31:14.529	t	{cmveacks3000808jwogg6z0kj,cmu48zg1j000804latnnz8suj,cmsiutxii000504joynhtbi7b}
+cmwutq4n7000108l9wxfhmkrx	Nadal	nadal	ca	26	\N	2026-11-24 15:02:38.083	t	{cmun1w1c8000304jyitxai684,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78}
+cmwuts1ih000208l9w9z7s8sm	Infusiones	infusiones	ca	82	\N	2026-11-24 15:04:07.337	t	{cmwabumzb000c08l5qg9pp7e4,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu48zg1j000804latnnz8suj}
+cmwwkheyb000008l2icohpfqk	Llimonet	llimonet	es	1	\N	2026-11-25 20:19:27.347	t	{cmwql4hkn000308l8lcd344lz}
+cmwxt6kdy000007k13indengr	mel de farigola	mel de farigola	ca	4	\N	2026-11-26 17:10:43.894	t	{cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmx0dfygf000007lbk27nn6vx	Espelmes	espelmes	ca	169	\N	2026-11-28 12:13:26.703	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet,cmumzn74i000504l6rajo6gsl,cmuoevn7h000604l6tvjg76ky,cmutnkcio000604l30ke9ahad,cmveacks3000808jwogg6z0kj}
+cmx10r13v000408l5597noxdg	flor de muntanya	flor de muntanya	ca	3	cmpu7a2oe0000l8t232dsj2jq	2026-11-28 23:05:54.524	t	{cmx0s7b1k000308jp2vaoke4y}
+cmx1u4fb4000008lcvwga2s7r	Restaurants	restaurants	ca	5	\N	2026-11-29 12:48:08.32	t	{cmw2eb3h2000808l4gduephaq,cmwabumzb000c08l5qg9pp7e4}
+cmx23tpnx000107jsn28mn2c8	Hibrew	hibrew	en	19	cmx23qh27000008ju10yte7he	2026-11-29 17:19:44.685	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx2zci24000308js7hy3ris2	Alimentació	alimentacio	ca	23	\N	2026-11-30 08:02:09.388	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmx3en9sk000107jjckjkwdla	mel	mel	ca	80	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 15:10:26.132	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmx3w00gi000007l9vzmic5yu	oli	oli	ca	76	\N	2026-11-30 23:16:14.034	t	{cmwyqhrwi000307jpxky3q1ug,cmtmtvvcf000504l2a133x04p,cmx2a88z7000508l84oosijfx,cmsfp9jqk000a04lam2x5k8c6,cmx1r9g6n000408jm229l1ost,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16}
+cmx4cz5zz000607le3o7hcur9	vi	vi	ca	44	\N	2026-12-01 07:11:28.031	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4}
+cmx4czcwo000707lewrvpva7c	cervesa	cervesa	ca	29	\N	2026-12-01 07:11:36.984	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy}
+cmx4yt8zk000f08lield2s6r0	kuru-kuru	kuru-kuru	ca	18	\N	2026-12-01 17:22:43.52	t	{cmx3hu0pk000507l8uur87y3v}
+cmx533nwa000007l2egowi3kr	Mel	mel	es	80	\N	2026-12-01 19:22:47.866	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmx5sbqxg000008jw333cb1rh	tuga wear	tuga wear	ca	79	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 07:08:55.444	t	{cmx4wq6r2000308list5rabx5}
+cmx67afpz000007la36q5zlwl	Cervesa	cervesa	ca	29	\N	2026-12-02 14:07:48.503	t	{cmqmvftzu000504jxy963ldl9,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmx6a1pt0000107l7qd2qmwo1	agenda	agenda	ca	2	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 15:25:00.517	t	{cmwi73gfs000f07gt0ofk54p6,cmx1wbo25000308jn6keh9xza}
+cmx6c46kb000007jwvawohtjy	cambiador	cambiador	ca	4	cmpu7a2oe0000l8t232dsj2jq	2026-12-02 16:22:54.779	t	{cmtt5e5ni000504jpg4lzgr78}
+cmx6dpfzp000207jwopbcajwj	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:07:26.389	t	{cmx33aqbf000408lbw4oufmim}
+cmw6umqth000208jmjkkwhc00	Pollastre	pollastre	ca	14	\N	2026-11-07 20:21:31.589	t	{cmtuipd97000504ih65dt77q5,cmu74eks0000504jzncojsx3w}
+cmw6v8dq2000008jyem0ogzsh	Fruita	fruita	ca	45	\N	2026-11-07 20:38:21.05	t	{cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl}
+cmw6ve52k000108jya037zb4f	Carn	carn	ca	16	\N	2026-11-07 20:42:49.772	t	{cmtuipd97000504ih65dt77q5,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmw6vf9io000008l0hzop265t	Formatge	formatge	ca	11	\N	2026-11-07 20:43:42.192	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw6wf5lm000208jyq6jgghce	Fruta	fruta	es	95	\N	2026-11-07 21:11:36.73	t	{cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl,cmsq9vcg3000504ii72boaqr9}
+cmw6wqebb000108l05xkykn8o	Clauer	clauer	ca	4	\N	2026-11-07 21:20:21.239	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw6wra0z000208l0ooshx8ut	Llum	llum	ca	41	\N	2026-11-07 21:21:02.339	t	{cmveacks3000808jwogg6z0kj,cmsfp9jqk000a04lam2x5k8c6,cmvf45woi000608i3j2edq9ve,cmutnkcio000604l30ke9ahad,cmvdeurhk000608jw49r1an3u}
+cmw6wrris000308l06fppzgbn	Llum	llum	ca	41	\N	2026-11-07 21:21:25.012	t	{cmveacks3000808jwogg6z0kj,cmsfp9jqk000a04lam2x5k8c6,cmvf45woi000608i3j2edq9ve,cmutnkcio000604l30ke9ahad,cmvdeurhk000608jw49r1an3u}
+cmw6wy449000508l0anae51sb	Pistacho	pistacho	es	1	\N	2026-11-07 21:26:21.273	t	{cmvdeurhk000608jw49r1an3u}
+cmw6xqgks000708l0a3uz2gsn	Castanyes	castanyes	ca	1	\N	2026-11-07 21:48:23.788	t	{cmuoevn7h000604l6tvjg76ky}
+cmw6xx5zr000108lcod5t50iu	Bufanda	bufanda	ca	1	\N	2026-11-07 21:53:36.663	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw6y0j6g000308jygz7db7b3	Clauer	clauer	ca	4	\N	2026-11-07 21:56:13.72	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw6y0j8z000408jyeoalm8xe	Clauer	clauer	ca	4	\N	2026-11-07 21:56:13.811	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw6zk9ap000107jtdo2wiyxo	Bolso	bolso	es	45	\N	2026-11-07 22:39:33.649	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw6zlh6b000208kzzbmpg8pj	Bolso	bolso	es	45	\N	2026-11-07 22:40:30.515	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw703izy000008lc72cm3ju0	G	g	ca	84	\N	2026-11-07 22:54:32.686	t	{cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmtuipd97000504ih65dt77q5,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmtttwq1d000504joleuz8k9q}
+cmw729vro000408l85r4l2ced	Olis	olis	ca	44	\N	2026-11-07 23:55:28.405	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw772hj7000008jmnovbpc0j	Sal marina	sal marina	ca	3	\N	2026-11-08 02:09:41.443	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmu74eks0000504jzncojsx3w}
+cmw773lx4000008jpmvcyqsc5	Sal	sal	ca	9	\N	2026-11-08 02:10:33.784	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmvb37nm5000606k04r27atac,cmt76tzum000504jw9uxs78na,cmschno2s000504i9u18et026,cmu74eks0000504jzncojsx3w}
+cmw7f0cpo000008i3p0c9yf92	Formatge	formatge	ca	11	\N	2026-11-08 05:51:58.812	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7f0qsb000208i3sc2m2zky	Fruita	fruita	ca	45	\N	2026-11-08 05:52:17.051	t	{cmveacks3000808jwogg6z0kj,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmqmvftzu000504jxy963ldl9,cmvdeurhk000608jw49r1an3u,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl}
+cmw7f5rzt000308i3rml1kc3u	Formatge	formatge	ca	11	\N	2026-11-08 05:56:11.897	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7h0g8m000007l6alem3b0i	Formatges	formatges	ca	11	\N	2026-11-08 06:48:02.615	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7i41yy000008i76rewbmjv	Formatges	formatges	ca	11	\N	2026-11-08 07:18:50.362	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7i44m0000108i766zhqevd	Formatges	formatges	ca	11	\N	2026-11-08 07:18:53.784	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7i47oo000208i7hxculz07	Formatges	formatges	ca	11	\N	2026-11-08 07:18:57.768	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7i49ml000308i7zr1yfm74	Formatges	formatges	ca	11	\N	2026-11-08 07:19:00.285	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7i4bl7000408i7tc31weqv	Formatges	formatges	ca	11	\N	2026-11-08 07:19:02.827	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7i4c4x000508i782t0246v	Formatges	formatges	ca	11	\N	2026-11-08 07:19:03.537	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7i4c9z000608i73pmngnva	Formatges	formatges	ca	11	\N	2026-11-08 07:19:03.719	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7i4cyt000708i7a7vh09l7	Formatges	formatges	ca	11	\N	2026-11-08 07:19:04.613	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7ijhf4000207l60mk4dco4	Estores	estores	ca	7	\N	2026-11-08 07:30:50.225	t	{cmu3ryyjw000504l5hlnyg2n6}
+cmw7ijqpa000307l6d36kehpm	Catifes	catifes	ca	3	\N	2026-11-08 07:31:02.254	t	{cmveacks3000808jwogg6z0kj}
+cmw7ijysn000407l6vbfsf95m	Mobles	mobles	ca	23	\N	2026-11-08 07:31:12.743	t	{cmsq2qfh9000504jor63lbyxz,cmvf45woi000608i3j2edq9ve,cmvjevfn3000607jklupgg325}
+cmw7iwwrw000008l3xs4hie4x	Mel	mel	ca	80	\N	2026-11-08 07:41:16.653	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw7iy39g000507l6azzh8f3v	Oli	oli	ca	44	\N	2026-11-08 07:42:11.716	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7jtsig000008js6uy2wtrs	Carn	carn	es	16	\N	2026-11-08 08:06:50.777	t	{cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmtuipd97000504ih65dt77q5,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw7jy0q2000108l3rcaikdbe	Taula	taula	ca	4	\N	2026-11-08 08:10:08.043	t	{cmuoevn7h000604l6tvjg76ky,cmvb37nm5000606k04r27atac,cmvdeurhk000608jw49r1an3u,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
+cmw7jya18000208l3sut4qo04	Cadira	cadira	ca	2	\N	2026-11-08 08:10:20.108	t	{cmt76tzum000504jw9uxs78na}
+cmw7jykwl000308l34vdgk4un	Espelmes	espelmes	ca	111	\N	2026-11-08 08:10:34.197	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj}
+cmw7jyr6p000508l3sr311f1y	Oli	oli	ca	44	\N	2026-11-08 08:10:42.337	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7k0ka3000108jsgqfp21zp	Cosmètica	cosmetica	ca	13	\N	2026-11-08 08:12:06.699	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmt76tzum000504jw9uxs78na,cmurd9yox000605p5oxvp9x16}
+cmw7k2ury000608l38cnpyvkw	Oli	oli	ca	44	\N	2026-11-08 08:13:53.614	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7k3y2e000708l30q4zosx7	Catifes	catifes	ca	3	\N	2026-11-08 08:14:44.534	t	{cmveacks3000808jwogg6z0kj}
+cmw7kkw6z000208jsi8wmil83	Olí	oli	ca	44	\N	2026-11-08 08:27:55.259	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7kn25b000308jsw1kk281i	Embotit	embotit	ca	4	\N	2026-11-08 08:29:36.287	t	{cmschno2s000504i9u18et026}
+cmw7kz2qz000808l30zg1qery	Olí	oli	ca	44	\N	2026-11-08 08:38:56.939	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7l0xmy000208jzoum9ui6e	Fruta	fruta	es	95	\N	2026-11-08 08:40:23.626	t	{cmssm8wtj000504jqj714t0qy,cmqmvftzu000504jxy963ldl9,cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w,cmsq9vcg3000504ii72boaqr9}
+cmw7l3ko9000908l3ckcr15l4	Olí	oli	ca	44	\N	2026-11-08 08:42:26.793	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7ldust000a08l3i3blvel3	Embotits	embotits	ca	4	\N	2026-11-08 08:50:26.477	t	{cmschno2s000504i9u18et026}
+cmw7le0wm000b08l383j7lyqj	Embotits	embotits	ca	4	\N	2026-11-08 08:50:34.39	t	{cmschno2s000504i9u18et026}
+cmw7llqb6000008ldscvu8j4b	Ley	ley	ca	7	\N	2026-11-08 08:56:33.906	t	{cmu17ltw7000504l191l8596j}
+cmw7lmafw000108ldyr22q45a	Llet	llet	ca	7	\N	2026-11-08 08:56:59.996	t	{cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmvb37nm5000606k04r27atac,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u}
+cmw7lmo1c000c08l3o8jnam2a	Llet	llet	ca	7	\N	2026-11-08 08:57:17.617	t	{cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmvb37nm5000606k04r27atac,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u}
+cmw7m5mi7000208ldufao5jiv	Oli	oli	ca	44	\N	2026-11-08 09:12:02.095	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7myye5000008l9b6a10txj	Vins	vins	ca	20	\N	2026-11-08 09:34:50.525	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p}
+cmw7mzzmj000308ldrc25r30g	Oli	oli	ca	44	\N	2026-11-08 09:35:38.779	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7ngp4s000008l76qlydeap	Embotit	embotit	ca	4	\N	2026-11-08 09:48:38.332	t	{cmschno2s000504i9u18et026}
+cmw7oq8tq000408ldl1rqbiij	Roba	roba	ca	20	\N	2026-11-08 10:24:03.374	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmszywj3r000504k3hsrpz7a0,cmveacks3000808jwogg6z0kj}
+cmw7p8wvz000108l9iijogl9w	Samarreta	samarreta	es	2	\N	2026-11-08 10:38:34.367	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw7qhoz3000208l6455pcuk6	Carn	carn	ca	16	\N	2026-11-08 11:13:23.631	t	{cmtuipd97000504ih65dt77q5,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmw7qudlt000308l6frix1la0	Formatges	formatges	ca	11	\N	2026-11-08 11:23:15.425	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7qzyxb000008jkgdzpoyju	Oli	oli	ca	44	\N	2026-11-08 11:27:36.335	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7r1h6j000408l6q8mezxka	Vermout	vermout	ca	1	\N	2026-11-08 11:28:46.651	t	{cmtmtvvcf000504l2a133x04p}
+cmw8zzheq000d07l5zpzdp29i	regals	regals	ca	68	\N	2026-11-09 08:26:56.354	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmsz4btib000504jo28yu4wx0}
+cmw9b4gwv000008jkrhiy6ahy	cremador	cremador	ca	25	\N	2026-11-09 13:38:44.767	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw9b5mkx000408jkrsqh9bhc	cremador	cremador	ca	25	\N	2026-11-09 13:39:38.769	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw9ifrk7000107jvxlwsht5l	Pla	pla	ca	10	cmw9if6kc000208l0sngr7g50	2026-11-09 17:03:29.095	t	{cmtt5e5ni000504jpg4lzgr78,cmtuipd97000504ih65dt77q5,cmsz4btib000504jo28yu4wx0,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9}
+cmw9qbwnq000008k7fgzcqf36	vi	vi	ca	22	\N	2026-11-09 20:44:26.006	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q}
+cmwadcn63000108laz9l5dsbk	Verdura	verdura	ca	6	\N	2026-11-10 07:28:51.531	t	{cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w}
+cmwal2kv2000108la9au3gc6s	Hotels	hotels	ca	11	\N	2026-11-10 11:04:58.91	t	{cmvdeurhk000608jw49r1an3u}
+cmwal2lx8000208la58owoqb7	Hotels	hotels	ca	11	\N	2026-11-10 11:05:00.285	t	{cmvdeurhk000608jw49r1an3u}
+cmwb75mi5000208lewu7at06q	Menja	menja	ca	4	\N	2026-11-10 21:23:12.557	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026,cmu74eks0000504jzncojsx3w}
+cmwb75pq1000308le1f9nu45j	Menja	menja	ca	4	\N	2026-11-10 21:23:16.729	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026,cmu74eks0000504jzncojsx3w}
+cmwbuah2x000408l2zmp68dgu	sole	sole	ca	10	cmpu7a2oe0000l8t232dsj2jq	2026-11-11 08:10:49.977	t	{cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmsfp9jqk000a04lam2x5k8c6}
+cmwc6e64s000107jp8frwwzv1	Vi blanc	vi blanc	ca	3	\N	2026-11-11 13:49:37.804	t	{cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmwcgni2s000108kxf45aewp2	Natural	natural	es	145	\N	2026-11-11 18:36:49.348	t	{cmvf45woi000608i3j2edq9ve,cmutnkcio000604l30ke9ahad,cmtuipd97000504ih65dt77q5,cmwabumzb000c08l5qg9pp7e4}
+cmwdvhrin000007l3megikk3y	Sole	sole	ca	28	\N	2026-11-12 18:20:02.063	t	{cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmsfp9jqk000a04lam2x5k8c6}
+cmwf0vmsq000208kz68nfcu47	Mel	mel	es	81	cmvb37nk5000006k0tab1hw85	2026-11-13 13:38:33.386	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmwf11dwr000a08jvokaa8p8i	Trufats	trufats	ca	1	\N	2026-11-13 13:43:01.803	t	{cmvb37nm5000606k04r27atac}
+cmwf17tek000307jtrkva46st	Trufats	trufats	ca	1	\N	2026-11-13 13:48:01.82	t	{cmvb37nm5000606k04r27atac}
+cmwf1gfur000p08jvgdhgo9bj	La caseta	la caseta	ca	33	\N	2026-11-13 13:54:44.163	t	{cmu3ryyjw000504l5hlnyg2n6,cmvf45woi000608i3j2edq9ve}
+cmwg24f5g000008jsi91md77c	Oli	oli	ca	51	\N	2026-11-14 07:01:09.172	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy}
+cmwgnhe1t000107l51h3uy0g1	Cafe	cafe	ca	681	\N	2026-11-14 16:59:06.21	t	{cmta0ytwc000504joj757a11g,cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl}
+cmwhng20z000108i7e5z8mvmq	Ulleres	ulleres	ca	5	\N	2026-11-15 09:45:50.147	t	{cmtt5e5ni000504jpg4lzgr78,cmu74eks0000504jzncojsx3w}
+cmwhngcof000208i7ce4u3nfd	Ulleres	ulleres	ca	5	\N	2026-11-15 09:46:03.951	t	{cmtt5e5ni000504jpg4lzgr78,cmu74eks0000504jzncojsx3w}
+cmwjdvc3l000208lazx0lfva4	agenda	agenda	ca	1	\N	2026-11-16 14:53:19.233	t	{cmwi73gfs000f07gt0ofk54p6}
+cmwjejquu000108ler0co1beu	arracades	arracades	ca	4	\N	2026-11-16 15:12:18.102	t	{cmu17ltw7000504l191l8596j,cmtt5e5ni000504jpg4lzgr78}
+cmwjek87f000608lesg70aion	cafè	cafe	ca	681	\N	2026-11-16 15:12:40.587	t	{cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u}
+cmwjpso05000508kzlemyj72c	Past	past	ca	26	\N	2026-11-16 20:27:10.085	t	{cmtttwq1d000504joleuz8k9q,cmveacks3000808jwogg6z0kj,cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmumzn74i000504l6rajo6gsl,cmsq9vcg3000504ii72boaqr9,cmssm8wtj000504jqj714t0qy,cmurd9yox000605p5oxvp9x16,cmqmvftzu000504jxy963ldl9,cmutnkcio000604l30ke9ahad}
+cmwjpso3v000608kztyw5va0t	Past	past	ca	26	\N	2026-11-16 20:27:10.219	t	{cmtttwq1d000504joleuz8k9q,cmveacks3000808jwogg6z0kj,cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmumzn74i000504l6rajo6gsl,cmsq9vcg3000504ii72boaqr9,cmssm8wtj000504jqj714t0qy,cmurd9yox000605p5oxvp9x16,cmqmvftzu000504jxy963ldl9,cmutnkcio000604l30ke9ahad}
+cmwl9io2e000008l5247nta7t	Propoleo	propoleo	ca	17	\N	2026-11-17 22:27:02.102	t	{cmssm8wtj000504jqj714t0qy}
+cmwnjrcxp000008l3266gssy4	DUCHA ASCASO	ducha ascaso	ca	1	\N	2026-11-19 12:49:16.093	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwnjrh00000108l39ush7pkc	ASCASO	ascaso	ca	76	\N	2026-11-19 12:49:21.36	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwnjrwif000308l3b1eln4pe	competicion ASCASO	competicion ascaso	ca	1	\N	2026-11-19 12:49:41.463	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwqf88hg000007jq0ylb3xmd	HiBREW H10A	hibrew h10a	en	2	\N	2026-11-21 13:05:43.924	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwqmd15b000108jwh8c6r7yq	mosaics	mosaics	ca	8	cmpu7a2oe0000l8t232dsj2jq	2026-11-21 16:25:25.007	t	{cmvjevfn3000607jklupgg325}
+cmwrc5ss6000008jjf8vcob2z	Lavanda	lavanda	ca	17	\N	2026-11-22 04:27:37.59	t	{cmvdeurhk000608jw49r1an3u,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q,cmutnkcio000604l30ke9ahad,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmurd9yox000605p5oxvp9x16}
+cmwsbt4ef000307l2j69fm9nk	Nadal	nadal	ca	26	cmu0w8aj600000bgm658h1sni	2026-11-22 21:05:32.295	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78}
+cmwttjve2000408jnst4o21ma	Cafe	cafe	ca	1752	\N	2026-11-23 22:09:59.978	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmwuttxg8000308l9umynobtw	Nadal	nadal	ca	26	\N	2026-11-24 15:05:35.384	t	{cmun1w1c8000304jyitxai684,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78}
+cmwutu3uv000408l9ay48fdy2	Nadal	nadal	ca	26	\N	2026-11-24 15:05:43.687	t	{cmun1w1c8000304jyitxai684,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78}
+cmwx9wktz000007jq5az6w4yp	Vi	vi	ca	43	\N	2026-11-26 08:11:05.207	t	{cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmwabumzb000c08l5qg9pp7e4}
+cmwyxp2ph000008ijrh1prbae	lulu	lulu	ca	45	cmpu7a2oe0000l8t232dsj2jq	2026-11-27 12:04:52.085	t	{cmwyu0vpk000707jnh7b6l3i2}
+cmwz17hj6000407l01uq42ahh	recambio molinillo	recambio molinillo	es	80	\N	2026-11-27 13:43:09.954	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwf1r5kx000f08kz36kukmas	Trufats	trufats	ca	9	cmwf1ju2p000a08kzl5beuugl	2026-11-13 14:03:04.065	t	{cmvb37nm5000606k04r27atac}
+cmx0g2rs2000007i9tdbjzqhs	Espelma nadal	espelma nadal	es	21	\N	2026-11-28 13:27:10.37	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmww3xj6w000308jvj7qi0vdl,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
+cmx1j63wl000008ihye03763o	MOTXILLES	motxilles	ca	82	\N	2026-11-29 07:41:31.077	t	{cmtt5e5ni000504jpg4lzgr78,cmun1w1c8000304jyitxai684}
+cmx1j6br4000108ih8ek28i0c	MOTXILLES	motxilles	ca	82	\N	2026-11-29 07:41:41.249	t	{cmtt5e5ni000504jpg4lzgr78,cmun1w1c8000304jyitxai684}
+cmx1z5l5i000007l9f0zrg6du	encerats	encerats	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-29 15:09:00.63	t	{cmx1r9g6n000408jm229l1ost,cmu3ryyjw000504l5hlnyg2n6}
+cmx23uinc000207jscwjv0h0y	Hibrew H10 plus	hibrew h10 plus	en	2	cmx23qh27000008ju10yte7he	2026-11-29 17:20:22.248	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx32etyk000008lbpvcjmhwb	infantils	infantils	ca	27	cmx30zmf6000007kz0gqt9nau	2026-11-30 09:27:56.972	t	{cmx30zmfq000307kz2rtzvk7d,cmtt5e5ni000504jpg4lzgr78}
+cmx32jja5000907kzlotk06uv	Joies	joies	ca	64	\N	2026-11-30 09:31:36.413	t	{cmu17ltw7000504l191l8596j,cmwyu0vpk000707jnh7b6l3i2}
+cmx32kx89000408jtmgkmskxu	puntades	puntades	ca	11	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 09:32:41.145	t	{cmx30zmfq000307kz2rtzvk7d,cmun1w1c8000304jyitxai684}
+cmx3han6i000007l8r6vzmv2c	Cervesa	cervesa	ca	29	\N	2026-11-30 16:24:35.802	t	{cmqmvftzu000504jxy963ldl9,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmx3hf905000608jv8ce2u3g7	Gerros	gerros	ca	24	\N	2026-11-30 16:28:10.71	t	{cmwabumzb000c08l5qg9pp7e4,cmssm8wtj000504jqj714t0qy}
+cmx3w1a5b000107l97a6ei5qn	pesca	pesca	ca	13	\N	2026-11-30 23:17:13.247	t	{cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmwyqhrwi000307jpxky3q1ug,cmw2eb3h2000808l4gduephaq,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w}
+cmx4fgghy000608l1txm0cjhe	Cosmetica natural	cosmetica natural	ca	47	\N	2026-12-01 08:20:54.022	t	{cmutnkcio000604l30ke9ahad,cmx0s7b1k000308jp2vaoke4y,cmx3hu0pk000507l8uur87y3v,cmx2a88z7000508l84oosijfx}
+cmx4tskgn000008jy419fj1wr	agenda	agenda	ca	2	\N	2026-12-01 15:02:13.655	t	{cmwi73gfs000f07gt0ofk54p6,cmx1wbo25000308jn6keh9xza}
+cmx4yu245000107jq7v2v4u3e	cafes sole	cafes sole	ca	26	\N	2026-12-01 17:23:21.269	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx4yyd4d000l08likaanc3ek	cafe colombia	cafe colombia	ca	6	\N	2026-12-01 17:26:42.157	t	{cmta0ytwc000504joj757a11g,cmu400wnd000804l46nzu9ujl,cmwtjno6o000507jk2tmtlq1k}
+cmx4yydoe000m08li0yotmwvm	cafe especialitat	cafe especialitat	ca	21	\N	2026-12-01 17:26:42.878	t	{cmta0ytwc000504joj757a11g,cmwabumzb000c08l5qg9pp7e4}
+cmw7satn3000108l50fw4l5ol	Embotit	embotit	ca	4	\N	2026-11-08 12:04:02.319	t	{cmschno2s000504i9u18et026}
+cmw9b59en000208jkcuagpyb0	cremador	cremador	ca	25	\N	2026-11-09 13:39:21.695	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw9b6wjm000108jsa6h0xnd9	cremador	cremador	ca	25	\N	2026-11-09 13:40:38.338	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw9ifvwg000208jg0afn0ns8	Pla	pla	ca	10	cmw9if6kc000208l0sngr7g50	2026-11-09 17:03:34.72	t	{cmtt5e5ni000504jpg4lzgr78,cmtuipd97000504ih65dt77q5,cmsz4btib000504jo28yu4wx0,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9}
+cmw9ifwwb000708l0rptuflfa	Pla	pla	ca	10	cmw9if6kc000208l0sngr7g50	2026-11-09 17:03:36.011	t	{cmtt5e5ni000504jpg4lzgr78,cmtuipd97000504ih65dt77q5,cmsz4btib000504jo28yu4wx0,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9}
+cmw9qwxcw000007jyyepsoakh	Oli	oli	ca	44	\N	2026-11-09 21:00:46.689	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmw9qxoq9000107jyyftulkup	Formatge	formatge	ca	11	\N	2026-11-09 21:01:22.161	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmwaegoh1000008jx20d3bo4t	espelma	espelma	ca	102	\N	2026-11-10 07:59:59.461	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwamytwh000308la5dsdbiz8	Mel	mel	ca	80	\N	2026-11-10 11:58:03.234	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmwaypnoc000108l8rsuv72zk	cosmetica	cosmetica	ca	13	\N	2026-11-10 17:26:50.652	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmt76tzum000504jw9uxs78na,cmurd9yox000605p5oxvp9x16,cmw977xhr000608jptto1aobr}
+cmwb9vudh000007l07ae7yero	calmacrem	calmacrem	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 22:39:35.045	t	{cmw977xhr000608jptto1aobr}
+cmwba0wss000108lejpe91kvz	dolor	dolor	es	3	\N	2026-11-10 22:43:31.468	t	{cmt76tzum000504jw9uxs78na,cmw977xhr000608jptto1aobr,cmveacks3000808jwogg6z0kj}
+cmwba0ytk000808le2did0jg6	CBD	cbd	ca	1	\N	2026-11-10 22:43:34.088	t	{cmw977xhr000608jptto1aobr}
+cmwba1ivs000108l2eg020dg8	dolor muscular	dolor muscular	ca	1	\N	2026-11-10 22:44:00.089	t	{cmw977xhr000608jptto1aobr}
+cmwbuek0f000008kz24pwabtr	Sole	sole	ca	10	\N	2026-11-11 08:14:00.399	t	{cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmsfp9jqk000a04lam2x5k8c6}
+cmwdvhz7q000107l36iqs21ar	Sole	sole	ca	28	\N	2026-11-12 18:20:12.038	t	{cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmsfp9jqk000a04lam2x5k8c6}
+cmwdvlfx3000008jsfdidr233	Sole	sole	ca	28	\N	2026-11-12 18:22:53.655	t	{cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmsfp9jqk000a04lam2x5k8c6}
+cmwf109wo000308l5xe8hluxg	Aceite oliva	aceite oliva	ca	30	\N	2026-11-13 13:42:09.96	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmschno2s000504i9u18et026,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmwf1e8ci000i08jvmrcw5ro0	Salsa amb tofona	salsa amb tofona	ca	2	\N	2026-11-13 13:53:01.122	t	{cmvb37nm5000606k04r27atac}
+cmwg6pndc000407jt8h4wxdck	Preparat	preparat	es	10	\N	2026-11-14 09:09:38.064	t	{cmvb37nm5000606k04r27atac,cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmu74eks0000504jzncojsx3w}
+cmwgnirpy000207l5vdqoh78s	Capsules de cafe	capsules de cafe	ca	9	\N	2026-11-14 17:00:10.582	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwhzlsex000007kwm83deoxx	placa electronica prima latte	placa electronica prima latte	es	3	\N	2026-11-15 15:26:13.017	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwj4we7a000308ktrv4vvoyi	Formatge	formatge	ca	13	\N	2026-11-16 10:42:12.07	t	{cmsfp9jqk000a04lam2x5k8c6,cmw2eb3h2000808l4gduephaq,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy}
+cmwjegk2t000008le82xelwa8	cafè	cafe	ca	681	\N	2026-11-16 15:09:49.349	t	{cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u}
+cmwjejr7v000208lenoopy6cu	llibreta	llibreta	ca	10	\N	2026-11-16 15:12:18.571	t	{cmszywj3r000504k3hsrpz7a0}
+cmwjek7ev000408le8i92kp48	papereria	papereria	ca	1	\N	2026-11-16 15:12:39.559	t	{cmwi73gfs000f07gt0ofk54p6}
+cmwjriq80000008l5q8rhcmnc	Roba	roba	ca	21	\N	2026-11-16 21:15:25.632	t	{cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmwleazlr000408l225yixuhl	Productos	productos	es	141	\N	2026-11-18 00:41:01.887	t	{cmszywj3r000504k3hsrpz7a0,cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve,cmschno2s000504i9u18et026,cmtt5e5ni000504jpg4lzgr78}
+cmwmijubg000008jmse3mvi3l	Fruites	fruites	ca	57	\N	2026-11-18 19:27:39.58	t	{cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmutnkcio000604l30ke9ahad,cmqmvftzu000504jxy963ldl9,cmta0ytwc000504joj757a11g,cmw2eb3h2000808l4gduephaq,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmwnjsdzd000508l3xe6pw6la	junta ASCASO	junta ascaso	ca	9	\N	2026-11-19 12:50:04.105	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwqg05ji000008gxgp3dsjii	talabot	talabot	ca	70	\N	2026-11-21 13:27:26.478	t	{cmvdeurhk000608jw49r1an3u}
+cmwqmu4lp008208jw2stj2psb	espelmes	espelmes	ca	187	cmveackqg000208jw5rq9abbv	2026-11-21 16:38:42.637	t	{cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet}
+cmwqn439r000107l855ox0qu7	Menjar	menjar	ca	5	\N	2026-11-21 16:46:27.471	t	{cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmschno2s000504i9u18et026,cmu74eks0000504jzncojsx3w}
+cmwqoeod1000008l764j5k2t7	Sabo de mans	sabo de mans	ca	26	\N	2026-11-21 17:22:40.981	t	{cmtt5e5ni000504jpg4lzgr78,cmutnkcio000604l30ke9ahad,cmtuipd97000504ih65dt77q5,cmw2eb3h2000808l4gduephaq,cmsfp9jqk000a04lam2x5k8c6}
+cmwrig15l000108ju72iqopll	Sign	sign	en	33	\N	2026-11-22 07:23:32.698	t	{cmtt5e5ni000504jpg4lzgr78,cmurd9yox000605p5oxvp9x16,cmvf45woi000608i3j2edq9ve,cmwabumzb000c08l5qg9pp7e4,cmszywj3r000504k3hsrpz7a0,cmu74eks0000504jzncojsx3w,cmv14u3pv000604juyxk38678,cmufpbpez000504jvim1xuoet,cmsfp9jqk000a04lam2x5k8c6,cmveacks3000808jwogg6z0kj}
+cmwrjqqyj000208lbip1r6qag	Sabó de plats	sabo de plats	ca	31	\N	2026-11-22 07:59:52.315	t	{cmsq2qfh9000504jor63lbyxz,cmtttwq1d000504joleuz8k9q,cmvb37nm5000606k04r27atac,cmu74eks0000504jzncojsx3w}
+cmwrsn7aj000108l5a5nmmr20	Nonna	nonna	ca	2	\N	2026-11-22 12:09:03.403	t	{cmsq9vcg3000504ii72boaqr9}
+cmwsbupjj000407l29vzufdm0	Nadal	nadal	ca	26	cmu0w8aj600000bgm658h1sni	2026-11-22 21:06:46.351	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78}
+cmwsbuxna000507l229gaswqa	Nadal	nadal	ca	26	cmu0w8aj600000bgm658h1sni	2026-11-22 21:06:56.854	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78}
+cmwttk9ex000508jn6nfjvgd8	Montes del quindío	montes del quindio	ca	1	\N	2026-11-23 22:10:18.153	t	{cmwtjno6o000507jk2tmtlq1k}
+cmwv0izsd000008k1d0wyi4z6	montes del Quindío	montes del quindio	ca	4	\N	2026-11-24 18:13:02.509	t	{cmwtjno6o000507jk2tmtlq1k}
+cmwxdpd4b000007k35w4k0tf5	posa gots	posa gots	ca	2	\N	2026-11-26 09:57:27.083	t	{cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj}
+cmwxwf3qz000008im5t4epdl5	Galetes	galetes	ca	4	\N	2026-11-26 18:41:21.083	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u}
+cmwyxpg1g000108ij5ii4c0bk	lulu	lulu	ca	45	cmpu7a2oe0000l8t232dsj2jq	2026-11-27 12:05:09.364	t	{cmwyu0vpk000707jnh7b6l3i2}
+cmx0g34vv000007jjzrai5u6w	Espelma	espelma	ca	165	\N	2026-11-28 13:27:27.355	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad,cmuoevn7h000604l6tvjg76ky}
+cmx1kajwb000e07jpt6mol5hs	medio design	medio design	ca	2	\N	2026-11-29 08:12:58.043	t	{cmww3xj6w000308jvj7qi0vdl,cmvdeurhk000608jw49r1an3u}
+cmx1zcbru000108igqdjci0eu	Cava	cava	ca	7	\N	2026-11-29 15:14:15.066	t	{cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q,cmtt5e5ni000504jpg4lzgr78,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmurd9yox000605p5oxvp9x16}
+cmx1zd170000308ig62k96yyx	encerats	encerats	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-29 15:14:48.012	t	{cmx1r9g6n000408jm229l1ost,cmu3ryyjw000504l5hlnyg2n6}
+cmx29q6j7000008ktdgm4hkjc	Cosmètica natural	cosmetica natural	es	25	\N	2026-11-29 20:04:57.62	t	{cmutnkcio000604l30ke9ahad,cmx0s7b1k000308jp2vaoke4y,cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy,cmurd9yox000605p5oxvp9x16}
+cmx32fnoo000008jtzhy4a2jx	infantils	infantils	ca	27	cmx30zmf6000007kz0gqt9nau	2026-11-30 09:28:35.496	t	{cmx30zmfq000307kz2rtzvk7d,cmtt5e5ni000504jpg4lzgr78}
+cmx32k3ow000108jtz29sxz77	Joies	joies	ca	64	\N	2026-11-30 09:32:02.864	t	{cmu17ltw7000504l191l8596j,cmwyu0vpk000707jnh7b6l3i2}
+cmx32kd08000308jtqjrpq5ht	Joies	joies	ca	64	\N	2026-11-30 09:32:14.936	t	{cmu17ltw7000504l191l8596j,cmwyu0vpk000707jnh7b6l3i2}
+cmx3hb1bt000107l801mcnx4p	Cervesa	cervesa	ca	29	\N	2026-11-30 16:24:54.137	t	{cmqmvftzu000504jxy963ldl9,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmx3hfwoh000908jv2p5lp4cn	Decoracio	decoracio	ca	162	\N	2026-11-30 16:28:41.393	t	{cmun1w1c8000304jyitxai684,cmx1r9g6n000408jm229l1ost,cmtt5e5ni000504jpg4lzgr78,cmu3ryyjw000504l5hlnyg2n6,cmvf45woi000608i3j2edq9ve,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmwabumzb000c08l5qg9pp7e4,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmu5df56z000504jsvxlxuzav,cmww3xj6w000308jvj7qi0vdl}
+cmx4b9hc3000208l2o011vuh0	Cortines	cortines	ca	8	\N	2026-12-01 06:23:30.051	t	{cmveacks3000808jwogg6z0kj,cmt76tzum000504jw9uxs78na}
+cmw7r1pih000508l6ukmy064u	Vermut	vermut	ca	1	\N	2026-11-08 11:28:57.449	t	{cmtmtvvcf000504l2a133x04p}
+cmw7rti1c000508jm767iwr6j	Samarretes	samarretes	ca	2	\N	2026-11-08 11:50:34.128	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw7s4i2u000008l526macorb	Roba	roba	ca	20	\N	2026-11-08 11:59:07.398	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmszywj3r000504k3hsrpz7a0,cmveacks3000808jwogg6z0kj}
+cmw7sr29w000008jqou2uewzl	Carn	carn	ca	16	\N	2026-11-08 12:16:40.004	t	{cmtuipd97000504ih65dt77q5,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmw7sxq3j000108jtd1a7ftrc	Pollastre	pollastre	ca	14	\N	2026-11-08 12:21:50.815	t	{cmtuipd97000504ih65dt77q5,cmu74eks0000504jzncojsx3w}
+cmw7tlu07000208l5y24u20ds	Experiència	experiencia	ca	14	\N	2026-11-08 12:40:35.623	t	{cmqmvftzu000504jxy963ldl9,cmsfp9jqk000a04lam2x5k8c6,cmutnkcio000604l30ke9ahad,cmschno2s000504i9u18et026,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmsz4btib000504jo28yu4wx0,cmu400wnd000804l46nzu9ujl,cmsq9vcg3000504ii72boaqr9}
+cmw7trnrx000308l51rsk83mh	Tassa	tassa	ca	11	\N	2026-11-08 12:45:07.485	t	{cmu48zg1j000804latnnz8suj,cmvdeurhk000608jw49r1an3u,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78}
+cmw7u8aq0000608l3bkkwidii	Mobles	mobles	ca	23	\N	2026-11-08 12:58:03.72	t	{cmsq2qfh9000504jor63lbyxz,cmvf45woi000608i3j2edq9ve,cmvjevfn3000607jklupgg325}
+cmw7u90tf000008jy6x3r28es	Catifes	catifes	ca	3	\N	2026-11-08 12:58:37.539	t	{cmveacks3000808jwogg6z0kj}
+cmw7u931b000108jy93vyq0mv	Catifes	catifes	ca	3	\N	2026-11-08 12:58:40.415	t	{cmveacks3000808jwogg6z0kj}
+cmw7u9fna000208jy22d22hd2	Cadires	cadires	ca	3	\N	2026-11-08 12:58:56.758	t	{cmt76tzum000504jw9uxs78na}
+cmw7u9hho000308jy79rz3dpa	Cadires	cadires	ca	3	\N	2026-11-08 12:58:59.148	t	{cmt76tzum000504jw9uxs78na}
+cmw7udbnw000708l3oiworkos	Espelmes	espelmes	ca	111	\N	2026-11-08 13:01:58.22	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj}
+cmw7uemqa000408jy5xwbuwba	Espelmes	espelmes	ca	111	\N	2026-11-08 13:02:59.218	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj}
+cmw7v72ov000408l53xr3uk8o	Bolso	bolso	ca	45	\N	2026-11-08 13:25:06.271	t	{cmszywj3r000504k3hsrpz7a0}
+cmw7v9mbq000708jy24v66uhk	Bolso	bolso	ca	45	\N	2026-11-08 13:27:05.03	t	{cmszywj3r000504k3hsrpz7a0}
+cmw7vafha000808jy05knqa7m	Moneder	moneder	ca	38	\N	2026-11-08 13:27:42.814	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw7vb551000508l5mhbh1klr	Moneder	moneder	ca	38	\N	2026-11-08 13:28:16.069	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmw7vcwzu000908jygv4lkavh	Gossos	gossos	ca	14	\N	2026-11-08 13:29:38.826	t	{cmtuipd97000504ih65dt77q5,cmtt5e5ni000504jpg4lzgr78}
+cmw7vgllq000708l55xwzq76g	Embotits	embotits	ca	4	\N	2026-11-08 13:32:30.686	t	{cmschno2s000504i9u18et026}
+cmw7viewv000007lakt3qaz21	Menjar	menjar	ca	4	\N	2026-11-08 13:33:55.327	t	{cmschno2s000504i9u18et026,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w}
+cmw7vionm000107lar5lcnvhv	Oli	oli	ca	44	\N	2026-11-08 13:34:07.954	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7vjfw9000008leurk76abb	Xocolata	xocolata	ca	12	\N	2026-11-08 13:34:43.257	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj}
+cmw7vjnjn000c08jymq3dnged	Oli	oli	ca	44	\N	2026-11-08 13:34:53.171	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7vk0ku000008l8h3li3ep2	Vins	vins	ca	20	\N	2026-11-08 13:35:10.063	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p}
+cmw7vt90y000507laripk3lq4	Pots	pots	ca	98	\N	2026-11-08 13:42:20.914	t	{cmtuipd97000504ih65dt77q5,cmvf45woi000608i3j2edq9ve,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw7vtl5n000607lag451p1c4	Pots	pots	ca	98	\N	2026-11-08 13:42:36.635	t	{cmtuipd97000504ih65dt77q5,cmvf45woi000608i3j2edq9ve,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw7vtulp000707larhevg93c	Pots	pots	ca	98	\N	2026-11-08 13:42:48.877	t	{cmtuipd97000504ih65dt77q5,cmvf45woi000608i3j2edq9ve,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw7vu19n000807lan5s7wxmz	Pots	pots	ca	98	\N	2026-11-08 13:42:57.515	t	{cmtuipd97000504ih65dt77q5,cmvf45woi000608i3j2edq9ve,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw7vudlo000e08jyj5i6z9ei	Pots	pots	ca	98	\N	2026-11-08 13:43:13.5	t	{cmtuipd97000504ih65dt77q5,cmvf45woi000608i3j2edq9ve,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmszywj3r000504k3hsrpz7a0,cmtttwq1d000504joleuz8k9q,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw7x145f000908l8jkmnoizk	Cargols	cargols	ca	6	\N	2026-11-08 14:16:27.459	t	{cmvjevfn3000607jklupgg325}
+cmw7x6qs3000008l9jdrtg3mc	Avellana	avellana	ca	4	\N	2026-11-08 14:20:50.067	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmw7x7729000a08l8mfzj1lta	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:11.169	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmw7x77vx000c08l8brgz0nr1	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:12.237	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmw7x78g8000008l6pj0h5wfp	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:12.968	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmw7x797y000d08l8cz8i5llj	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:13.966	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmw7x79q6000e08l8tbbn9no3	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:14.622	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmw7x7b0v000f08l8riu8u4r4	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:16.303	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmw7x7bj3000108l6kyng7vx1	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:16.959	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmw7x7d6o000g08l81i68r2l7	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:19.104	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmw7x7ddm000h08l8gxgdbbzk	Avellanes	avellanes	ca	4	\N	2026-11-08 14:21:19.354	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac}
+cmw7xaz31000i08l88g8gmumd	Calçat	calcat	ca	2	\N	2026-11-08 14:24:07.453	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw7xtek0000j08l8w3u6wgxp	Formatge	formatge	ca	11	\N	2026-11-08 14:38:27.312	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7xu9jp000l08l8o8nn39um	Formatge	formatge	ca	11	\N	2026-11-08 14:39:07.477	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw7y65cu000908l6q99z8a34	Pa	pa	ca	19	\N	2026-11-08 14:48:21.919	t	{cmvdeurhk000608jw49r1an3u,cmuoevn7h000604l6tvjg76ky,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmumzn74i000504l6rajo6gsl,cmszywj3r000504k3hsrpz7a0,cmsq9vcg3000504ii72boaqr9}
+cmw7y6xtl000a08l61wi0b0s3	Cafè	cafe	ca	15	\N	2026-11-08 14:48:58.809	t	{cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmu400wnd000804l46nzu9ujl,cmqmvftzu000504jxy963ldl9,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmsq9vcg3000504ii72boaqr9}
+cmw7yf4rc000p08l83ehcn8eu	Internacionals	internacionals	ca	4	\N	2026-11-08 14:55:21.048	t	{cmqmvftzu000504jxy963ldl9}
+cmw7yjkan000008jpfrkbui6s	Oli	oli	ca	44	\N	2026-11-08 14:58:47.807	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7yjltg000c08l6k62tzree	Oli	oli	ca	44	\N	2026-11-08 14:58:49.78	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7yk43c000108jp6lr1hvux	Oli	oli	ca	44	\N	2026-11-08 14:59:13.464	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmu3ryyjw000504l5hlnyg2n6,cmutnkcio000604l30ke9ahad}
+cmw7ym1f5000208jpcq459g92	Arracades	arracades	ca	4	\N	2026-11-08 15:00:43.313	t	{cmu17ltw7000504l191l8596j,cmtt5e5ni000504jpg4lzgr78}
+cmw7ymr2u000308jpfqemqyws	Penjoll	penjoll	ca	2	\N	2026-11-08 15:01:16.566	t	{cmu17ltw7000504l191l8596j,cmtt5e5ni000504jpg4lzgr78}
+cmw7yneh8000408jp9l0tpt7v	Plat	plat	ca	31	\N	2026-11-08 15:01:46.892	t	{cmsq2qfh9000504jor63lbyxz,cmvb37nm5000606k04r27atac,cmschno2s000504i9u18et026}
+cmw7yov81000508jpbi8urboc	Espelma	espelma	ca	102	\N	2026-11-08 15:02:55.249	t	{cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmufpbpez000504jvim1xuoet,cmssm8wtj000504jqj714t0qy,cmuoevn7h000604l6tvjg76ky}
+cmw7yq2jy000q08l8nahxf7x8	Espelma	espelma	ca	102	\N	2026-11-08 15:03:51.406	t	{cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmufpbpez000504jvim1xuoet,cmssm8wtj000504jqj714t0qy,cmuoevn7h000604l6tvjg76ky}
+cmw7yr6t0000708jpjn4j6l36	Espelma	espelma	ca	102	\N	2026-11-08 15:04:43.572	t	{cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmufpbpez000504jvim1xuoet,cmssm8wtj000504jqj714t0qy,cmuoevn7h000604l6tvjg76ky}
+cmw7ysaap000r08l8meff35qq	Espelma	espelma	ca	102	\N	2026-11-08 15:05:34.753	t	{cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmufpbpez000504jvim1xuoet,cmssm8wtj000504jqj714t0qy,cmuoevn7h000604l6tvjg76ky}
+cmw7yt4dk000s08l8hp476jxm	Espelma	espelma	ca	102	\N	2026-11-08 15:06:13.736	t	{cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmufpbpez000504jvim1xuoet,cmssm8wtj000504jqj714t0qy,cmuoevn7h000604l6tvjg76ky}
+cmw7yv45h000808jpldd7swdl	Espelma	espelma	ca	102	\N	2026-11-08 15:07:46.757	t	{cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmufpbpez000504jvim1xuoet,cmssm8wtj000504jqj714t0qy,cmuoevn7h000604l6tvjg76ky}
+cmw7z0itt000d08l6ez4r6zva	Espelmes	espelmes	ca	111	\N	2026-11-08 15:11:59.057	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj}
+cmw7z1iiu000908jpyxihyo0u	Talabot	talabot	ca	73	\N	2026-11-08 15:12:45.319	t	{cmvdeurhk000608jw49r1an3u}
+cmw7z1jry000a08jpscb0or7k	Talabot	talabot	ca	73	\N	2026-11-08 15:12:46.942	t	{cmvdeurhk000608jw49r1an3u}
+cmw7z34d1000c08jpenk3be9z	Talabot	talabot	ca	73	\N	2026-11-08 15:14:00.277	t	{cmvdeurhk000608jw49r1an3u}
+cmw7z3ynr000a08l92r5iu8aq	Nous	nous	ca	7	\N	2026-11-08 15:14:39.543	t	{cmta0ytwc000504joj757a11g,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmufpbpez000504jvim1xuoet,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmu400wnd000804l46nzu9ujl,cmsq9vcg3000504ii72boaqr9}
+cmw7z64g7000c08l9uma2sp2d	Talabot	talabot	ca	73	\N	2026-11-08 15:16:20.359	t	{cmvdeurhk000608jw49r1an3u}
+cmw7z6bq3000d08l9dhid8l38	Figuera	figuera	ca	9	\N	2026-11-08 15:16:29.787	t	{cmvdeurhk000608jw49r1an3u,cmsfp9jqk000a04lam2x5k8c6}
+cmw7zwlx6000108l2bbpz1ys7	Xocolata	xocolata	ca	12	\N	2026-11-08 15:36:56.058	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj}
+cmw806y3a000008l3j3f9qqln	mel	mel	ca	80	\N	2026-11-08 15:44:58.39	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw9b7fwp000107lagjyxhd69	cremador	cremador	ca	25	\N	2026-11-09 13:41:03.433	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw9b7qja000308jso4ejytmx	cremador	cremador	ca	25	\N	2026-11-09 13:41:17.206	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw9b7zd7000408jsv87szth3	vi	vi	ca	22	\N	2026-11-09 13:41:28.651	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q}
+cmw9ifzrb000808l0cp1eamow	Dutxa	dutxa	ca	26	cmw9if6kc000208l0sngr7g50	2026-11-09 17:03:39.719	t	{cmsq2qfh9000504jor63lbyxz,cmutnkcio000604l30ke9ahad}
+cmwaehfr5000008jmvzusu8l7	vegan	vegan	ca	7	\N	2026-11-10 08:00:34.817	t	{cmveacks3000808jwogg6z0kj}
+cmwaeny0a000008jt7g9o9hxb	espelma	espelma	ca	102	cmwaelwai000608jmrbijce8d	2026-11-10 08:05:38.41	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwaesctt000108jx2mn625ld	soja	soja	ca	13	cmwaelwai000608jmrbijce8d	2026-11-10 08:09:04.241	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmutnkcio000604l30ke9ahad}
+cmwan0z2f000508lav05fjl2g	calmacrem	calmacrem	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 11:59:43.239	t	{cmw977xhr000608jptto1aobr}
+cmwan2z1k000908lassi31s2e	massatge	massatge	ca	9	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 12:01:16.52	t	{cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad,cmt76tzum000504jw9uxs78na,cmw977xhr000608jptto1aobr}
+cmwb0go5x000008k074pcilvv	jabon	jabon	es	65	\N	2026-11-10 18:15:50.613	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78}
+cmwb9zhc7000008l235ivnkzc	espelma	espelma	ca	102	\N	2026-11-10 22:42:24.775	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwba05bm000108l5cpxra9v6	nadal	nadal	ca	9	\N	2026-11-10 22:42:55.858	t	{cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9}
+cmwba0wh6000008leauiwbq78	dolor	dolor	ca	3	\N	2026-11-10 22:43:31.05	t	{cmt76tzum000504jw9uxs78na,cmw977xhr000608jptto1aobr,cmveacks3000808jwogg6z0kj}
+cmwbw1uo3000108kzf9fiphg4	soler	soler	ca	1	cmuqnsrgt000006rqxef7l6c0	2026-11-11 09:00:06.915	t	{cmsfp9jqk000a04lam2x5k8c6}
+cmwc6y170000308jvghrkhoh1	Mel	mel	ca	81	\N	2026-11-11 14:05:04.524	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet}
+cmwc6zinr000208l89l0h6zfx	Dolços	dolcos	ca	80	\N	2026-11-11 14:06:13.815	t	{cmta0ytwc000504joj757a11g,cmuoevn7h000604l6tvjg76ky,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad,cmveacks3000808jwogg6z0kj}
+cmwcjq660000308joaaihcm4c	Entrades	entrades	ca	17	\N	2026-11-11 20:02:52.728	t	{cmwabumzb000c08l5qg9pp7e4,cmszywj3r000504k3hsrpz7a0,cmvjevfn3000607jklupgg325}
+cmwdvm7uq000207l33ccbkbot	Sole	sole	ca	28	\N	2026-11-12 18:23:29.858	t	{cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmsfp9jqk000a04lam2x5k8c6}
+cmwf13n0l000b08jv7mbqvtm4	Trufats	trufats	ca	1	\N	2026-11-13 13:44:46.917	t	{cmvb37nm5000606k04r27atac}
+cmwf143up000c08jvjwufg9ce	Trufats	trufats	ca	1	\N	2026-11-13 13:45:08.737	t	{cmvb37nm5000606k04r27atac}
+cmwf1clzx000808kz2lkicoil	Trufats	trufats	ca	5	\N	2026-11-13 13:51:45.501	t	{cmvb37nm5000606k04r27atac}
+cmwf1ejhg000807jtiupxmigl	Tofona	tofona	ca	5	\N	2026-11-13 13:53:15.556	t	{cmvb37nm5000606k04r27atac}
+cmwf1fp6s000o08jvlqx5i8pg	La caseta	la caseta	ca	33	\N	2026-11-13 13:54:09.604	t	{cmu3ryyjw000504l5hlnyg2n6,cmvf45woi000608i3j2edq9ve}
+cmwf1gsqr000h07jt9yputq6u	Trufats	trufats	ca	7	\N	2026-11-13 13:55:00.867	t	{cmvb37nm5000606k04r27atac}
+cmwg6qk73000108l7vycprpf4	Manteq	manteq	es	8	\N	2026-11-14 09:10:20.607	t	{cmvb37nm5000606k04r27atac,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad}
+cmwgogh8o000008jo9kww0a13	Bolso	bolso	es	45	\N	2026-11-14 17:26:23.304	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmun1w1c8000304jyitxai684}
+cmwjek7s6000508lejx81q6st	agenda	agenda	ca	1	\N	2026-11-16 15:12:40.038	t	{cmwi73gfs000f07gt0ofk54p6}
+cmwjrykfl000108l6kj1fouf5	Rajoles	rajoles	es	9	\N	2026-11-16 21:27:44.626	t	{cmvjevfn3000607jklupgg325,cmumzn74i000504l6rajo6gsl}
+cmwknn26z000007jg62mnw139	Cafè	cafe	ca	681	\N	2026-11-17 12:14:35.483	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmwknoht7000407jgwtlnx0u7	Tamper cafe	tamper cafe	ca	15	\N	2026-11-17 12:15:42.379	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwle9nnn000108l2mcrv37rw	Tomaquets	tomaquets	es	7	\N	2026-11-18 00:39:59.747	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6}
+cmwmjshr8000007jprd2d75wp	Cafetera	cafetera	ca	600	\N	2026-11-18 20:02:22.821	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwnripfx000007jz40gtlh9y	Solé	sole	ca	28	\N	2026-11-19 16:26:29.325	t	{cmwabumzb000c08l5qg9pp7e4,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmsfp9jqk000a04lam2x5k8c6}
+cmwqgcgu3000107jqaj3xras1	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 13:37:00.987	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9}
+cmwqsfb0j000008l3d0h1wxys	Regals	regals	es	482	\N	2026-11-21 19:15:08.803	t	{cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve}
+cmwqu4vcx000007l5pz629fcj	Regals	regals	es	482	\N	2026-11-21 20:03:01.185	t	{cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve}
+cmwrigmqh000008lb6ule4rhz	Sign	sign	en	33	\N	2026-11-22 07:24:00.665	t	{cmtt5e5ni000504jpg4lzgr78,cmurd9yox000605p5oxvp9x16,cmvf45woi000608i3j2edq9ve,cmwabumzb000c08l5qg9pp7e4,cmszywj3r000504k3hsrpz7a0,cmu74eks0000504jzncojsx3w,cmv14u3pv000604juyxk38678,cmufpbpez000504jvim1xuoet,cmsfp9jqk000a04lam2x5k8c6,cmveacks3000808jwogg6z0kj}
+cmwrir01f000107jq60wss8du	pica	pica	ca	46	cmpu7a2oe0000l8t232dsj2jq	2026-11-22 07:32:04.467	t	{cmsq2qfh9000504jor63lbyxz,cmwabumzb000c08l5qg9pp7e4,cmu74eks0000504jzncojsx3w}
+cmwrjrcpx000408jufaz23s2l	Cereals	cereals	ca	15	\N	2026-11-22 08:00:20.517	t	{cmssm8wtj000504jqj714t0qy,cmtuipd97000504ih65dt77q5,cmvf45woi000608i3j2edq9ve,cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9}
+cmwrn5hl2000008kwq4w4jqxy	Joies	joies	ca	29	\N	2026-11-22 09:35:18.854	t	{cmu17ltw7000504l191l8596j,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmufpbpez000504jvim1xuoet,cmt76tzum000504jw9uxs78na,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj}
+cmwrulsow000007l4rdvpsfz7	Fruta	fruta	es	26	\N	2026-11-22 13:03:57.057	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmw2eb3h2000808l4gduephaq,cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl}
+cmwsk1ajw000008jyccglc0yg	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-23 00:55:50.445	t	{cmqmvftzu000504jxy963ldl9,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmwtjbyqc000007jkw5l10rl2	Roba dona	roba dona	es	3	\N	2026-11-23 17:23:54.901	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmwu7p6bn000007l5b7uv42ny	Nadal	nadal	ca	26	\N	2026-11-24 04:46:02.051	t	{cmun1w1c8000304jyitxai684,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78}
+cmwxdph39000107k36r706bis	panot	panot	ca	2	\N	2026-11-26 09:57:32.229	t	{cmvjevfn3000607jklupgg325}
+cmwxze07v000007js0a8zrf0x	Ferro	ferro	ca	16	\N	2026-11-26 20:04:28.699	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwyzlh53000008ia11t4f9hz	Trufats	trufats	ca	9	\N	2026-11-27 12:58:03.399	t	{cmvb37nm5000606k04r27atac}
+cmx0g3crl000107i9thy6affv	Espelma Nadal	espelma nadal	ca	21	\N	2026-11-28 13:27:37.569	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmww3xj6w000308jvj7qi0vdl,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmx1jmhbj000007jpptrmqp07	Selector switch	selector switch	en	6	\N	2026-11-29 07:54:14.959	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx1zclv9000208ig5nc1h9rl	Cava	cava	ca	7	\N	2026-11-29 15:14:28.149	t	{cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q,cmtt5e5ni000504jpg4lzgr78,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmurd9yox000605p5oxvp9x16}
+cmx20ln5y000007l5mb35lahe	agost	agost	ca	17	cmpu7a2oe0000l8t232dsj2jq	2026-11-29 15:49:29.351	t	{cmx1wbo25000308jn6keh9xza,cmu74eks0000504jzncojsx3w}
+cmx21dgkf000007l5ye8u4wvx	Espelmes	espelmes	ca	185	\N	2026-11-29 16:11:07.167	t	{cmuoevn7h000604l6tvjg76ky,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost}
+cmx29vvcy000008l83qs96zb1	Espelmes	espelmes	ca	185	\N	2026-11-29 20:09:23.075	t	{cmuoevn7h000604l6tvjg76ky,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost}
+cmx32iti9000807kztyxjwpxf	Joies	joies	ca	64	\N	2026-11-30 09:31:03.009	t	{cmu17ltw7000504l191l8596j,cmwyu0vpk000707jnh7b6l3i2}
+cmx32kb5s000208jtfkac9iwm	Joies	joies	ca	64	\N	2026-11-30 09:32:12.544	t	{cmu17ltw7000504l191l8596j,cmwyu0vpk000707jnh7b6l3i2}
+cmx3jv4pz000008igu65lxz0i	oli	oli	ca	66	cmpu7a2oe0000l8t232dsj2jq	2026-11-30 17:36:30.887	t	{cmx2a88z7000508l84oosijfx,cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmwyqhrwi000307jpxky3q1ug,cmvb37nm5000606k04r27atac}
+cmx4iy16r000108lazjgnofx6	espelma	espelma	ca	178	\N	2026-12-01 09:58:32.835	t	{cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmx4jke9w000007jr3reqmlq6	Ksumai	ksumai	ca	9	cmx2a88y2000208l8vyju60lz	2026-12-01 10:15:56.228	t	{cmx2a88z7000508l84oosijfx}
+cmx4jlwa4000508lavjeg4wqy	Ksumai	ksumai	ca	9	\N	2026-12-01 10:17:06.22	t	{cmx2a88z7000508l84oosijfx}
+cmx4yt17x000708licjn67mya	cafe	cafe	ca	1756	\N	2026-12-01 17:22:33.453	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl}
+cmx4yt33r000908li69kh5e8m	mel	mel	ca	80	\N	2026-12-01 17:22:35.896	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmx4yt4j8000a08libdcpn4su	limoncello	limoncello	ca	1	\N	2026-12-01 17:22:37.748	t	{cmwql4hkn000308l8lcd344lz}
+cmx4yyb4v000008lcc95oukn5	cafe gra	cafe gra	ca	60	\N	2026-12-01 17:26:39.584	t	{cmwabumzb000c08l5qg9pp7e4,cmwtjno6o000507jk2tmtlq1k,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl}
+cmx59wzfd000708l93ue71l3e	Cecotec Power Espresso 20	cecotec power espresso 20	es	108	\N	2026-12-01 22:33:33.529	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx67cl7c000107lacll09u1u	Cervesa	cervesa	ca	29	\N	2026-12-02 14:09:28.92	t	{cmqmvftzu000504jxy963ldl9,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmw808i4a000008lhp8sw81zh	mel	mel	ca	80	\N	2026-11-08 15:46:11.003	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw808qik000108l3l7l5tgsm	mel	mel	ca	80	\N	2026-11-08 15:46:21.884	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw80ihtb000208l261c7w5tf	Cervesa sense alcohol	cervesa sense alcohol	ca	1	\N	2026-11-08 15:53:57.167	t	{cmqmvftzu000504jxy963ldl9}
+cmw93x5nf000008k0igeipjxu	Fruita	fruita	ca	45	\N	2026-11-09 10:17:06.267	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w}
+cmw95iuoh000008l9fblu5zof	Tomàquets	tomaquets	ca	7	\N	2026-11-09 11:01:58.097	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026}
+cmw9cf8n6000708jksmy8wmbd	Verdures	verdures	ca	6	\N	2026-11-09 14:15:06.882	t	{cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w}
+cmw9je24p000207jvk0m509mm	drap	drap	ca	5	\N	2026-11-09 17:30:09.097	t	{cmtt5e5ni000504jpg4lzgr78,cmu3ryyjw000504l5hlnyg2n6}
+cmw9r8bjd000008l3swqwe61f	Xocolata	xocolata	ca	12	\N	2026-11-09 21:09:38.281	t	{cmumzn74i000504l6rajo6gsl,cmqmvftzu000504jxy963ldl9,cmta0ytwc000504joj757a11g,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj}
+cmw9rpuou000008lfebhxsckt	Llibres	llibres	ca	12	\N	2026-11-09 21:23:16.254	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmw9rrvpd000108l3nwfhcs6q	Sabo solid	sabo solid	ca	3	\N	2026-11-09 21:24:50.881	t	{cmutnkcio000604l30ke9ahad,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmwaei0yc000108jm871echgm	vega	vega	ca	6	\N	2026-11-10 08:01:02.292	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmtuipd97000504ih65dt77q5,cmt76tzum000504jw9uxs78na}
+cmwaej113000308jm2h8m6wrf	espelma	espelma	ca	102	\N	2026-11-10 08:01:49.047	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwan153r000608lajo7n2saz	tòpic	topic	ca	2	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 11:59:51.063	t	{cmveacks3000808jwogg6z0kj,cmw977xhr000608jptto1aobr}
+cmwan19xm000708lag5i6037s	esport	esport	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-10 11:59:57.322	t	{cmw977xhr000608jptto1aobr}
+cmwan1fts000808lazwo60580	calmacrem	calmacrem	ca	1	\N	2026-11-10 12:00:04.96	t	{cmw977xhr000608jptto1aobr}
+cmwb0he9x000008lbx3lujo0f	jabon	jabon	es	65	cmutnkcgo000004l3j9e55tuy	2026-11-10 18:16:24.453	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78}
+cmwb2e4o9000008jsvmbja4fu	espelma	espelma	ca	102	\N	2026-11-10 19:09:51.273	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwb9zsvr000008l5cl6c5h7w	espelma	espelma	ca	102	\N	2026-11-10 22:42:39.735	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwba0x4t000208len9sh813o	muscular	muscular	ca	3	\N	2026-11-10 22:43:31.901	t	{cmtuipd97000504ih65dt77q5,cmw977xhr000608jptto1aobr}
+cmwba0y1n000508leauu9uxpn	articular	articular	es	19	\N	2026-11-10 22:43:33.083	t	{cmtuipd97000504ih65dt77q5,cmw977xhr000608jptto1aobr}
+cmwba0z0z000908lerzegj8ut	CBD	cbd	es	1	\N	2026-11-10 22:43:34.356	t	{cmw977xhr000608jptto1aobr}
+cmwba1h1c000a08le44hul2ea	dolor	dolor	ca	3	\N	2026-11-10 22:43:57.696	t	{cmt76tzum000504jw9uxs78na,cmw977xhr000608jptto1aobr,cmveacks3000808jwogg6z0kj}
+cmwba1hbt000b08le4dqh1upp	dolor	dolor	es	3	\N	2026-11-10 22:43:58.073	t	{cmt76tzum000504jw9uxs78na,cmw977xhr000608jptto1aobr,cmveacks3000808jwogg6z0kj}
+cmwba1hlr000c08leq3pcxexk	muscular	muscular	ca	3	\N	2026-11-10 22:43:58.431	t	{cmtuipd97000504ih65dt77q5,cmw977xhr000608jptto1aobr}
+cmwba1hvo000d08let0u7iw4b	muscular	muscular	es	3	\N	2026-11-10 22:43:58.788	t	{cmtuipd97000504ih65dt77q5,cmw977xhr000608jptto1aobr}
+cmwba1i6a000e08le7s2pq7va	articular	articular	ca	19	\N	2026-11-10 22:43:59.17	t	{cmtuipd97000504ih65dt77q5,cmw977xhr000608jptto1aobr}
+cmwba1j7x000208l2we71ha93	dolor muscular	dolor muscular	es	1	\N	2026-11-10 22:44:00.525	t	{cmw977xhr000608jptto1aobr}
+cmwbaakdr000g08led1lshdt0	Cardamomo	cardamomo	es	2	\N	2026-11-10 22:51:01.935	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmsq9vcg3000504ii72boaqr9}
+cmwbac7xf000j08lex8u8nmp0	Suplemento	suplemento	es	5	\N	2026-11-10 22:52:19.107	t	{cmschno2s000504i9u18et026}
+cmwbafnzw000l08lei581dmli	Oli	oli	es	45	\N	2026-11-10 22:54:59.9	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwbw2a2n000208kzoherr93k	cafè natural	cafe natural	ca	2	cmuqnsrgt000006rqxef7l6c0	2026-11-11 09:00:26.879	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmsq9vcg3000504ii72boaqr9,cmu400wnd000804l46nzu9ujl,cmssm8wtj000504jqj714t0qy}
+cmwc6yjpj000008l80t0sxuiv	Mel	mel	ca	81	\N	2026-11-11 14:05:28.519	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet}
+cmwc6yv8j000108l8a2m9a5y5	Pa	pa	ca	34	\N	2026-11-11 14:05:43.459	t	{cmwabumzb000c08l5qg9pp7e4,cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmw2eb3h2000808l4gduephaq,cmszywj3r000504k3hsrpz7a0,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmuoevn7h000604l6tvjg76ky}
+cmwc7k2rc000108kzmzhjxbbk	Queso	queso	es	14	\N	2026-11-11 14:22:12.985	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq}
+cmwc7ks0i000408kz19xqul1b	Embutidos	embutidos	es	5	\N	2026-11-11 14:22:45.714	t	{cmw2eb3h2000808l4gduephaq,cmschno2s000504i9u18et026}
+cmwcjqi1x000007jpi9wylju8	Activitats	activitats	ca	7	\N	2026-11-11 20:03:08.133	t	{cmtuipd97000504ih65dt77q5,cmsz4btib000504jo28yu4wx0,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9}
+cmwf1k3ed000q07jt7zg7cnvc	Trufats	trufats	ca	9	cmwf1ju2p000a08kzl5beuugl	2026-11-13 13:57:34.645	t	{cmvb37nm5000606k04r27atac}
+cmwg6tvi8000607jt1ruggvg2	Manteq	manteq	es	8	cmwf1ju2p000a08kzl5beuugl	2026-11-14 09:12:55.232	t	{cmvb37nm5000606k04r27atac,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad}
+cmwgt3wcp000008kwb22vmu1l	Regals	regals	es	71	\N	2026-11-14 19:36:34.442	t	{cmu48zg1j000804latnnz8suj,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16}
+cmwgtrcjn000208kwckatfmgs	Alimentacio	alimentacio	ca	17	\N	2026-11-14 19:54:48.515	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmwj76n4c000007k13ws8vv10	agenda	agenda	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-11-16 11:46:09.42	t	{cmwi73gfs000f07gt0ofk54p6}
+cmwj7f276000307k15e16g9tn	lamina	lamina	ca	10	\N	2026-11-16 11:52:42.21	t	{cmu5df56z000504jsvxlxuzav,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4}
+cmwj7fo7y000607k10gxgioil	samarreta	samarreta	ca	3	\N	2026-11-16 11:53:10.75	t	{cmw2eb3h2000808l4gduephaq,cmtt5e5ni000504jpg4lzgr78}
+cmwj7odzi000008l6zyi9phid	llibreta	llibreta	ca	10	\N	2026-11-16 11:59:57.39	t	{cmszywj3r000504k3hsrpz7a0}
+cmwjelgkp000708le6lblbypn	agenda	agenda	ca	1	\N	2026-11-16 15:13:38.089	t	{cmwi73gfs000f07gt0ofk54p6}
+cmwjssqb6000007jmhckkkwdg	Roba esport	roba esport	ca	1	\N	2026-11-16 21:51:11.922	t	{cmw977xhr000608jptto1aobr}
+cmwjssxls000107jmi1dknki8	Roba	roba	ca	21	\N	2026-11-16 21:51:21.376	t	{cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmwjt8apq000207jmmje1jnml	espelma	espelma	ca	103	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:03:18.207	t	{cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet,cmvdeurhk000608jw49r1an3u,cmssm8wtj000504jqj714t0qy,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad}
+cmwknnclo000107jgqhxcn2tw	Cafè molí	cafe moli	ca	124	\N	2026-11-17 12:14:48.972	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwknnoww000207jg3lb7ptt2	Cafè molinet	cafe molinet	ca	41	\N	2026-11-17 12:15:04.928	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwknnqn4000307jgjg35rvtg	Cafè molinet	cafe molinet	ca	41	\N	2026-11-17 12:15:07.169	t	{cmwabumzb000c08l5qg9pp7e4}
+cmwlearfu000308l2ulsx5lts	Productos	productos	es	141	\N	2026-11-18 00:40:51.306	t	{cmszywj3r000504k3hsrpz7a0,cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve,cmschno2s000504i9u18et026,cmtt5e5ni000504jpg4lzgr78}
+cmwlepz3a000008jvkd0io3l9	Menjar	menjar	ca	4	\N	2026-11-18 00:52:41.062	t	{cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w}
+cmwmnqavl000008kzoohtvs3k	àvia	avia	ca	8	\N	2026-11-18 21:52:39.057	t	{cmvdeurhk000608jw49r1an3u,cmuoevn7h000604l6tvjg76ky,cmwabumzb000c08l5qg9pp7e4}
+cmwopkisz000008k2umveoe7l	Carn	carn	ca	24	\N	2026-11-20 08:19:40.98	t	{cmtttwq1d000504joleuz8k9q,cmvb37nm5000606k04r27atac,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy,cmtuipd97000504ih65dt77q5,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmwqgd5i9000207jq75rn943y	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 13:37:32.961	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9}
+cmwqgdnlb000407jq8a18dxjx	Cervesa artesanal	cervesa artesanal	ca	28	\N	2026-11-21 13:37:56.399	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9}
+cmwqsq7n3000108l3uvpc88b6	Regals	regals	es	482	\N	2026-11-21 19:23:37.647	t	{cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve}
+cmwqu5am6000007jtc37z56uh	Regals	regals	es	482	\N	2026-11-21 20:03:20.958	t	{cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve}
+cmwrirocw000008l0xbh0az27	ayma	ayma	ca	26	cmpu7a2oe0000l8t232dsj2jq	2026-11-22 07:32:35.984	t	{cmsiutxii000504joynhtbi7b}
+cmwrxt1hv000408jsadzz4gi2	Llenya	llenya	ca	2	\N	2026-11-22 14:33:33.907	t	{cmwqpuaym000308l6qvois9hv,cmveacks3000808jwogg6z0kj}
+cmwsuk5zi000008l9zqq52z1k	nur	nur	ca	2	cmpu7a2oe0000l8t232dsj2jq	2026-11-23 05:50:27.15	t	{cmuoevn7h000604l6tvjg76ky}
+cmwsz6wc4000008lbb9t82gv9	Mitjons	mitjons	ca	61	\N	2026-11-23 08:00:06.196	t	{cmv14u3pv000604juyxk38678}
+cmwtjhs66000107jkdsa0a6ho	Cafe	cafe	ca	1751	\N	2026-11-23 17:28:26.334	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmwtjv6wr000008jywc6408v9	Café	cafe	ca	1751	\N	2026-11-23 17:38:51.963	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmwugu33f000407l5uem8vuia	Espelmes	espelmes	ca	168	\N	2026-11-24 09:01:47.691	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmuoevn7h000604l6tvjg76ky,cmutnkcio000604l30ke9ahad}
+cmwvt1f2h000007lbongo2nsv	Cafès	cafes	ca	702	\N	2026-11-25 07:31:11.369	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u}
+cmw808x1j000208l3sj7tkvig	mel	mel	ca	80	\N	2026-11-08 15:46:30.343	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmw80klu6000108lh5jexovbm	Formatge	formatge	ca	11	\N	2026-11-08 15:55:35.694	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw80ltrx000608lh2y9ea3r9	Samarretes	samarretes	ca	2	\N	2026-11-08 15:56:32.637	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw813pur000308l3yzu1jkr4	Embotits	embotits	ca	4	\N	2026-11-08 16:10:27.363	t	{cmschno2s000504i9u18et026}
+cmw83vvmi000a08k2vjzl0u3h	Alimentacio	alimentacio	ca	11	\N	2026-11-08 17:28:20.442	t	{cmtuipd97000504ih65dt77q5}
+cmw83xrcz000c08k22vbrxove	Vi	vi	ca	22	\N	2026-11-08 17:29:48.227	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmtttwq1d000504joleuz8k9q}
+cmw83xu5v000d08k209pobiag	Espelmes	espelmes	ca	111	\N	2026-11-08 17:29:51.859	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj}
+cmw83yq9e000007jnbbhsea9s	Espelmes	espelmes	ca	111	\N	2026-11-08 17:30:33.458	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj}
+cmw83zc94000e08k25lltbh7r	Espelmes	espelmes	ca	111	\N	2026-11-08 17:31:01.96	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj}
+cmw83zv6i000107jnqimjqfcq	Espelmes	espelmes	ca	111	\N	2026-11-08 17:31:26.49	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj}
+cmw84cyvy000008ib1w6fmv9q	Roba	roba	ca	20	\N	2026-11-08 17:41:37.822	t	{cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u,cmszywj3r000504k3hsrpz7a0,cmveacks3000808jwogg6z0kj}
+cmw86y25e000807jncgvvnx7a	Llibreta	llibreta	ca	10	\N	2026-11-08 18:54:01.058	t	{cmszywj3r000504k3hsrpz7a0}
+cmw874g4s000208ibiou4cawh	Bandera	bandera	ca	1	\N	2026-11-08 18:58:59.116	t	{cmu48zg1j000804latnnz8suj}
+cmw88whjr000008kxwm80suq5	formatge	formatge	ca	11	\N	2026-11-08 19:48:46.936	t	{cmsfp9jqk000a04lam2x5k8c6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmw8arlsz000008jjh4ysdb9f	Llet	llet	ca	7	\N	2026-11-08 20:40:58.403	t	{cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmveacks3000808jwogg6z0kj,cmvb37nm5000606k04r27atac,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u}
+cmw8bciof000007l24de34ses	Cervesa	cervesa	ca	19	\N	2026-11-08 20:57:14.127	t	{cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy}
+cmw8ei2di000108i7cj3xqodh	Portes	portes	ca	119	\N	2026-11-08 22:25:31.783	t	{cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmw8esiba000008l90kdmhco2	Samarretes	samarretes	en	2	\N	2026-11-08 22:33:38.999	t	{cmtt5e5ni000504jpg4lzgr78}
+cmw8qk1qa000008l2nwsl516x	Gossos	gossos	ca	14	\N	2026-11-09 04:02:59.65	t	{cmtuipd97000504ih65dt77q5,cmtt5e5ni000504jpg4lzgr78}
+cmw8uckww000207k07r2nwxju	Cafès	cafes	ca	15	\N	2026-11-09 05:49:09.728	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmu400wnd000804l46nzu9ujl,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmsq9vcg3000504ii72boaqr9}
+cmw8ufa3f000007kxabb8hmoo	Carn	carn	ca	16	\N	2026-11-09 05:51:15.675	t	{cmtuipd97000504ih65dt77q5,cmssm8wtj000504jqj714t0qy,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmw8ufgez000107kxxaab3h07	Fruita	fruita	ca	45	\N	2026-11-09 05:51:23.867	t	{cmumzn74i000504l6rajo6gsl,cmta0ytwc000504joj757a11g,cmqmvftzu000504jxy963ldl9,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w}
+cmw8ug5ih000207kxdrlhoihc	Regals de nadal	regals de nadal	ca	1	\N	2026-11-09 05:51:56.393	t	{cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
+cmw8ug68z000307kxfz9fn886	Regals de nadal	regals de nadal	ca	1	\N	2026-11-09 05:51:57.347	t	{cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
+cmw8vrfnc000007jtu80qncip	Carn	carn	es	16	\N	2026-11-09 06:28:42.36	t	{cmtttwq1d000504joleuz8k9q,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmtuipd97000504ih65dt77q5,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmw8vrh4n000107jt4ud4oy31	menjar	menjar	ca	4	\N	2026-11-09 06:28:44.279	t	{cmschno2s000504i9u18et026,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w}
+cmw8vrh7d000207jtap8k0jq2	Carn	carn	es	16	\N	2026-11-09 06:28:44.377	t	{cmtttwq1d000504joleuz8k9q,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmtuipd97000504ih65dt77q5,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmw8vs6uu000307jtidr8ktse	Carn	carn	es	16	\N	2026-11-09 06:29:17.622	t	{cmtttwq1d000504joleuz8k9q,cmvb37nm5000606k04r27atac,cmssm8wtj000504jqj714t0qy,cmtuipd97000504ih65dt77q5,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmw930ijb000008l82xk1qe1l	espelmes	espelmes	es	111	\N	2026-11-09 09:51:43.319	t	{cmufpbpez000504jvim1xuoet,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw931dmo000108l8eqoj8m9v	espelmes	espelmes	es	1	\N	2026-11-09 09:52:23.616	t	{cmufpbpez000504jvim1xuoet,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmw9cfsrb000808jkdfu3jns6	Fruites	fruites	ca	58	\N	2026-11-09 14:15:32.951	t	{cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmqmvftzu000504jxy963ldl9,cmtmtvvcf000504l2a133x04p,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad,cmveacks3000808jwogg6z0kj}
+cmw9l6vd8000008jvy6dmnebu	Sabó	sabo	es	62	\N	2026-11-09 18:20:32.972	t	{cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmwaeir4w000208jmufyg2s08	espelma	espelma	ca	102	\N	2026-11-10 08:01:36.224	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwb0i0u5000008jqp08noxbl	jabon	jabon	es	65	cmutnkcgo000004l3j9e55tuy	2026-11-10 18:16:53.693	t	{cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78}
+cmwba0xfx000308le08r3wzkq	muscular	muscular	es	3	\N	2026-11-10 22:43:32.301	t	{cmtuipd97000504ih65dt77q5,cmw977xhr000608jptto1aobr}
+cmwba0xqy000408lehn4w344w	articular	articular	ca	19	\N	2026-11-10 22:43:32.698	t	{cmtuipd97000504ih65dt77q5,cmw977xhr000608jptto1aobr}
+cmwba1iht000f08le557cp1tz	articular	articular	es	19	\N	2026-11-10 22:43:59.585	t	{cmtuipd97000504ih65dt77q5,cmw977xhr000608jptto1aobr}
+cmwbaazz1000h08leauj6he3t	Vitaminas	vitaminas	es	4	\N	2026-11-10 22:51:22.141	t	{cmtuipd97000504ih65dt77q5,cmutnkcio000604l30ke9ahad,cmu74eks0000504jzncojsx3w}
+cmwbags0k000208l5zhtr70gr	Oli	oli	es	45	\N	2026-11-10 22:55:51.764	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmurd9yox000605p5oxvp9x16,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad}
+cmwc7k4az000308kz99jdpapd	Queso	queso	es	14	\N	2026-11-11 14:22:14.987	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq}
+cmwe3v98v000008laitszmjz8	espelma	espelma	ca	102	\N	2026-11-12 22:14:28.495	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad}
+cmwf4huq6000007jyzbbfd9g8	Trufats	trufats	ca	9	cmwf1ju2p000a08kzl5beuugl	2026-11-13 15:19:48.942	t	{cmvb37nm5000606k04r27atac}
+cmwg6tw7b000707jtr5ta15b6	Preparat	preparat	es	10	cmwf1ju2p000a08kzl5beuugl	2026-11-14 09:12:56.135	t	{cmvb37nm5000606k04r27atac,cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmu74eks0000504jzncojsx3w}
+cmwgt5pn5000008jmscd4fdkt	Regals	regals	es	71	\N	2026-11-14 19:37:59.057	t	{cmu48zg1j000804latnnz8suj,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16}
+cmwgt72ly000108kw1jibj4se	Abrig	abrig	ca	3	\N	2026-11-14 19:39:02.518	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmwi4ekq1000008jp8nf5qq46	Espelmes	espelmes	ca	112	\N	2026-11-15 17:40:34.537	t	{cmuoevn7h000604l6tvjg76ky,cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmufpbpez000504jvim1xuoet}
+cmwj7f1d6000107k1dis6zeyl	agenda	agenda	ca	1	\N	2026-11-16 11:52:41.13	t	{cmwi73gfs000f07gt0ofk54p6}
+cmwj7fosc000807k1a6xxf5z3	regal	regal	ca	72	\N	2026-11-16 11:53:11.484	t	{cmvdeurhk000608jw49r1an3u,cmu48zg1j000804latnnz8suj,cmvf45woi000608i3j2edq9ve,cmtt5e5ni000504jpg4lzgr78,cmurd9yox000605p5oxvp9x16}
+cmwjhoj9o000008ldawfm00u5	Agenda	agenda	ca	1	\N	2026-11-16 16:40:00.396	t	{cmwi73gfs000f07gt0ofk54p6}
+cmwjt88d9000108l468um2qrf	espelma	espelma	ca	103	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:03:15.166	t	{cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet,cmvdeurhk000608jw49r1an3u,cmssm8wtj000504jqj714t0qy,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad}
+cmwjt8j7w000307jmamsjnf65	espelma	espelma	ca	103	cmwjt7t1f000008l39v43tsrn	2026-11-16 22:03:29.228	t	{cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet,cmvdeurhk000608jw49r1an3u,cmssm8wtj000504jqj714t0qy,cmumzn74i000504l6rajo6gsl,cmutnkcio000604l30ke9ahad}
+cmx6dpg8x000307jwusovinyp	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:07:26.721	t	{cmx33aqbf000408lbw4oufmim}
+cmx6dpguz000407jwrlqu3qwk	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:07:27.515	t	{cmx33aqbf000408lbw4oufmim}
+cmx6dq84w000507jwk24dgdku	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:08:02.864	t	{cmx33aqbf000408lbw4oufmim}
+cmx6dqg0c000607jwsmrq8qj8	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:08:13.068	t	{cmx33aqbf000408lbw4oufmim}
+cmxkt5byz000a08iaokod43j5	Vi	vi	ca	44	\N	2026-12-12 19:28:28.379	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4}
+cmxm5qxfm000007l9xg4mxpfc	Vi	vi	ca	44	\N	2026-12-13 18:08:57.538	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmwabumzb000c08l5qg9pp7e4}
+cmxm5rl7x000107l9l9ft1t8k	Tomàquet	tomaquet	ca	7	\N	2026-12-13 18:09:28.365	t	{cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6}
+cmxnezjgj000008l60f6w4tce	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:15:22.051	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxnq6c3h000107js1fms2ujt	casa magi	casa magi	ca	153	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 20:28:34.877	t	{cmxni3f7g000408l20lhy71dn}
+cmxnq7ljk000207js91fv5ud6	magi	magi	ca	173	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 20:29:33.776	t	{cmxni3f7g000408l20lhy71dn}
+cmxol1x4u000007jh1rc0ryba	setas	setas	es	2	\N	2026-12-15 10:52:56.958	t	{cmx1wbo25000308jn6keh9xza,cmveacks3000808jwogg6z0kj}
+cmxqii41f000008lcs624mzn0	Mel	mel	ca	83	\N	2026-12-16 19:17:05.907	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxqotvm0000008lbxpuflrfp	Grapes	grapes	ca	18	\N	2026-12-16 22:14:12.552	t	{cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9,cmww3xj6w000308jvj7qi0vdl,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmsfp9jqk000a04lam2x5k8c6,cmx1wbo25000308jn6keh9xza,cmtmtvvcf000504l2a133x04p,cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmsq9vcg3000504ii72boaqr9}
+cmxrgexxa000008l2jzntr2qo	Joies	joies	ca	81	\N	2026-12-17 11:06:24.958	t	{cmx33aqbf000408lbw4oufmim,cmwyu0vpk000707jnh7b6l3i2,cmu17ltw7000504l191l8596j}
+cmxwito4w000008jndvm4qbcr	espelma aromàtica de nadal conte	espelma aromatica de nadal conte	ca	2	\N	2026-12-21 00:12:42.224	t	{cmvdeurhk000608jw49r1an3u}
+cmxs43ir1000007idgnjksxz5	Sabons	sabons	ca	81	\N	2026-12-17 22:09:22.862	t	{cmutnkcio000604l30ke9ahad,cmxkghiaa000707jsuzhyc54k,cmssm8wtj000504jqj714t0qy,cmx3hu0pk000507l8uur87y3v,cmsq2qfh9000504jor63lbyxz,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmxud4z2w000108jpk8nl1p9b	grupo ascaso arc	grupo ascaso arc	es	6	\N	2026-12-19 11:57:59.576	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuddcl9000208jpqbawto0s	ascaso arc	ascaso arc	es	27	\N	2026-12-19 12:04:30.333	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxudedub000007lb1bqu9q0m	ascaso arc	ascaso arc	es	27	\N	2026-12-19 12:05:18.611	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuku6fa000008jwlvhkh9pg	santa	santa	ca	27	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:33:32.806	t	{cmx4wq6r2000308list5rabx5,cmwyqhrwi000307jpxky3q1ug,cmx3hu0pk000507l8uur87y3v,cmw2eb3h2000808l4gduephaq,cmx1r9g6n000408jm229l1ost}
+cmxullw2s000408kxdy11fn7p	tierra y tinta	tierra y tinta	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:55:05.764	t	{cmu48zg1j000804latnnz8suj}
+cmxulnorz000108jt4nadf3gr	bossa tote	bossa tote	ca	77	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:56:29.615	t	{cmx1wbo25000308jn6keh9xza,cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6}
+cmxultoqi000508jt1ga603sb	Xampú vibracional verd	xampu vibracional verd	ca	1	\N	2026-12-19 16:01:09.499	t	{cmt76tzum000504jw9uxs78na}
+cmxulu90l000g08kxmk3cw9qv	Bossa tote negra de cotó, disseny Esencia amb dona, llop, flors i lluna	bossa tote negra de coto, disseny esencia amb dona, llop, flors i lluna	ca	1	\N	2026-12-19 16:01:35.781	t	{cmu48zg1j000804latnnz8suj}
+cmxulupqf000608lajlh06m81	Sabó sòlid de calèndula	sabo solid de calendula	ca	2	\N	2026-12-19 16:01:57.447	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v}
+cmxuluw8v000808jtk4o4173d	Gel de bany vibracional violeta	gel de bany vibracional violeta	ca	1	\N	2026-12-19 16:02:05.887	t	{cmt76tzum000504jw9uxs78na}
+cmxulv0dk000108jnakz2h155	Espelma aromàtica de Nadal Conte de Nadal	espelma aromatica de nadal conte de nadal	ca	2	\N	2026-12-19 16:02:11.24	t	{cmvdeurhk000608jw49r1an3u}
+cmxulvc8c000h08kxvc4j0a30	Cafè Brasil Catuai - Dolç i xocolatat	cafe brasil catuai - dolc i xocolatat	ca	1	\N	2026-12-19 16:02:26.604	t	{cmta0ytwc000504joj757a11g}
+cmxulve8x000i08kxipz3b9ca	Llimoncello artesanal de Tossa de Mar 70 cl, El Llimonet de Can Planet	llimoncello artesanal de tossa de mar 70 cl, el llimonet de can planet	ca	1	\N	2026-12-19 16:02:29.217	t	{cmwql4hkn000308l8lcd344lz}
+cmxut25fj000308l6zrl7b9ms	Gel de bany	gel de bany	es	16	\N	2026-12-19 19:23:41.695	t	{cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmt76tzum000504jw9uxs78na}
+cmxut2c8d000408l6vqr5cs1o	Gel de bany vibracional	gel de bany vibracional	es	11	\N	2026-12-19 19:23:50.509	t	{cmt76tzum000504jw9uxs78na}
+cmxut399s000508l6vyyuau1e	Xampu vibracional	xampu vibracional	es	4	\N	2026-12-19 19:24:33.328	t	{cmt76tzum000504jw9uxs78na}
+cmxut3osx000608l64syt8mtp	Espelma aromatica nadal	espelma aromatica nadal	es	14	\N	2026-12-19 19:24:53.457	t	{cmvdeurhk000608jw49r1an3u,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
+cmxut5kcg000808l6e3a2qag4	Esprai textil	esprai textil	es	8	\N	2026-12-19 19:26:20.992	t	{cmveacks3000808jwogg6z0kj}
+cmxut5ptd000908l69z3z2ruo	Esprai textil koha	esprai textil koha	es	1	\N	2026-12-19 19:26:28.081	t	{cmveacks3000808jwogg6z0kj}
+cmxv1hh91000007lc553y68ul	Suport per al mòbil	suport per al mobil	ca	1	\N	2026-12-19 23:19:33.781	t	{cmu48zg1j000804latnnz8suj}
+cmxvlfhec000k08jnfpqrkc34	Espelma el jardinet	espelma el jardinet	ca	4	\N	2026-12-20 08:37:52.98	t	{cmvdeurhk000608jw49r1an3u}
+cmxvlhb93000o08jnr445g3t5	Cafe Brasil	cafe brasil	ca	3	\N	2026-12-20 08:39:18.327	t	{cmta0ytwc000504joj757a11g,cmu400wnd000804l46nzu9ujl,cmwabumzb000c08l5qg9pp7e4}
+cmxvljptt000w08jn6lwndogn	Bossa tote	bossa tote	ca	77	\N	2026-12-20 08:41:10.529	t	{cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6}
+cmxvqeise000508l2xs9x411z	HiBREW H10 Plus	hibrew h10 plus	en	2	\N	2026-12-20 10:57:06.206	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxvrj05t000108jqvphv3dcg	catuai	catuai	ca	1	\N	2026-12-20 11:28:34.961	t	{cmta0ytwc000504joj757a11g}
+cmxvrj0mz000208jqsj3jucry	sabó sòlid	sabo solid	ca	16	\N	2026-12-20 11:28:35.58	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmxvrj11n000408jqyopil7rv	agenda	agenda	ca	2	\N	2026-12-20 11:28:36.107	t	{cmwi73gfs000f07gt0ofk54p6,cmx1wbo25000308jn6keh9xza}
+cmxvrj7uo000508jq9h7hfudx	sabó sòlid romaní	sabo solid romani	ca	2	\N	2026-12-20 11:28:44.928	t	{cmutnkcio000604l30ke9ahad}
+cmxvrli7p000c08jqnrnm4e0w	suport per al mòbil personalitzable	suport per al mobil personalitzable	ca	1	\N	2026-12-20 11:30:31.669	t	{cmu48zg1j000804latnnz8suj}
+cmxvrlldc000d08jqqjxfdiqt	bossa tote negra de cotó	bossa tote negra de coto	ca	6	\N	2026-12-20 11:30:35.76	t	{cmu48zg1j000804latnnz8suj}
+cmxvrspcg000f08jqp4v37bmw	Suport mobil personalitzat	suport mobil personalitzat	es	1	\N	2026-12-20 11:36:07.504	t	{cmu48zg1j000804latnnz8suj}
+cmxw6wd4r000108lb51h738qb	Sabons	sabons	ca	81	\N	2026-12-20 18:38:52.539	t	{cmxkghiaa000707jsuzhyc54k,cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78,cmvdeurhk000608jw49r1an3u}
+cmxw70dkf000308jp4m4e8ds7	Espelmes	espelmes	ca	193	\N	2026-12-20 18:41:59.727	t	{cmu48zg1j000804latnnz8suj,cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve}
+cmxw71vpb000308lbwon0gncn	Espelmes	espelmes	ca	193	\N	2026-12-20 18:43:09.887	t	{cmu48zg1j000804latnnz8suj,cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve}
+cmxw74sjl000608jpuppvhaqz	Limoncello	limoncello	ca	1	\N	2026-12-20 18:45:25.761	t	{cmwql4hkn000308l8lcd344lz}
+cmxwf7ook000007l8cnkwwi1w	Camiseta	camiseta	ca	78	\N	2026-12-20 22:31:37.652	t	{cmx4wq6r2000308list5rabx5,cmu48zg1j000804latnnz8suj}
+cmxwis9hk000208jtsg28w7df	vibracional	vibracional	ca	27	\N	2026-12-21 00:11:36.584	t	{cmt76tzum000504jw9uxs78na}
+cmxwiw0lx000008joczj70gw4	wax	wax	ca	155	\N	2026-12-21 00:14:31.701	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmx1r9g6n000408jm229l1ost}
+cmxwixs34000108jntrn1iy5j	koharu	koharu	ca	1	\N	2026-12-21 00:15:53.968	t	{cmveacks3000808jwogg6z0kj}
+cmx6dqikz000707jwjdsbfzp4	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:08:16.403	t	{cmx33aqbf000408lbw4oufmim}
+cmx6euscm000807jwcwuzvef9	Lilith joies	lilith joies	ca	17	\N	2026-12-02 17:39:35.302	t	{cmx33aqbf000408lbw4oufmim}
+cmx6fvqnm000008lbva7p7erl	Vi	vi	ca	44	\N	2026-12-02 18:08:19.378	t	{cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmwabumzb000c08l5qg9pp7e4}
+cmx6gem81000108lbsq5fl2j5	Vi	vi	ca	44	\N	2026-12-02 18:23:00.097	t	{cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmwabumzb000c08l5qg9pp7e4}
+cmx6gg3s4000208lb4dwgsad0	Vi	vi	ca	44	\N	2026-12-02 18:24:09.508	t	{cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmsfp9jqk000a04lam2x5k8c6,cmwabumzb000c08l5qg9pp7e4}
+cmx6jbn4b000007lacjswue3u	Pagesia	pagesia	ca	3	\N	2026-12-02 19:44:40.139	t	{cmsfp9jqk000a04lam2x5k8c6}
+cmx6jgatg000008l6opcka104	ferro	ferro	ca	16	\N	2026-12-02 19:48:17.476	t	{cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmx6mrywf000007l8l93c40c8	Lots	lots	ca	53	\N	2026-12-02 21:21:20.751	t	{cmsfp9jqk000a04lam2x5k8c6,cmvf45woi000608i3j2edq9ve,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u}
+cmx6rdlz8000008jvnblfyi4r	Sign	sign	en	43	\N	2026-12-02 23:30:08.9	t	{cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmurd9yox000605p5oxvp9x16,cmwabumzb000c08l5qg9pp7e4,cmww3xj6w000308jvj7qi0vdl,cmx4wq6r2000308list5rabx5,cmszywj3r000504k3hsrpz7a0,cmu74eks0000504jzncojsx3w}
+cmx6tv4dn000008l50l341w50	Tortuga	tortuga	es	4	\N	2026-12-03 00:39:45.131	t	{cmtt5e5ni000504jpg4lzgr78,cmsq9vcg3000504ii72boaqr9}
+cmx7lw4rl000008jmyj3ofnec	xumetera	xumetera	ca	16	\N	2026-12-03 13:44:21.537	t	{cmtt5e5ni000504jpg4lzgr78}
+cmx7ran7a000007jn4lkfhajy	mel la caseta	mel la caseta	ca	32	cmpu7a2oe0000l8t232dsj2jq	2026-12-03 16:15:36.694	t	{cmvf45woi000608i3j2edq9ve}
+cmx7tx78x000008jrr29p4c69	Ulleres	ulleres	ca	12	\N	2026-12-03 17:29:08.337	t	{cmtt5e5ni000504jpg4lzgr78,cmx1wbo25000308jn6keh9xza,cmx561mjx000307jyu2ebehh6,cmu74eks0000504jzncojsx3w}
+cmx7w5n54000008lbngx2sb0w	Power Espresso 20 Tradizionale Grind	power espresso 20 tradizionale grind	en	4	\N	2026-12-03 18:31:41.416	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx7w7jq7000108kzkek7j9ii	Power Espresso 20 Tradizionale	power espresso 20 tradizionale	en	22	\N	2026-12-03 18:33:10.303	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx7xusmk000007l3forsgu4f	Portafilter	portafilter	en	439	\N	2026-12-03 19:19:14.54	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx7xv736000107l3j8a2livn	Portafilter 51 mm	portafilter 51 mm	en	19	\N	2026-12-03 19:19:33.282	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx82wg69000007ktt350eoa3	Cosmètics	cosmetics	ca	53	\N	2026-12-03 21:40:29.793	t	{cmutnkcio000604l30ke9ahad,cmurd9yox000605p5oxvp9x16,cmtt5e5ni000504jpg4lzgr78,cmx3hu0pk000507l8uur87y3v,cmveacks3000808jwogg6z0kj}
+cmx85626l000008jwd7b0gzdn	velas	velas	es	185	\N	2026-12-03 22:43:57.453	t	{cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmufpbpez000504jvim1xuoet}
+cmx85dkom000008jwp0g4t45i	velas	velas	es	185	\N	2026-12-03 22:49:48.022	t	{cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmufpbpez000504jvim1xuoet}
+cmx85enn3000108jwt4nnba88	velas	velas	es	185	\N	2026-12-03 22:50:38.511	t	{cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmufpbpez000504jvim1xuoet}
+cmx85f50m000108jwqdybr9wn	velas	velas	es	185	\N	2026-12-03 22:51:01.03	t	{cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmufpbpez000504jvim1xuoet}
+cmx8lwc2q000307iapqvzpuay	Colonia	colonia	ca	3	\N	2026-12-04 06:32:17.186	t	{cmx561mjx000307jyu2ebehh6}
+cmx8lwknr000407ia6zcjs9g3	Perfum	perfum	ca	160	\N	2026-12-04 06:32:28.311	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmx3hu0pk000507l8uur87y3v,cmumzn74i000504l6rajo6gsl}
+cmx8lx0c0000308l99yo8vu09	Perfum	perfum	ca	160	\N	2026-12-04 06:32:48.624	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmx3hu0pk000507l8uur87y3v,cmumzn74i000504l6rajo6gsl}
+cmx8lxhvh000507iadwuwvfwr	Perfum	perfum	ca	160	\N	2026-12-04 06:33:11.357	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmx3hu0pk000507l8uur87y3v,cmumzn74i000504l6rajo6gsl}
+cmx8sjrxu000108l8y60lhfkr	Nadal	nadal	ca	43	\N	2026-12-04 09:38:28.53	t	{cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmvf45woi000608i3j2edq9ve,cmx1wbo25000308jn6keh9xza,cmx30zmfq000307kz2rtzvk7d}
+cmx8sk78t000208l8ifneegh6	Nadal	nadal	ca	43	\N	2026-12-04 09:38:48.365	t	{cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmvf45woi000608i3j2edq9ve,cmx1wbo25000308jn6keh9xza,cmx30zmfq000307kz2rtzvk7d}
+cmx8xiyna000108jsh4fz4ji9	Alimentació	alimentacio	ca	23	\N	2026-12-04 11:57:48.646	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmx8xjue1000208jscqu3n8hn	Menjar	menjar	ca	20	\N	2026-12-04 11:58:29.785	t	{cmx561mjx000307jyu2ebehh6,cmschno2s000504i9u18et026,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w}
+cmx8xkace000108l5t8u6i0if	Embotit	embotit	ca	5	\N	2026-12-04 11:58:50.462	t	{cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmx8xknws000208l5hohp25g2	Alimentació	alimentacio	ca	23	\N	2026-12-04 11:59:08.044	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmx8yl7c5000308l5p8mws7zu	Cecotec Cafelizzia	cecotec cafelizzia	en	33	\N	2026-12-04 12:27:32.837	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx8yn5bs000408l5ddw1du9u	Cecotec Cafelizzia	cecotec cafelizzia	en	33	\N	2026-12-04 12:29:03.544	t	{cmwabumzb000c08l5qg9pp7e4}
+cmx94cz8u000008l0pkl4ikel	Trufats	trufats	ca	9	\N	2026-12-04 15:09:06.798	t	{cmvb37nm5000606k04r27atac}
+cmx94edjz000108l0a7a7jd8u	turro	turro	ca	2	\N	2026-12-04 15:10:11.999	t	{cmx4wq6r2000308list5rabx5}
+cmx9evu4d000008l85jezon4k	Pell	pell	ca	97	\N	2026-12-04 20:03:42.781	t	{cmx2a88z7000508l84oosijfx,cmx561mjx000307jyu2ebehh6,cmx4wq6r2000308list5rabx5,cmwql4hkn000308l8lcd344lz,cmurd9yox000605p5oxvp9x16,cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmtuipd97000504ih65dt77q5,cmu48zg1j000804latnnz8suj,cmutnkcio000604l30ke9ahad}
+cmx9fj1ul000007liw66ibi52	Limoncelo	limoncelo	ca	1	\N	2026-12-04 20:21:45.885	t	{cmwql4hkn000308l8lcd344lz}
+cmx9fjeak000107liju1pxkjo	Oli	oli	ca	80	\N	2026-12-04 20:22:02.012	t	{cmx2a88z7000508l84oosijfx,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug,cmurd9yox000605p5oxvp9x16}
+cmx9fkffz000008jtwtpz3uo7	Oli	oli	ca	80	\N	2026-12-04 20:22:50.159	t	{cmx2a88z7000508l84oosijfx,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug,cmurd9yox000605p5oxvp9x16}
+cmx9fkvz6000108jtry96hs5z	Oli	oli	ca	80	\N	2026-12-04 20:23:11.586	t	{cmx2a88z7000508l84oosijfx,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug,cmurd9yox000605p5oxvp9x16}
+cmx9fli7t000208jtjgnm3oxl	Oli	oli	ca	80	\N	2026-12-04 20:23:40.409	t	{cmx2a88z7000508l84oosijfx,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug,cmurd9yox000605p5oxvp9x16}
+cmxa1nqzm000007l8uqhnd1mv	Portafiltro cafetera thera compact	portafiltro cafetera thera compact	es	2	\N	2026-12-05 06:41:16.642	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxal4yqy000308l9dekh11nx	mel	mel	ca	80	\N	2026-12-05 15:46:32.554	t	{cmssm8wtj000504jqj714t0qy,cmufpbpez000504jvim1xuoet,cmvf45woi000608i3j2edq9ve}
+cmxaszt5a000008jy0jgen77b	sabates	sabates	ca	8	\N	2026-12-05 19:26:28.942	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmx4wq6r2000308list5rabx5,cmveacks3000808jwogg6z0kj}
+cmxaszyd1000108jyo1v8dl22	sabates	sabates	ca	8	\N	2026-12-05 19:26:35.701	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmx4wq6r2000308list5rabx5,cmveacks3000808jwogg6z0kj}
+cmxat044f000208jy66g3zamp	sabates	sabates	ca	8	\N	2026-12-05 19:26:43.167	t	{cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmx4wq6r2000308list5rabx5,cmveacks3000808jwogg6z0kj}
+cmxaxtn4b000008l43glpn3tv	Taronja	taronja	en	42	\N	2026-12-05 21:41:39.275	t	{cmvdeurhk000608jw49r1an3u,cmt76tzum000504jw9uxs78na,cmumzn74i000504l6rajo6gsl,cmx561mjx000307jyu2ebehh6,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmx1r9g6n000408jm229l1ost,cmutnkcio000604l30ke9ahad,cmta0ytwc000504joj757a11g,cmtt5e5ni000504jpg4lzgr78,cmsq2qfh9000504jor63lbyxz}
+cmxaxu3on000108l4v1zhja6e	Taronja	taronja	en	42	\N	2026-12-05 21:42:00.743	t	{cmvdeurhk000608jw49r1an3u,cmt76tzum000504jw9uxs78na,cmumzn74i000504l6rajo6gsl,cmx561mjx000307jyu2ebehh6,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmx1r9g6n000408jm229l1ost,cmutnkcio000604l30ke9ahad,cmta0ytwc000504joj757a11g,cmtt5e5ni000504jpg4lzgr78,cmsq2qfh9000504jor63lbyxz}
+cmxayl0am000008lcz9f12vkv	Acre	acre	ca	49	\N	2026-12-05 22:02:56.062	t	{cmszywj3r000504k3hsrpz7a0}
+cmxayljnl000008jpd0ews8uv	Acre moneder	acre moneder	ca	38	\N	2026-12-05 22:03:21.153	t	{cmszywj3r000504k3hsrpz7a0}
+cmxaym2xt000108lc4ym0uxwd	Acre moneder	acre moneder	ca	38	\N	2026-12-05 22:03:46.145	t	{cmszywj3r000504k3hsrpz7a0}
+cmxayxtsz000108jplmm8yzwy	Torrons	torrons	ca	2	\N	2026-12-05 22:12:54.179	t	{cmx4wq6r2000308list5rabx5}
+cmxaz72oo000008le77arf1ld	Nadal	nadal	ca	43	\N	2026-12-05 22:20:05.592	t	{cmx1r9g6n000408jm229l1ost,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmx30zmfq000307kz2rtzvk7d,cmx1wbo25000308jn6keh9xza}
+cmxaz7nbl000008l3n7qnpjd0	Nadal	nadal	ca	43	\N	2026-12-05 22:20:32.337	t	{cmx1r9g6n000408jm229l1ost,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmx30zmfq000307kz2rtzvk7d,cmx1wbo25000308jn6keh9xza}
+cmxb0hiu7000208lc3fqjad3z	Licor	licor	ca	4	\N	2026-12-05 22:56:12.703	t	{cmwabumzb000c08l5qg9pp7e4,cmwql4hkn000308l8lcd344lz,cmqmvftzu000504jxy963ldl9,cmu400wnd000804l46nzu9ujl}
+cmxbf5y5i000008l6kf44js10	Neceser	neceser	ca	30	\N	2026-12-06 05:47:06.919	t	{cmx3hu0pk000507l8uur87y3v,cmx1wbo25000308jn6keh9xza,cmx561mjx000307jyu2ebehh6,cmtt5e5ni000504jpg4lzgr78}
+cmxbfy5xz000008lb5o2y76ou	Neceser	neceser	ca	30	\N	2026-12-06 06:09:03.383	t	{cmx3hu0pk000507l8uur87y3v,cmx1wbo25000308jn6keh9xza,cmx561mjx000307jyu2ebehh6,cmtt5e5ni000504jpg4lzgr78}
+cmxbo9sdr000808l5fmawfk83	fruita	fruita	ca	24	\N	2026-12-06 10:02:02.607	t	{cmwabumzb000c08l5qg9pp7e4,cmx561mjx000307jyu2ebehh6,cmqmvftzu000504jxy963ldl9,cmta0ytwc000504joj757a11g,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmw2eb3h2000808l4gduephaq,cmx3hu0pk000507l8uur87y3v,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl}
+cmxbps7vo000008l6g5es5vyn	Vilot	vilot	ca	22	\N	2026-12-06 10:44:22.116	t	{cmqmvftzu000504jxy963ldl9}
+cmxbramei000508jr0mvy55v4	Alimentació	alimentacio	ca	23	\N	2026-12-06 11:26:40.362	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmxbs33u5000007l2mz2zo2uj	Chaqueta pell	chaqueta pell	ca	1	\N	2026-12-06 11:48:49.326	t	{cmveacks3000808jwogg6z0kj}
+cmxbs340d000107l2wqoelph6	Chaqueta pell	chaqueta pell	ca	1	\N	2026-12-06 11:48:49.549	t	{cmveacks3000808jwogg6z0kj}
+cmxbttmsf000007js4mjiyqxq	turró	turro	es	2	\N	2026-12-06 12:37:26.559	t	{cmx4wq6r2000308list5rabx5}
+cmxbtts2d000107jssynl5qyi	turrón	turron	es	2	\N	2026-12-06 12:37:33.397	t	{cmx4wq6r2000308list5rabx5}
+cmxbttxm5000207jsbq1q9iws	turrón	turron	es	2	\N	2026-12-06 12:37:40.589	t	{cmx4wq6r2000308list5rabx5}
+cmxbue764000007lbkcueu9go	mitjons	mitjons	ca	61	\N	2026-12-06 12:53:26.092	t	{cmv14u3pv000604juyxk38678}
+cmxc019fg000008l6au8jearw	Llenya	llenya	ca	3	\N	2026-12-06 15:31:20.188	t	{cmwqpuaym000308l6qvois9hv,cmveacks3000808jwogg6z0kj}
+cmxc3d9tc000007l0w9f1fbvs	Mandarines	mandarines	ca	8	\N	2026-12-06 17:04:39.409	t	{cmx3hu0pk000507l8uur87y3v,cmveacks3000808jwogg6z0kj,cmx1r9g6n000408jm229l1ost,cmsq9vcg3000504ii72boaqr9}
+cmxc7q6pl000008l8otk4ycub	Cm6851	cm6851	ca	1	\N	2026-12-06 19:06:40.377	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxcba253000608i5c2nzm9m0	ÀCre	acre	ca	49	\N	2026-12-06 20:46:06.423	t	{cmszywj3r000504k3hsrpz7a0}
+cmxcbatwt000607kzm0yuvv53	ÀCre	acre	ca	49	\N	2026-12-06 20:46:42.413	t	{cmszywj3r000504k3hsrpz7a0}
+cmxcbbvwb000707kzyl6uabxx	ÀCre	acre	ca	49	\N	2026-12-06 20:47:31.643	t	{cmszywj3r000504k3hsrpz7a0}
+cmxccrwoz000d08i564pstn31	alas de mariposa	alas de mariposa	ca	291	\N	2026-12-06 21:27:58.787	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxcgiidp000008jq1lf8goui	Jerseis	jerseis	ca	4	\N	2026-12-06 23:12:38.797	t	{cmx4wq6r2000308list5rabx5}
+cmxczli9t000008l21qw1d6ia	torrons	torrons	ca	2	\N	2026-12-07 08:06:51.329	t	{cmx4wq6r2000308list5rabx5}
+cmxczlnrz000108l231d5mclx	torrons	torrons	ca	2	\N	2026-12-07 08:06:58.463	t	{cmx4wq6r2000308list5rabx5}
+cmxczlo7k000208l25zugka7q	torrons	torrons	ca	2	\N	2026-12-07 08:06:59.024	t	{cmx4wq6r2000308list5rabx5}
+cmxczps6d000008jk2d1x6rjd	formatge	formatge	ca	14	\N	2026-12-07 08:10:10.789	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmxczpsm7000108jkl0hji0tx	torro	torro	ca	2	\N	2026-12-07 08:10:11.359	t	{cmx4wq6r2000308list5rabx5}
+cmxczpt0j000208jk8kiboqqc	ceramica	ceramica	ca	7	\N	2026-12-07 08:10:11.875	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4}
+cmxczptfj000308jk3iyhkzfj	torro	torro	ca	2	\N	2026-12-07 08:10:12.415	t	{cmx4wq6r2000308list5rabx5}
+cmxd002rj000408jkkusqm91v	torrons	torrons	ca	2	\N	2026-12-07 08:18:11.071	t	{cmx4wq6r2000308list5rabx5}
+cmxd003g9000508jk7lbr43h5	torro	torro	ca	2	\N	2026-12-07 08:18:11.961	t	{cmx4wq6r2000308list5rabx5}
+cmxd0049z000608jk5fu6xfbm	embotit	embotit	ca	5	\N	2026-12-07 08:18:13.031	t	{cmw2eb3h2000808l4gduephaq,cmschno2s000504i9u18et026}
+cmxd006ps000908jk8n8ttepi	formatge	formatge	ca	14	\N	2026-12-07 08:18:16.192	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmxd007iw000a08jk04flyq7y	vi	vi	ca	44	\N	2026-12-07 08:18:17.24	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmwabumzb000c08l5qg9pp7e4}
+cmxd008bs000b08jkiz7acdke	cava	cava	ca	7	\N	2026-12-07 08:18:18.28	t	{cmtt5e5ni000504jpg4lzgr78,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q,cmurd9yox000605p5oxvp9x16,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj}
+cmxd0095i000c08jk8c33p5td	espelma	espelma	ca	178	\N	2026-12-07 08:18:19.35	t	{cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmxd009zd000d08jkd417k17f	espelmes	espelmes	ca	185	\N	2026-12-07 08:18:20.425	t	{cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy}
+cmxd00ass000e08jk5v2bkda5	sabo	sabo	ca	157	\N	2026-12-07 08:18:21.484	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78}
+cmxd00blx000f08jkav6l3nmn	cosmetica	cosmetica	ca	47	\N	2026-12-07 08:18:22.533	t	{cmx3hu0pk000507l8uur87y3v,cmutnkcio000604l30ke9ahad,cmx2a88z7000508l84oosijfx}
+cmxd00cd1000g08jkzllhr44p	joia	joia	ca	29	\N	2026-12-07 08:18:23.509	t	{cmwyu0vpk000707jnh7b6l3i2,cmx33aqbf000408lbw4oufmim,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmu17ltw7000504l191l8596j}
+cmxd00d6h000h08jk2bmeggdy	arracades	arracades	ca	25	\N	2026-12-07 08:18:24.569	t	{cmx33aqbf000408lbw4oufmim,cmwyu0vpk000707jnh7b6l3i2,cmu17ltw7000504l191l8596j,cmtt5e5ni000504jpg4lzgr78}
+cmxd00dxl000i08jkm0rj2otz	ceramica	ceramica	ca	7	\N	2026-12-07 08:18:25.545	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4}
+cmxd00erj000j08jknoyoihpz	mel	mel	ca	80	\N	2026-12-07 08:18:26.623	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxd00fnh000k08jkdwie1qx3	oli	oli	ca	80	\N	2026-12-07 08:18:27.773	t	{cmx2a88z7000508l84oosijfx,cmtmtvvcf000504l2a133x04p,cmwyqhrwi000307jpxky3q1ug,cmsfp9jqk000a04lam2x5k8c6,cmurd9yox000605p5oxvp9x16,cmvb37nm5000606k04r27atac}
+cmxd00gez000l08jkiw1runck	adhesiu	adhesiu	ca	3	\N	2026-12-07 08:18:28.763	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxd00h98000m08jkceh4okta	samarreta	samarreta	ca	46	\N	2026-12-07 08:18:29.852	t	{cmx4wq6r2000308list5rabx5}
+cmxd00j6u000n08jkk8qe83yc	regal	regal	ca	706	\N	2026-12-07 08:18:32.358	t	{cmvdeurhk000608jw49r1an3u,cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmvjevfn3000607jklupgg325,cmwi73gfs000f07gt0ofk54p6,cmsfp9jqk000a04lam2x5k8c6}
+cmxd00k2j000o08jkxrm0k08h	productes tipics	productes tipics	ca	2	\N	2026-12-07 08:18:33.499	t	{cmvf45woi000608i3j2edq9ve,cmtttwq1d000504joleuz8k9q}
+cmxd00kvt000p08jk74xihfn4	nens	nens	ca	51	\N	2026-12-07 08:18:34.553	t	{cmx30zmfq000307kz2rtzvk7d,cmtt5e5ni000504jpg4lzgr78,cmx561mjx000307jyu2ebehh6,cmt76tzum000504jw9uxs78na}
+cmxd00pd3000q08jk6rpk4gwx	torrons	torrons	ca	2	\N	2026-12-07 08:18:40.359	t	{cmx4wq6r2000308list5rabx5}
+cmxd00pva000r08jknz47dna1	embotit	embotit	ca	5	\N	2026-12-07 08:18:41.014	t	{cmw2eb3h2000808l4gduephaq,cmschno2s000504i9u18et026}
+cmxd00qha000s08jkc6ot30ir	formatge	formatge	ca	14	\N	2026-12-07 08:18:41.806	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmxd00qzr000t08jkki8jbsz4	cava	cava	ca	7	\N	2026-12-07 08:18:42.471	t	{cmtt5e5ni000504jpg4lzgr78,cmschno2s000504i9u18et026,cmtttwq1d000504joleuz8k9q,cmurd9yox000605p5oxvp9x16,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj}
+cmxd00rej000u08jk0zrpc1mc	ceramica	ceramica	ca	7	\N	2026-12-07 08:18:43.003	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4}
+cmxd00s3c000v08jk731tdzki	adhesiu	adhesiu	ca	3	\N	2026-12-07 08:18:43.896	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxd00skq000w08jkqhdkzlf6	vi	vi	ca	44	\N	2026-12-07 08:18:44.522	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmwabumzb000c08l5qg9pp7e4}
+cmxd00t0g000x08jkxntzv8yv	formatge	formatge	ca	14	\N	2026-12-07 08:18:45.088	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmxd010re000y08jk1hbjufdc	espelma	espelma	ca	178	\N	2026-12-07 08:18:55.13	t	{cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmxd011i8000z08jk6q7womrl	espelmes	espelmes	ca	185	\N	2026-12-07 08:18:56.096	t	{cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy}
+cmxd012cz000308l2rk840wps	arracades	arracades	ca	25	\N	2026-12-07 08:18:57.203	t	{cmx33aqbf000408lbw4oufmim,cmwyu0vpk000707jnh7b6l3i2,cmu17ltw7000504l191l8596j,cmtt5e5ni000504jpg4lzgr78}
+cmxd01338000408l2rby2edmj	collaret	collaret	ca	8	\N	2026-12-07 08:18:58.148	t	{cmtt5e5ni000504jpg4lzgr78,cmx33aqbf000408lbw4oufmim,cmu17ltw7000504l191l8596j}
+cmxd013us000508l2zc8mekq5	joies	joies	ca	81	\N	2026-12-07 08:18:59.14	t	{cmwyu0vpk000707jnh7b6l3i2,cmu17ltw7000504l191l8596j,cmx33aqbf000408lbw4oufmim}
+cmxd014gm000608l2vb35tkd4	mel	mel	ca	80	\N	2026-12-07 08:18:59.926	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxd0153f000708l2xdcn2q20	mel artesana	mel artesana	ca	56	\N	2026-12-07 08:19:00.747	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxd0164z000808l2hfdzfpj3	sabo	sabo	ca	157	\N	2026-12-07 08:19:02.099	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78}
+cmxd0174w000908l2swkfxqqp	cosmetica natural	cosmetica natural	ca	47	\N	2026-12-07 08:19:03.392	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmx2a88z7000508l84oosijfx,cmx0s7b1k000308jp2vaoke4y}
+cmxd0198q000a08l2h9j1yglt	crema	crema	ca	285	\N	2026-12-07 08:19:06.122	t	{cmssm8wtj000504jqj714t0qy,cmx3hu0pk000507l8uur87y3v,cmwabumzb000c08l5qg9pp7e4,cmt76tzum000504jw9uxs78na,cmw977xhr000608jptto1aobr,cmx561mjx000307jyu2ebehh6,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmx1wbo25000308jn6keh9xza,cmx2a88z7000508l84oosijfx,cmvb37nm5000606k04r27atac}
+cmxd01adl000b08l2h2bz9ezg	experiencia	experiencia	ca	31	\N	2026-12-07 08:19:07.593	t	{cmqmvftzu000504jxy963ldl9,cmsfp9jqk000a04lam2x5k8c6,cmx2a88z7000508l84oosijfx,cmw2eb3h2000808l4gduephaq,cmschno2s000504i9u18et026,cmsz4btib000504jo28yu4wx0,cmutnkcio000604l30ke9ahad,cmwyu0vpk000707jnh7b6l3i2,cmumzn74i000504l6rajo6gsl,cmx4wq6r2000308list5rabx5,cmveacks3000808jwogg6z0kj}
+cmxd01ayr000c08l28wytytd4	tast	tast	ca	79	\N	2026-12-07 08:19:08.355	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmvf45woi000608i3j2edq9ve,cmqmvftzu000504jxy963ldl9,cmwabumzb000c08l5qg9pp7e4}
+cmxd01bys000d08l2592jnhn8	mitjons	mitjons	ca	61	\N	2026-12-07 08:19:09.652	t	{cmv14u3pv000604juyxk38678}
+cmxd01csm001008jksusakg03	regal original	regal original	ca	93	\N	2026-12-07 08:19:10.726	t	{cmtt5e5ni000504jpg4lzgr78,cmvjevfn3000607jklupgg325,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684,cmwyqhrwi000307jpxky3q1ug,cmx4wq6r2000308list5rabx5}
+cmxd01diz001108jkytbbipa1	ceramica	ceramica	ca	7	\N	2026-12-07 08:19:11.675	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4}
+cmxd01e5f001208jkvu1ntf3k	nens	nens	ca	51	\N	2026-12-07 08:19:12.483	t	{cmx30zmfq000307kz2rtzvk7d,cmtt5e5ni000504jpg4lzgr78,cmx561mjx000307jyu2ebehh6,cmt76tzum000504jw9uxs78na}
+cmxd3a818000e08l2f8d399n4	espelma	espelma	ca	178	\N	2026-12-07 09:50:03.308	t	{cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmxd3a8ld000f08l2r21bxqd7	espelma soja	espelma soja	ca	80	\N	2026-12-07 09:50:04.033	t	{cmveacks3000808jwogg6z0kj,cmx1r9g6n000408jm229l1ost}
+cmxd3a95z000g08l2e1l264b6	cera abella	cera abella	ca	27	\N	2026-12-07 09:50:04.775	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxd3a9r7000h08l2lujo1tfw	sabó	sabo	ca	157	\N	2026-12-07 09:50:05.539	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78}
+cmxd3aabx000i08l2ddf09t1b	crema natural	crema natural	ca	24	\N	2026-12-07 09:50:06.285	t	{cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad,cmw977xhr000608jptto1aobr,cmx2a88z7000508l84oosijfx,cmt76tzum000504jw9uxs78na,cmvf45woi000608i3j2edq9ve,cmx4wq6r2000308list5rabx5,cmvdeurhk000608jw49r1an3u,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
+cmxd3aaz6000j08l260j624ev	cosmètica natural	cosmetica natural	ca	47	\N	2026-12-07 09:50:07.122	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmx2a88z7000508l84oosijfx,cmx0s7b1k000308jp2vaoke4y}
+cmxd3abm9000k08l2qqyxruc5	regal original	regal original	ca	93	\N	2026-12-07 09:50:07.953	t	{cmtt5e5ni000504jpg4lzgr78,cmvjevfn3000607jklupgg325,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684,cmwyqhrwi000307jpxky3q1ug,cmx4wq6r2000308list5rabx5}
+cmxd3aj57000l08l2so2e2nb0	espelma	espelma	ca	178	\N	2026-12-07 09:50:17.707	t	{cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmxd3at8i000m08l2ie6vilqm	espelma	espelma	ca	178	\N	2026-12-07 09:50:30.786	t	{cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmxd3atrs000n08l2ii4j6m9o	espelma	espelma	ca	178	\N	2026-12-07 09:50:31.48	t	{cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmxd3aukl000o08l2eychpje1	espelma soja	espelma soja	ca	80	\N	2026-12-07 09:50:32.517	t	{cmveacks3000808jwogg6z0kj,cmx1r9g6n000408jm229l1ost}
+cmxd3av3i000p08l24dwi3r9w	espelma soja	espelma soja	ca	80	\N	2026-12-07 09:50:33.198	t	{cmveacks3000808jwogg6z0kj,cmx1r9g6n000408jm229l1ost}
+cmxd3avmw000008lblp8h33sb	espelma cera abella	espelma cera abella	ca	24	\N	2026-12-07 09:50:33.896	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxd3aw65000108lbmgqtql1x	espelma cera abella	espelma cera abella	ca	24	\N	2026-12-07 09:50:34.589	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxd3awov000208lbsu1k9whu	espelma artesana	espelma artesana	ca	140	\N	2026-12-07 09:50:35.263	t	{cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky}
+cmxd3ax6s000308lbflh44tkf	espelma artesana	espelma artesana	ca	140	\N	2026-12-07 09:50:35.908	t	{cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky}
+cmxd3bds0000q08l2g2f4s2vs	espelma	espelma	ca	178	\N	2026-12-07 09:50:57.408	t	{cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmxd3be8h000r08l2fic950gs	espelma	espelma	ca	178	\N	2026-12-07 09:50:58.001	t	{cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl}
+cmxd3bepb000s08l20c1ncmjh	espelma soja	espelma soja	ca	80	\N	2026-12-07 09:50:58.607	t	{cmveacks3000808jwogg6z0kj,cmx1r9g6n000408jm229l1ost}
+cmxd3bf7n000t08l2vukqp2q2	espelma soja	espelma soja	ca	80	\N	2026-12-07 09:50:59.267	t	{cmveacks3000808jwogg6z0kj,cmx1r9g6n000408jm229l1ost}
+cmxd3bfne000u08l2nf71c4k9	espelma cera abella	espelma cera abella	ca	24	\N	2026-12-07 09:50:59.834	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxd3bg2k000v08l295v074nh	espelma cera abella	espelma cera abella	ca	24	\N	2026-12-07 09:51:00.38	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxd3bgj1000w08l2vpezjpjq	espelma artesana	espelma artesana	ca	140	\N	2026-12-07 09:51:00.973	t	{cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky}
+cmxd3bgzs000x08l283jl6q8c	espelma artesana	espelma artesana	ca	140	\N	2026-12-07 09:51:01.576	t	{cmvf45woi000608i3j2edq9ve,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky}
+cmxd3c3dp000z08l2t4f6atov	regal original	regal original	ca	93	\N	2026-12-07 09:51:30.589	t	{cmtt5e5ni000504jpg4lzgr78,cmvjevfn3000607jklupgg325,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684,cmwyqhrwi000307jpxky3q1ug,cmx4wq6r2000308list5rabx5}
+cmxd3c4gg001008l2fsydy2e7	regal	regal	ca	706	\N	2026-12-07 09:51:31.984	t	{cmvdeurhk000608jw49r1an3u,cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmvjevfn3000607jklupgg325,cmwi73gfs000f07gt0ofk54p6,cmsfp9jqk000a04lam2x5k8c6}
+cmxd3c570001108l2w76wyanp	regal	regal	ca	706	\N	2026-12-07 09:51:32.94	t	{cmvdeurhk000608jw49r1an3u,cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmvjevfn3000607jklupgg325,cmwi73gfs000f07gt0ofk54p6,cmsfp9jqk000a04lam2x5k8c6}
+cmxd3c60b001308l2eckgcivu	joia	joia	ca	29	\N	2026-12-07 09:51:33.995	t	{cmwyu0vpk000707jnh7b6l3i2,cmx33aqbf000408lbw4oufmim,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmu17ltw7000504l191l8596j}
+cmxd3c6th001508l2uru7e6ts	ceràmica	ceramica	ca	7	\N	2026-12-07 09:51:35.045	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4}
+cmxd3c91i001a08l2kzqwsyrn	mitjons	mitjons	ca	61	\N	2026-12-07 09:51:37.926	t	{cmv14u3pv000604juyxk38678}
+cmxd3ca0e000508lbdet03h39	tassa	tassa	ca	80	\N	2026-12-07 09:51:39.182	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmu48zg1j000804latnnz8suj,cmwtjno6o000507jk2tmtlq1k}
+cmxd3cafe000608lbmizksskz	tassa	tassa	ca	80	\N	2026-12-07 09:51:39.722	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmu48zg1j000804latnnz8suj,cmwtjno6o000507jk2tmtlq1k}
+cmxd3cbvc000908lby217k38a	taller	taller	ca	216	\N	2026-12-07 09:51:41.592	t	{cmx561mjx000307jyu2ebehh6}
+cmxd3ccei000a08lbk5sehyj3	taller	taller	ca	216	\N	2026-12-07 09:51:42.282	t	{cmx561mjx000307jyu2ebehh6}
+cmxkt63yp000007l86n9r8uh5	Vi	vi	ca	44	\N	2026-12-12 19:29:04.657	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmtmtvvcf000504l2a133x04p,cmwabumzb000c08l5qg9pp7e4}
+cmxm926je000007l20igjwzfy	espelmes	espelmes	ca	185	\N	2026-12-13 19:41:41.402	t	{cmvf45woi000608i3j2edq9ve,cmutnkcio000604l30ke9ahad,cmumzn74i000504l6rajo6gsl,cmx1r9g6n000408jm229l1ost,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmxn23915000008l96168shur	tecneplas	tecneplas	ca	23	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 09:14:20.153	t	{cmxhclu9h000308jngmxxlh8b}
+cmxn2bl06000108l9fuxhoelk	tecneplas	tecneplas	ca	23	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 09:20:48.918	t	{cmxhclu9h000308jngmxxlh8b}
+cmxnezteh000108l65pznnha8	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:15:34.937	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxnf0lle000408jv2ydqdawg	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:11.474	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxodfxut000007jksdik9x81	magp	magp	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:19:54.149	t	{cmxkghiaa000707jsuzhyc54k}
+cmxoq00yb000008l0uowss8ta	Mel	mel	es	83	\N	2026-12-15 13:11:26.676	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxqiin2u000108lcaudvev95	Mel la caseta	mel la caseta	ca	32	\N	2026-12-16 19:17:30.582	t	{cmvf45woi000608i3j2edq9ve}
+cmxriorjy000008l5vnqdh53m	Ratafia	ratafia	ca	1	\N	2026-12-17 12:10:02.494	t	{cmxni3f7g000408l20lhy71dn}
+cmxsp78af000008lbh6uvwwwx	Fusta	fusta	ca	179	\N	2026-12-18 08:00:07.863	t	{cmtt5e5ni000504jpg4lzgr78,cmvjevfn3000607jklupgg325,cmwabumzb000c08l5qg9pp7e4,cmwqpuaym000308l6qvois9hv}
+cmxu1312h000007jv5ptzymv1	group head	group head	en	136	\N	2026-12-19 06:20:33.449	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxu14jvt000208l1ujyjb8g4	group head	group head	en	136	\N	2026-12-19 06:21:44.489	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxud46rp000308jmyr4cqgy8	junta ascaso arc	junta ascaso arc	es	2	\N	2026-12-19 11:57:22.885	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxullrl2000308kxzastxnry	tierra y tinta	tierra y tinta	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:54:59.943	t	{cmu48zg1j000804latnnz8suj}
+cmxultgww000308jtjn0i5fp1	Sabó sòlid de calèndula	sabo solid de calendula	ca	2	\N	2026-12-19 16:00:59.36	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v}
+cmxultiyq000408jti8bd5cjt	Sabó sòlid de Lavanda	sabo solid de lavanda	ca	5	\N	2026-12-19 16:01:02.018	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v}
+cmxultmsg000c08kxcx2iqi7b	Gel de bany vibracional violeta	gel de bany vibracional violeta	ca	1	\N	2026-12-19 16:01:06.976	t	{cmt76tzum000504jw9uxs78na}
+cmxultwlb000e08kx6w8ii4lp	Esprai tèxtil Koharu 250ml vegà	esprai textil koharu 250ml vega	ca	1	\N	2026-12-19 16:01:19.679	t	{cmveacks3000808jwogg6z0kj}
+cmxulu6zo000308la7auba739	Samarreta de running de màniga llarga Santa’s Run Club d’home	samarreta de running de maniga llarga santa’s run club d’home	ca	1	\N	2026-12-19 16:01:33.156	t	{cmx4wq6r2000308list5rabx5}
+cmxulub7w000408lal81ymvcr	Suport per al mòbil personalitzable, atril negre amb làmines blaves i daurades	suport per al mobil personalitzable, atril negre amb lamines blaves i daurades	ca	1	\N	2026-12-19 16:01:38.636	t	{cmu48zg1j000804latnnz8suj}
+cmxuluu1g000808lak3y31z3a	Agenda de 3 anys 2027-2029 en català, TresVoltes	agenda de 3 anys 2027-2029 en catala, tresvoltes	ca	1	\N	2026-12-19 16:02:03.028	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxulv29t000208jn9w3h5u8d	Wax melt Sota la Figuera	wax melt sota la figuera	ca	4	\N	2026-12-19 16:02:13.697	t	{cmvdeurhk000608jw49r1an3u}
+cmxulv45n000308jnxtvl3lqv	Espelma aromàtica El Jardinet de l'Àvia	espelma aromatica el jardinet de l'avia	ca	4	\N	2026-12-19 16:02:16.139	t	{cmvdeurhk000608jw49r1an3u}
+cmxulv65g000408jnr1ivsfnk	Esprai tèxtil Koharu 250ml vegà	esprai textil koharu 250ml vega	ca	1	\N	2026-12-19 16:02:18.724	t	{cmveacks3000808jwogg6z0kj}
+cmxulv8ay000508jnhocqm1dt	Oli de moringa facial i corporal Ksumai 53, aroma cítric i vainilla (100 ml)	oli de moringa facial i corporal ksumai 53, aroma citric i vainilla (100 ml)	ca	4	\N	2026-12-19 16:02:21.514	t	{cmx2a88z7000508l84oosijfx}
+cmxulva96000608jnb9ylefmu	Oli de moringa facial i corporal Ksumai 53, aroma cítric i vainilla (30 ml)	oli de moringa facial i corporal ksumai 53, aroma citric i vainilla (30 ml)	ca	4	\N	2026-12-19 16:02:24.042	t	{cmx2a88z7000508l84oosijfx}
+cmxulvgal000908lac1vo3x5r	Samarreta de running de màniga llarga Santa’s Run Club d’home	samarreta de running de maniga llarga santa’s run club d’home	ca	1	\N	2026-12-19 16:02:31.869	t	{cmx4wq6r2000308list5rabx5}
+cmxulvic3000a08la9yhg7fyz	Bossa tote negra de cotó, disseny Esencia amb dona, llop, flors i lluna	bossa tote negra de coto, disseny esencia amb dona, llop, flors i lluna	ca	1	\N	2026-12-19 16:02:34.515	t	{cmu48zg1j000804latnnz8suj}
+cmxut4qio000708l6bygffeb5	Wax melt	wax melt	es	78	\N	2026-12-19 19:25:42.336	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmx1r9g6n000408jm229l1ost}
+cmxut7lrb000007lbg4mjikih	Cafe brasil catuai	cafe brasil catuai	es	1	\N	2026-12-19 19:27:56.135	t	{cmta0ytwc000504joj757a11g}
+cmxut7wqv000107lbh6z5fqdi	Llimoncello	llimoncello	es	1	\N	2026-12-19 19:28:10.375	t	{cmwql4hkn000308l8lcd344lz}
+cmxut8zj7000308jwfsjc2jdm	Suport mobil personalitzat	suport mobil personalitzat	es	1	\N	2026-12-19 19:29:00.643	t	{cmu48zg1j000804latnnz8suj}
+cmxut9bw1000408jw6kax49fd	Tote bag	tote bag	es	78	\N	2026-12-19 19:29:16.657	t	{cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0}
+cmxuu21qp000008jrqkea0b4e	Vibra	vibra	ca	54	\N	2026-12-19 19:51:36.53	t	{cmt76tzum000504jw9uxs78na}
+cmxuu22yp000108jrjvd1cbo6	Vibra	vibra	ca	54	\N	2026-12-19 19:51:38.113	t	{cmt76tzum000504jw9uxs78na}
+cmxuu35t6000008jjfnoq01o3	Vibra	vibra	ca	54	\N	2026-12-19 19:52:28.459	t	{cmt76tzum000504jw9uxs78na}
+cmxuu54ns000007lccp9ol1tt	Vela talabot	vela talabot	ca	58	\N	2026-12-19 19:54:00.28	t	{cmvdeurhk000608jw49r1an3u}
+cmxuu6tet000108l3cnjlwl1j	talabot	talabot	ca	70	\N	2026-12-19 19:55:19.013	t	{cmvdeurhk000608jw49r1an3u}
+cmxuu6tw7000208l3qgzrpxl3	talabot	talabot	ca	70	\N	2026-12-19 19:55:19.639	t	{cmvdeurhk000608jw49r1an3u}
+cmxuudpac000508l393eyrrtg	3 talabot conte	3 talabot conte	ca	2	\N	2026-12-19 20:00:40.26	t	{cmvdeurhk000608jw49r1an3u}
+cmxuufkxj000108jv6qts00db	Cafetera	cafetera	ca	1596	\N	2026-12-19 20:02:07.927	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuuk5ww000907lczkxqwft5	bossa	bossa	ca	384	\N	2026-12-19 20:05:41.744	t	{cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmszywj3r000504k3hsrpz7a0}
+cmxv1hp0d000107lc2urkuxur	Bossa tote negra de cotó	bossa tote negra de coto	ca	6	\N	2026-12-19 23:19:43.837	t	{cmu48zg1j000804latnnz8suj}
+cmxv1i109000207lc3g5m8i40	Santa	santa	ca	27	\N	2026-12-19 23:19:59.385	t	{cmwyqhrwi000307jpxky3q1ug,cmx4wq6r2000308list5rabx5,cmx3hu0pk000507l8uur87y3v,cmw2eb3h2000808l4gduephaq,cmx1r9g6n000408jm229l1ost}
+cmxv1i9hs000307lch28suais	vibracional	vibracional	ca	27	\N	2026-12-19 23:20:10.384	t	{cmt76tzum000504jw9uxs78na}
+cmxv1jv6d000007lbcsg4zkp3	Koharu	koharu	ca	1	\N	2026-12-19 23:21:25.141	t	{cmveacks3000808jwogg6z0kj}
+cmxvlcs3z000d08jnwdjrkm45	Tresvoltes	tresvoltes	ca	1	\N	2026-12-20 08:35:46.895	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxvlden0000f08jnd3c1mfqn	Gel de bany	gel de bany	ca	16	\N	2026-12-20 08:36:16.092	t	{cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy,cmx3hu0pk000507l8uur87y3v}
+cmxvldx83000g08jnh2cp4e5u	Xampu violeta	xampu violeta	ca	1	\N	2026-12-20 08:36:40.179	t	{cmt76tzum000504jw9uxs78na}
+cmxvledb8000h08jnt5b4s5wh	Espelma aromàtica	espelma aromatica	ca	109	\N	2026-12-20 08:37:01.028	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmx1r9g6n000408jm229l1ost}
+cmxvlenuc000i08jno9pvt102	Espelma aromàtica de Nadal	espelma aromatica de nadal	ca	14	\N	2026-12-20 08:37:14.676	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmxvlf3tf000j08jnezg7p23b	Wax melt	wax melt	ca	78	\N	2026-12-20 08:37:35.379	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl}
+cmxd3br8j000008l34rl2z2ew	sabó	sabo	ca	157	\N	2026-12-07 09:51:14.852	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78}
+cmxd3bths000508l3gb27q7is	bàlsam	balsam	ca	5	\N	2026-12-07 09:51:17.776	t	{cmx0s7b1k000308jp2vaoke4y,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmxd3btwp000608l3pzklx065	desodorant natural	desodorant natural	ca	2	\N	2026-12-07 09:51:18.313	t	{cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy}
+cmxd3bubg000708l3nigd15xr	desodorant natural	desodorant natural	ca	2	\N	2026-12-07 09:51:18.844	t	{cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy}
+cmxd3buri000808l3xrbbwjkt	xampú sòlid	xampu solid	ca	8	\N	2026-12-07 09:51:19.422	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v}
+cmxd3bvw3000a08l3fh6aywba	cosmètica natural	cosmetica natural	ca	47	\N	2026-12-07 09:51:20.883	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmx2a88z7000508l84oosijfx,cmx0s7b1k000308jp2vaoke4y}
+cmxd3c2u9000y08l2k98gkqea	regal original	regal original	ca	93	\N	2026-12-07 09:51:29.889	t	{cmtt5e5ni000504jpg4lzgr78,cmvjevfn3000607jklupgg325,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684,cmwyqhrwi000307jpxky3q1ug,cmx4wq6r2000308list5rabx5}
+cmxd3c5m1001208l2ranf51mg	joia	joia	ca	29	\N	2026-12-07 09:51:33.481	t	{cmwyu0vpk000707jnh7b6l3i2,cmx33aqbf000408lbw4oufmim,cmu400wnd000804l46nzu9ujl,cmtt5e5ni000504jpg4lzgr78,cmu17ltw7000504l191l8596j}
+cmxd3c6f8001408l2zfui0qdz	ceràmica	ceramica	ca	7	\N	2026-12-07 09:51:34.532	t	{cmveacks3000808jwogg6z0kj,cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4}
+cmxd3c78t001608l2upo6hk7b	llibre	llibre	ca	24	\N	2026-12-07 09:51:35.597	t	{cmx1wbo25000308jn6keh9xza,cmtt5e5ni000504jpg4lzgr78,cmu5df56z000504jsvxlxuzav,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmwi73gfs000f07gt0ofk54p6,cmvdeurhk000608jw49r1an3u,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmxd3c7mz001708l2a5b5sebk	llibre	llibre	ca	24	\N	2026-12-07 09:51:36.107	t	{cmx1wbo25000308jn6keh9xza,cmtt5e5ni000504jpg4lzgr78,cmu5df56z000504jsvxlxuzav,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmwi73gfs000f07gt0ofk54p6,cmvdeurhk000608jw49r1an3u,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmxd3c82e001808l2w4tgfx44	amigurumi	amigurumi	ca	130	\N	2026-12-07 09:51:36.662	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxd3c8k6001908l28vx6xzzo	amigurumi	amigurumi	ca	130	\N	2026-12-07 09:51:37.302	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxd3c9ix000408lb2sh8ocew	mitjons	mitjons	ca	61	\N	2026-12-07 09:51:38.553	t	{cmv14u3pv000604juyxk38678}
+cmxd3cauz000708lb6f3v4v1b	experiència	experiencia	ca	31	\N	2026-12-07 09:51:40.283	t	{cmqmvftzu000504jxy963ldl9,cmsfp9jqk000a04lam2x5k8c6,cmx2a88z7000508l84oosijfx,cmw2eb3h2000808l4gduephaq,cmschno2s000504i9u18et026,cmsz4btib000504jo28yu4wx0,cmutnkcio000604l30ke9ahad,cmwyu0vpk000707jnh7b6l3i2,cmumzn74i000504l6rajo6gsl,cmx4wq6r2000308list5rabx5,cmveacks3000808jwogg6z0kj}
+cmxd3cbb9000808lb9nktdp28	experiència	experiencia	ca	31	\N	2026-12-07 09:51:40.869	t	{cmqmvftzu000504jxy963ldl9,cmsfp9jqk000a04lam2x5k8c6,cmx2a88z7000508l84oosijfx,cmw2eb3h2000808l4gduephaq,cmschno2s000504i9u18et026,cmsz4btib000504jo28yu4wx0,cmutnkcio000604l30ke9ahad,cmwyu0vpk000707jnh7b6l3i2,cmumzn74i000504l6rajo6gsl,cmx4wq6r2000308list5rabx5,cmveacks3000808jwogg6z0kj}
+cmxlrncyn000008l71nqukquo	Bebe	bebe	ca	161	\N	2026-12-13 11:34:16.415	t	{cmtt5e5ni000504jpg4lzgr78,cmx561mjx000307jyu2ebehh6,cmx30zmfq000307kz2rtzvk7d}
+cmxmthjau000008jni6n0bwhv	Cecotec	cecotec	en	164	\N	2026-12-14 05:13:30.123	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxn2nkhk000008lh7cng1297	Vibra	vibra	ca	53	cmxn2msv0000107jsm3rc680n	2026-12-14 09:30:08.12	t	{cmt76tzum000504jw9uxs78na}
+cmxnezyzf000008jv631b66dm	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:15:42.171	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxnf09sk000208jvugqbgab6	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:15:56.18	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxnf0f1s000308jvkvz5dvyc	mel	mel	ca	43	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:02.992	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxnf0n4y000508jveh3bh5q3	mel	mel	ca	32	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:13.474	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxnf0p7n000608jvh7xh94bg	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:16.163	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxnf19wf000708jvhbyenfev	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:42.975	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxnf1d0p000808jv2p06qf6g	mel	mel	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:16:47.017	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxoeja4t000008jpi4spw84a	tecneplas	tecneplas	ca	25	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:50:29.645	t	{cmxhclu9h000308jngmxxlh8b}
+cmxor6skt000007kxxo3qpid9	tuga wear	tuga wear	ca	82	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 13:44:42.03	t	{cmx4wq6r2000308list5rabx5}
+cmxqijwao000208lc80tmasiq	Mel la caseta	mel la caseta	ca	32	\N	2026-12-16 19:18:29.184	t	{cmvf45woi000608i3j2edq9ve}
+cmxqikdbk000308lct9rd6oem	Mel la caseta	mel la caseta	ca	32	\N	2026-12-16 19:18:51.248	t	{cmvf45woi000608i3j2edq9ve}
+cmy3j9ypz000507jpcriyq8y9	Minimoka	minimoka	es	265	\N	2026-12-25 21:59:45.671	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxqouopy000108ifrbp4sq2k	Desodorant	desodorant	ca	2	\N	2026-12-16 22:14:50.278	t	{cmssm8wtj000504jqj714t0qy,cmx3hu0pk000507l8uur87y3v}
+cmxqowiuy000208ifzwc18s6t	Estovalles	estovalles	ca	12	\N	2026-12-16 22:16:15.994	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxriosdb000108l5yllnkb0a	Ratafia	ratafia	ca	1	\N	2026-12-17 12:10:03.552	t	{cmxni3f7g000408l20lhy71dn}
+cmxssb0cn000d08jskgyhokq5	Bosses	bosses	ca	394	\N	2026-12-18 09:27:03.047	t	{cmx561mjx000307jyu2ebehh6,cmszywj3r000504k3hsrpz7a0}
+cmxssbxio000007l4774qcys4	Bosses	bosses	ca	394	\N	2026-12-18 09:27:46.032	t	{cmx561mjx000307jyu2ebehh6,cmszywj3r000504k3hsrpz7a0}
+cmxu13nt5000008l5mw4d6v1b	group head	group head	en	136	\N	2026-12-19 06:21:02.921	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxugpanm000007jz5ol9mxmd	Alimentación	alimentacion	ca	32	\N	2026-12-19 13:37:46.546	t	{cmwabumzb000c08l5qg9pp7e4,cmxhclu9h000308jngmxxlh8b,cmtuipd97000504ih65dt77q5}
+cmxugpxkt000107jz80xj1i6o	Alimentació	alimentacio	ca	33	\N	2026-12-19 13:38:16.253	t	{cmwabumzb000c08l5qg9pp7e4,cmxhclu9h000308jngmxxlh8b,cmtuipd97000504ih65dt77q5}
+cmxujv0yj000108kxj8r2tu1d	Sabó sòlid de Romaní	sabo solid de romani	ca	2	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:06:12.763	t	{cmutnkcio000604l30ke9ahad}
+cmxujvnn4000208kxcgivvasz	agenda tresvoltes	agenda tresvoltes	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:06:42.16	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxumplyz000007kz9wmqjdic	Nadal	nadal	ca	70	\N	2026-12-19 16:25:58.907	t	{cmx1wbo25000308jn6keh9xza,cmxkghiaa000707jsuzhyc54k,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmx30zmfq000307kz2rtzvk7d,cmx1r9g6n000408jm229l1ost,cmun1w1c8000304jyitxai684}
+cmxums7fm000307kzsckz7qxs	Pack espelmes	pack espelmes	ca	38	\N	2026-12-19 16:28:00.034	t	{cmvdeurhk000608jw49r1an3u,cmu48zg1j000804latnnz8suj,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmveacks3000808jwogg6z0kj}
+cmxutr2yh000507lb3s6s4ewa	Salut i força	salut i forca	ca	2	\N	2026-12-19 19:43:04.889	t	{cmufpbpez000504jvim1xuoet,cmu48zg1j000804latnnz8suj}
+cmxvjymdt000008jzwpjai4aq	Sabó sòlid Romaní Dido	sabo solid romani dido	ca	2	\N	2026-12-20 07:56:46.673	t	{cmutnkcio000604l30ke9ahad}
+cmxvjysmo000008jrhzhm2usw	Sabó sòlid Lavanda Dido	sabo solid lavanda dido	ca	3	\N	2026-12-20 07:56:54.768	t	{cmutnkcio000604l30ke9ahad}
+cmxvjyzvu000208jnm2k6ap74	Agenda 2027	agenda 2027	ca	1	\N	2026-12-20 07:57:04.17	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxvjz81q000508jn6w1uf8gh	Espelma aromàtica Nadal Talabot	espelma aromatica nadal talabot	ca	11	\N	2026-12-20 07:57:14.75	t	{cmvdeurhk000608jw49r1an3u}
+cmxvlfv1o000l08jnn9ed8ln4	Esprai tèxtil	esprai textil	ca	8	\N	2026-12-20 08:38:10.668	t	{cmveacks3000808jwogg6z0kj}
+cmxvlgfth000m08jn4e763yyu	Oli de moringa	oli de moringa	ca	4	\N	2026-12-20 08:38:37.589	t	{cmx2a88z7000508l84oosijfx}
+cmxvlgq1f000n08jnlrnnwco1	Oli de moringa facial i corporal	oli de moringa facial i corporal	ca	4	\N	2026-12-20 08:38:50.835	t	{cmx2a88z7000508l84oosijfx}
+cmxvliv8f000u08jn59wnrt02	Samarreta de running	samarreta de running	ca	43	\N	2026-12-20 08:40:30.879	t	{cmx4wq6r2000308list5rabx5}
+cmxvrizqv000308l6866afk8d	limoncello	limoncello	ca	1	\N	2026-12-20 11:28:34.423	t	{cmwql4hkn000308l8lcd344lz}
+cmxvrj10c000308jqf1iz74ax	vibracional	vibracional	ca	27	\N	2026-12-20 11:28:36.06	t	{cmt76tzum000504jw9uxs78na}
+cmxvrjqed000808jqmv2tbfff	agenda 2027-2029	agenda 2027-2029	ca	1	\N	2026-12-20 11:29:08.965	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxvrk9s0000a08jqtlpsluom	Ksumai 53	ksumai 53	ca	4	\N	2026-12-20 11:29:34.08	t	{cmx2a88z7000508l84oosijfx}
+cmxvrkxyc000508l6iykjrv2v	Sota la Figuera	sota la figuera	ca	6	\N	2026-12-20 11:30:05.412	t	{cmvdeurhk000608jw49r1an3u,cmsfp9jqk000a04lam2x5k8c6}
+cmxvrlehg000b08jqbn96f302	samarreta running màniga llarga	samarreta running maniga llarga	ca	18	\N	2026-12-20 11:30:26.836	t	{cmx4wq6r2000308list5rabx5}
+cmxw6xtin000108jpppm38ibo	Agenda	agenda	ca	2	\N	2026-12-20 18:40:00.432	t	{cmwi73gfs000f07gt0ofk54p6,cmx1wbo25000308jn6keh9xza}
+cmxw7111p000208lbwy2k4abp	Espelmes	espelmes	ca	193	\N	2026-12-20 18:42:30.157	t	{cmu48zg1j000804latnnz8suj,cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvf45woi000608i3j2edq9ve}
+cmxw722qy000408lb7ptat1fw	Wax melt	wax melt	ca	78	\N	2026-12-20 18:43:19.018	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl}
+cmxw72nx6000508lbw5ijb3wj	Spray textil	spray textil	ca	9	\N	2026-12-20 18:43:46.458	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj}
+cmxw73iko000408jph8mkofqx	Oli facial i corporal	oli facial i corporal	ca	4	\N	2026-12-20 18:44:26.184	t	{cmx2a88z7000508l84oosijfx}
+cmxw746l3000508jpczpb850o	Cafe brasil catuai	cafe brasil catuai	ca	1	\N	2026-12-20 18:44:57.303	t	{cmta0ytwc000504joj757a11g}
+cmxwf7ap4000108icwpwijv5e	Camiseta	camiseta	ca	78	\N	2026-12-20 22:31:19.528	t	{cmx4wq6r2000308list5rabx5,cmu48zg1j000804latnnz8suj}
+cmxd3brs8000108l39bw56n3p	sabó	sabo	ca	157	\N	2026-12-07 09:51:15.56	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmtt5e5ni000504jpg4lzgr78}
+cmxd3bs8e000208l3i51t728l	crema facial	crema facial	ca	10	\N	2026-12-07 09:51:16.142	t	{cmssm8wtj000504jqj714t0qy,cmx2a88z7000508l84oosijfx,cmx3hu0pk000507l8uur87y3v,cmu74eks0000504jzncojsx3w}
+cmxd3bsod000308l34v4etgeu	crema facial	crema facial	ca	10	\N	2026-12-07 09:51:16.717	t	{cmssm8wtj000504jqj714t0qy,cmx2a88z7000508l84oosijfx,cmx3hu0pk000507l8uur87y3v,cmu74eks0000504jzncojsx3w}
+cmxd3bt3j000408l3l6xj3z01	bàlsam	balsam	ca	5	\N	2026-12-07 09:51:17.263	t	{cmx0s7b1k000308jp2vaoke4y,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u}
+cmxd3bv65000908l3zihleeq8	xampú sòlid	xampu solid	ca	8	\N	2026-12-07 09:51:19.949	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v}
+cmxqxumhc000007l80cw09fly	Jersey	jersey	ca	24	\N	2026-12-17 02:26:43.92	t	{cmx4wq6r2000308list5rabx5,cmx561mjx000307jyu2ebehh6}
+cmxd3bwce000b08l31roisy06	cosmètica natural	cosmetica natural	ca	47	\N	2026-12-07 09:51:21.47	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmx2a88z7000508l84oosijfx,cmx0s7b1k000308jp2vaoke4y}
+cmxd3bwrq000c08l3iizj3fn7	oli corporal	oli corporal	ca	6	\N	2026-12-07 09:51:22.022	t	{cmx2a88z7000508l84oosijfx,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy}
+cmxd3bx72000d08l3von26xel	oli corporal	oli corporal	ca	6	\N	2026-12-07 09:51:22.574	t	{cmx2a88z7000508l84oosijfx,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy}
+cmxd3kurq000008lg5n8k3rts	ÀCre	acre	ca	49	\N	2026-12-07 09:58:19.334	t	{cmszywj3r000504k3hsrpz7a0}
+cmxd49jx5000008jys154yyz8	ÀCre	acre	ca	49	\N	2026-12-07 10:17:31.673	t	{cmszywj3r000504k3hsrpz7a0}
+cmxd4eyka000008jssixuuuwm	ÀCre	acre	ca	49	\N	2026-12-07 10:21:43.93	t	{cmszywj3r000504k3hsrpz7a0}
+cmxd6znqt000008l5gedra35o	lots	lots	ca	53	\N	2026-12-07 11:33:48.917	t	{cmsfp9jqk000a04lam2x5k8c6,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g}
+cmxd6zydc000108l5hmdixkdk	lots de nadal	lots de nadal	ca	12	\N	2026-12-07 11:34:02.688	t	{cmvdeurhk000608jw49r1an3u}
+cmxdkox6b000508l7c5ll3a73	Wax melt	wax melt	ca	78	\N	2026-12-07 17:57:22.547	t	{cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj}
+cmxdkvwg6000108l86nfosvvy	Group shower screen for Create Thera Retro, Easy and Classic	group shower screen for create thera retro, easy and classic	en	1	\N	2026-12-07 18:02:48.198	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxdmbm9u000008l0mi7l3x5b	Alvocats	alvocats	ca	4	\N	2026-12-07 18:43:01.122	t	{cmtt5e5ni000504jpg4lzgr78,cmssm8wtj000504jqj714t0qy,cmt76tzum000504jw9uxs78na}
+cmxdr3ep8000007l45sabik24	Quadres	quadres	es	29	\N	2026-12-07 20:56:36.141	t	{cmx30zmfq000307kz2rtzvk7d,cmx561mjx000307jyu2ebehh6,cmv14u3pv000604juyxk38678,cmwyu0vpk000707jnh7b6l3i2,cmszywj3r000504k3hsrpz7a0,cmwabumzb000c08l5qg9pp7e4,cmx33aqbf000408lbw4oufmim,cmx4wq6r2000308list5rabx5,cmx1r9g6n000408jm229l1ost}
+cmxdsxagw000008l62j3kqpeq	Llimonet	llimonet	es	1	\N	2026-12-07 21:47:49.952	t	{cmwql4hkn000308l8lcd344lz}
+cmxdtsp8k000108l66g0vbafl	pitaia	pitaia	ca	1	cmxbnh2sj000007kzptlm2aeg	2026-12-07 22:12:15.428	t	{cmxbnh2tq000307kzeck1hhx8}
+cmxdtxc8f000607jo4cyz837k	pitaia	pitaia	ca	1	cmxbnh2sj000007kzptlm2aeg	2026-12-07 22:15:51.855	t	{cmxbnh2tq000307kzeck1hhx8}
+cmxdtywx1000j07l4lh40o9mi	pitaia	pitaia	ca	1	cmxbnh2sj000007kzptlm2aeg	2026-12-07 22:17:05.317	t	{cmxbnh2tq000307kzeck1hhx8}
+cmxei2a2b000008l4mt1hkvo2	pitaia	pitaia	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-08 09:31:33.107	t	{cmxbnh2tq000307kzeck1hhx8}
+cmxewmxap000007jq6ozp54ap	Embutidos	embutidos	es	5	\N	2026-12-08 16:19:30.961	t	{cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmxewn833000107jqxet933dz	Embutido	embutido	es	5	\N	2026-12-08 16:19:44.943	t	{cmschno2s000504i9u18et026,cmw2eb3h2000808l4gduephaq}
+cmxewnin5000207jqwej7bs3d	Comida	comida	es	32	\N	2026-12-08 16:19:58.625	t	{cmx561mjx000307jyu2ebehh6,cmtttwq1d000504joleuz8k9q,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmwyqhrwi000307jpxky3q1ug,cmtt5e5ni000504jpg4lzgr78,cmx1wbo25000308jn6keh9xza,cmssm8wtj000504jqj714t0qy}
+cmxewod6e000307jq8vfyafdx	Carne	carne	es	27	\N	2026-12-08 16:20:38.198	t	{cmssm8wtj000504jqj714t0qy,cmwyqhrwi000307jpxky3q1ug,cmtuipd97000504ih65dt77q5,cmtttwq1d000504joleuz8k9q,cmvb37nm5000606k04r27atac,cmw2eb3h2000808l4gduephaq,cmu74eks0000504jzncojsx3w}
+cmxewpbhm000008iiy0sue9q6	Carne	carne	es	27	\N	2026-12-08 16:21:22.667	t	{cmssm8wtj000504jqj714t0qy,cmwyqhrwi000307jpxky3q1ug,cmtuipd97000504ih65dt77q5,cmtttwq1d000504joleuz8k9q,cmvb37nm5000606k04r27atac,cmw2eb3h2000808l4gduephaq,cmu74eks0000504jzncojsx3w}
+cmxf9uua1000007jv7mm3rc5e	Carn	carn	es	33	\N	2026-12-08 22:29:35.305	t	{cmw2eb3h2000808l4gduephaq,cmwyqhrwi000307jpxky3q1ug,cmtttwq1d000504joleuz8k9q,cmvb37nm5000606k04r27atac,cmtuipd97000504ih65dt77q5,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w}
+cmxf9wuu5000107jv79s8e440	Meñ	men	ca	59	\N	2026-12-08 22:31:09.341	t	{cmx4wq6r2000308list5rabx5,cmx2a88z7000508l84oosijfx,cmu48zg1j000804latnnz8suj,cmtuipd97000504ih65dt77q5}
+cmxf9ww61000207jv5x5jd03n	Mel	mel	ca	82	\N	2026-12-08 22:31:11.065	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxfnlju4000008l8zaaqw9yv	Menjar	menjar	ca	20	\N	2026-12-09 04:54:16.492	t	{cmx561mjx000307jyu2ebehh6,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w}
+cmxfnm5bg000208l8av00migd	Mel	mel	ca	82	\N	2026-12-09 04:54:44.332	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve}
+cmxftftgx000008js8rywxz5b	Zapatos	zapatos	es	7	\N	2026-12-09 07:37:46.738	t	{cmtt5e5ni000504jpg4lzgr78,cmveacks3000808jwogg6z0kj,cmx4wq6r2000308list5rabx5,cmv14u3pv000604juyxk38678}
+cmxftfwgj000108jsd40jp42i	Tots	tots	es	613	\N	2026-12-09 07:37:50.611	t	{cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78,cmx1wbo25000308jn6keh9xza,cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6}
+cmxftgkkl000208jsd1n24ajy	Samarreta	samarreta	es	46	\N	2026-12-09 07:38:21.861	t	{cmx4wq6r2000308list5rabx5}
+cmxftixqy000008jvg0wx7ed4	Miel	miel	es	42	\N	2026-12-09 07:40:12.25	t	{cmssm8wtj000504jqj714t0qy,cmvf45woi000608i3j2edq9ve,cmufpbpez000504jvim1xuoet}
+cmxfv61rg000207lcohc0mhsy	Judias	judias	es	1	\N	2026-12-09 08:26:10.156	t	{cmw2eb3h2000808l4gduephaq}
+cmxfv6ikb000308jv3a0cmrdz	Alimentacion	alimentacion	es	22	\N	2026-12-09 08:26:31.931	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmxfv6mj2000408jv9uwbkn9p	Alimentacion	alimentacion	es	22	\N	2026-12-09 08:26:37.07	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmxfv6o9x000508jvod9m06fm	Alimentacion	alimentacion	es	22	\N	2026-12-09 08:26:39.333	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5}
+cmxfv7g2f000008l5whzwtf3p	Verduras	verduras	es	10	\N	2026-12-09 08:27:15.351	t	{cmtttwq1d000504joleuz8k9q,cmwyqhrwi000307jpxky3q1ug,cmu74eks0000504jzncojsx3w,cmx3hu0pk000507l8uur87y3v}
+cmxfv8619000608jv9zvfib1s	Verduras	verduras	es	9	\N	2026-12-09 08:27:49.005	t	{cmtttwq1d000504joleuz8k9q,cmwyqhrwi000307jpxky3q1ug,cmu74eks0000504jzncojsx3w,cmx3hu0pk000507l8uur87y3v}
+cmxfv86o0000708jvsqnu73ur	Verduras	verduras	es	9	\N	2026-12-09 08:27:49.824	t	{cmtttwq1d000504joleuz8k9q,cmwyqhrwi000307jpxky3q1ug,cmu74eks0000504jzncojsx3w,cmx3hu0pk000507l8uur87y3v}
+cmxfwzxum000008jpk1jvgqq0	Verdura	verdura	ca	10	\N	2026-12-09 09:17:24.382	t	{cmx3hu0pk000507l8uur87y3v,cmtttwq1d000504joleuz8k9q,cmwyqhrwi000307jpxky3q1ug,cmu74eks0000504jzncojsx3w}
+cmxfyw40r000008jpqlqgy2yu	lactics	lactics	ca	3	\N	2026-12-09 10:10:24.987	t	{cmutnkcio000604l30ke9ahad}
+cmxfywcgr000108jpvkfwjh52	làctics	lactics	ca	3	\N	2026-12-09 10:10:35.932	t	{cmutnkcio000604l30ke9ahad}
+cmxfz9x05000007kux608xto2	JUNTA PORTAFILTRO GAGGIA CLASSIC	junta portafiltro gaggia classic	en	2	\N	2026-12-09 10:21:09.077	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxg0c969000008kwo2ct843l	Fruita	fruita	ca	25	\N	2026-12-09 10:50:57.777	t	{cmwabumzb000c08l5qg9pp7e4,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmw2eb3h2000808l4gduephaq,cmxbnh2tq000307kzeck1hhx8,cmqmvftzu000504jxy963ldl9,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmx561mjx000307jyu2ebehh6,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w,cmx3hu0pk000507l8uur87y3v}
+cmxg3x97l000007l9y5fyd4oe	Fruita	fruita	ca	25	\N	2026-12-09 12:31:16.449	t	{cmwabumzb000c08l5qg9pp7e4,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmw2eb3h2000808l4gduephaq,cmxbnh2tq000307kzeck1hhx8,cmqmvftzu000504jxy963ldl9,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmx561mjx000307jyu2ebehh6,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w,cmx3hu0pk000507l8uur87y3v}
+cmxg3xn18000107l9urfy98m3	Fruita	fruita	ca	25	\N	2026-12-09 12:31:34.364	t	{cmwabumzb000c08l5qg9pp7e4,cmumzn74i000504l6rajo6gsl,cmveacks3000808jwogg6z0kj,cmw2eb3h2000808l4gduephaq,cmxbnh2tq000307kzeck1hhx8,cmqmvftzu000504jxy963ldl9,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmx561mjx000307jyu2ebehh6,cmu400wnd000804l46nzu9ujl,cmu74eks0000504jzncojsx3w,cmx3hu0pk000507l8uur87y3v}
+cmxg81ssl000008l8es7nb3y7	Cebes	cebes	ca	2	\N	2026-12-09 14:26:46.917	t	{cmvb37nm5000606k04r27atac,cmwabumzb000c08l5qg9pp7e4}
+cmxg8239b000108l8fgqbinp2	Cebes	cebes	ca	2	\N	2026-12-09 14:27:00.479	t	{cmvb37nm5000606k04r27atac,cmwabumzb000c08l5qg9pp7e4}
+cmxg82c93000208l8h4pj1m6s	Bròquil	broquil	ca	2	\N	2026-12-09 14:27:12.135	t	{cmx3hu0pk000507l8uur87y3v,cmurd9yox000605p5oxvp9x16}
+cmxgc8fty000908l8jtj0byk2	Festa major	festa major	ca	8	\N	2026-12-09 16:23:55.175	t	{cmx561mjx000307jyu2ebehh6}
+cmxgd3c3t000007kzrg49upbm	Cervesa	cervesa	ca	29	\N	2026-12-09 16:47:56.681	t	{cmqmvftzu000504jxy963ldl9,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmxgdx8gq000008kur0lskena	Libros	libros	es	110	\N	2026-12-09 17:11:11.642	t	{cmu5df56z000504jsvxlxuzav,cmtt5e5ni000504jpg4lzgr78,cmu48zg1j000804latnnz8suj,cmx1wbo25000308jn6keh9xza,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmx4wq6r2000308list5rabx5,cmx561mjx000307jyu2ebehh6,cmwabumzb000c08l5qg9pp7e4}
+cmxgfo3dk000607jw43a24qie	Oli	oli	ca	80	\N	2026-12-09 18:00:04.376	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmwyqhrwi000307jpxky3q1ug,cmx2a88z7000508l84oosijfx,cmvb37nm5000606k04r27atac,cmx1r9g6n000408jm229l1ost,cmurd9yox000605p5oxvp9x16}
+cmxgfoefj000008lc0o59jy2x	Oli	oli	ca	80	\N	2026-12-09 18:00:18.704	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmwyqhrwi000307jpxky3q1ug,cmx2a88z7000508l84oosijfx,cmvb37nm5000606k04r27atac,cmx1r9g6n000408jm229l1ost,cmurd9yox000605p5oxvp9x16}
+cmxgg2c2l000008jurqgy45q5	Verdures	verdures	ca	10	\N	2026-12-09 18:11:08.829	t	{cmtttwq1d000504joleuz8k9q,cmwyqhrwi000307jpxky3q1ug,cmu74eks0000504jzncojsx3w,cmx3hu0pk000507l8uur87y3v}
+cmxgl67wm000007l887syld23	Ous	ous	ca	4	\N	2026-12-09 20:34:08.134	t	{cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug}
+cmxgl6mai000008l7q6p57cc9	Huevos	huevos	ca	4	\N	2026-12-09 20:34:26.778	t	{cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug}
+cmxgl6om5000108l7w080jfx8	Huevos	huevos	ca	4	\N	2026-12-09 20:34:29.789	t	{cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug}
+cmxgl6q4w000208l7ibpf57h3	Huevos	huevos	ca	4	\N	2026-12-09 20:34:31.76	t	{cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug}
+cmxgl6qsg000308l7xw1z45vb	Huevos	huevos	ca	4	\N	2026-12-09 20:34:32.608	t	{cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug}
+cmxgl6r17000408l7jdwtsswq	Huevos	huevos	ca	4	\N	2026-12-09 20:34:32.924	t	{cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug}
+cmxgl6r9u000508l7ntz1rvxr	Huevos	huevos	ca	4	\N	2026-12-09 20:34:33.234	t	{cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug}
+cmxku7d82000c08iauzgpqj6a	Bo	bo	ca	4	\N	2026-12-12 19:58:02.93	t	{cmtmtvvcf000504l2a133x04p,cmu74eks0000504jzncojsx3w,cmx3hu0pk000507l8uur87y3v}
+cmxlu3f70000007l20fx6s2fl	Cervesa	cervesa	ca	29	\N	2026-12-13 12:42:45.036	t	{cmqmvftzu000504jxy963ldl9,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmxmtlvy2000308jne8435m3e	Cecotec 790	cecotec 790	en	26	\N	2026-12-14 05:16:53.114	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxmtqzpq000808jnzpsgov0t	Cecotec 790	cecotec 790	en	26	\N	2026-12-14 05:20:51.278	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxn8m0cb000008jnbh7jpj8x	productes de coure	productes de coure	ca	1	\N	2026-12-14 12:16:53.051	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxnfwr2u000008l29pt7ppn4	acre	acre	ca	49	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 15:41:11.574	t	{cmszywj3r000504k3hsrpz7a0}
+cmxoejgmp000108jpvlku1p1d	tecneplas	tecneplas	ca	25	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:50:38.065	t	{cmxhclu9h000308jngmxxlh8b}
+cmxoemudt000308jp1em0edro	tecneplas	tecneplas	ca	25	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:53:15.857	t	{cmxhclu9h000308jngmxxlh8b}
+cmxpc5ip1000008l5p7gvqozb	Formatge	formatge	ca	28	\N	2026-12-15 23:31:34.501	t	{cmxni3f7g000408l20lhy71dn,cmsfp9jqk000a04lam2x5k8c6,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmxpc6hs3000108l5pj8k4cdb	Formatge	formatge	ca	28	\N	2026-12-15 23:32:19.971	t	{cmxni3f7g000408l20lhy71dn,cmsfp9jqk000a04lam2x5k8c6,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy,cmschno2s000504i9u18et026}
+cmxqjxla5000008jmum4mjqw7	Lili	lili	ca	17	\N	2026-12-16 19:57:07.709	t	{cmx33aqbf000408lbw4oufmim}
+cmxqozxw5000108lbk0dpwgd9	Mantel	mantel	ca	13	\N	2026-12-16 22:18:55.445	t	{cmx1wbo25000308jn6keh9xza,cmx561mjx000307jyu2ebehh6}
+cmxrpoy7e000008l5grus16c1	Lulu joies	lulu joies	ca	45	\N	2026-12-17 15:26:08.426	t	{cmwyu0vpk000707jnh7b6l3i2}
+cmxrpt7w8000208l532gyyn31	Lulu joies	lulu joies	ca	45	\N	2026-12-17 15:29:27.608	t	{cmwyu0vpk000707jnh7b6l3i2}
+cmxss90o7000208jsynczyy59	Motxilles	motxilles	ca	140	\N	2026-12-18 09:25:30.151	t	{cmx30zmfq000307kz2rtzvk7d,cmx561mjx000307jyu2ebehh6}
+cmxss9v8n000408js65axunph	Motxilles	motxilles	ca	140	\N	2026-12-18 09:26:09.767	t	{cmx30zmfq000307kz2rtzvk7d,cmx561mjx000307jyu2ebehh6}
+cmxsscekx000e08js2dgm31dr	Ronyonera	ronyonera	ca	31	\N	2026-12-18 09:28:08.145	t	{cmx561mjx000307jyu2ebehh6}
+cmxu13x6h000008l1pxflyun4	group head	group head	en	136	\N	2026-12-19 06:21:15.065	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxu14c0f000108l1ik807kgw	group head	group head	en	136	\N	2026-12-19 06:21:34.287	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxumrd74000107kztx8m4qy6	Nadal	nadal	ca	70	\N	2026-12-19 16:27:20.848	t	{cmx1wbo25000308jn6keh9xza,cmxkghiaa000707jsuzhyc54k,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmx30zmfq000307kz2rtzvk7d,cmx1r9g6n000408jm229l1ost,cmun1w1c8000304jyitxai684}
+cmxumrt2n000207kzbepv4l3w	Pack espelmes	pack espelmes	ca	38	\N	2026-12-19 16:27:41.423	t	{cmvdeurhk000608jw49r1an3u,cmu48zg1j000804latnnz8suj,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmveacks3000808jwogg6z0kj}
+cmxutyig2000008l3bbd2l22w	Ksumai	ksumai	ca	9	\N	2026-12-19 19:48:51.554	t	{cmx2a88z7000508l84oosijfx}
+cmxuu3fwt000108jjrvybyc5k	Cafetera	cafetera	ca	1596	\N	2026-12-19 19:52:41.549	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuu4dsy000308jj4wqicn67	Vela talabot	vela talabot	ca	58	\N	2026-12-19 19:53:25.474	t	{cmvdeurhk000608jw49r1an3u}
+cmxuukgq2000208jvvnnjoltn	bossa	bossa	ca	384	\N	2026-12-19 20:05:55.754	t	{cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmszywj3r000504k3hsrpz7a0}
+cmxuuo0xd000b07lc0fwujcmz	Agenda de 3 anys	agenda de 3 anys	es	1	\N	2026-12-19 20:08:41.905	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxuuoatu000c07lcywme0bxl	Agenda de 3 anys	agenda de 3 anys	es	1	\N	2026-12-19 20:08:54.738	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxuuoq9f000d07lc92e4aqln	Gel de baño vibracional	gel de bano vibracional	es	11	\N	2026-12-19 20:09:14.739	t	{cmt76tzum000504jw9uxs78na}
+cmxuupe41000e07lc6bbuhdh3	vibracional	vibracional	es	27	\N	2026-12-19 20:09:45.649	t	{cmt76tzum000504jw9uxs78na}
+cmxuuvcit000808jvofzkl0iu	Café Brasil	cafe brasil	es	3	\N	2026-12-19 20:14:23.526	t	{cmta0ytwc000504joj757a11g,cmu400wnd000804l46nzu9ujl,cmwabumzb000c08l5qg9pp7e4}
+cmxuuvw4q000908jvo2op071a	Limoncello	limoncello	es	1	\N	2026-12-19 20:14:48.938	t	{cmwql4hkn000308l8lcd344lz}
+cmxuuwhab000a08jvc03drgf2	Samarreta	samarreta	es	77	\N	2026-12-19 20:15:16.355	t	{cmx4wq6r2000308list5rabx5,cmu48zg1j000804latnnz8suj}
+cmxuvcoae000k07lcpki0tme4	Sabo solid de romani de dido	sabo solid de romani de dido	ca	2	\N	2026-12-19 20:27:51.926	t	{cmutnkcio000604l30ke9ahad}
+cmxuvizpl000w07lcx3z9psxy	Xampu	xampu	ca	13	\N	2026-12-19 20:32:46.665	t	{cmssm8wtj000504jqj714t0qy,cmx3hu0pk000507l8uur87y3v,cmt76tzum000504jw9uxs78na,cmutnkcio000604l30ke9ahad}
+cmxvjyqa2000108jzxtvdwcz7	Sabó sòlid Calèndula Dido	sabo solid calendula dido	ca	1	\N	2026-12-20 07:56:51.722	t	{cmutnkcio000604l30ke9ahad}
+cmxvjz30l000308jn5pp7085f	Gel de bany vibracional violeta Vibra	gel de bany vibracional violeta vibra	ca	1	\N	2026-12-20 07:57:08.229	t	{cmt76tzum000504jw9uxs78na}
+cmxvjz5nj000408jngxpc6cfe	Xampú vibracional verd Vibra	xampu vibracional verd vibra	ca	1	\N	2026-12-20 07:57:11.647	t	{cmt76tzum000504jw9uxs78na}
+cmxvjzal2000608jnpzi0p7yx	Wax melt Sota la Figuera Talabot	wax melt sota la figuera talabot	ca	4	\N	2026-12-20 07:57:18.038	t	{cmvdeurhk000608jw49r1an3u}
+cmxvjzc88000108jru3dahfz6	Espelma aromàtica El Jardinet de l'Àvia Talabot	espelma aromatica el jardinet de l'avia talabot	ca	4	\N	2026-12-20 07:57:20.168	t	{cmvdeurhk000608jw49r1an3u}
+cmxvlhvw0000q08jnb27rbrfe	El llimonet de	el llimonet de	ca	1	\N	2026-12-20 08:39:45.072	t	{cmwql4hkn000308l8lcd344lz}
+cmxvljexw000v08jn559nbwxh	Suport per a movil	suport per a movil	ca	1	\N	2026-12-20 08:40:56.42	t	{cmu48zg1j000804latnnz8suj}
+cmxvljvrn000x08jncbvzr9al	Bossa tote negra de cotó	bossa tote negra de coto	ca	6	\N	2026-12-20 08:41:18.227	t	{cmu48zg1j000804latnnz8suj}
+cmxvlkcyz000y08jnbnii726s	Salut i força	salut i forca	ca	2	\N	2026-12-20 08:41:40.523	t	{cmufpbpez000504jvim1xuoet,cmu48zg1j000804latnnz8suj}
+cmxvlkdsl000z08jn1ut33h1p	Salut i força	salut i forca	ca	2	\N	2026-12-20 08:41:41.589	t	{cmufpbpez000504jvim1xuoet,cmu48zg1j000804latnnz8suj}
+cmxvm408r000008kziz4pdvls	Salut i força	salut i forca	ca	2	\N	2026-12-20 08:56:57.147	t	{cmufpbpez000504jvim1xuoet,cmu48zg1j000804latnnz8suj}
+cmxvrip89000008l50oas1mwh	koharu	koharu	ca	1	\N	2026-12-20 11:28:20.793	t	{cmveacks3000808jwogg6z0kj}
+cmxvriz3l000008jq5p2cevec	salut i força	salut i forca	ca	2	\N	2026-12-20 11:28:33.585	t	{cmufpbpez000504jvim1xuoet,cmu48zg1j000804latnnz8suj}
+cmxvrizk5000008l6rtjcvlxt	running	running	ca	86	\N	2026-12-20 11:28:34.181	t	{cmx4wq6r2000308list5rabx5}
+cmxvrizka000108l645hb0uyr	Talabot	talabot	ca	70	\N	2026-12-20 11:28:34.186	t	{cmvdeurhk000608jw49r1an3u}
+cmxvrizkt000208l6mmuh5ad5	moringa	moringa	ca	6	\N	2026-12-20 11:28:34.205	t	{cmx2a88z7000508l84oosijfx}
+cmxvrjp5i000608jqo8ctj6p1	sabó sòlid calèndula	sabo solid calendula	ca	2	\N	2026-12-20 11:29:07.35	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v}
+cmxvrjpqz000708jqh4ro2jz8	sabó sòlid lavanda	sabo solid lavanda	ca	5	\N	2026-12-20 11:29:08.123	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v}
+cmxvrjv3x000908jqohfq3zob	gel de bany vibracional violeta	gel de bany vibracional violeta	ca	1	\N	2026-12-20 11:29:15.069	t	{cmt76tzum000504jw9uxs78na}
+cmxvrkrmy000408l6s1245ji8	Conte de Nadal	conte de nadal	ca	13	\N	2026-12-20 11:29:57.227	t	{cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmxre4lsy000308l8mmar4a1n}
+cmxvrl1fw000608l6hq1pu3bt	Jardinet de l'Àvia	jardinet de l'avia	ca	5	\N	2026-12-20 11:30:09.932	t	{cmvdeurhk000608jw49r1an3u}
+cmxvrlp0f000e08jqcifj1pp2	limoncello	limoncello	ca	1	\N	2026-12-20 11:30:40.479	t	{cmwql4hkn000308l8lcd344lz}
+cmxvt24k4000008juydtplqoc	Mel	mel	ca	84	\N	2026-12-20 12:11:26.74	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxw6ziqp000208jpacfc3eds	Gel de bany	gel de bany	ca	16	\N	2026-12-20 18:41:19.777	t	{cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy,cmx3hu0pk000507l8uur87y3v}
+cmxw75irt000708jps1njdpe2	Samarreta de running	samarreta de running	ca	43	\N	2026-12-20 18:45:59.753	t	{cmx4wq6r2000308list5rabx5}
+cmxw768yy000808jpo3sw9woh	Suport per mobil	suport per mobil	ca	1	\N	2026-12-20 18:46:33.706	t	{cmu48zg1j000804latnnz8suj}
+cmxgl6rh6000608l7ufdaqxh9	Huevos	huevos	ca	4	\N	2026-12-09 20:34:33.498	t	{cmvb37nm5000606k04r27atac,cmwyqhrwi000307jpxky3q1ug}
+cmxgnsoc3000008jnnpiorkad	Lot Nadal	lot nadal	ca	12	\N	2026-12-09 21:47:35.091	t	{cmvdeurhk000608jw49r1an3u}
+cmxgnvshj000008l3s5n9ug8v	Agenda 2027	agenda 2027	ca	1	\N	2026-12-09 21:50:00.439	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxh51n1e000008jp5yp5z1ww	Agenda	agenda	ca	2	\N	2026-12-10 05:50:26.786	t	{cmwi73gfs000f07gt0ofk54p6,cmx1wbo25000308jn6keh9xza}
+cmxh55uri000108jpbar4m4gt	Flor de muntanya	flor de muntanya	ca	12	\N	2026-12-10 05:53:43.422	t	{cmx0s7b1k000308jp2vaoke4y,cmx4wq6r2000308list5rabx5}
+cmxh5wxya000208jpw5x6w56b	Cosmetica	cosmetica	ca	47	\N	2026-12-10 06:14:47.266	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmx0s7b1k000308jp2vaoke4y,cmx2a88z7000508l84oosijfx}
+cmxh625yw000807jeog9b6vz1	Cosmetica	cosmetica	ca	47	cmxh604lx000207jezwivqe2s	2026-12-10 06:18:50.936	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmx0s7b1k000308jp2vaoke4y,cmx2a88z7000508l84oosijfx}
+cmxh62qsx000907jejgsg95s2	Cosmetica	cosmetica	ca	47	cmxh604lx000207jezwivqe2s	2026-12-10 06:19:17.937	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmx0s7b1k000308jp2vaoke4y,cmx2a88z7000508l84oosijfx}
+cmxh644mi000208l9r10vdlc8	Cosmetica	cosmetica	ca	47	cmxh604lx000207jezwivqe2s	2026-12-10 06:20:22.506	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmx0s7b1k000308jp2vaoke4y,cmx2a88z7000508l84oosijfx}
+cmxh6a9eb000308l9fk0aej91	Desodorant	desodorant	ca	2	cmxh604lx000207jezwivqe2s	2026-12-10 06:25:08.627	t	{cmssm8wtj000504jqj714t0qy,cmx3hu0pk000507l8uur87y3v}
+cmxh6jp7s000408l9aiaveh9x	Desodorant	desodorant	ca	2	cmxh604lx000207jezwivqe2s	2026-12-10 06:32:29.032	t	{cmssm8wtj000504jqj714t0qy,cmx3hu0pk000507l8uur87y3v}
+cmxh9l1vh000207l99vrmd1hg	Cosmetica	cosmetica	ca	47	cmxh604lx000207jezwivqe2s	2026-12-10 07:57:30.941	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmx0s7b1k000308jp2vaoke4y,cmx2a88z7000508l84oosijfx}
+cmxha6z9l000008l5wkrb50wv	Frutas y verduras	frutas y verduras	es	1	\N	2026-12-10 08:14:33.993	t	{cmx3hu0pk000507l8uur87y3v}
+cmxhbkqzw000008jse4honef8	Formatge	formatge	ca	14	\N	2026-12-10 08:53:16.076	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq}
+cmxhbv3qc000007k0cq1r0wjt	Fruita	fruita	ca	25	\N	2026-12-10 09:01:19.141	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmx561mjx000307jyu2ebehh6,cmqmvftzu000504jxy963ldl9,cmumzn74i000504l6rajo6gsl,cmxbnh2tq000307kzeck1hhx8,cmta0ytwc000504joj757a11g,cmveacks3000808jwogg6z0kj,cmw2eb3h2000808l4gduephaq,cmu400wnd000804l46nzu9ujl,cmx3hu0pk000507l8uur87y3v,cmu74eks0000504jzncojsx3w}
+cmxhbvic7000407k0r7bhpxhl	ascas	ascas	en	195	\N	2026-12-10 09:01:38.071	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxhbvr4m000507k0vk5jwchc	Fruita	fruita	ca	25	\N	2026-12-10 09:01:49.462	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmx561mjx000307jyu2ebehh6,cmqmvftzu000504jxy963ldl9,cmumzn74i000504l6rajo6gsl,cmxbnh2tq000307kzeck1hhx8,cmta0ytwc000504joj757a11g,cmveacks3000808jwogg6z0kj,cmw2eb3h2000808l4gduephaq,cmu400wnd000804l46nzu9ujl,cmx3hu0pk000507l8uur87y3v,cmu74eks0000504jzncojsx3w}
+cmxhfm3ir000008kxwo6wjjkq	Frutas y verduras	frutas y verduras	es	1	\N	2026-12-10 10:46:17.427	t	{cmx3hu0pk000507l8uur87y3v}
+cmxhklbd2000008jtfw0oc0k7	rawly	rawly	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-12-10 13:05:39.014	t	{cmxgrh609000307l0jbad91q6}
+cmxhkrwep000008l6jc23rtdt	rawly	rawly	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-12-10 13:10:46.225	t	{cmxgrh609000307l0jbad91q6}
+cmxhkyef1000108jtrsg4ja75	rawly	rawly	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-12-10 13:15:49.501	t	{cmxgrh609000307l0jbad91q6}
+cmxhmgm7t000108l64ukivfsp	Bròquil	broquil	ca	2	\N	2026-12-10 13:57:59.033	t	{cmurd9yox000605p5oxvp9x16,cmx3hu0pk000507l8uur87y3v}
+cmxhsmcbn000108lbl0frwq4x	Hibrew	hibrew	es	19	\N	2026-12-10 16:50:23.843	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxhsn9t9000008icgyziyij3	Hibrew	hibrew	es	19	\N	2026-12-10 16:51:07.246	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxhzfbj9000007l8ou2ser5y	Pebrots	pebrots	es	13	\N	2026-12-10 20:00:53.542	t	{cmwyqhrwi000307jpxky3q1ug,cmu74eks0000504jzncojsx3w}
+cmxhzheuv000107l8evstg4kw	lleida	lleida	en	2	\N	2026-12-10 20:02:31.159	t	{cmqmvftzu000504jxy963ldl9}
+cmxi074q4000008l03eqyp4fr	pin glasses	pin glasses	en	1	\N	2026-12-10 20:22:31.084	t	{cmvdeurhk000608jw49r1an3u}
+cmxi15xc9000608l8n6bqwbrz	cafè	cafe	ca	1758	\N	2026-12-10 20:49:34.473	t	{cmta0ytwc000504joj757a11g,cmwabumzb000c08l5qg9pp7e4,cmxdb5eo3000308i4ljs0c1bl,cmumzn74i000504l6rajo6gsl}
+cmxrvfqx9000007k1q9tuzll2	mitjons	mitjons	ca	62	cmpu7a2oe0000l8t232dsj2jq	2026-12-17 18:06:56.782	t	{cmv14u3pv000604juyxk38678}
+cmxi17wst000108lc1bmjam7y	Madre	madre	ca	25	\N	2026-12-10 20:51:07.085	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmsfp9jqk000a04lam2x5k8c6,cmt76tzum000504jw9uxs78na,cmu74eks0000504jzncojsx3w,cmwabumzb000c08l5qg9pp7e4}
+cmxi1821u000407l82dpkzcq0	Madre	madre	ca	25	\N	2026-12-10 20:51:13.89	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmsfp9jqk000a04lam2x5k8c6,cmt76tzum000504jw9uxs78na,cmu74eks0000504jzncojsx3w,cmwabumzb000c08l5qg9pp7e4}
+cmxi1efh6000507l8laqoiukh	Talabot	talabot	ca	70	\N	2026-12-10 20:56:11.226	t	{cmvdeurhk000608jw49r1an3u}
+cmxi1iinp000008jmxiw3bo44	Canviador nadó	canviador nado	ca	1	\N	2026-12-10 20:59:21.974	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxi3e1i2000608lcdcbkfgr5	Nadal	nadal	en	43	\N	2026-12-10 21:51:52.346	t	{cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684,cmx1wbo25000308jn6keh9xza,cmww3xj6w000308jvj7qi0vdl}
+cmxi3eck6000008igks4yzfzg	Nadal	nadal	en	43	\N	2026-12-10 21:52:06.678	t	{cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684,cmx1wbo25000308jn6keh9xza,cmww3xj6w000308jvj7qi0vdl}
+cmxi3eubx000008kymir4l5k3	Sock	sock	en	64	\N	2026-12-10 21:52:29.709	t	{cmv14u3pv000604juyxk38678}
+cmxi3sv8e000008k3vgprjgwe	oli	oli	ca	80	\N	2026-12-10 22:03:24.062	t	{cmx2a88z7000508l84oosijfx,cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmwyqhrwi000307jpxky3q1ug,cmurd9yox000605p5oxvp9x16,cmx1r9g6n000408jm229l1ost,cmvb37nm5000606k04r27atac}
+cmxi3wvz5000708igkg0usms8	mel	mel	ca	82	\N	2026-12-10 22:06:31.649	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxkuidal000f08iar35mfd5n	Bos	bos	ca	3	\N	2026-12-12 20:06:36.237	t	{cmx4wq6r2000308list5rabx5,cmu3ryyjw000504l5hlnyg2n6}
+cmxkuk2j6000108l3wsoziief	Àcre	acre	ca	49	\N	2026-12-12 20:07:55.602	t	{cmszywj3r000504k3hsrpz7a0}
+cmxlu3fkl000107l2i4agg6oy	Cervesa	cervesa	ca	29	\N	2026-12-13 12:42:45.525	t	{cmqmvftzu000504jxy963ldl9,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmxmtox81000408jno8rf154f	Cecotec 790	cecotec 790	en	26	\N	2026-12-14 05:19:14.737	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxnh7geg000008l2ijggzsua	oli d'oliva verge	oli d'oliva verge	ca	21	\N	2026-12-14 16:17:30.568	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmschno2s000504i9u18et026}
+cmxoejhyf000208jpfzy8rsol	tecneplas	tecneplas	ca	25	cmpu7a2oe0000l8t232dsj2jq	2026-12-15 07:50:39.783	t	{cmxhclu9h000308jngmxxlh8b}
+cmxoimsci000008l9uudlfbtn	Nur	nur	ca	2	\N	2026-12-15 09:45:11.682	t	{cmuoevn7h000604l6tvjg76ky}
+cmxoimue4000108l97nmzsxzz	Nur	nur	ca	2	\N	2026-12-15 09:45:14.332	t	{cmuoevn7h000604l6tvjg76ky}
+cmxpc73b4000208l54cr98jlp	Casa magí	casa magi	ca	153	\N	2026-12-15 23:32:47.872	t	{cmxni3f7g000408l20lhy71dn}
+cmxpc9c82000208k0roy288vv	Casa magí	casa magi	ca	153	\N	2026-12-15 23:34:32.738	t	{cmxni3f7g000408l20lhy71dn}
+cmxqjyh81000108jmcisq057t	Breville Prima Latte II	breville prima latte ii	en	4	\N	2026-12-16 19:57:49.105	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxqlily4000508l0sgynkbm9	Embutido	embutido	ca	27	\N	2026-12-16 20:41:27.965	t	{cmxni3f7g000408l20lhy71dn,cmschno2s000504i9u18et026}
+cmxqluaff000007ig3fhv2mny	Ratafia	ratafia	ca	1	\N	2026-12-16 20:50:32.907	t	{cmxni3f7g000408l20lhy71dn}
+cmxqlw1hd000107igfaxstog0	Cervesa	cervesa	ca	29	\N	2026-12-16 20:51:54.625	t	{cmqmvftzu000504jxy963ldl9,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq}
+cmxqp18xl000508ifjtamhsbj	Jersey	jersey	ca	24	\N	2026-12-16 22:19:56.409	t	{cmx4wq6r2000308list5rabx5,cmx561mjx000307jyu2ebehh6}
+cmxrpqfto000108l5ngh04iem	Lulu joies	lulu joies	ca	45	\N	2026-12-17 15:27:17.916	t	{cmwyu0vpk000707jnh7b6l3i2}
+cmxss9f7s000308jsn5oldgb2	Motxilles	motxilles	ca	140	\N	2026-12-18 09:25:49	t	{cmx30zmfq000307kz2rtzvk7d,cmx561mjx000307jyu2ebehh6}
+cmxssa4t1000508jsbk3q0nta	Motxilles	motxilles	ca	140	\N	2026-12-18 09:26:22.165	t	{cmx30zmfq000307kz2rtzvk7d,cmx561mjx000307jyu2ebehh6}
+cmxu143zu000008k52cqdqgjv	group head	group head	en	136	\N	2026-12-19 06:21:23.898	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuhhoci000007l3aw0ye4u8	Salut i força	salut i forca	ca	1	\N	2026-12-19 13:59:50.658	t	{cmufpbpez000504jvim1xuoet}
+cmxujw6oh000108iclwzz0r8e	champu verd	champu verd	ca	2	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:07:06.833	t	{cmutnkcio000604l30ke9ahad,cmt76tzum000504jw9uxs78na}
+cmxupjvnq000008jpg6jvd0m0	Cafeteras	cafeteras	es	1596	\N	2026-12-19 17:45:30.374	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuplecr000008l0se5zitof	Portafiltro Ascaso	portafiltro ascaso	es	42	\N	2026-12-19 17:46:41.259	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuqr3nz000608jpyc8dnj7w	Hibrew h10A	hibrew h10a	en	2	\N	2026-12-19 18:19:06.959	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuu6b3f000107lc55o2vkoo	talabot	talabot	ca	70	\N	2026-12-19 19:54:55.275	t	{cmvdeurhk000608jw49r1an3u}
+cmxuu8r9v000308l3rh4emqbc	talabot jardinet	talabot jardinet	ca	5	\N	2026-12-19 19:56:49.556	t	{cmvdeurhk000608jw49r1an3u}
+cmxuucz1e000408l3br7771rb	talabot conte	talabot conte	ca	11	\N	2026-12-19 20:00:06.242	t	{cmvdeurhk000608jw49r1an3u}
+cmxuuffdt000008jvqtiv56wc	talabot conte	talabot conte	ca	11	\N	2026-12-19 20:02:00.737	t	{cmvdeurhk000608jw49r1an3u}
+cmxuug2td000207lcpyacm2jb	Cafetera	cafetera	ca	1596	\N	2026-12-19 20:02:31.105	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuugrft000307lch9ufgeqs	Cafetera	cafetera	ca	1596	\N	2026-12-19 20:03:03.017	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuuh21r000407lcybdtc1a1	Cafetera	cafetera	ca	1596	\N	2026-12-19 20:03:16.767	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuujuoa000707lc0ema8hre	Suport i bossa	suport i bossa	ca	8	\N	2026-12-19 20:05:27.178	t	{cmtuipd97000504ih65dt77q5}
+cmxuukvau000308jvm2h14ads	bossa	bossa	ca	384	\N	2026-12-19 20:06:14.646	t	{cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmszywj3r000504k3hsrpz7a0}
+cmxuurfs4000j07lcv5o2skkx	Aromática	aromatica	es	150	\N	2026-12-19 20:11:21.124	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmx1r9g6n000408jm229l1ost,cmuoevn7h000604l6tvjg76ky}
+cmxuus1ph000508jvbw28nj9d	Aromática el Jardinet	aromatica el jardinet	es	4	\N	2026-12-19 20:11:49.541	t	{cmvdeurhk000608jw49r1an3u}
+cmxuusnl9000608jvf1jq7jwd	Esprai textil	esprai textil	es	8	\N	2026-12-19 20:12:17.901	t	{cmveacks3000808jwogg6z0kj}
+cmxuut5rl000708jvvc8uw8q0	Olí de moringa	oli de moringa	es	4	\N	2026-12-19 20:12:41.457	t	{cmx2a88z7000508l84oosijfx}
+cmxuuxhw1000d08jvf3s5q570	Suport Per al Mobil	suport per al mobil	es	1	\N	2026-12-19 20:16:03.793	t	{cmu48zg1j000804latnnz8suj}
+cmxuuxzd8000e08jv81gvuspa	Bossa tote	bossa tote	es	77	\N	2026-12-19 20:16:26.444	t	{cmszywj3r000504k3hsrpz7a0,cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmtt5e5ni000504jpg4lzgr78,cmx1wbo25000308jn6keh9xza}
+cmxvjzdz7000208jrvorjmb1h	Esprai tèxtil Koharu Frambuesa Llimona	esprai textil koharu frambuesa llimona	ca	1	\N	2026-12-20 07:57:22.435	t	{cmveacks3000808jwogg6z0kj}
+cmxvotf15000008l2ijrhi2jz	Marcs	marcs	ca	294	\N	2026-12-20 10:12:41.945	t	{cmxgrh609000307l0jbad91q6,cmtmtvvcf000504l2a133x04p,cmveacks3000808jwogg6z0kj,cmu48zg1j000804latnnz8suj,cmxhclu9h000308jngmxxlh8b,cmwabumzb000c08l5qg9pp7e4,cmx4wq6r2000308list5rabx5}
+cmxvt0a0b000008l1lv6mybwh	Formatge	formatge	ca	28	\N	2026-12-20 12:10:00.492	t	{cmxni3f7g000408l20lhy71dn,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq}
+cmxvt4cof000608l1lniyjhrt	Mel de romani	mel de romani	ca	9	\N	2026-12-20 12:13:10.575	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxw76y78000a08jptwzx18jd	Bossa	bossa	ca	384	\N	2026-12-20 18:47:06.404	t	{cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj}
+cmxwf7tnh000107l8hk3dabca	Camiseta	camiseta	ca	78	\N	2026-12-20 22:31:44.093	t	{cmx4wq6r2000308list5rabx5,cmu48zg1j000804latnnz8suj}
+cmxwix14a000308jt9wsgle72	el jardinet	el jardinet	ca	5	\N	2026-12-21 00:15:19.018	t	{cmvdeurhk000608jw49r1an3u}
+cmxwiyps5000508jnsa151n1j	ksumai	ksumai	ca	9	\N	2026-12-21 00:16:37.638	t	{cmx2a88z7000508l84oosijfx}
+cmxwiyv2g000608jnwxp6ptu8	oli ksumai	oli ksumai	ca	4	\N	2026-12-21 00:16:44.488	t	{cmx2a88z7000508l84oosijfx}
+cmxwizxcz000708jnbo7wuodx	café	cafe	ca	1767	\N	2026-12-21 00:17:34.115	t	{cmwabumzb000c08l5qg9pp7e4,cmvdeurhk000608jw49r1an3u,cmta0ytwc000504joj757a11g,cmxdb5eo3000308i4ljs0c1bl}
+cmxwj0203000808jnaopkyjrc	café brasil	cafe brasil	ca	3	\N	2026-12-21 00:17:40.131	t	{cmta0ytwc000504joj757a11g,cmu400wnd000804l46nzu9ujl,cmwabumzb000c08l5qg9pp7e4}
+cmxwj1uvp000b08jn7nv3fwk2	samarreta de running	samarreta de running	ca	43	\N	2026-12-21 00:19:04.213	t	{cmx4wq6r2000308list5rabx5}
+cmxwj21og000408jtzg2v48t2	samarreta de running	samarreta de running	ca	43	\N	2026-12-21 00:19:13.024	t	{cmx4wq6r2000308list5rabx5}
+cmxwj37or000508jtrwr9q0mg	suport per al	suport per al	ca	92	\N	2026-12-21 00:20:07.467	t	{cmvjevfn3000607jklupgg325,cmww3xj6w000308jvj7qi0vdl,cmu48zg1j000804latnnz8suj,cmwabumzb000c08l5qg9pp7e4}
+cmxwj3ufw000d08jny3wzjd9t	bossa tote	bossa tote	ca	77	\N	2026-12-21 00:20:36.956	t	{cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxwj49k0000e08jn69inszvu	bossa tote de cotó, disseny	bossa tote de coto, disseny	ca	10	\N	2026-12-21 00:20:56.544	t	{cmu48zg1j000804latnnz8suj}
+cmxwj4svf000f08jnpf75nypg	salu i força	salu i forca	ca	3	\N	2026-12-21 00:21:21.579	t	{cmu48zg1j000804latnnz8suj,cmufpbpez000504jvim1xuoet,cmveacks3000808jwogg6z0kj}
+cmxwj4whj000g08jn4vbygdfx	salut i força	salut i forca	ca	2	\N	2026-12-21 00:21:26.263	t	{cmufpbpez000504jvim1xuoet,cmu48zg1j000804latnnz8suj}
+cmxwj54va000h08jnkkmz89v8	bossa tote	bossa tote	ca	77	\N	2026-12-21 00:21:37.126	t	{cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxwj5c8w000008lb46izqmit	bossa tote	bossa tote	ca	77	\N	2026-12-21 00:21:46.688	t	{cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxwj5j4d000108lbhbr0sxoc	bossa tote	bossa tote	ca	77	\N	2026-12-21 00:21:55.597	t	{cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxwj5put000608jtimj86gqt	bossa tote	bossa tote	ca	77	\N	2026-12-21 00:22:04.325	t	{cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxx8ugvx000008lcd09uxqpa	weimaraner	weimaraner	ca	70	cmpu7a2oe0000l8t232dsj2jq	2026-12-21 12:21:09.501	t	{cmxwcqjnv000308lbd3tjogmv}
+cmxi5smaj000108jyljnuuzql	Backpack	backpack	en	122	\N	2026-12-10 22:59:11.707	t	{cmx561mjx000307jyu2ebehh6}
+cmxi5sv32000008juv4c81rmo	Backpack	backpack	en	122	\N	2026-12-10 22:59:23.102	t	{cmx561mjx000307jyu2ebehh6}
+cmxi5t1me000108ju63sqr480	Backpack	backpack	en	122	\N	2026-12-10 22:59:31.574	t	{cmx561mjx000307jyu2ebehh6}
+cmxi6w2k5000008l01tf1djpp	Salsa	salsa	es	18	\N	2026-12-10 23:29:52.373	t	{cmwyqhrwi000307jpxky3q1ug,cmvb37nm5000606k04r27atac,cmtttwq1d000504joleuz8k9q,cmu74eks0000504jzncojsx3w,cmwabumzb000c08l5qg9pp7e4}
+cmxi75mt4000008jnvwjn5b84	Cava	cava	en	7	\N	2026-12-10 23:37:18.52	t	{cmtttwq1d000504joleuz8k9q,cmtt5e5ni000504jpg4lzgr78,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmurd9yox000605p5oxvp9x16}
+cmxi76krm000108l02hud0xny	Wine	wine	en	24	\N	2026-12-10 23:38:02.531	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmwyqhrwi000307jpxky3q1ug,cmww3xj6w000308jvj7qi0vdl,cmw2eb3h2000808l4gduephaq,cmx561mjx000307jyu2ebehh6}
+cmxi96u0e000208jnbaohblya	Coffee	coffee	en	677	\N	2026-12-11 00:34:13.743	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmxdb5eo3000308i4ljs0c1bl,cmumzn74i000504l6rajo6gsl}
+cmxilog0k000007ku2r4ixkfo	Mel	mel	ca	82	\N	2026-12-11 06:23:50.804	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxilogyf000107kuvs85qchw	Mel	mel	ca	82	\N	2026-12-11 06:23:52.023	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxim7xuh000008l8xjkejydk	Coffee	coffee	en	677	\N	2026-12-11 06:39:00.377	t	{cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmxdb5eo3000308i4ljs0c1bl,cmumzn74i000504l6rajo6gsl}
+cmxinpj84000207ku65u9nz9q	Alimentació	alimentacio	ca	23	\N	2026-12-11 07:20:40.852	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5,cmxhclu9h000308jngmxxlh8b}
+cmxinpjeb000307kudjana2i7	Alimentació	alimentacio	ca	23	\N	2026-12-11 07:20:41.075	t	{cmwabumzb000c08l5qg9pp7e4,cmtuipd97000504ih65dt77q5,cmxhclu9h000308jngmxxlh8b}
+cmxinpzoo000007l7rk5fdw4j	Fruita	fruita	ca	43	\N	2026-12-11 07:21:02.185	t	{cmwabumzb000c08l5qg9pp7e4,cmxgrh609000307l0jbad91q6,cmumzn74i000504l6rajo6gsl,cmx561mjx000307jyu2ebehh6,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmta0ytwc000504joj757a11g,cmxbnh2tq000307kzeck1hhx8,cmw2eb3h2000808l4gduephaq,cmqmvftzu000504jxy963ldl9}
+cmxinsxxr000407kuvy4ti37v	Miro	miro	ca	1	\N	2026-12-11 07:23:19.887	t	{cmv14u3pv000604juyxk38678}
+cmxint53u000507kutixpqux1	Vermut	vermut	ca	1	\N	2026-12-11 07:23:29.178	t	{cmtmtvvcf000504l2a133x04p}
+cmxio4oyp000107jv761kcwx8	Samarreta	samarreta	ca	46	\N	2026-12-11 07:32:28.129	t	{cmx4wq6r2000308list5rabx5,cmw2eb3h2000808l4gduephaq}
+cmxio56t1000207jvx39p8kn9	Samarreta	samarreta	ca	46	\N	2026-12-11 07:32:51.253	t	{cmx4wq6r2000308list5rabx5,cmw2eb3h2000808l4gduephaq}
+cmxio5spd000307jv9t87josr	Feec	feec	ca	5	\N	2026-12-11 07:33:19.633	t	{cmx4wq6r2000308list5rabx5}
+cmxiqo6g4000007l5sw2t7kj4	Nur	nur	ca	2	\N	2026-12-11 08:43:36.485	t	{cmuoevn7h000604l6tvjg76ky}
+cmxir98j3000607jptd3zs97k	One piece	one piece	en	326	\N	2026-12-11 08:59:58.959	t	{cmtt5e5ni000504jpg4lzgr78,cmx561mjx000307jyu2ebehh6}
+cmxirogdo000707jpbaa0ctqo	Taronja xocolata	taronja xocolata	es	2	\N	2026-12-11 09:11:48.972	t	{cmta0ytwc000504joj757a11g}
+cmxit8jh2000007i7fsd89hkj	Mel	mel	ca	82	\N	2026-12-11 09:55:25.718	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxix72xu000008kzgrhi39zg	Carolina reaper	carolina reaper	en	5	\N	2026-12-11 11:46:16.098	t	{cmwyqhrwi000307jpxky3q1ug,cmu74eks0000504jzncojsx3w}
+cmxj437u4000108l8ave39juz	Mel	mel	ca	82	\N	2026-12-11 14:59:13.132	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxj43rfh000208l8806mij9k	Mel	mel	ca	82	\N	2026-12-11 14:59:38.525	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxj5i141000008k1anclxd56	Aliments	aliments	ca	46	\N	2026-12-11 15:38:43.873	t	{cmtuipd97000504ih65dt77q5,cmx561mjx000307jyu2ebehh6,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmwabumzb000c08l5qg9pp7e4,cmx0s7b1k000308jp2vaoke4y,cmx2a88z7000508l84oosijfx,cmxhclu9h000308jngmxxlh8b,cmwql4hkn000308l8lcd344lz,cmtt5e5ni000504jpg4lzgr78}
+cmxj5isce000108k1zwwxfewo	Aliments	aliments	ca	46	\N	2026-12-11 15:39:19.166	t	{cmtuipd97000504ih65dt77q5,cmx561mjx000307jyu2ebehh6,cmssm8wtj000504jqj714t0qy,cmu74eks0000504jzncojsx3w,cmwabumzb000c08l5qg9pp7e4,cmx0s7b1k000308jp2vaoke4y,cmx2a88z7000508l84oosijfx,cmxhclu9h000308jngmxxlh8b,cmwql4hkn000308l8lcd344lz,cmtt5e5ni000504jpg4lzgr78}
+cmxj6lzk9000208k1t2xi7fdu	Vi	vi	ca	44	\N	2026-12-11 16:09:48.105	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmwabumzb000c08l5qg9pp7e4}
+cmxj6nfgb000308k1qrbhc2gi	Vi	vi	ca	44	\N	2026-12-11 16:10:55.355	t	{cmsfp9jqk000a04lam2x5k8c6,cmtmtvvcf000504l2a133x04p,cmschno2s000504i9u18et026,cmwabumzb000c08l5qg9pp7e4}
+cmxj6qtld000008jtleqhdw6g	guants	guants	ca	5	\N	2026-12-11 16:13:33.649	t	{cmu74eks0000504jzncojsx3w}
+cmxj6r844000108jttft2anjy	Bufanda	bufanda	ca	9	\N	2026-12-11 16:13:52.468	t	{cmtt5e5ni000504jpg4lzgr78,cmx561mjx000307jyu2ebehh6}
+cmxj6rqjx000208jtxl8qe6ci	Bufanda	bufanda	ca	9	\N	2026-12-11 16:14:16.365	t	{cmtt5e5ni000504jpg4lzgr78,cmx561mjx000307jyu2ebehh6}
+cmxj79bv1000308jtaceyxlqc	Bosses	bosses	ca	350	\N	2026-12-11 16:27:57.133	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza,cmszywj3r000504k3hsrpz7a0}
+cmxj79v8x000008iffc8rq58l	Bosses	bosses	ca	350	\N	2026-12-11 16:28:22.258	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza,cmszywj3r000504k3hsrpz7a0}
+cmxj79vum000508k1xke9ui7x	Bosses	bosses	ca	350	\N	2026-12-11 16:28:23.039	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza,cmszywj3r000504k3hsrpz7a0}
+cmxj7avsp000608k1cvkvj40n	Bolso	bolso	ca	269	\N	2026-12-11 16:29:09.625	t	{cmszywj3r000504k3hsrpz7a0}
+cmxj7b30p000708k11yod2omw	Bolso grande	bolso grande	ca	55	\N	2026-12-11 16:29:18.985	t	{cmszywj3r000504k3hsrpz7a0,cmx561mjx000307jyu2ebehh6,cmtt5e5ni000504jpg4lzgr78,cmx1wbo25000308jn6keh9xza}
+cmxj97yab000b08k12wfmtlw5	bossa barcelona	bossa barcelona	ca	7	\N	2026-12-11 17:22:52.115	t	{cmszywj3r000504k3hsrpz7a0,cmxdb5eo3000308i4ljs0c1bl,cmx4wq6r2000308list5rabx5,cmx3hu0pk000507l8uur87y3v}
+cmxj98c35000c08k1l4vzmm6y	bolso barcelona	bolso barcelona	ca	3	\N	2026-12-11 17:23:10.001	t	{cmszywj3r000504k3hsrpz7a0,cmx3hu0pk000507l8uur87y3v}
+cmxj98hb9000d08k19h9tnzx5	barcelona	barcelona	ca	197	\N	2026-12-11 17:23:16.773	t	{cmsz4btib000504jo28yu4wx0,cmxhclu9h000308jngmxxlh8b,cmxdb5eo3000308i4ljs0c1bl,cmszywj3r000504k3hsrpz7a0,cmx4wq6r2000308list5rabx5,cmvdeurhk000608jw49r1an3u,cmwabumzb000c08l5qg9pp7e4}
+cmxjbqmlv000408l27n2kc8s6	pessebre	pessebre	ca	1	\N	2026-12-11 18:33:22.675	t	{cmx1r9g6n000408jm229l1ost}
+cmxjbqn4y000508l24wozw45m	nadal	nadal	ca	43	\N	2026-12-11 18:33:23.362	t	{cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmx1wbo25000308jn6keh9xza,cmx30zmfq000307kz2rtzvk7d,cmun1w1c8000304jyitxai684}
+cmxjbqnlg000608l263kg3sil	torró	torro	ca	2	\N	2026-12-11 18:33:23.956	t	{cmx4wq6r2000308list5rabx5}
+cmxjbqwmx000a08l2duckrf6d	xocolata	xocolata	ca	24	\N	2026-12-11 18:33:35.673	t	{cmwyqhrwi000307jpxky3q1ug,cmumzn74i000504l6rajo6gsl,cmwabumzb000c08l5qg9pp7e4,cmqmvftzu000504jxy963ldl9,cmx1wbo25000308jn6keh9xza,cmta0ytwc000504joj757a11g,cmxdb5eo3000308i4ljs0c1bl,cmx1r9g6n000408jm229l1ost,cmwtjno6o000507jk2tmtlq1k,cmu74eks0000504jzncojsx3w,cmveacks3000808jwogg6z0kj}
+cmxjbqx4p000b08l2rn0boilm	conte	conte	ca	114	\N	2026-12-11 18:33:36.313	t	{cmvdeurhk000608jw49r1an3u,cmxgrh609000307l0jbad91q6,cmsfp9jqk000a04lam2x5k8c6,cmwyqhrwi000307jpxky3q1ug,cmw2eb3h2000808l4gduephaq,cmu17ltw7000504l191l8596j,cmssm8wtj000504jqj714t0qy,cmtt5e5ni000504jpg4lzgr78,cmtttwq1d000504joleuz8k9q,cmszywj3r000504k3hsrpz7a0}
+cmxjbqxkt000c08l2x1x3fhc4	joguina	joguina	ca	1	\N	2026-12-11 18:33:36.893	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxjbqy39000d08l2pd5futq1	regal nadal	regal nadal	ca	42	\N	2026-12-11 18:33:37.557	t	{cmvdeurhk000608jw49r1an3u,cmx4wq6r2000308list5rabx5,cmtt5e5ni000504jpg4lzgr78,cmx1r9g6n000408jm229l1ost,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684,cmx1wbo25000308jn6keh9xza}
+cmxjbqyi5000e08l2g6o5vc0l	catalanet	catalanet	ca	1	\N	2026-12-11 18:33:38.093	t	{cmun1w1c8000304jyitxai684}
+cmxjbqyws000f08l2rfywqg8o	galetes	galetes	ca	5	\N	2026-12-11 18:33:38.62	t	{cmwabumzb000c08l5qg9pp7e4,cmx1wbo25000308jn6keh9xza,cmvdeurhk000608jw49r1an3u}
+cmxjbqzef000g08l2hd0svjst	fusta	fusta	ca	179	\N	2026-12-11 18:33:39.255	t	{cmtt5e5ni000504jpg4lzgr78,cmvjevfn3000607jklupgg325,cmwabumzb000c08l5qg9pp7e4,cmwqpuaym000308l6qvois9hv}
+cmxjbqzt6000h08l2s37x3mpr	manta	manta	ca	12	\N	2026-12-11 18:33:39.786	t	{cmtt5e5ni000504jpg4lzgr78,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmxjbr0pc000j08l22lsue6ah	carbó	carbo	ca	19	\N	2026-12-11 18:33:40.944	t	{cmx3hu0pk000507l8uur87y3v,cmsq2qfh9000504jor63lbyxz,cmutnkcio000604l30ke9ahad,cmveacks3000808jwogg6z0kj,cmwabumzb000c08l5qg9pp7e4,cmqmvftzu000504jxy963ldl9,cmx4wq6r2000308list5rabx5,cmssm8wtj000504jqj714t0qy}
+cmxjbr1jf000l08l2wg7q3gvt	mitjons	mitjons	ca	61	\N	2026-12-11 18:33:42.027	t	{cmv14u3pv000604juyxk38678}
+cmxjburl6000m08l2bbopbyie	mel	mel	ca	82	\N	2026-12-11 18:36:35.754	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxjc0zin000n08l2h8k2blmh	ametlles	ametlles	ca	18	\N	2026-12-11 18:41:25.967	t	{cmssm8wtj000504jqj714t0qy,cmxgrh609000307l0jbad91q6,cmvdeurhk000608jw49r1an3u,cmsq9vcg3000504ii72boaqr9}
+cmxjc0zyn000o08l2etpvj1f1	avellanes	avellanes	ca	13	\N	2026-12-11 18:41:26.543	t	{cmtt5e5ni000504jpg4lzgr78,cmwyqhrwi000307jpxky3q1ug,cmssm8wtj000504jqj714t0qy,cmxgrh609000307l0jbad91q6,cmvb37nm5000606k04r27atac}
+cmxjc10ep000p08l2d99vrcd2	fruits secs	fruits secs	ca	24	\N	2026-12-11 18:41:27.121	t	{cmssm8wtj000504jqj714t0qy,cmx2a88z7000508l84oosijfx,cmw2eb3h2000808l4gduephaq,cmvdeurhk000608jw49r1an3u,cmwyqhrwi000307jpxky3q1ug,cmutnkcio000604l30ke9ahad,cmqmvftzu000504jxy963ldl9,cmx0s7b1k000308jp2vaoke4y,cmtmtvvcf000504l2a133x04p,cmu74eks0000504jzncojsx3w,cmu400wnd000804l46nzu9ujl,cmv14u3pv000604juyxk38678,cmx3hu0pk000507l8uur87y3v}
+cmxjc10v0000q08l20s7t38le	mel	mel	ca	82	\N	2026-12-11 18:41:27.708	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxjc11bl000r08l2y4a9m9uv	caramels	caramels	ca	18	\N	2026-12-11 18:41:28.305	t	{cmtuipd97000504ih65dt77q5,cmumzn74i000504l6rajo6gsl,cmssm8wtj000504jqj714t0qy,cmw2eb3h2000808l4gduephaq,cmszywj3r000504k3hsrpz7a0,cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmxjc11rb000s08l28ovibbyw	llaminadures	llaminadures	ca	15	\N	2026-12-11 18:41:28.871	t	{cmsq9vcg3000504ii72boaqr9,cmtuipd97000504ih65dt77q5}
+cmxjc12p3000u08l2q7k7qh7f	cacau	cacau	ca	33	\N	2026-12-11 18:41:30.087	t	{cmxgrh609000307l0jbad91q6,cmssm8wtj000504jqj714t0qy,cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmx3hu0pk000507l8uur87y3v,cmutnkcio000604l30ke9ahad,cmwyqhrwi000307jpxky3q1ug}
+cmxjc135n000v08l2prr3hbsq	amigurumi	amigurumi	ca	130	\N	2026-12-11 18:41:30.683	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxjc13ko000w08l2qfz4mzys	conte infantil	conte infantil	ca	3	\N	2026-12-11 18:41:31.224	t	{cmtt5e5ni000504jpg4lzgr78,cmx3hu0pk000507l8uur87y3v}
+cmxjc146h000x08l2lzsjl0qy	llibre	llibre	ca	24	\N	2026-12-11 18:41:32.01	t	{cmtt5e5ni000504jpg4lzgr78,cmu5df56z000504jsvxlxuzav,cmx1wbo25000308jn6keh9xza,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj,cmwi73gfs000f07gt0ofk54p6,cmvdeurhk000608jw49r1an3u,cmu74eks0000504jzncojsx3w,cmszywj3r000504k3hsrpz7a0}
+cmxjc14n6000y08l2u727b42e	joc	joc	ca	113	\N	2026-12-11 18:41:32.61	t	{cmx1wbo25000308jn6keh9xza,cmt76tzum000504jw9uxs78na,cmsiutxii000504joynhtbi7b,cmwabumzb000c08l5qg9pp7e4,cmx561mjx000307jyu2ebehh6,cmtt5e5ni000504jpg4lzgr78,cmx4wq6r2000308list5rabx5}
+cmxjc16rz001308l2efa3z5hg	cava	cava	ca	7	\N	2026-12-11 18:41:35.375	t	{cmtttwq1d000504joleuz8k9q,cmtt5e5ni000504jpg4lzgr78,cmschno2s000504i9u18et026,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmurd9yox000605p5oxvp9x16}
+cmxjd7kxn001908l2e2acz04d	Estovalles	estovalles	ca	12	\N	2026-12-11 19:14:33.275	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxkui5y6000e08ial3vuab4v	Bo	bo	ca	4	\N	2026-12-12 20:06:26.718	t	{cmtmtvvcf000504l2a133x04p,cmu74eks0000504jzncojsx3w,cmx3hu0pk000507l8uur87y3v}
+cmxkuj8u0000008l38dld8yr7	Àcre	acre	ca	49	\N	2026-12-12 20:07:17.112	t	{cmszywj3r000504k3hsrpz7a0}
+cmxlx4v2p000008jp2lg7449u	Vi negre	vi negre	ca	9	\N	2026-12-13 14:07:51.121	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026}
+cmxmtpvhj000508jnlvswugt1	Cecotec 790	cecotec 790	en	26	\N	2026-12-14 05:19:59.143	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxmtq09j000608jnqtng9nrz	Cecotec 790	cecotec 790	en	26	\N	2026-12-14 05:20:05.335	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxnl2usb000007l0oaivfmgl	C304	c304	ca	9	\N	2026-12-14 18:05:54.395	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxoj2dfl000007jtyz4yo9qp	Pilota de carn	pilota de carn	ca	1	\N	2026-12-15 09:57:18.85	t	{cmxni3f7g000408l20lhy71dn}
+cmxpc80k6000008k0zcnypmdh	Casa magí	casa magi	ca	153	\N	2026-12-15 23:33:30.966	t	{cmxni3f7g000408l20lhy71dn}
+cmxpc8vjm000108k0czdtnhzc	Casa magí	casa magi	ca	153	\N	2026-12-15 23:34:11.122	t	{cmxni3f7g000408l20lhy71dn}
+cmxqlk0kg000608l068guxgwv	Embutido	embutido	ca	27	\N	2026-12-16 20:42:33.568	t	{cmxni3f7g000408l20lhy71dn,cmschno2s000504i9u18et026}
+cmxrvgln7000207k1zrm1rsvx	mitjons	mitjons	ca	62	cmpu7a2oe0000l8t232dsj2jq	2026-12-17 18:07:36.595	t	{cmv14u3pv000604juyxk38678}
+cmxsy3rrk000008kw3in2xpqq	joguines	joguines	ca	6	\N	2026-12-18 12:09:23.024	t	{cmtt5e5ni000504jpg4lzgr78,cmx561mjx000307jyu2ebehh6}
+cmxsy43b1000108kwij0ebjt0	infantil	infantil	ca	80	\N	2026-12-18 12:09:37.981	t	{cmx561mjx000307jyu2ebehh6,cmx3hu0pk000507l8uur87y3v,cmx30zmfq000307kz2rtzvk7d,cmtt5e5ni000504jpg4lzgr78}
+cmxu89n9c000008k3n4a4ssz9	Moneder	moneder	ca	56	\N	2026-12-19 09:41:39.456	t	{cmx561mjx000307jyu2ebehh6,cmszywj3r000504k3hsrpz7a0,cmx1wbo25000308jn6keh9xza,cmtt5e5ni000504jpg4lzgr78}
+cmxujus4j000008kxwp97n3aw	sabo solid	sabo solid	ca	16	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:06:01.315	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmxujvw0h000008ic8ijwukbp	gel bany violeta	gel bany violeta	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:06:53.01	t	{cmt76tzum000504jw9uxs78na}
+cmxujwe6h000208ico1ld1yxi	conte nadal taronja	conte nadal taronja	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:07:16.553	t	{cmvdeurhk000608jw49r1an3u,cmxre4lsy000308l8mmar4a1n}
+cmxupkabz000208jpolimqzu4	Brazo café	brazo cafe	es	1	\N	2026-12-19 17:45:49.391	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxupl8z7000408jpy80jl9hn	Portafiltro Ascaso	portafiltro ascaso	es	42	\N	2026-12-19 17:46:34.291	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxupmqrt000508jpl5yunddw	Portafiltro Ascaso	portafiltro ascaso	es	42	\N	2026-12-19 17:47:44.009	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxut43q9000008jw1q2hdo7h	Espelma aromatica nadal	espelma aromatica nadal	es	14	\N	2026-12-19 19:25:12.801	t	{cmvdeurhk000608jw49r1an3u,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
+cmxut46kf000108jwa31uwsvm	Espelma aromatica jardinet	espelma aromatica jardinet	es	4	\N	2026-12-19 19:25:16.479	t	{cmvdeurhk000608jw49r1an3u}
+cmxuulpuu000408jj5a9fdcfh	Sabo	sabo	es	202	\N	2026-12-19 20:06:54.246	t	{cmxkghiaa000707jsuzhyc54k,cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmsq2qfh9000504jor63lbyxz,cmvdeurhk000608jw49r1an3u}
+cmxuum1ue000408jveo0lg3bi	Sabo solid	sabo solid	es	16	\N	2026-12-19 20:07:09.782	t	{cmx3hu0pk000507l8uur87y3v,cmutnkcio000604l30ke9ahad,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmxuund7y000a07lc8zw6dxd2	Sabo solid de lavanda	sabo solid de lavanda	es	5	\N	2026-12-19 20:08:11.182	t	{cmx3hu0pk000507l8uur87y3v,cmutnkcio000604l30ke9ahad}
+cmxuuqbcr000g07lcs11ogmf1	Espelma aromática	espelma aromatica	es	109	\N	2026-12-19 20:10:28.731	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmssm8wtj000504jqj714t0qy,cmx1r9g6n000408jm229l1ost}
+cmxuur06v000i07lcn3xq04ec	Wax	wax	es	155	\N	2026-12-19 20:11:00.919	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmx1r9g6n000408jm229l1ost}
+cmxuuwqa9000b08jvmx4b3ufx	Samarreta de running	samarreta de running	es	43	\N	2026-12-19 20:15:28.017	t	{cmx4wq6r2000308list5rabx5,cmu48zg1j000804latnnz8suj}
+cmxuuxbpu000c08jv0w5osmp2	Suport Per	suport per	es	92	\N	2026-12-19 20:15:55.794	t	{cmvjevfn3000607jklupgg325,cmu48zg1j000804latnnz8suj,cmww3xj6w000308jvj7qi0vdl,cmwabumzb000c08l5qg9pp7e4}
+cmxuvhuyn000v07lcr4zhlsev	Gel de bany	gel de bany	ca	16	\N	2026-12-19 20:31:53.855	t	{cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmt76tzum000504jw9uxs78na}
+cmxuvk5yd000y07lcvaipbcum	Espelma aromatica de nadal	espelma aromatica de nadal	ca	14	\N	2026-12-19 20:33:41.413	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmxuvqzo1000j08jvqktd5g3q	Spray  textil koharu	spray textil koharu	ca	1	\N	2026-12-19 20:38:59.857	t	{cmveacks3000808jwogg6z0kj}
+cmxuvxj2e000w08jvdt5lq313	Samarreta de running de maniga...	samarreta de running de maniga...	ca	39	\N	2026-12-19 20:44:04.934	t	{cmx4wq6r2000308list5rabx5}
+cmxv1k1z3000008l3dn7r9r07	Sota la Figuera	sota la figuera	ca	6	\N	2026-12-19 23:21:33.951	t	{cmvdeurhk000608jw49r1an3u,cmsfp9jqk000a04lam2x5k8c6}
+cmxvjzico000408jr727kqz1o	moringa	moringa	ca	6	\N	2026-12-20 07:57:28.104	t	{cmx2a88z7000508l84oosijfx}
+cmxvjzkun000508jrsbw9230w	Cafè Brasil Catuai Tairongo	cafe brasil catuai tairongo	ca	1	\N	2026-12-20 07:57:31.343	t	{cmta0ytwc000504joj757a11g}
+cmxvjzoc4000008lbe1zxfkmr	Limoncello	limoncello	ca	1	\N	2026-12-20 07:57:35.86	t	{cmwql4hkn000308l8lcd344lz}
+cmxvjzqlj000108lbt4sq9v23	Samarreta running Santa's Club Tuga Wear	samarreta running santa's club tuga wear	ca	2	\N	2026-12-20 07:57:38.791	t	{cmx4wq6r2000308list5rabx5}
+cmxvjzsqh000208lb6ezo4530	Suport per al mòbil personalitzable Salut i Força	suport per al mobil personalitzable salut i forca	ca	1	\N	2026-12-20 07:57:41.561	t	{cmu48zg1j000804latnnz8suj}
+cmxvk0317000708jr4m1nmp34	Bossa tote negra de cotó, disseny...	bossa tote negra de coto, disseny...	ca	6	\N	2026-12-20 07:57:54.907	t	{cmu48zg1j000804latnnz8suj}
+cmxvk04a8000808jrga4l75li	Sabó sòlid de Romaní	sabo solid de romani	ca	2	\N	2026-12-20 07:57:56.528	t	{cmutnkcio000604l30ke9ahad}
+cmxvk0b08000408lbq7fztoem	Oli de moringa facial i corporal Ksumai 53 100 ml	oli de moringa facial i corporal ksumai 53 100 ml	ca	2	\N	2026-12-20 07:58:05.24	t	{cmx2a88z7000508l84oosijfx}
+cmxvox7rl000108l2e6ulrxys	Marcs	marcs	ca	294	\N	2026-12-20 10:15:39.153	t	{cmxgrh609000307l0jbad91q6,cmtmtvvcf000504l2a133x04p,cmveacks3000808jwogg6z0kj,cmu48zg1j000804latnnz8suj,cmxhclu9h000308jngmxxlh8b,cmwabumzb000c08l5qg9pp7e4,cmx4wq6r2000308list5rabx5}
+cmxvoxl3o000007l9j86xtmd4	Quadres	quadres	ca	29	\N	2026-12-20 10:15:56.436	t	{cmx30zmfq000307kz2rtzvk7d,cmx561mjx000307jyu2ebehh6,cmv14u3pv000604juyxk38678,cmszywj3r000504k3hsrpz7a0,cmwyu0vpk000707jnh7b6l3i2,cmwabumzb000c08l5qg9pp7e4,cmx4wq6r2000308list5rabx5,cmx1r9g6n000408jm229l1ost,cmx33aqbf000408lbw4oufmim}
+cmxvt2r5s000108l1lcjidu28	Mel	mel	ca	84	\N	2026-12-20 12:11:56.032	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxvtlgg5000008l3owg7609x	Mel de romani	mel de romani	ca	9	\N	2026-12-20 12:26:28.614	t	{cmvf45woi000608i3j2edq9ve,cmssm8wtj000504jqj714t0qy}
+cmxw9fuki000007jqarsir4ay	Posos	posos	es	84	\N	2026-12-20 19:50:00.834	t	{cmwabumzb000c08l5qg9pp7e4,cmu48zg1j000804latnnz8suj}
+cmxwiqzqm000008jtpns4y3iz	sabó sòlid	sabo solid	ca	16	\N	2026-12-21 00:10:37.294	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmxjc12a2000t08l26i85i171	bombons	bombons	ca	5	\N	2026-12-11 18:41:29.546	t	{cmvdeurhk000608jw49r1an3u,cmx561mjx000307jyu2ebehh6,cmv14u3pv000604juyxk38678,cmwabumzb000c08l5qg9pp7e4}
+cmxjc15xx001108l2q91addsr	peluix	peluix	ca	62	\N	2026-12-11 18:41:34.293	t	{cmu3ryyjw000504l5hlnyg2n6,cmtt5e5ni000504jpg4lzgr78}
+cmxjc176r001408l25nozv01l	vi dolç	vi dolc	ca	1	\N	2026-12-11 18:41:35.907	t	{cmtmtvvcf000504l2a133x04p}
+cmxjdj25d000008l5hwx2nuz5	kuru kuru	kuru kuru	ca	18	cmpu7a2oe0000l8t232dsj2jq	2026-12-11 19:23:28.801	t	{cmx3hu0pk000507l8uur87y3v}
+cmxkuitqs000g08ia1icrhofs	Àcre	acre	ca	49	\N	2026-12-12 20:06:57.556	t	{cmszywj3r000504k3hsrpz7a0}
+cmxly1hsq000008jx3trqyy4u	Vi negre	vi negre	ca	9	\N	2026-12-13 14:33:13.562	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026}
+cmxmxsqij000608l5660g0xhj	CE7141	ce7141	es	12	\N	2026-12-14 07:14:11.131	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxncanhe000208jmrbhc2r85	Sink bathroom	sink bathroom	ca	21	\N	2026-12-14 14:00:01.635	t	{cmsq2qfh9000504jor63lbyxz}
+cmxno8c03000107l0mepmmwps	magi	magi	ca	24	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 19:34:08.835	t	{cmxni3f7g000408l20lhy71dn}
+cmxnph0ya000808l8loi1bzqx	Dosificador	dosificador	es	36	\N	2026-12-14 20:08:54.034	t	{cmwabumzb000c08l5qg9pp7e4,cmssm8wtj000504jqj714t0qy}
+cmxnph8vd000a08l8lckcp4ip	Dosificador	dosificador	es	36	\N	2026-12-14 20:09:04.297	t	{cmwabumzb000c08l5qg9pp7e4,cmssm8wtj000504jqj714t0qy}
+cmxnq84q9000208l5cxl111mi	magi	magi	ca	173	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 20:29:58.641	t	{cmxni3f7g000408l20lhy71dn}
+cmxnqf7zs000108juv8iq2cya	magi	magi	ca	173	cmpu7a2oe0000l8t232dsj2jq	2026-12-14 20:35:29.464	t	{cmxni3f7g000408l20lhy71dn}
+cmxqcr0j9000007jncaptqhjt	Joies	joies	ca	81	\N	2026-12-16 16:36:03.574	t	{cmx33aqbf000408lbw4oufmim,cmwyu0vpk000707jnh7b6l3i2}
+cmxqmwrl1000708l0q8b7l9to	Carne	carne	es	72	\N	2026-12-16 21:20:28.069	t	{cmxni3f7g000408l20lhy71dn,cmwyqhrwi000307jpxky3q1ug,cmtuipd97000504ih65dt77q5,cmvb37nm5000606k04r27atac,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy,cmtttwq1d000504joleuz8k9q}
+cmxqnxfar000108lelzzmi8x2	cartera	cartera	ca	26	\N	2026-12-16 21:48:58.419	t	{cmx561mjx000307jyu2ebehh6,cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmxr6xqar000008lejlluc9yj	joies	joies	ca	81	\N	2026-12-17 06:41:05.379	t	{cmx33aqbf000408lbw4oufmim,cmwyu0vpk000707jnh7b6l3i2,cmu17ltw7000504l191l8596j}
+cmxr6yte8000008jq13cy0w4t	roba esport	roba esport	ca	3	\N	2026-12-17 06:41:56.048	t	{cmx4wq6r2000308list5rabx5,cmw977xhr000608jptto1aobr}
+cmxrvg58k000107k1qnezeehl	mitjons	mitjons	ca	62	cmpu7a2oe0000l8t232dsj2jq	2026-12-17 18:07:15.332	t	{cmv14u3pv000604juyxk38678}
+cmxsy6f3l000208kw0nqqy4n4	menjar	menjar	ca	57	\N	2026-12-18 12:11:26.577	t	{cmx561mjx000307jyu2ebehh6,cmxni3f7g000408l20lhy71dn,cmssm8wtj000504jqj714t0qy}
+cmxu8bn7q000908l34ecxu4wx	Moneder	moneder	ca	56	\N	2026-12-19 09:43:12.71	t	{cmx561mjx000307jyu2ebehh6,cmszywj3r000504k3hsrpz7a0,cmx1wbo25000308jn6keh9xza,cmtt5e5ni000504jpg4lzgr78}
+cmxu8bwn9000a08l33w7v1mp2	Moneder	moneder	ca	56	\N	2026-12-19 09:43:24.933	t	{cmx561mjx000307jyu2ebehh6,cmszywj3r000504k3hsrpz7a0,cmx1wbo25000308jn6keh9xza,cmtt5e5ni000504jpg4lzgr78}
+cmxu8s0yl000007lk1l3c7wb4	Cafè	cafe	ca	1758	\N	2026-12-19 09:55:57.021	t	{cmxdb5eo3000308i4ljs0c1bl,cmwabumzb000c08l5qg9pp7e4,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmumzn74i000504l6rajo6gsl}
+cmxujwuqa000308ic4vxebv3u	wax melt	wax melt	ca	78	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:07:38.002	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmx1r9g6n000408jm229l1ost}
+cmxujxv9d000008l7megvha61	ksumai 53	ksumai 53	ca	4	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:08:25.345	t	{cmx2a88z7000508l84oosijfx}
+cmxujzgm3000108l7um4ju48v	tairongo	tairongo	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:09:39.675	t	{cmta0ytwc000504joj757a11g}
+cmxujzs0x000508ic2cv8musn	llimonet	llimonet	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:09:54.465	t	{cmwql4hkn000308l8lcd344lz}
+cmxuk0cbf000208l7wl8ksb2e	tierra y tinta	tierra y tinta	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:10:20.763	t	{cmu48zg1j000804latnnz8suj}
+cmxulne8h000008jt8ptjakos	tierra y tinta	tierra y tinta	ca	99	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:56:15.953	t	{cmu48zg1j000804latnnz8suj}
+cmxulob81000208jtcm9hvjtm	atril	atril	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:56:58.705	t	{cmu48zg1j000804latnnz8suj}
+cmxulowmj000908kxuogg1q86	atril	atril	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:57:26.443	t	{cmu48zg1j000804latnnz8suj}
+cmxultej2000a08kx38m9u8x9	Sabó sòlid de Romaní	sabo solid de romani	ca	2	\N	2026-12-19 16:00:56.27	t	{cmutnkcio000604l30ke9ahad}
+cmxultkxn000b08kxaelqw6r9	Agenda de 3 anys 2027-2029 en català, TresVoltes	agenda de 3 anys 2027-2029 en catala, tresvoltes	ca	1	\N	2026-12-19 16:01:04.571	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxultqok000608jtrmw4we8i	Espelma aromàtica de Nadal Conte de Nadal	espelma aromatica de nadal conte de nadal	ca	2	\N	2026-12-19 16:01:12.02	t	{cmvdeurhk000608jw49r1an3u}
+cmxultslv000708jtwzhnq8h2	Wax melt Sota la Figuera	wax melt sota la figuera	ca	4	\N	2026-12-19 16:01:14.515	t	{cmvdeurhk000608jw49r1an3u}
+cmxultuo1000d08kx06eutoyd	Espelma aromàtica El Jardinet de l'Àvia	espelma aromatica el jardinet de l'avia	ca	4	\N	2026-12-19 16:01:17.185	t	{cmvdeurhk000608jw49r1an3u}
+cmxultyi3000f08kxpp89xp1e	Oli de moringa facial i corporal Ksumai 53, aroma cítric i vainilla (100 ml)	oli de moringa facial i corporal ksumai 53, aroma citric i vainilla (100 ml)	ca	4	\N	2026-12-19 16:01:22.155	t	{cmx2a88z7000508l84oosijfx}
+cmxygx41a000007l9eeoetqj0	Suport Fusta 20	suport fusta 20	ca	3	\N	2026-12-22 08:54:55.918	t	{cmvjevfn3000607jklupgg325}
+cmxulu0jm000008law1m8itss	Oli de moringa facial i corporal Ksumai 53, aroma cítric i vainilla (30 ml)	oli de moringa facial i corporal ksumai 53, aroma citric i vainilla (30 ml)	ca	4	\N	2026-12-19 16:01:24.802	t	{cmx2a88z7000508l84oosijfx}
+cmxulu2u5000108laqgnpfdoo	Cafè Brasil Catuai - Dolç i xocolatat	cafe brasil catuai - dolc i xocolatat	ca	1	\N	2026-12-19 16:01:27.774	t	{cmta0ytwc000504joj757a11g}
+cmxulu4qu000208lavv6vxcjf	Llimoncello artesanal de Tossa de Mar 70 cl, El Llimonet de Can Planet	llimoncello artesanal de tossa de mar 70 cl, el llimonet de can planet	ca	1	\N	2026-12-19 16:01:30.246	t	{cmwql4hkn000308l8lcd344lz}
+cmxulunmt000508la1yl4jsio	Sabó sòlid de Romaní	sabo solid de romani	ca	2	\N	2026-12-19 16:01:54.725	t	{cmutnkcio000604l30ke9ahad}
+cmxulurvj000708la5tfarcof	Sabó sòlid de Lavanda	sabo solid de lavanda	ca	5	\N	2026-12-19 16:02:00.223	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v}
+cmxuluy8z000008jnmjf2fhqi	Xampú vibracional verd	xampu vibracional verd	ca	1	\N	2026-12-19 16:02:08.483	t	{cmt76tzum000504jw9uxs78na}
+cmxulvkam000b08lacte55l5d	Suport per al mòbil personalitzable, atril negre amb làmines blaves i daurades	suport per al mobil personalitzable, atril negre amb lamines blaves i daurades	ca	1	\N	2026-12-19 16:02:37.054	t	{cmu48zg1j000804latnnz8suj}
+cmxupkhsk000308jpjcw5qx36	Brazo café	brazo cafe	es	1	\N	2026-12-19 17:45:59.06	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxuvdyh8000l07lcw6o1oh3a	Sabo Dido	sabo dido	ca	5	\N	2026-12-19 20:28:51.788	t	{cmutnkcio000604l30ke9ahad}
+cmxuvfw8s000q07lcq2pcci2t	Agenda 2027-2029	agenda 2027-2029	ca	1	\N	2026-12-19 20:30:22.204	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxuvljfi000z07lcllwjoxce	Espelma aromatica de nadal	espelma aromatica de nadal	ca	14	\N	2026-12-19 20:34:45.534	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmxuvm6n7001007lci9imgozi	Espelma aromatica del jardinet	espelma aromatica del jardinet	ca	4	\N	2026-12-19 20:35:15.619	t	{cmvdeurhk000608jw49r1an3u}
+cmxuvu5ea000m08jvvdc5xt8q	Cafe brasil	cafe brasil	ca	3	\N	2026-12-19 20:41:27.25	t	{cmta0ytwc000504joj757a11g,cmu400wnd000804l46nzu9ujl,cmwabumzb000c08l5qg9pp7e4}
+cmxuvyyea000y08jv4ayopf48	Suport per al mobil personalitzable, at...	suport per al mobil personalitzable, at...	ca	1	\N	2026-12-19 20:45:11.458	t	{cmu48zg1j000804latnnz8suj}
+cmxvjzwow000808jnrr68dte8	Bossa tote	bossa tote	ca	77	\N	2026-12-20 07:57:46.688	t	{cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6}
+cmxvjzyqc000308lbz95qvs9t	Salut i Força	salut i forca	ca	2	\N	2026-12-20 07:57:49.332	t	{cmufpbpez000504jvim1xuoet,cmu48zg1j000804latnnz8suj}
+cmxvk0grb000508lbku0zb5r6	Llimoncello artesanal de Tossa de Mar	llimoncello artesanal de tossa de mar	ca	1	\N	2026-12-20 07:58:12.695	t	{cmwql4hkn000308l8lcd344lz}
+cmxvpnsis000008l2hmzrjqhn	H10 plus	h10 plus	en	2	\N	2026-12-20 10:36:19.108	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxvvz17l000008jjpa9tr643	pedraforca	pedraforca	ca	2	\N	2026-12-20 13:33:01.281	t	{cmu5df56z000504jsvxlxuzav}
+cmxw9fwb3000107jq48lhncge	Posos	posos	es	84	\N	2026-12-20 19:50:03.087	t	{cmwabumzb000c08l5qg9pp7e4,cmu48zg1j000804latnnz8suj}
+cmxwirn26000108jt4t0kl2uc	agenda	agenda	ca	2	\N	2026-12-21 00:11:07.518	t	{cmwi73gfs000f07gt0ofk54p6,cmx1wbo25000308jn6keh9xza}
+cmxwiwagi000108jobhhc9ll2	wax melt sota	wax melt sota	ca	6	\N	2026-12-21 00:14:44.466	t	{cmvdeurhk000608jw49r1an3u}
+cmxwj0zit000908jn4qlgjnui	llimoncello	llimoncello	ca	1	\N	2026-12-21 00:18:23.573	t	{cmwql4hkn000308l8lcd344lz}
+cmxwj3dzp000c08jne7omt43y	suport per al móbil	suport per al mobil	ca	1	\N	2026-12-21 00:20:15.637	t	{cmu48zg1j000804latnnz8suj}
+cmxwj67e3000708jt75r7fdht	salut i força	salut i forca	ca	2	\N	2026-12-21 00:22:27.051	t	{cmufpbpez000504jvim1xuoet,cmu48zg1j000804latnnz8suj}
+cmxjc17my001508l2h704ejgf	figues	figues	ca	16	\N	2026-12-11 18:41:36.49	t	{cmxgrh609000307l0jbad91q6,cmqmvftzu000504jxy963ldl9,cmvdeurhk000608jw49r1an3u,cmsfp9jqk000a04lam2x5k8c6}
+cmxjc18h2001708l2los3pllx	galeta	galeta	ca	1	\N	2026-12-11 18:41:37.574	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxjfqmz1000008l3mm70s0tn	Roba dona	roba dona	es	4	\N	2026-12-11 20:25:21.613	t	{cmveacks3000808jwogg6z0kj,cmx4wq6r2000308list5rabx5,cmvdeurhk000608jw49r1an3u}
+cmxjfrnnn000308js2g7khb6s	Mikados	mikados	es	1	\N	2026-12-11 20:26:09.155	t	{cmveacks3000808jwogg6z0kj}
+cmxjh7qcm000408jsx46nvuwj	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:06:38.758	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxjh8fyd000508jsr7ulk0w2	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:07:11.941	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxjh8obz000008lcdntq06nh	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:07:22.8	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxjh972k000108lcbklh1kxq	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:07:47.084	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxjh9e2r000208lcdawbnrdn	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:07:56.163	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxjh9ki1000108l3xj91q17a	amigurumi	amigurumi	ca	130	\N	2026-12-11 21:08:04.489	t	{cmtt5e5ni000504jpg4lzgr78}
+cmxk23mjj000107jzaacsnq9s	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:19.135	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxk23u9p000207jz8jy3yw3c	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:29.149	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxk240hr000307jziscvgkrf	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:37.215	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxk245zn000407jzpfkss1g1	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:44.339	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxk24cth000507jz8b8lsod4	Tovallo	tovallo	ca	77	\N	2026-12-12 06:51:53.189	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxk24yp2000608l6wheeq6tc	Tovallo	tovallo	ca	77	\N	2026-12-12 06:52:21.542	t	{cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza}
+cmxk5sukr000008l7t8n93svc	Llenya	llenya	ca	3	\N	2026-12-12 08:34:54.795	t	{cmwqpuaym000308l6qvois9hv,cmveacks3000808jwogg6z0kj}
+cmxkca8bo000008l5tdxb8rbk	cafe	cafe	ca	1758	\N	2026-12-12 11:36:23.46	t	{cmwabumzb000c08l5qg9pp7e4,cmxdb5eo3000308i4ljs0c1bl,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u}
+cmxkfnaj1000007jwt0jjfevy	cafes sole	cafes sole	ca	26	cmpu7a2oe0000l8t232dsj2jq	2026-12-12 13:10:31.693	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxklopxw000108jrpe5y7yl1	zapatillas	zapatillas	en	3	\N	2026-12-12 15:59:36.02	t	{cmtt5e5ni000504jpg4lzgr78,cmv14u3pv000604juyxk38678,cmx4wq6r2000308list5rabx5}
+cmxkpfd2i000007ifcdrepk8d	Nadal	nadal	ca	43	\N	2026-12-12 17:44:17.898	t	{cmx1r9g6n000408jm229l1ost,cmx1wbo25000308jn6keh9xza,cmvdeurhk000608jw49r1an3u,cmx30zmfq000307kz2rtzvk7d,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684}
+cmxkpgfm6000107ifpopbdfmc	Nadal	nadal	ca	43	\N	2026-12-12 17:45:07.854	t	{cmx1r9g6n000408jm229l1ost,cmx1wbo25000308jn6keh9xza,cmvdeurhk000608jw49r1an3u,cmx30zmfq000307kz2rtzvk7d,cmvf45woi000608i3j2edq9ve,cmun1w1c8000304jyitxai684}
+cmxkpj4d7000008l379s6sbup	Lots	lots	ca	55	\N	2026-12-12 17:47:13.243	t	{cmsfp9jqk000a04lam2x5k8c6,cmvf45woi000608i3j2edq9ve,cmvdeurhk000608jw49r1an3u,cmxdb5eo3000308i4ljs0c1bl,cmta0ytwc000504joj757a11g}
+cmxlnmdzr000008l9l6jhu7h9	Cervesa	cervesa	ca	29	\N	2026-12-13 09:41:32.631	t	{cmqmvftzu000504jxy963ldl9,cmw2eb3h2000808l4gduephaq,cmssm8wtj000504jqj714t0qy}
+cmxlnng41000108l9vy0rm0p2	Cervesa sense alcohol amb llimona natural	cervesa sense alcohol amb llimona natural	ca	1	\N	2026-12-13 09:42:22.033	t	{cmqmvftzu000504jxy963ldl9}
+cmxm4kiad000007jjdqanvu2p	Especias	especias	es	151	\N	2026-12-13 17:35:58.357	t	{cmssm8wtj000504jqj714t0qy,cmvdeurhk000608jw49r1an3u,cmuoevn7h000604l6tvjg76ky,cmveacks3000808jwogg6z0kj,cmu74eks0000504jzncojsx3w,cmsq9vcg3000504ii72boaqr9}
+cmxmy74rq000608l9p1s7s9m5	Verdures	verdures	ca	10	\N	2026-12-14 07:25:22.79	t	{cmtttwq1d000504joleuz8k9q,cmwyqhrwi000307jpxky3q1ug,cmu74eks0000504jzncojsx3w,cmx3hu0pk000507l8uur87y3v}
+cmxncazq4000008lfxnegumm6	Sink bathroom 48”	sink bathroom 48”	ca	21	\N	2026-12-14 14:00:17.5	t	{cmsq2qfh9000504jor63lbyxz}
+cmxnpdnav000608l8s6h8ojq7	Motor molinillo	motor molinillo	es	23	\N	2026-12-14 20:06:16.375	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxnpgs58000708l8l99m1o9u	Dosificador	dosificador	es	36	\N	2026-12-14 20:08:42.62	t	{cmwabumzb000c08l5qg9pp7e4,cmssm8wtj000504jqj714t0qy}
+cmxnph8g3000908l8q52svg3f	Dosificador	dosificador	es	36	\N	2026-12-14 20:09:03.747	t	{cmwabumzb000c08l5qg9pp7e4,cmssm8wtj000504jqj714t0qy}
+cmxnpha88000b08l8a2mhzwsv	Motor molinillo	motor molinillo	es	23	\N	2026-12-14 20:09:06.056	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxoj319c000107jt5p1ovrry	Cinturon	cinturon	ca	8	\N	2026-12-15 09:57:49.728	t	{cmx561mjx000307jyu2ebehh6}
+cmxqnx0j8000008lepmu1ykv5	cartera	cartera	ca	26	\N	2026-12-16 21:48:39.285	t	{cmx561mjx000307jyu2ebehh6,cmszywj3r000504k3hsrpz7a0,cmtt5e5ni000504jpg4lzgr78}
+cmxs3h76z000007jqquoedfnb	Ascaso dream gasket	ascaso dream gasket	en	3	\N	2026-12-17 21:52:01.452	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxsy6qsd000008l9qdu0nd71	decoració	decoracio	ca	210	\N	2026-12-18 12:11:41.726	t	{cmx1r9g6n000408jm229l1ost,cmun1w1c8000304jyitxai684,cmtt5e5ni000504jpg4lzgr78,cmvf45woi000608i3j2edq9ve,cmu3ryyjw000504l5hlnyg2n6,cmxkghiaa000707jsuzhyc54k,cmx561mjx000307jyu2ebehh6,cmsq9vcg3000504ii72boaqr9,cmwabumzb000c08l5qg9pp7e4,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmvdeurhk000608jw49r1an3u,cmww3xj6w000308jvj7qi0vdl,cmssm8wtj000504jqj714t0qy,cmxre4lsy000308l8mmar4a1n}
+cmxucu20g000008jmu8b8rn1t	recambios ascaso arc	recambios ascaso arc	es	25	\N	2026-12-19 11:49:30.16	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxud4thq000008jpwom7ccau	grupo ascaso arc	grupo ascaso arc	es	6	\N	2026-12-19 11:57:52.334	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxujx6zx000408icqv8wja3x	jardinet	jardinet	ca	5	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:07:53.901	t	{cmvdeurhk000608jw49r1an3u}
+cmxujxi4h000008jp7h7u4yja	esprai textil	esprai textil	ca	8	cmpu7a2oe0000l8t232dsj2jq	2026-12-19 15:08:08.321	t	{cmveacks3000808jwogg6z0kj}
+cmxut0nqo000008l6nj80r6e5	Sabó sòlid	sabo solid	es	16	\N	2026-12-19 19:22:32.112	t	{cmx3hu0pk000507l8uur87y3v,cmutnkcio000604l30ke9ahad,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmxut1rkz000208l6zw9ipub3	Agenda tres	agenda tres	es	1	\N	2026-12-19 19:23:23.747	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxut66sh000a08l6ocwjj93k	Oli moringa facial	oli moringa facial	es	4	\N	2026-12-19 19:26:50.081	t	{cmx2a88z7000508l84oosijfx}
+cmxut8a9b000207lbz1adcnmt	Tuga weat	tuga weat	es	27	\N	2026-12-19 19:28:27.887	t	{cmx4wq6r2000308list5rabx5}
+cmxut8d80000407lblp45ul98	Tuga wear	tuga wear	es	82	\N	2026-12-19 19:28:31.728	t	{cmx4wq6r2000308list5rabx5}
+cmxut8jho000208jwrvrc7u2g	Tuga wear	tuga wear	es	82	\N	2026-12-19 19:28:39.852	t	{cmx4wq6r2000308list5rabx5}
+cmxuvo8la001307lc1vu2m57w	Wax  melt	wax melt	ca	78	\N	2026-12-19 20:36:51.454	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmumzn74i000504l6rajo6gsl,cmx1r9g6n000408jm229l1ost}
+cmxuvs6xk000l08jv1va5dk0t	Oli de moringa	oli de moringa	ca	4	\N	2026-12-19 20:39:55.928	t	{cmx2a88z7000508l84oosijfx}
+cmxuvw6w7000q08jvol4lcrbe	Llimoncello	llimoncello	ca	1	\N	2026-12-19 20:43:02.503	t	{cmwql4hkn000308l8lcd344lz}
+cmxuvzpas000z08jvvc21rduc	Bossa tote negra de cotó, disseny...	bossa tote negra de coto, disseny...	ca	6	\N	2026-12-19 20:45:46.324	t	{cmu48zg1j000804latnnz8suj}
+cmxvlbtke000b08jn2t84vucs	Dido jabón sólido	dido jabon solido	ca	5	\N	2026-12-20 08:35:02.126	t	{cmutnkcio000604l30ke9ahad}
+cmxx8yq2c000008kzpe8scl1i	llimona	llimona	es	36	\N	2026-12-21 12:24:28.02	t	{cmxre4lsy000308l8mmar4a1n,cmwql4hkn000308l8lcd344lz,cmumzn74i000504l6rajo6gsl,cmwabumzb000c08l5qg9pp7e4,cmssm8wtj000504jqj714t0qy,cmx1r9g6n000408jm229l1ost,cmutnkcio000604l30ke9ahad,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmxkghiaa000707jsuzhyc54k,cmtttwq1d000504joleuz8k9q,cmxni3f7g000408l20lhy71dn,cmx3hu0pk000507l8uur87y3v}
+cmxx8yrdq000108kzskcaud4h	llimona	llimona	es	36	\N	2026-12-21 12:24:29.726	t	{cmxre4lsy000308l8mmar4a1n,cmwql4hkn000308l8lcd344lz,cmumzn74i000504l6rajo6gsl,cmwabumzb000c08l5qg9pp7e4,cmssm8wtj000504jqj714t0qy,cmx1r9g6n000408jm229l1ost,cmutnkcio000604l30ke9ahad,cmqmvftzu000504jxy963ldl9,cmveacks3000808jwogg6z0kj,cmuoevn7h000604l6tvjg76ky,cmxkghiaa000707jsuzhyc54k,cmtttwq1d000504joleuz8k9q,cmxni3f7g000408l20lhy71dn,cmx3hu0pk000507l8uur87y3v}
+cmxx97463000108lcuhuczhud	sabons solids	sabons solids	es	16	\N	2026-12-21 12:30:59.547	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78}
+cmxx97t8h000208lcw877dxnx	agenda	agenda	es	2	\N	2026-12-21 12:31:32.033	t	{cmwi73gfs000f07gt0ofk54p6,cmx1wbo25000308jn6keh9xza}
+cmxx984nb000308lccyjmxmod	gel	gel	es	58	\N	2026-12-21 12:31:46.823	t	{cmt76tzum000504jw9uxs78na,cmx3hu0pk000507l8uur87y3v,cmssm8wtj000504jqj714t0qy,cmx4wq6r2000308list5rabx5,cmsq9vcg3000504ii72boaqr9,cmwabumzb000c08l5qg9pp7e4}
+cmxx98ekm000508lc3optrler	champu	champu	es	13	\N	2026-12-21 12:31:59.686	t	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy}
+cmxx991yf000608lchit4a7qc	espelma	espelma	es	186	\N	2026-12-21 12:32:29.991	t	{cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmvf45woi000608i3j2edq9ve,cmx1r9g6n000408jm229l1ost,cmvb37nm5000606k04r27atac,cmutnkcio000604l30ke9ahad,cmssm8wtj000504jqj714t0qy}
+cmxx99otl000008kxx6l5vau4	espelma aromatica de nadal	espelma aromatica de nadal	es	14	\N	2026-12-21 12:32:59.626	t	{cmvdeurhk000608jw49r1an3u,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
+cmxx9a0lo000708lcr6dd5p6f	espelma aromatica	espelma aromatica	ca	109	\N	2026-12-21 12:33:14.892	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmx1r9g6n000408jm229l1ost}
+cmxx9a2c8000808lcwqiju8dl	espelma aromatica nadal	espelma aromatica nadal	ca	14	\N	2026-12-21 12:33:17.144	t	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9}
+cmxx9a6y4000908lcifjpbxl9	espelma aromatica nadal conte de	espelma aromatica nadal conte de	ca	2	\N	2026-12-21 12:33:23.116	t	{cmvdeurhk000608jw49r1an3u}
+cmxx9amd1000a08lcqvsnmxvx	wax melt sota	wax melt sota	ca	6	\N	2026-12-21 12:33:43.093	t	{cmvdeurhk000608jw49r1an3u}
+cmxx9b34g000c08lcukegzwa8	espelma jardinet de	espelma jardinet de	ca	4	\N	2026-12-21 12:34:04.816	t	{cmvdeurhk000608jw49r1an3u}
+cmxx9d91h000208kxh573iu0z	esprai textil	esprai textil	ca	8	\N	2026-12-21 12:35:45.797	t	{cmveacks3000808jwogg6z0kj}
+cmxx9dibx000408kxseukv9pu	esprai textil koha	esprai textil koha	ca	1	\N	2026-12-21 12:35:57.837	t	{cmveacks3000808jwogg6z0kj}
+cmxx9e0cd000608kx3lydgy0l	oli facial i corporal	oli facial i corporal	ca	4	\N	2026-12-21 12:36:21.181	t	{cmx2a88z7000508l84oosijfx}
+cmxx9fdfi000708kxyn5m7c84	cafe brasil	cafe brasil	ca	3	\N	2026-12-21 12:37:24.798	t	{cmta0ytwc000504joj757a11g,cmu400wnd000804l46nzu9ujl,cmwabumzb000c08l5qg9pp7e4}
+cmxx9g8m8000d08lcghsbfus4	llimonet	llimonet	ca	1	\N	2026-12-21 12:38:05.216	t	{cmwql4hkn000308l8lcd344lz}
+cmxx9gqmd000908kx9k2t4u1l	tuga wear	tuga wear	ca	82	\N	2026-12-21 12:38:28.549	t	{cmx4wq6r2000308list5rabx5}
+cmxx9hd5e000g08lcvjp7epiq	samarreta de running	samarreta de running	ca	43	\N	2026-12-21 12:38:57.746	t	{cmx4wq6r2000308list5rabx5}
+cmxx9hhc5000h08lccx80lkaf	samarreta de running de maniga llarga	samarreta de running de maniga llarga	ca	18	\N	2026-12-21 12:39:03.173	t	{cmx4wq6r2000308list5rabx5}
+cmxx9i43x000i08lc3khqkh0l	suport per a mobil	suport per a mobil	ca	1	\N	2026-12-21 12:39:32.685	t	{cmu48zg1j000804latnnz8suj}
+cmxx9iep2000j08lcn5kylfcv	bossa tote negra	bossa tote negra	ca	8	\N	2026-12-21 12:39:46.406	t	{cmu48zg1j000804latnnz8suj}
+cmxx9izsk000c08kx8y4x1uzv	bossa tote negra de	bossa tote negra de	ca	8	\N	2026-12-21 12:40:13.748	t	{cmu48zg1j000804latnnz8suj}
+cmxxnlw9e000007lb9l001mxe	Girona	girona	ca	30	\N	2026-12-21 19:14:23.762	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmu48zg1j000804latnnz8suj}
+cmxxnlzcd000107lbe3wwz7dc	Girona	girona	ca	30	\N	2026-12-21 19:14:27.758	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmu48zg1j000804latnnz8suj}
+cmxxovmlo000008l75k507sl5	Girona	girona	ca	30	\N	2026-12-21 19:49:57.42	t	{cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmu48zg1j000804latnnz8suj}
+cmxxr9jqr000008lbbucrzcek	Minimoka	minimoka	en	265	\N	2026-12-21 20:56:46.131	t	{cmwabumzb000c08l5qg9pp7e4}
+cmxxs8232000008iapjbswc6x	Fruita	fruita	ca	57	\N	2026-12-21 21:23:36.207	t	{cmwabumzb000c08l5qg9pp7e4,cmxre4lsy000308l8mmar4a1n,cmxgrh609000307l0jbad91q6,cmw2eb3h2000808l4gduephaq,cmumzn74i000504l6rajo6gsl,cmxbnh2tq000307kzeck1hhx8,cmqmvftzu000504jxy963ldl9,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmx561mjx000307jyu2ebehh6}
+cmxxs84ja000108iayf88nr8z	Fruita	fruita	ca	57	\N	2026-12-21 21:23:39.382	t	{cmwabumzb000c08l5qg9pp7e4,cmxre4lsy000308l8mmar4a1n,cmxgrh609000307l0jbad91q6,cmw2eb3h2000808l4gduephaq,cmumzn74i000504l6rajo6gsl,cmxbnh2tq000307kzeck1hhx8,cmqmvftzu000504jxy963ldl9,cmta0ytwc000504joj757a11g,cmvdeurhk000608jw49r1an3u,cmx561mjx000307jyu2ebehh6}
+cmxxulo0d000008l3azqfp8ri	Menjar	menjar	ca	57	\N	2026-12-21 22:30:10.381	t	{cmx561mjx000307jyu2ebehh6,cmxni3f7g000408l20lhy71dn,cmveacks3000808jwogg6z0kj,cmschno2s000504i9u18et026}
+cmxxulv3j000108l35up2uy9v	Menjar	menjar	ca	57	\N	2026-12-21 22:30:19.567	t	{cmx561mjx000307jyu2ebehh6,cmxni3f7g000408l20lhy71dn,cmveacks3000808jwogg6z0kj,cmschno2s000504i9u18et026}
+cmxy7sgxb000008lcaavjw2ij	Menjar	menjar	ca	57	\N	2026-12-22 04:39:22.799	t	{cmxni3f7g000408l20lhy71dn,cmx561mjx000307jyu2ebehh6,cmxre4lsy000308l8mmar4a1n}
+cmxy7tel8000108lchb466wnw	Menjar	menjar	ca	57	\N	2026-12-22 04:40:06.428	t	{cmxni3f7g000408l20lhy71dn,cmx561mjx000307jyu2ebehh6,cmxre4lsy000308l8mmar4a1n}
+cmxy7ucd3000208lcc663mu25	Menjar	menjar	ca	57	\N	2026-12-22 04:40:50.2	t	{cmxni3f7g000408l20lhy71dn,cmx561mjx000307jyu2ebehh6,cmxre4lsy000308l8mmar4a1n}
+cmxz9ikg1000008ld0m6vgkpy	Restaurant	restaurant	ca	5	cmxz9dhdq000008jyj7mtnqhv	2026-12-22 22:15:26.209	t	{cmw2eb3h2000808l4gduephaq,cmwabumzb000c08l5qg9pp7e4}
+cmxzq6jq7000008jp9w25kvcl	Bicicleta	bicicleta	ca	9	\N	2026-12-23 06:01:58.879	t	{cmx4wq6r2000308list5rabx5,cmu48zg1j000804latnnz8suj}
+cmxzq7mir000108jp8z2wh984	Serraller	serraller	ca	12	\N	2026-12-23 06:02:49.155	t	{cmww3xj6w000308jvj7qi0vdl}
+cmxzth9ch000707l2z5gc5z0k	tresvoltes	tresvoltes	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-23 07:34:17.489	t	{cmwi73gfs000f07gt0ofk54p6}
+cmxztiv7k000e07l2ol1kgyql	tres voltes	tres voltes	ca	1	cmpu7a2oe0000l8t232dsj2jq	2026-12-23 07:35:32.48	t	{cmwi73gfs000f07gt0ofk54p6}
+cmy034s9j000008jw3bzl03qn	Camises	camises	ca	96	\N	2026-12-23 12:04:31.64	t	{cmu48zg1j000804latnnz8suj,cmx4wq6r2000308list5rabx5}
+cmy035h3e000008jnz3luh3yp	Camises	camises	ca	96	\N	2026-12-23 12:05:03.818	t	{cmu48zg1j000804latnnz8suj,cmx4wq6r2000308list5rabx5}
+cmy0jhue7000508jmg8e3wku6	Olis essencials	olis essencials	ca	41	\N	2026-12-23 19:42:34.783	t	{cmx1r9g6n000408jm229l1ost,cmx3hu0pk000507l8uur87y3v,cmurd9yox000605p5oxvp9x16,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad,cmt76tzum000504jw9uxs78na,cmx2a88z7000508l84oosijfx,cmx0s7b1k000308jp2vaoke4y}
+cmy0k2khw000108jmqapp0e4t	Olis essencials	olis essencials	ca	41	\N	2026-12-23 19:58:41.732	t	{cmx1r9g6n000408jm229l1ost,cmx3hu0pk000507l8uur87y3v,cmurd9yox000605p5oxvp9x16,cmssm8wtj000504jqj714t0qy,cmutnkcio000604l30ke9ahad,cmt76tzum000504jw9uxs78na,cmx2a88z7000508l84oosijfx,cmx0s7b1k000308jp2vaoke4y}
+cmy0nve0h000008jkk9oz4yb5	Mel	mel	ca	84	\N	2026-12-23 21:45:05.201	t	{cmssm8wtj000504jqj714t0qy,cmufpbpez000504jvim1xuoet,cmvf45woi000608i3j2edq9ve}
+cmy0q1dys000008kx9ciyzrjj	Vi	vi	ca	54	\N	2026-12-23 22:45:44.308	t	{cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmxre4lsy000308l8mmar4a1n,cmxni3f7g000408l20lhy71dn,cmwabumzb000c08l5qg9pp7e4}
+cmy18i35x000008jzluykevg3	Olis essencials	olis essencials	ca	41	\N	2026-12-24 07:22:36.553	t	{cmx1r9g6n000408jm229l1ost,cmssm8wtj000504jqj714t0qy,cmx2a88z7000508l84oosijfx,cmx3hu0pk000507l8uur87y3v,cmt76tzum000504jw9uxs78na,cmurd9yox000605p5oxvp9x16,cmx0s7b1k000308jp2vaoke4y,cmutnkcio000604l30ke9ahad}
+cmy19p3r2000307jz4e2vtzp8	Oli	oli	es	91	\N	2026-12-24 07:56:03.518	t	{cmwyqhrwi000307jpxky3q1ug,cmx2a88z7000508l84oosijfx,cmtmtvvcf000504l2a133x04p,cmsfp9jqk000a04lam2x5k8c6,cmxni3f7g000408l20lhy71dn,cmx1r9g6n000408jm229l1ost,cmvb37nm5000606k04r27atac}
+cmy19vmud000708jz6idbcy0c	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:08.197	t	{cmtt5e5ni000504jpg4lzgr78,cmxhclu9h000308jngmxxlh8b,cmx33aqbf000408lbw4oufmim,cmsq9vcg3000504ii72boaqr9,cmww3xj6w000308jvj7qi0vdl,cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmx4wq6r2000308list5rabx5}
+cmy19vxtt000908jzb22a4jv4	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:22.433	t	{cmtt5e5ni000504jpg4lzgr78,cmxhclu9h000308jngmxxlh8b,cmx33aqbf000408lbw4oufmim,cmsq9vcg3000504ii72boaqr9,cmww3xj6w000308jvj7qi0vdl,cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmx4wq6r2000308list5rabx5}
+cmy1fqxtj000007kuvwp1wiig	Piles	piles	ca	5	\N	2026-12-24 10:45:26.84	t	{cmveacks3000808jwogg6z0kj,cmtt5e5ni000504jpg4lzgr78,cmu3ryyjw000504l5hlnyg2n6,cmx561mjx000307jyu2ebehh6}
+cmy1mml25000108js1f6p4ej0	Tomates	tomates	ca	30	\N	2026-12-24 13:58:00.989	t	{cmwyqhrwi000307jpxky3q1ug,cmschno2s000504i9u18et026,cmxni3f7g000408l20lhy71dn,cmxre4lsy000308l8mmar4a1n,cmsfp9jqk000a04lam2x5k8c6}
+cmy2wmjhi000008ile4yeuisp	Cafè	cafe	ca	1768	\N	2026-12-25 11:25:41.287	t	{cmwabumzb000c08l5qg9pp7e4,cmxdb5eo3000308i4ljs0c1bl,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmy2wn17p000008kzrfqwbjiy	Cafè	cafe	ca	1768	\N	2026-12-25 11:26:04.261	t	{cmwabumzb000c08l5qg9pp7e4,cmxdb5eo3000308i4ljs0c1bl,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmy2wnnax000108kznplgu6dl	Cafè	cafe	ca	1768	\N	2026-12-25 11:26:32.889	t	{cmwabumzb000c08l5qg9pp7e4,cmxdb5eo3000308i4ljs0c1bl,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmy2wnnt3000108ilvpi5s70m	Cafè	cafe	ca	1768	\N	2026-12-25 11:26:33.543	t	{cmwabumzb000c08l5qg9pp7e4,cmxdb5eo3000308i4ljs0c1bl,cmta0ytwc000504joj757a11g,cmumzn74i000504l6rajo6gsl}
+cmy2wyegz000208kz72l4ewe4	GRUPO CECOTEC POWER ESPRESSO 20 BARISTA AROMAX	grupo cecotec power espresso 20 barista aromax	es	2	\N	2026-12-25 11:34:54.659	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy368pt1000108l0e4u5jvw3	Xocolata blanca	xocolata blanca	ca	1	\N	2026-12-25 15:54:52.454	t	{cmwyqhrwi000307jpxky3q1ug}
+cmy368ym6000208l0807sei36	Xocolata a la tassa	xocolata a la tassa	ca	7	\N	2026-12-25 15:55:03.87	t	{cmwabumzb000c08l5qg9pp7e4,cmxdb5eo3000308i4ljs0c1bl,cmwtjno6o000507jk2tmtlq1k}
+cmy37q77w000008l3fxeue3sx	portafiltro Cecotec Barista Aromax	portafiltro cecotec barista aromax	es	4	\N	2026-12-25 16:36:27.789	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy38nwhg000108l36w7lb6p5	Briel ES	briel es	en	56	\N	2026-12-25 17:02:40.18	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy38pwhs000208l3vfa7kcjk	Briel ES	briel es	en	56	\N	2026-12-25 17:04:13.504	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy38swip000008jq9lhgksx8	Briel ES	briel es	en	56	\N	2026-12-25 17:06:33.505	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy3ayd7x000008letemdxeis	Portafiltro cafetera Solac taste slim	portafiltro cafetera solac taste slim	ca	8	\N	2026-12-25 18:06:47.661	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy3j8c4p000007jp4irzqs3q	Minimoka	minimoka	es	265	\N	2026-12-25 21:58:29.737	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy3j94l0000107jp1l902acz	Minimoka	minimoka	es	265	\N	2026-12-25 21:59:06.612	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy3j9ao0000207jpdapma9pg	Minimoka	minimoka	es	265	\N	2026-12-25 21:59:14.496	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy3j9hk4000307jpsqit6nc5	Minimoka	minimoka	es	265	\N	2026-12-25 21:59:23.428	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy3j9pa8000407jp33tf6m9y	Minimoka	minimoka	es	265	\N	2026-12-25 21:59:33.44	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy44h903000008l29h0mgaui	sabó sòlid Dido	sabo solid dido	ca	5	\N	2026-12-26 07:53:17.523	t	{cmutnkcio000604l30ke9ahad}
+cmy44hji5000008jk8ggur5xz	agenda 3 anys 2027-2029	agenda 3 anys 2027-2029	ca	1	\N	2026-12-26 07:53:31.134	t	{cmwi73gfs000f07gt0ofk54p6}
+cmy44hl9g000108jk29f2h8bn	vibracional	vibracional	ca	27	\N	2026-12-26 07:53:33.412	t	{cmt76tzum000504jw9uxs78na}
+cmy44hn50000208jk6axbvy4r	talabot	talabot	ca	70	\N	2026-12-26 07:53:35.844	t	{cmvdeurhk000608jw49r1an3u}
+cmy44ho2q000308jk30f97g4z	catuai	catuai	ca	1	\N	2026-12-26 07:53:37.058	t	{cmta0ytwc000504joj757a11g}
+cmy44hpsz000408jk58ew9yhc	llimoncello tossa	llimoncello tossa	ca	1	\N	2026-12-26 07:53:39.299	t	{cmwql4hkn000308l8lcd344lz}
+cmy44hrnq000008l8mj9b609g	santa run club	santa run club	ca	2	\N	2026-12-26 07:53:41.702	t	{cmx4wq6r2000308list5rabx5}
+cmy44hth4000108l8f7xsofaa	suport mòbil personalitzable	suport mobil personalitzable	ca	1	\N	2026-12-26 07:53:44.056	t	{cmu48zg1j000804latnnz8suj}
+cmy44iq39000208l8snn30797	conte de nadal	conte de nadal	ca	13	\N	2026-12-26 07:54:26.325	t	{cmvdeurhk000608jw49r1an3u,cmtt5e5ni000504jpg4lzgr78,cmxre4lsy000308l8mmar4a1n}
+cmy44iqpl000308l8h9ex7gea	jardinet	jardinet	ca	5	\N	2026-12-26 07:54:27.129	t	{cmvdeurhk000608jw49r1an3u}
+cmy44iqw4000408l8r7wwbbos	koharu	koharu	ca	1	\N	2026-12-26 07:54:27.364	t	{cmveacks3000808jwogg6z0kj}
+cmy44is5j000508l82jcqqg1d	ksumai	ksumai	ca	9	\N	2026-12-26 07:54:28.999	t	{cmx2a88z7000508l84oosijfx}
+cmy44is8k000508jkja897df5	bossa tote negra	bossa tote negra	ca	8	\N	2026-12-26 07:54:29.108	t	{cmu48zg1j000804latnnz8suj}
+cmy44j8cc000108l26hg1s8eu	ksumai	ksumai	ca	9	\N	2026-12-26 07:54:49.98	t	{cmx2a88z7000508l84oosijfx}
+cmy44j98n000208l23yezynqa	bossa tote negra	bossa tote negra	ca	8	\N	2026-12-26 07:54:51.143	t	{cmu48zg1j000804latnnz8suj}
+cmy44ja0b000608jkg21vnn8b	conte de nadal espelma	conte de nadal espelma	ca	2	\N	2026-12-26 07:54:52.139	t	{cmvdeurhk000608jw49r1an3u}
+cmy44jak9000708jklostfn89	jardinet	jardinet	ca	5	\N	2026-12-26 07:54:52.857	t	{cmvdeurhk000608jw49r1an3u}
+cmy4dbafc000008l5mmscdwxn	Breville	breville	es	55	\N	2026-12-26 12:00:35.976	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy4dbeui000108l5iuvz4e4a	Breville	breville	es	55	\N	2026-12-26 12:00:41.706	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy4dcge2000008jstvo923vj	Breville vcf125	breville vcf125	es	5	\N	2026-12-26 12:01:30.362	t	{cmwabumzb000c08l5qg9pp7e4}
+cmy4oxzwm000008k7reuuw8lz	Fuer	fuer	ca	157	\N	2026-12-26 17:26:11.206	t	{cmu48zg1j000804latnnz8suj,cmssm8wtj000504jqj714t0qy,cmqmvftzu000504jxy963ldl9,cmx4wq6r2000308list5rabx5,cmx561mjx000307jyu2ebehh6,cmt76tzum000504jw9uxs78na,cmx3hu0pk000507l8uur87y3v,cmx2a88z7000508l84oosijfx,cmuoevn7h000604l6tvjg76ky,cmtt5e5ni000504jpg4lzgr78}
+cmy4oyhke000108k79s071hy2	Fuet	fuet	ca	1	\N	2026-12-26 17:26:34.094	t	{cmxni3f7g000408l20lhy71dn}
+cmy4oyhpf000008jvl29csne0	Fuet	fuet	ca	1	\N	2026-12-26 17:26:34.275	t	{cmxni3f7g000408l20lhy71dn}
+cmy4oyhqf000208k7ac7fo1ph	Fuet	fuet	ca	1	\N	2026-12-26 17:26:34.311	t	{cmxni3f7g000408l20lhy71dn}
+cmy4oyil5000008k1cdu2s5jr	Fuet	fuet	ca	1	\N	2026-12-26 17:26:35.417	t	{cmxni3f7g000408l20lhy71dn}
+cmy4oyitu000007js2b4ftn65	Fuet	fuet	ca	1	\N	2026-12-26 17:26:35.73	t	{cmxni3f7g000408l20lhy71dn}
+cmy4ozbia000108jvkd62bncr	Verdures	verdures	ca	21	\N	2026-12-26 17:27:12.898	t	{cmxre4lsy000308l8mmar4a1n,cmtttwq1d000504joleuz8k9q,cmxni3f7g000408l20lhy71dn,cmwyqhrwi000307jpxky3q1ug,cmx3hu0pk000507l8uur87y3v,cmu74eks0000504jzncojsx3w}
+cmy4oze0d000208jvwigc7g6r	Verdures	verdures	ca	21	\N	2026-12-26 17:27:16.141	t	{cmxre4lsy000308l8mmar4a1n,cmtttwq1d000504joleuz8k9q,cmxni3f7g000408l20lhy71dn,cmwyqhrwi000307jpxky3q1ug,cmx3hu0pk000507l8uur87y3v,cmu74eks0000504jzncojsx3w}
+cmy4oze0i000308jvgfb2n8aw	Verdures	verdures	ca	21	\N	2026-12-26 17:27:16.146	t	{cmxre4lsy000308l8mmar4a1n,cmtttwq1d000504joleuz8k9q,cmxni3f7g000408l20lhy71dn,cmwyqhrwi000307jpxky3q1ug,cmx3hu0pk000507l8uur87y3v,cmu74eks0000504jzncojsx3w}
+cmy4oze69000408jvfk41j1v4	Verdures	verdures	ca	21	\N	2026-12-26 17:27:16.353	t	{cmxre4lsy000308l8mmar4a1n,cmtttwq1d000504joleuz8k9q,cmxni3f7g000408l20lhy71dn,cmwyqhrwi000307jpxky3q1ug,cmx3hu0pk000507l8uur87y3v,cmu74eks0000504jzncojsx3w}
 \.
 
 
@@ -36993,6 +37089,8 @@ cmy72it0r000e07l62ktqtz3e	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	20
 cmy73e5d1000007l3o63jjxhg	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 09:46:11.749	cmwbpyjmt73nd1pyhheh6jmpa
 cmy7497qh000207l3bo2hxnkc	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	DIRECT	en	2026-12-28 10:10:21.161	cmvm3k093avpv5fbxc8cd61d1
 cmy7mmx6i000708l2bti61xg2	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-28 18:44:53.754	cmwbpxojl736b3r81eilo9wqc
+cmy8sti19000b08jstona0nn2	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 14:25:44.589	cmwbq012f74fu1vnvhqx3q4h0
+cmy8t1zb5000d08jst048tcei	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-29 14:32:20.225	cmwbppuwa6z4000u7ewtvob9h
 cmxensz6f000708l98iovnrhd	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-08 12:12:16.791	cmwbpug5b71gw3hnpgqar7pyv
 cmxentda1000808l9bn3cxp4w	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-08 12:12:35.065	cmwbpug5b71gw3hnpgqar7pyv
 cmxeofuy1000208lby4k7muu9	cmwyqhrwi000307jpxky3q1ug	VIEW	\N	INTERNAL	ca	2026-12-08 12:30:04.393	\N
@@ -37096,6 +37194,7 @@ cmy7rpfgv000808l0qoqcp6a1	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	SEARCH	es	20
 cmy7rrpju000a08l0gi3j0jz4	cmx4wq6r2000308list5rabx5	VIEW	\N	SEARCH	es	2026-12-28 21:08:35.226	\N
 cmy7rsac3000b08l0x8vioily	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-28 21:09:02.163	cmvetahhkfw9714ogtuw36a7a
 cmy7rsbqa000c08l06vpjpx4r	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 21:09:03.97	cmvetahhkfw9714ogtuw36a7a
+cmy8sybc1000c08js58jt9m8o	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-29 14:29:29.185	cmwbq0gwc74nv2itucvmybzcd
 cmxf9tagn000p08l77oh8yy6o	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-08 22:28:22.967	cmvednuf3432b2rxdyce1kdv0
 cmxf9wh4z000s08l7xevgm4n8	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-08 22:30:51.587	cmvgci62v5t9d2og6hdtu7qe9
 cmxfbdw91000t08l7pmigdvy5	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-08 23:12:23.941	cmwys7dmhklvn01uxtw9o68ku
@@ -37195,6 +37294,7 @@ cmy7otc9o000108l0rddqtwzs	cmtttwq1d000504joleuz8k9q	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmy7q8caa000508l03hbr2run	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-28 20:25:31.954	cmsqr576w000004l7o0r87tr5
 cmy7tkge8000008jt636l41dz	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	DIRECT	es	2026-12-28 21:58:56	cmx5u5gffsfux5glhgjnigbj9
 cmy82dz1r000007l7nyo60zsn	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-29 02:05:50.127	cmxno05707jn44vfrjzdxt8xn
+cmy8u36i6000e08js0nv50ldr	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-29 15:01:15.822	cmwbpul8q71je27uby5pg6ofv
 cmxft0c7i000707jw7s0s1nyx	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 07:25:44.526	cmwys7ednklw12fawyvcysrpo
 cmxft0i69000807jwyeqbdz8t	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 07:25:52.257	cmwys7e44klvw205v31a7lsxm
 cmxvpblje000708l9v37bfx6k	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-20 10:26:50.186	cmwbpttbk71522ho212mr5imr
@@ -37239,6 +37339,7 @@ cmy79oart000607ifu7sgp3a4	cmv14u3pv000604juyxk38678	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmy7rr0zb000908l0ewe8cxo8	cmx4wq6r2000308list5rabx5	VIEW	\N	INTERNAL	es	2026-12-28 21:08:03.383	\N
 cmy7rsikq000d08l08vn3xapb	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 21:09:12.842	cmx5891bejvl926hxnk5k5by8
 cmy7sdqax000e08l0m835z30g	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 21:25:42.633	cmwbpst8070m42zg2mpj1jng5
+cmy8v15ld000007lb5048ldf8	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-29 15:27:40.945	cmwbpwqgv72o627jl445ru5u8
 cmxft110d000907jwffurhxfa	cmwyqhrwi000307jpxky3q1ug	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-09 07:26:16.669	cmwys7e44klvw205v31a7lsxm
 cmxftkvq9000a07jwvqml9e0f	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-09 07:41:42.945	cmvgci1lu5t6s18k5hlb9ru7z
 cmxfuqhmk000008jr568zkwd5	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 08:14:04.22	cmwbprfos6zwl52piqmglcg7n
@@ -37463,6 +37564,7 @@ cmy6ayf8n000108kzuc5y0wil	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	DIREC
 cmy76r1f8000108l8upgq74ui	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 11:20:12.02	cmvkwfimb000008jmnpw6eo1y
 cmy779vip000708l8lm321nhy	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-28 11:34:50.834	cmwbq012f74fu1vnvhqx3q4h0
 cmy7uwx21000108jtqslzi0re	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 22:36:37.082	cmwbppciv6yuo2ks1gvnhqsm9
+cmy8v56sr000107lb1hmmtqjh	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 15:30:49.131	cmxno0idx7jrj58natjnvdjvl
 cmxgnqhw7000607l51atiuz0a	cmutnkcio000604l30ke9ahad	PURCHASE_CLICK	WEBSITE	DIRECT	ca	2026-12-09 21:45:53.431	cmuvlkwcf000004l3o54twt88
 cmxgnqshe000707l50dof6q7m	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 21:46:07.154	cmwyxkak07bc921up3cwswk9f
 cmxgnt1m3000807l599mknmeq	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 21:47:52.299	cmwpka6fjc5ib2jj2q2ngyf2q
@@ -37693,6 +37795,9 @@ cmy76s5u3000408l8tsv0ie8x	cmvb37nm5000606k04r27atac	VIEW	\N	INTERNAL	es	2026-12-
 cmy76scea000508l86rgj6vwl	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-28 11:21:12.898	cmvkzzw8c000008l0lb9bshbj
 cmy7ux2fa000208jtm9ddadnx	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-28 22:36:44.038	cmwbq0eur74mx2vz8gmbu09qh
 cmy7vdn0n000308jtqcf67tzt	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2026-12-28 22:49:37.223	\N
+cmy8v5nb0000207lbczfyy36d	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-29 15:31:10.524	\N
+cmy8vbbxu000307lb9rszu66c	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 15:35:35.73	cmxno0ey37jqd29dicctklpid
+cmy8vt6ah000707lbgmoxwgrd	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 15:49:28.217	cmwbpst8070m42zg2mpj1jng5
 cmxi1suaq000r08lay3tzq69a	cmurd9yox000605p5oxvp9x16	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-10 21:07:23.618	cmusdqx4t000004lbflcbll0k
 cmxi217cs000s08la5ydg7u2f	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-10 21:13:53.788	cmwbpzo2x74913ff3yg1pfj2s
 cmxi22ibu000t08lair7hx0wz	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-10 21:14:54.667	cmvetagbsfw8e3u4ebm02k4ew
@@ -37740,6 +37845,8 @@ cmy79fpz5000f08l8yix5w865	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	DIRECT	ca	20
 cmy79lkim000q08l8xepm1mgk	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-28 12:39:55.678	cmvetb2a5fwia2w6kvdg8vz5c
 cmy79o0do000407if0kffllws	cmv14u3pv000604juyxk38678	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-28 12:41:49.548	cmwqmvfrm2zue2mtw7gzarx3r
 cmy83ohwg000107l7agvyx8b6	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 02:42:00.736	cmwbpzf9m74461som17lyh2t5
+cmy8vcogz000407lbuc31cykr	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-29 15:36:38.627	\N
+cmy8vcuwi000507lbhdoqi3ag	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 15:36:46.962	cmxno0f457jqf4ppsm9h816js
 cmxi24wl7000v08la77e0j5ax	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-10 21:16:46.46	cmwyxka5y7bc03499c6v9h11t
 cmxi259ac000w08lazw6cjz1v	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-10 21:17:02.916	cmx58ae7cjwfq1g93fkrc9c21
 cmxi25d0a000y08laep0ud0xb	cmx4wq6r2000308list5rabx5	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-10 21:17:07.738	cmx58ae7cjwfq1g93fkrc9c21
@@ -37907,6 +38014,12 @@ cmy79qr2a000807if358l4cad	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	DIRECT	ca	20
 cmy79qv2m000907if6lkmc6e5	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-28 12:44:02.638	cmx5u5l71sfxk24l0zu6ftmtd
 cmy79smql000b07ifqphj1t5z	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-28 12:45:25.149	cmx5u5k2tsfww2ugiaifbvu1h
 cmy866f37000008ijuhrarn97	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-29 03:51:56.131	cmwbq0bp274l92p0hyc4xxqpd
+cmy8voa6q000607lb2fzkpcgy	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 15:45:39.986	cmwbpst8070m42zg2mpj1jng5
+cmy8wsbnv000807lb6h9zng65	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-29 16:16:48.139	cmwbpudi171fi1dwpevx58u2t
+cmy8x1hww000b07lb1z8nn8os	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 16:23:56.144	cmxno0ncb7jt72hqpsa3f4y4r
+cmy8x3k5j000d07lbdzvxipcw	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 16:25:32.359	cmxno0ijs7jrl0jf8c9gb14ck
+cmy8x3m9p000e07lbl1btfze1	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-29 16:25:35.101	cmx58a5gsjwa91y67vk4pujpv
+cmy8x46lg000f07lbm9ffdavc	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-29 16:26:01.444	\N
 cmxiy389c000007kz9nzu5nsg	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	SEARCH	es	2026-12-11 12:11:15.984	cmx30y4qncl7p0d7441yb10s8
 cmxizjijm000107kz78ai8o9v	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-11 12:51:55.426	cmwbq09vc74ka02tyts2a1se0
 cmxizsxyn000207kzkfrgvj8b	cmvjevfn3000607jklupgg325	VIEW	\N	SEARCH	ca	2026-12-11 12:59:15.311	\N
@@ -38022,6 +38135,11 @@ cmy7b05md000j07ifk82vy650	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	
 cmy7b2u57000l07ifxsw0smzl	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-28 13:21:20.923	cmwbpxmjc7357424gm1k769qw
 cmy7b3nau000m07ifymlgmkov	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-28 13:21:58.71	cmwbpxm9073514siyt9qreeof
 cmy7dff3q000007l5ia5gs47n	cmxhclu9h000308jngmxxlh8b	VIEW	\N	DIRECT	ca	2026-12-28 14:27:07.19	\N
+cmy8brtpb000007l359j0hinj	cmx1wbo25000308jn6keh9xza	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 06:28:32.927	cmx20dwz9kodd0320v8f23zm3
+cmy8bygej000207l30n5v5aqx	cmx33aqbf000408lbw4oufmim	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 06:33:42.283	cmx38rxj1e12p23lqr33ulwqm
+cmy8x0u7c000907lbk8mkfwdl	cmu74eks0000504jzncojsx3w	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 16:23:25.416	cmuprgidt000004jp6mks5tdg
+cmy8x0zof000a07lb53917s1k	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-29 16:23:32.511	\N
+cmy8x29ss000c07lb50h6b7p2	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-29 16:24:32.284	\N
 cmxk1znjr000f08jvx1jv4kij	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 06:48:13.815	cmu6v81x3000804ibda4nnj7m
 cmxk20xp1000g08jvv9v0sh12	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2026-12-12 06:49:13.621	\N
 cmxk23tjo000j08jvyfi0y3da	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 06:51:28.212	cmu5du9kr000004i3s6hxirla
@@ -38051,6 +38169,10 @@ cmy6dbirs000008jjgm17ig92	cmx1r9g6n000408jm229l1ost	PRODUCT_VIEW	\N	DIRECT	ca	20
 cmy79sh9a000a07ifm6oksrnr	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-28 12:45:18.046	cmvetabcdfw6701s9p1otwr11
 cmy7az02k000h07if25qiim5r	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-28 13:18:21.98	cmwbq0dxt74mh03geki0uozil
 cmy7az4tv000i07ifq0zig3mk	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-28 13:18:28.147	cmwbpxm9073514siyt9qreeof
+cmy8bt0j8000107l3upqjpvf3	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 06:29:28.436	cmvgci1lu5t6s18k5hlb9ru7z
+cmy8yugw4000007l8xwfkc9df	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 17:14:27.46	cmx5u57nvsfqf5ava99fjjau7
+cmy8yuupn000107l8d2r2lz3i	cmx561mjx000307jyu2ebehh6	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-29 17:14:45.371	cmx5u57nvsfqf5ava99fjjau7
+cmy8zu2ln000307l8g5i0iqzj	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-29 17:42:08.555	cmwbq09n474k613xz5cg81s9k
 cmxk2248o000h08jvxzbnqrdt	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 06:50:08.76	cmu2umwqc000004l531ihk0qi
 cmxk246h7000k08jv0v8tpr64	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2026-12-12 06:51:44.971	\N
 cmxk25joo000m08jvo4urbnpe	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 06:52:48.744	cmtr11len000004jyajo1979x
@@ -38140,6 +38262,8 @@ cmy6dafoe000208k19545qg3w	cmy5s3nu6000007l8wyekvlbq	PURCHASE_CLICK	WEBSITE	INTER
 cmy79t0nv000d07if0bazntjk	cmxhclu9h000308jngmxxlh8b	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-28 12:45:43.195	cmxhjyh1xp42g1g5if5hu66m4
 cmy7axaqg000g07ifvbbjsy3s	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 13:17:02.488	cmwbpxm9073514siyt9qreeof
 cmy7b2c7j000k07ifovaqo2qf	cmwabumzb000c08l5qg9pp7e4	VIEW	\N	INTERNAL	es	2026-12-28 13:20:57.679	\N
+cmy8c0hyo000307l3wr5vfd6r	cmxre4lsy000308l8mmar4a1n	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 06:35:17.616	cmxrgkwxgv95d3aoadxhyb13x
+cmy8z5q08000207l8d32jaf6j	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 17:23:12.488	cmwbpvbec71wu4u70b2diemvc
 cmxkzcopz000008l06h14xpj1	cmxdb5eo3000308i4ljs0c1bl	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 22:22:09.191	cmxeglg1i5v3x2t7eh36z24cn
 cmxl19u0e000108l0rylkeup1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 23:15:55.31	cmwbpwhel72j92kszs3eksno6
 cmxl1be1z000208l057oucfm6	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-12 23:17:07.943	cmspbwr37000004lf4tfuu756
@@ -38240,6 +38364,14 @@ cmy6dj80n000008k1a3cbqn64	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	DIRECT	ca	20
 cmy7dgj0k000107l526klj7b2	cmxhclu9h000308jngmxxlh8b	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-28 14:27:58.916	cmxhjyih9p42z2i5w7v4qki0m
 cmy7dhhtu000307l5qf44e5lx	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-28 14:28:44.034	cmvetakr3fwas2i0ijgsn41xd
 cmy7dt9e4000008jyejd1h3vo	cmxre4lsy000308l8mmar4a1n	PRODUCT_VIEW	\N	SEARCH	en	2026-12-28 14:37:52.973	cmxrgl0g8v96w3zppf9zlh5ji
+cmy8c1c3h000407l3fk4iqlt1	cmqmvftzu000504jxy963ldl9	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 06:35:56.669	cmqndbk71000004jvsb6gjiyq
+cmy90dr8j000407l8qow669q5	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 17:57:26.947	cmwbpsu6170mn199vmcrw0w7r
+cmy90mezo000507l8bbxsp6eo	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 18:04:10.98	cmwbpt8pv70uc2og1a9wt6hc0
+cmy91llyt000207l6t5evligl	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 18:31:32.981	cmwbpvqvu725i2b7bpecu91di
+cmy91pbzy000307l6a5xnis5o	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 18:34:26.686	cmwbpr1kg6zoz33ha40bja2j7
+cmy930i1j000507l62qju8fqd	cmsq2qfh9000504jor63lbyxz	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 19:11:07.351	cmur7lxtk001n05ny5ppcz14x
+cmy94q4c5000807l6o9wk5trt	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-29 19:59:02.261	cmwbq09vc74ka02tyts2a1se0
+cmy9594l2000907l6jxvn8osd	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-29 20:13:49.046	cmwbq09vc74ka02tyts2a1se0
 cmxlx949h000h08jn8mv0qxg8	cmwtjno6o000507jk2tmtlq1k	PRODUCT_VIEW	\N	DIRECT	es	2026-12-13 14:11:09.653	cmwtu1t10000008jv4hgapvks
 cmxlxi7qn000i08jntuw9sto1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-13 14:18:14.063	cmwbppoy96z143rsc3zngf7w8
 cmxlxpbqn000j08jny31usa0n	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	DIRECT	es	2026-12-13 14:23:45.839	cmx5891bejvl926hxnk5k5by8
@@ -38345,6 +38477,12 @@ cmy4trut7000208jvjk9y0zoz	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	20
 cmy5u52y4000707jxurt7v5ar	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	OTHER	en	2026-12-27 12:39:25.996	cmwbpta4870v32s4mtyyer3rx
 cmy6dk14c000308k10t98hb73	cmt76tzum000504jw9uxs78na	PURCHASE_CLICK	WEBSITE	DIRECT	ca	2026-12-27 21:42:56.172	cmu4a4ivy000004l9bpde6ysj
 cmy7dh9dw000207l5er844fz4	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-28 14:28:33.092	cmx5u5j96sfwj51oi6iv7ojt4
+cmy8fg3gs000008jtbdef4wkr	cmuoevn7h000604l6tvjg76ky	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-29 08:11:24.173	cmw41h9v0000307l61lyfc9an
+cmy8gont4000708l6wgc2k4cs	cmtmtvvcf000504l2a133x04p	PURCHASE_CLICK	WEBSITE	SEARCH	ca	2026-12-29 08:46:03.4	cmtr11len000004jyajo1979x
+cmy90n07m000607l8fbgwd578	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 18:04:38.482	cmwbpsu6170mn199vmcrw0w7r
+cmy912q3e000008l8ig7n4wh6	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 18:16:51.866	cmxno0o117jtf1r296gjjej45
+cmy91l7t3000107l6zvac958z	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 18:31:14.631	cmwbpvqvu725i2b7bpecu91di
+cmy93hm2u000607l67cvifnpj	cmy5s3nu6000007l8wyekvlbq	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-29 19:24:25.734	cmy5xn5vng83m2hxik3iidj1q
 cmxmhskwl000008l2cmj2s74w	cmveacks3000808jwogg6z0kj	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-13 23:46:10.005	cmvfdstvu3d3i18bigkwuv1pl
 cmxmi06tn000108l2iibt2m3x	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-13 23:52:05.003	cmwbpxo7m73640sb2rjff4qku
 cmxmkp5as000208l2458fgody	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-14 01:07:28.66	cmwbpul8q71je27uby5pg6ofv
@@ -38510,6 +38648,9 @@ cmy5u5ik2000807jxgqu3zo4y	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	
 cmy5uhym9000d07jxehf4pf4q	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	INTERNAL	es	2026-12-27 12:49:26.913	cmwbpyqzb73rb0fj16vv88n38
 cmy6eszb6000008jp9v81u3xb	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-27 22:17:53.346	cmwbpvui6727b03yg30dmdsbo
 cmy7dv939000108jyplj3klbr	cmuoevn7h000604l6tvjg76ky	VIEW	\N	SEARCH	en	2026-12-28 14:39:25.893	\N
+cmy8fgoza000108jtiptqqups	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-29 08:11:52.054	cmvgci6905t9f3uq627vokunv
+cmy8fkx31000208jt7f2a5dg6	cmxhclu9h000308jngmxxlh8b	PRODUCT_VIEW	\N	DIRECT	es	2026-12-29 08:15:09.181	cmxhjydttp4134nj65m190az8
+cmy91ctit000007l6fcttm7e1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-29 18:24:42.869	cmwbpul8q71je27uby5pg6ofv
 cmxoa1vww000607lh6hutrpzy	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-15 05:44:59.6	cmxno0syj7jv34wgtmotg1uym
 cmxoc0thz000008l6w4aznr1h	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-15 06:40:09.047	cmwbpwhel72j92kszs3eksno6
 cmxod4yvs000108l6bo8p0lyi	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-15 07:11:22.264	cmwbpsqit70kp2yh74zxhhx42
@@ -38621,6 +38762,11 @@ cmy5ue1o2000b07jxa9tduwnw	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	
 cmy6fjqpq000108kwa6bhz5k9	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2026-12-27 22:38:41.918	\N
 cmy6geajy000208jpo75xaq2w	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-27 23:02:27.311	cmwbpwt4d72po2mc8g1po8xfk
 cmy7erduj000208jydnu4vp8v	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 15:04:25.051	cmwbpojzh6ygu41edzafyzqqa
+cmy8g2om7000008l6a80ybvuu	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-29 08:28:58.015	cmvedo24t436609nx7e0c68wc
+cmy8gcona000408l65v2bdlm4	cmwqpuaym000308l6qvois9hv	VIEW	\N	DIRECT	ca	2026-12-29 08:36:44.614	\N
+cmy8gj114000508l621tt1mj5	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 08:41:40.6	cmwbpshey70fo2k9qsqw4n2lg
+cmy91q307000407l6zs1tpoqj	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2026-12-29 18:35:01.687	\N
+cmy93ughz000707l6hssfyfqd	cmsq2qfh9000504jor63lbyxz	PURCHASE_CLICK	WEBSITE	SEARCH	es	2026-12-29 19:34:25.031	cmur7lxtk001n05ny5ppcz14x
 cmxp1ud5h000407jsfw6efjfw	cmu5df56z000504jsvxlxuzav	VIEW	\N	SEARCH	es	2026-12-15 18:42:57.941	\N
 cmxp4ed08000007jnh1x744ta	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-15 19:54:30.104	cmvkwfimb000008jmnpw6eo1y
 cmxp4ehsi000107jni329txih	cmvb37nm5000606k04r27atac	VIEW	\N	INTERNAL	ca	2026-12-15 19:54:36.306	\N
@@ -38715,6 +38861,16 @@ cmy60xoca000108l00up9hqaj	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	SEARCH	ca	20
 cmy6fwccf000108jpk2d2uq53	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-27 22:48:29.823	cmwbpxtab738x1fptyr2vm5sq
 cmy6fyp1n000008k4j5paosax	cmw977xhr000608jptto1aobr	VIEW	\N	SEARCH	ca	2026-12-27 22:50:19.595	\N
 cmy7f78oy000308jy7mbm7om6	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-28 15:16:44.866	cmx5u4s9xsfie4be7gqxujnic
+cmy8g558n000108l6g229pr44	cmszywj3r000504k3hsrpz7a0	VIEW	\N	SEARCH	ca	2026-12-29 08:30:52.871	\N
+cmy8g603u000208l6u6nj5zra	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 08:31:32.874	cmvgkpkuy000008l3t50um5l9
+cmy8g6hf1000308l6s8iua6bh	cmszywj3r000504k3hsrpz7a0	VIEW	\N	INTERNAL	ca	2026-12-29 08:31:55.309	\N
+cmy8gnjuq000608l6mhwha1o6	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-29 08:45:11.618	cmtr11len000004jyajo1979x
+cmy8hzbtd000b08l6qbpxatme	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 09:22:20.689	cmvgci1lu5t6s18k5hlb9ru7z
+cmy8i1i97000c08l6f3pm5ggy	cmufpbpez000504jvim1xuoet	VIEW	\N	DIRECT	ca	2026-12-29 09:24:02.347	\N
+cmy8i1t1n000d08l6zx4sish8	cmufpbpez000504jvim1xuoet	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 09:24:16.331	cmulfmcln000004l3ax5clg73
+cmy8i6ium000f08l6ahqryd7i	cmufpbpez000504jvim1xuoet	VIEW	\N	INTERNAL	ca	2026-12-29 09:27:56.398	\N
+cmy9760f6000008l7mty0o9qr	cmv14u3pv000604juyxk38678	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 21:07:22.914	cmwqmvs53301q4zvhkr4ncbby
+cmy977r24000208l7wgw1a5pg	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 21:08:44.092	cmxno0fsu7jqn4gekmo3aqzvm
 cmxqach8d000607jp7kat7dtp	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	SEARCH	es	2026-12-16 15:28:46.141	cmxno0dh17jpv212pq1pjgd24
 cmxqb7fjj000a07jpyaon1zut	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-16 15:52:50.287	cmvkzzw8c000008l0lb9bshbj
 cmxqcahsz000f07jpe60pbytc	cmschno2s000504i9u18et026	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-16 16:23:12.803	cmsfuvgp0000004l15hhh90a0
@@ -38769,6 +38925,10 @@ cmy6101sp000208l02eitmd3s	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmy6fwmky000408k1w77ymow3	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	DIRECT	en	2026-12-27 22:48:43.09	cmvm3k093avpv5fbxc8cd61d1
 cmy6hq5q3000008l3vhvm0r2r	cmx33aqbf000408lbw4oufmim	PRODUCT_VIEW	\N	OTHER	en	2026-12-27 23:39:40.539	cmx38rvage11m0afm862r6bce
 cmy7flv8p000408jyj302nir0	cmu74eks0000504jzncojsx3w	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 15:28:07.273	cmuprgidt000004jp6mks5tdg
+cmy8gxit8000808l6igukusej	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 08:52:56.828	cmvedo2l7436e2w8ft0pcj6s8
+cmy8h4ob3000908l6ico0e6qp	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-29 08:58:30.543	cmvkzzw8c000008l0lb9bshbj
+cmy9767go000108l73lgrzp1m	cmv14u3pv000604juyxk38678	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 21:07:32.04	cmwqmvrdv301a1rhjlvaet2f6
+cmy97amuv000308l71ifj88ur	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 21:10:58.615	cmxno07nc7jny44r9m66unhzh
 cmxqb7hx4000c07jp7i0r07ls	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-16 15:52:53.368	cmvkzzw8c000008l0lb9bshbj
 cmxqca50l000e07jpz3lh7zwb	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-16 16:22:56.229	cmwbpshey70fo2k9qsqw4n2lg
 cmxqcfeka000g07jp0bb6d48d	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-16 16:27:01.882	cmwbpulhz71jj3rnfbko098lh
@@ -38855,6 +39015,9 @@ cmy4y3vwj000308l3ia731pfu	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmy606szb000007lfuephhxsf	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-27 15:28:44.087	cmwbptzhk718h473wgxbwxyho
 cmy6hv3rg000008jwa9wnea2v	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-27 23:43:31.276	cmxno0fyx7jqp1ev0d9yn0ema
 cmy7h5b1j000008l3iupiwzoj	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-28 16:11:13.831	cmwbpx8ju72y01zuo1ndk5361
+cmy8hyceu000a08l6suiydg2e	cmvf45woi000608i3j2edq9ve	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 09:21:34.806	cmvf74i45sc503fm262vj4ohd
+cmy8k683k000008la2chos47v	cmww3xj6w000308jvj7qi0vdl	PRODUCT_VIEW	\N	SEARCH	en	2026-12-29 10:23:41.697	cmwwce4xuuhv75ct0r6285upm
+cmy97p77j000408l7bc4oprpx	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-29 21:22:18.175	cmx5u59zvsfrn1rpjh1skwzyr
 cmxr83tvf000008kw3v3rsnm6	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-17 07:13:49.563	cmu5du9kr000004i3s6hxirla
 cmxrbozgk000608l8jcrt5jw9	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-17 08:54:15.428	cmwbpth0b70yq43hknv5x1l3u
 cmxvzkros000f07kyw2zatsku	cmtt5e5ni000504jpg4lzgr78	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-20 15:13:54.22	cmusz7fyr000504k2g00hofgx
@@ -38897,6 +39060,10 @@ cmy6jj34u000007k77hrfiag1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	20
 cmy7h76il000108l3yi7pldsw	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-28 16:12:41.277	cmwbpx8ju72y01zuo1ndk5361
 cmy7ip4jq000108jnbnoe2xsk	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	SEARCH	en	2026-12-28 16:54:38.15	cmx589l9rjvxj066wqt33r6y8
 cmy7jpeim000508jnjdxdixw9	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-28 17:22:50.686	cmwbpwvb072qv4g5r0dizad85
+cmy8i4qv7000e08l6dgeij9uz	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 09:26:33.475	cmu6t02by000004l8lahytwxy
+cmy9821hd000508l7l9xeeeao	cmutnkcio000604l30ke9ahad	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 21:32:17.282	cmuu59ui5000804lenxijshfo
+cmy98djdz000a08l76jidt4zf	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 21:41:13.703	cmx30y3vxcl7f5dlzeu6efgp9
+cmy98ttga000c08l756trkigy	cmx561mjx000307jyu2ebehh6	PURCHASE_CLICK	WEBSITE	SEARCH	es	2026-12-29 21:53:53.242	cmx5u4prtsfh533fqkmsbhotr
 cmxr84dl8000108kwk7kbfpnf	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-17 07:14:15.116	cmu49udkl000004l3cn9v846d
 cmxr8t4b8000008jt34ms5mpi	cmx1r9g6n000408jm229l1ost	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-17 07:33:29.492	cmx1yx48se0se0ewy3wylmzao
 cmxr8xfac000108jt7tf5f7ln	cmveacks3000808jwogg6z0kj	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-17 07:36:50.34	cmveuez8fqomq4hwmo55jp2vq
@@ -38990,6 +39157,11 @@ cmy6o3h1k000008kwc5elob4i	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	20
 cmy6o5oif000008jtfvjg1vw7	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 02:39:42.423	cmwbpz86u740b5b5evtn6o3iy
 cmy7iovm1000008jn0sr3ol2g	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	SEARCH	en	2026-12-28 16:54:26.57	cmx58a01ojw6v45bqva63gmqg
 cmy7isxxo000308jnn2cihv57	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-28 16:57:36.204	cmwbpro4j700t2hxgy060a9tt
+cmy8k6n10000108laqh3fi6tn	cmww3xj6w000308jvj7qi0vdl	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-29 10:24:01.044	cmwwce4xuuhv75ct0r6285upm
+cmy9827bp000608l7kngtggk8	cmutnkcio000604l30ke9ahad	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 21:32:24.853	cmuu59ui5000804lenxijshfo
+cmy982a9a000708l7x1upezd8	cmutnkcio000604l30ke9ahad	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-29 21:32:28.654	cmuu59ui5000804lenxijshfo
+cmy99cnb9000h08l76g3d279w	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	DIRECT	es	2026-12-29 22:08:31.749	cmx58a600jwak2d5yd6q22tbp
+cmy99cne3000i08l74ieqo1qx	cmx3hu0pk000507l8uur87y3v	PRODUCT_VIEW	\N	DIRECT	es	2026-12-29 22:08:31.851	cmx3n9p558j8v3jcwpcy5i8eh
 cmxs46l04000708jgcwkka33b	cmxkghiaa000707jsuzhyc54k	VIEW	\N	SOCIAL	ca	2026-12-17 22:11:45.748	\N
 cmxs4mn8u000908jgju9kp9ys	cmx4wq6r2000308list5rabx5	PURCHASE_CLICK	WEBSITE	SEARCH	en	2026-12-17 22:24:15.15	cmx589zf1jw6i3jc3sco1c50f
 cmxs5egxh000a08jgruyxprju	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-17 22:45:53.333	cmwbpz7f173zw5g4rgi29kv2a
@@ -39089,6 +39261,8 @@ cmy6o641g000108jtqicbdel9	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	
 cmy6o664n000208jtnnrx7n2a	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-28 02:40:05.255	cmwbpz86u740b5b5evtn6o3iy
 cmy7ip8l6000208jnzxqtv6ec	cmxwcqjnv000308lbd3tjogmv	PRODUCT_VIEW	\N	SEARCH	en	2026-12-28 16:54:43.386	cmxx5ef6i6wrg172tahw1lkjj
 cmy7jaja8000408jnbqo8q7q1	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-28 17:11:17.024	cmxno0g4o7jqr1tveaww9h2ki
+cmy8lyaak000008jqhnysj3n9	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-29 11:13:30.524	cmwbq0g7k74nk4dtxohkylfwl
+cmy988ky4000808l7ksip26cq	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 21:37:22.444	cmwpka7irc5j11nlkck43qjcn
 cmxt9spgj000908ijdw379no6	cmxni3f7g000408l20lhy71dn	PURCHASE_CLICK	WHATSAPP	SEARCH	ca	2026-12-18 17:36:42.211	cmxno0e9z7jq543ltv2fpwivd
 cmxt9t7le000a08ij712cttk6	cmxre4lsy000308l8mmar4a1n	VIEW	\N	DIRECT	ca	2026-12-18 17:37:05.714	\N
 cmxt9way3000c08ijuqtzhlc7	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-18 17:39:30.027	cmxno0e9z7jq543ltv2fpwivd
@@ -39125,6 +39299,19 @@ cmy6o4yp9000108jzi5fcw7k2	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	
 cmy6o5isk000208jzbufrd1qg	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-28 02:39:35.012	cmwbpz86u740b5b5evtn6o3iy
 cmy7jrlxb000608jnumgev9m3	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-28 17:24:33.599	cmwbq0gwc74nv2itucvmybzcd
 cmy7jrv1v000708jnp9u52bpd	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-28 17:24:45.427	cmwbpwvb072qv4g5r0dizad85
+cmy8m7erg000108jqcfdejta4	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-29 11:20:36.22	cmwbpws5e72p42yvft9r38382
+cmy98czlw000908l76l8k3xwc	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 21:40:48.068	cmx30y3i5cl7b24jv9iq4p4sm
+cmy98tbou000b08l7o60utrwu	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 21:53:30.223	cmx5u4prtsfh533fqkmsbhotr
+cmy98zzfo000d08l74hkrx64x	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-29 21:58:40.932	cmwbpxo7m73640sb2rjff4qku
+cmy99cmis000f08l7pbi1il4v	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-29 22:08:30.724	cmxno0ld27jsj0q20ftdmj01o
+cmy99cmmy000g08l7rmxcwpg0	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-29 22:08:30.874	cmxno0ld27jsj0q20ftdmj01o
+cmy99cneu000j08l7fmhi3dnu	cmw2eb3h2000808l4gduephaq	PRODUCT_VIEW	\N	DIRECT	en	2026-12-29 22:08:31.878	cmwb8goa52dfj2l65uv7j8hft
+cmy99cnsa000l08l7myldo7sj	cmw2eb3h2000808l4gduephaq	PRODUCT_VIEW	\N	DIRECT	en	2026-12-29 22:08:32.362	cmwb8goa52dfj2l65uv7j8hft
+cmy99colg000n08l758ev0d4k	cmx3hu0pk000507l8uur87y3v	PRODUCT_VIEW	\N	DIRECT	es	2026-12-29 22:08:33.412	cmx3n9p558j8v3jcwpcy5i8eh
+cmy99cqg4000o08l74oq41scn	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-29 22:08:35.812	cmwbpsbye70co130uzs2aj2gi
+cmy99cu8f000p08l79zqg340q	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-29 22:08:40.719	\N
+cmy99cujl000q08l7lbfwzjpq	cmw2eb3h2000808l4gduephaq	PURCHASE_CLICK	WEBSITE	DIRECT	en	2026-12-29 22:08:41.121	cmwb8goa52dfj2l65uv7j8hft
+cmy9atul9000108l5sjs824hd	cmxwcqjnv000308lbd3tjogmv	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 22:49:53.949	cmxx5euu16wyn0g1rmkysv05s
 cmxt9vkbm000b08ijy1kdq8fl	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-18 17:38:55.522	\N
 cmxta2l75000f08ij4x48ubj6	cmvjevfn3000607jklupgg325	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-18 17:44:23.249	cmvjlhf9xa9fk5bcla8gqweev
 cmxta3drv000h08ijq2022tuy	cmvjevfn3000607jklupgg325	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-18 17:45:00.283	cmvjlhfi5a9fo0vg5lzsk981p
@@ -39238,6 +39425,12 @@ cmy639o84000007l77k8vg7k7	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	SEARCH	es	20
 cmy6yn0bj000008l51zdpvxvp	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-28 07:33:07.039	cmwbpra5i6ztb58mk7t84c0ma
 cmy6zdbag000007l47qeopmhn	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 07:53:34.312	cmwbpsdk470dn1o20403kamuk
 cmy7jt5xe000808jn5ajim4uu	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	INTERNAL	en	2026-12-28 17:25:46.178	cmwbpwvb072qv4g5r0dizad85
+cmy8magex000208jq62sezosc	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-29 11:22:58.329	cmwbq0dxt74mh03geki0uozil
+cmy8mau0j000308jqcavpwxwk	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-29 11:23:15.955	cmwbpws5e72p42yvft9r38382
+cmy9903sd000e08l7fblx79zc	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-29 21:58:46.573	cmwbpy7uk73h234knvu219g32
+cmy9aosbk000008l5o2o4d7rl	cmx4wq6r2000308list5rabx5	VIEW	\N	SEARCH	ca	2026-12-29 22:45:57.728	\N
+cmy9bl3z4000208l52guy4ys7	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-29 23:11:05.824	cmwbq09vc74ka02tyts2a1se0
+cmy9bli63000308l58lm4y0or	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	SEARCH	en	2026-12-29 23:11:24.219	cmwbq09vc74ka02tyts2a1se0
 cmxudd5aa000808le6p4y190g	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-19 12:04:20.866	cmwbptnw7712c1zj2r1ftoecl
 cmxw62z6e000308l51mcoehbt	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-20 18:16:01.43	cmvkxse2u000008l25rx1kqto
 cmxw66yat000808l5im6tyxcx	cmvb37nm5000606k04r27atac	VIEW	\N	INTERNAL	ca	2026-12-20 18:19:06.917	\N
@@ -39291,6 +39484,9 @@ cmy6yn7ww000108l5a12984mr	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	20
 cmy70gj74000007l6mb43fh36	cmw2eb3h2000808l4gduephaq	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-28 08:24:04.144	cmwb8gmps2deq1xoxkn7lbu9h
 cmy70ha47000107l64km8h0wk	cmqmvftzu000504jxy963ldl9	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-28 08:24:39.031	cmqqbtklb000004ky2qtzxnhw
 cmy7k7o3e000008l2mowv0trh	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-28 17:37:02.906	cmwbpwl2p72la49szqi9gql1o
+cmy8myx0q000408jqj2zjh730	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	SEARCH	es	2026-12-29 11:41:59.594	cmure20ql000004l40vgy23sf
+cmy99cnqf000k08l7xdxhy9kg	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	DIRECT	es	2026-12-29 22:08:32.295	cmx58a600jwak2d5yd6q22tbp
+cmy99co7m000m08l7y7b58ryk	cmx3hu0pk000507l8uur87y3v	PRODUCT_VIEW	\N	DIRECT	es	2026-12-29 22:08:32.914	cmx3n9p558j8v3jcwpcy5i8eh
 cmxudka7m000a08le9ggsib5a	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-19 12:09:53.842	cmwbpqbcq6zc02xggttvm7jz1
 cmxufigrv000008l64sb2tyqf	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-19 13:04:28.268	cmsqrjcpj000c04l7mh8v4m1e
 cmxufm8cu000108l6cd8155j1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-19 13:07:23.982	cmwbpy37673eh3lvnwy8yg01f
@@ -39395,6 +39591,7 @@ cmy55e5ve000008i7p8j7hc7x	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	20
 cmy640l4q000108lcu3ihjwuf	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-27 17:15:52.442	cmwbput7e71ng2m2ilv7s7xdq
 cmy6ynp68000007l86qai0b0o	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-28 07:33:39.248	cmxno0syj7jv34wgtmotg1uym
 cmy7l3gsa000108l2zktp7ugm	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-28 18:01:46.426	cmwbq07kk74j74217yvhxuqjo
+cmy8obey0000508jq7ry288k3	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 12:19:42.312	cmwbpr4zw6zqq4jxcl8zz2tzf
 cmxutsbh9000308l6k86hedts	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-19 19:44:02.589	cmx30y42vcl7h3kj8r21b9gtt
 cmxutsbl0000408l6lu1t66qc	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-19 19:44:02.724	cmx30y3q5cl7d0s5jr8clvfiy
 cmxw97k1v000108l6i03dmgs9	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-20 19:43:33.955	cmwbpst8070m42zg2mpj1jng5
@@ -39436,6 +39633,8 @@ cmy7189hq000307l6k32nlwva	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmy71k0dd000807l6weuvx7s4	cmsfp9jqk000a04lam2x5k8c6	PURCHASE_CLICK	WEBSITE	SEARCH	es	2026-12-28 08:54:45.985	cmsqres54000704l794v0r74e
 cmy7l6ja9000208l20lpktdi1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-28 18:04:09.633	cmwbq07kk74j74217yvhxuqjo
 cmy7l6xib000308l2wcpn0fou	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-28 18:04:28.067	cmwbq07kk74j74217yvhxuqjo
+cmy8ql3vf000008jshbbyu408	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-29 13:23:13.755	cmwbpyu9173t00o4w5k605ohm
+cmy8raf0p000108jsmemqm1c4	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-29 13:42:54.601	cmwbpthbg70yw4f1v6i6j4bj8
 cmxutyuln000608l6lbx0foz0	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:49:07.307	cmx30y3i5cl7b24jv9iq4p4sm
 cmxw9fg0k000208l6718h9pri	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-20 19:49:41.972	cmwbpsgzw70fh22wtkcv1dj2q
 cmxxeaw0v000707l4bcoyd21b	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-21 14:53:53.695	cmwbpt0n570q45ckondw2f9ex
@@ -39490,6 +39689,11 @@ cmy7moali000908l2bm557tmh	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	20
 cmy7mok9a000a08l2nmlqer4p	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	SEARCH	ca	2026-12-28 18:46:10.318	cmwbpxojl736b3r81eilo9wqc
 cmy7py282000308l0jft33x7m	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2026-12-28 20:17:32.354	\N
 cmy7r63js000708l0nok8spf5	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-28 20:51:46.936	cmwbpv4ag71t917urscef7vy2
+cmy8rcuss000208jswryradth	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	DIRECT	en	2026-12-29 13:44:48.364	cmwbpthbg70yw4f1v6i6j4bj8
+cmy8re53c000308js09s62ry7	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	DIRECT	en	2026-12-29 13:45:48.36	cmwbpthbg70yw4f1v6i6j4bj8
+cmy8rkjkc000508js3o188o2r	cmx1wbo25000308jn6keh9xza	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 13:50:47.052	cmx20dys6koe21g5jk6oj7egx
+cmy8rl0cw000708jsmvzc1h64	cmx1wbo25000308jn6keh9xza	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-29 13:51:08.816	cmx20dys6koe21g5jk6oj7egx
+cmy8rl1hu000808jsj3drw6kg	cmx1wbo25000308jn6keh9xza	VIEW	\N	INTERNAL	ca	2026-12-29 13:51:10.29	\N
 cmxutyzp5000708l6ccdoxkrm	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:49:13.913	cmx30y42vcl7h3kj8r21b9gtt
 cmxutzu4s000a08l63q5b50jh	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:49:53.356	cmx30y42vcl7h3kj8r21b9gtt
 cmxuu4s0t000b08l66dcgu0fr	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:53:43.901	cmwpka6qrc5ii4vjounk4vd3v
@@ -39522,6 +39726,10 @@ cmy71gogu000507l6lpwcil0m	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmy71ihgf000607l6j2ubikfm	cmy5s3nu6000007l8wyekvlbq	VIEW	\N	DIRECT	ca	2026-12-28 08:53:34.815	\N
 cmy71jaka000707l6gacn4h5p	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	SEARCH	es	2026-12-28 08:54:12.538	cmsqres54000704l794v0r74e
 cmy7lcp1i000508l2pkimex8u	cmu5df56z000504jsvxlxuzav	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-28 18:08:57.03	cmucnug8b000j04jtkk18wlkb
+cmy8rj3wi000408jsf3zdvx0r	cmx1wbo25000308jn6keh9xza	VIEW	\N	SEARCH	ca	2026-12-29 13:49:40.098	\N
+cmy8rkx96000608jsh9aui1ha	cmx1wbo25000308jn6keh9xza	VIEW	\N	INTERNAL	ca	2026-12-29 13:51:04.794	\N
+cmy8rqdyt000908jsvl9jubkx	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-29 13:55:19.733	cmwbpxzwa73ck0lfa88znxg6n
+cmy8sqrjw000a08jsywwa6t4n	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-29 14:23:36.956	cmwbq0gwc74nv2itucvmybzcd
 cmxutzal7000808l61eb0wz58	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:49:28.027	cmx30y3i5cl7b24jv9iq4p4sm
 cmxutzpdg000908l6ielg6y2h	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:49:47.188	cmx30y3i5cl7b24jv9iq4p4sm
 cmxuu5dxl000c08l6ayqi4mpq	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-19 19:54:12.297	cmwpka7irc5j11nlkck43qjcn
@@ -39869,9 +40077,9 @@ accounting.stripeAccount	44100001	2026-10-18 19:29:38.66
 accounting.bankTreasuryId	6ab1942314b50de95e026a4a	2026-10-18 19:29:38.744
 accounting.bankAccount	57200002	2026-10-18 19:29:38.786
 accounting.stripeSupplierContactId	6ac48f2eb8d645b6ef0ef115	2026-10-18 19:29:38.828
-accounting.lockedAt		2026-12-29 05:10:03.599
 accounting.treasuryBalance	539.7	2026-12-28 09:25:04.386
 platform.mode	marketplace	2026-11-05 06:09:45.454
+accounting.lockedAt		2026-12-30 03:55:03.584
 support.stripe.productId.live	prod_Vkowgzpq9TEknT	2026-12-05 13:46:59.969
 accounting.clearingTreasuryId	6af4b13727323916c001779a	2026-11-11 18:17:27.292
 accounting.clearingAccount	55500001	2026-11-11 18:17:28.191
@@ -40305,6 +40513,7 @@ cmy3zcxxy000108lbor9dpify	cmy3zcxx3000008lbarib6ezn	2026-12-26 05:29:58.455
 cmy5tg21h000108k1dxtgw1vx	cmy5tg20v000008k1kvde9w5p	2026-12-27 12:19:58.399
 cmy7hburi000108jxc6ur7roc	cmy7hbuqg000008jxxjcxypew	2026-12-28 16:16:19.288
 cmy7neasy000108jkpgfp799c	cmy7neas2000008jka2w9o4n9	2026-12-28 19:06:11.091
+cmy8bmxbg000108l3qf295n58	cmy8bmxat000008l3tgvv9kkw	2026-12-29 06:24:44.309
 \.
 
 
@@ -40561,6 +40770,6 @@ SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 1, false);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict iTojkGT5dggD2nn7IjQ7Y5NH5zGd9VIMtzXr94444hDPLKN3hGtFBV0gql5cXjl
+-- \unrestrict YuwdZI7BhrYBfeiBDKfY9tVFxuJu5l5tGgxkNcVnehUiY9BOdGwhCpmL8OCk0bS
 
 RESET ALL;
