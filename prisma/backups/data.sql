@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict DRD5Fc3SO2dTJQ7adBUhAJctYjGVncpwhpjtZMhBekkddh1knISKNRcCHfpDLe8
+-- \restrict DhgOVHxbQnoemRcOJLnP1uXQGnmaW654WODCwULE8KrLnVPPNRVTnaYfrHxInB6
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -674,6 +674,7 @@ cmxbr5bkr000008jr3bis3r64	monlercam11@gmail.com	$2b$12$8iLDvKwA/fUH5wI/5eHIyeSaZ
 cmxbt8zlw000007lgkog2zdzi	laiasauleda@gmail.com	$2b$12$e4tW2yj6PR3IvLoRy2SX6uYy98g6ygECUEqMU5QJSTnDb13yTqafm	Laia	BUYER	ca	\N	90c3cd876e15f194ebda55c8b863554ec8bc0b87d56fc99090c46103a124bc5b	\N	\N	f	2026-12-06 12:21:23.396	2026-12-06 12:21:23.396	\N	\N	\N	2026-12-06 12:21:22.978	1.0	0	f	\N	\N	\N	\N	2026-12-06 12:21:22.978	\N
 cmxanoqog000007kzdq7xgj5e	albagasparlopez@gmail.com	$2b$12$N/77Blom4CGMqq2InTp5kO4Z6Kfpf6qPQXJx.if0Qpqo8qE4mgpAK	Alba Gaspar Lopez	SELLER	ca	2026-12-06 14:45:51.118	\N	\N	\N	f	2026-12-05 16:57:54.448	2026-12-06 14:45:51.126	\N	\N	\N	2026-12-05 16:57:54.373	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmxbtas18000108ia0vtzz4a4	carme.vall.llosera@gmail.com	$2b$12$SWr1xcAX/8PZ3FcKxZa4RODVR4Zop96P8K..1FYsAXAPS0io5FFse	Vall-llosera	BUYER	ca	\N	b0982dea10d8ce24bffb3ee32373f9ab07e097d691a0059b48c99c98348325fe	\N	\N	f	2026-12-06 12:22:46.892	2026-12-06 12:22:46.892	\N	\N	\N	2026-12-06 12:22:46.48	1.0	0	f	\N	\N	\N	\N	2026-12-06 12:22:46.48	\N
+cmycp3u88000007ico1leqz9g	info@bygens.com	$2b$12$QwvbKBotFgAjRSHN6Mm3quMRJiDzkHs8eoInMbPUVa9BSgofxUjsG	Eva Santacana	SELLER	ca	\N	0813166f5619286bb1f239b605c9a25a3bf8fad77a71b066706c4711f03cc6e8	\N	\N	f	2027-01-01 07:52:53.192	2027-01-01 07:52:53.192	\N	\N	\N	2027-01-01 07:52:53.145	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmxbvm7lz000d08iat3k5mvhh	roserm@gmail.com	$2b$12$JtfrN8dhguxMN.Ym3LtisuNJcaOPPWHtfYGILnmMBJ47Vr.oBiQHS	Roser Moreno Chalé	BUYER	ca	2026-12-06 13:41:31.269	\N	\N	\N	f	2026-12-06 13:27:39.527	2026-12-06 13:41:31.273	\N	\N	\N	2026-12-06 13:27:39.156	1.0	0	f	\N	\N	\N	\N	2026-12-06 13:27:39.156	\N
 cmxbx8763000007kzo42lqjze	carogu18@hotmail.com	$2b$12$bnGG9VQ7mFTs7ljbY059qujQ1IhjSkVP3/qPz9J4ry4N7kEH0ieya	Carolina Roses Gutierrez	BUYER	ca	\N	4dffff798e473a949d42acb16f7e416aae3b8ae41adf03a8d0b3e0ab3bc6b685	\N	\N	f	2026-12-06 14:12:45.003	2026-12-06 14:12:45.003	\N	\N	\N	2026-12-06 14:12:44.587	1.0	0	f	\N	\N	\N	\N	2026-12-06 14:12:44.587	\N
 cmxbyiynl000008l82mxvsny0	irenevc05@gmail.com	$2b$12$zTwMnNrD9aCBgtYfqGrniO8rQMbydGpEy8W91EgyCdr/pylniN2iG	Irene Viñas	BUYER	ca	\N	23a53b6124ebe40d677bcdbc145842592b293754622e5b1bacfc131ce4f8190e	\N	\N	f	2026-12-06 14:49:06.801	2026-12-06 14:49:06.801	\N	\N	\N	2026-12-06 14:49:06.405	1.0	0	f	\N	\N	\N	\N	\N	\N
@@ -763,10 +764,10 @@ cmy1bzl2q000008jyqsndxqij	aurora.mateu@gmail.com	$2b$12$5XhAHnjsHgM3iE9gpbQJ..Ja
 cmxu80adr000008l385csembe	info@xevivilaregut.com	$2b$12$SZp8CiVhs8OA/80xTJpmNOnmQpYyQ3D0sIhw7hIf4AQeOJtfH0eem	Xavier Vilaregut Saez	SELLER	ca	2026-12-19 09:34:45.99	\N	\N	\N	f	2026-12-19 09:34:22.863	2026-12-19 09:34:45.997	\N	\N	\N	2026-12-19 09:34:22.796	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmxubygzp000008l8047xwjch	lali_latorre@hotmail.com	$2b$12$5oXY3DXIYLy9EoWQ0.F.2u5qgzm28EiVMcxSZ19OMguMvsFmdf/di	Eulalia Latorre Mas	BUYER	ca	\N	9a8f947e2749821b6bc6f460172b0918f5c4df3ed1812dd8c4f66015175fc1f3	\N	\N	f	2026-12-19 11:24:56.581	2026-12-19 11:24:56.581	\N	\N	\N	2026-12-19 11:24:56.064	1.0	0	f	\N	\N	\N	\N	2026-12-19 11:24:56.064	\N
 cmy7hbuqg000008jxxjcxypew	mariapresas@mailfence.com	$2b$12$YFMouJbjjjjW7UV9YQR8Y.gNcKVrhiRALc27BpGFec69nw0ng/x2y	Maria Presas	BUYER	ca	2026-12-30 11:42:18.331	\N	\N	\N	f	2026-12-28 16:16:19.288	2026-12-30 11:42:18.335	\N	\N	\N	2026-12-28 16:16:18.859	1.0	0	f	\N	\N	\N	\N	2026-12-28 16:16:18.859	\N
+cmpu7a2oe0000l8t232dsj2jq	gerard@cangerard.cat	$2b$12$zYjDulOm5Sx1Er1IEZPpPOxxK0ZVjy/hFkTbp2qk8BI25j8.gk/L6	Gerard	ADMIN	ca	2026-05-31 19:56:21.074	\N	\N	\N	f	2026-05-31 19:56:21.134	2027-01-01 09:53:04.925	\N	1993-07-10 00:00:00	\N	2026-07-08 23:42:23.652	1.0	0	t	v1:xDIdZVOZ2FSqOTxK:FEU2AoZtKZM9c+mtWQBg7w==:5eKIpjzs6cAO6mTaBZCHt9xNb6BexPWsXfQBKooG0Aw=	\N	2026-12-15 07:25:52.469	59959906	2026-12-15 07:26:21.142	\N
 cmxwcqjlc000008lbenv21qud	arantxagc@hotmail.com	$2b$12$SBp.HBB6BCuJPDFRmDNYyuxqOZmPUvqbPHu39x2PBZ5mW8SlfBg0.	Arantxa García Cardoso	SELLER	ca	2026-12-20 21:24:33.278	\N	\N	\N	f	2026-12-20 21:22:18.672	2026-12-20 21:24:33.281	\N	\N	\N	2026-12-20 21:22:18.567	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmxwf9rln000008l36e7wk2sj	admin@neudecoto.com	$2b$12$etVMdhJg4Mpk8vpBK8YlzOlbbjJCSPfXwmBE1Ku2Vvhi6.bdlqR06	Clothing pyrenees scp - Josep Estany Peguera	SELLER	ca	\N	bbccecdfd9de71184564c198d1121161a9f52048a05ac1e9a929f0a3f3860957	\N	\N	f	2026-12-20 22:33:14.747	2026-12-20 22:33:14.747	\N	\N	\N	2026-12-20 22:33:14.71	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmy0hkyia000008l8z1wuc22c	adm@eltorrentset.cat	$2b$12$SpNR2x1vXmiPzdzCgS6UWuxLHW46diO05jO0DIBPmCo91Kb8ZNDSe	Òscar Guerrero Pérez	SELLER	ca	2026-12-23 18:56:13.373	\N	\N	\N	f	2026-12-23 18:49:00.85	2026-12-23 18:58:25.128	\N	\N	\N	2026-12-23 18:49:00.8	1.0	0	f	\N	\N	\N	\N	2026-12-23 18:58:25.117	\N
-cmpu7a2oe0000l8t232dsj2jq	gerard@cangerard.cat	$2b$12$zYjDulOm5Sx1Er1IEZPpPOxxK0ZVjy/hFkTbp2qk8BI25j8.gk/L6	Gerard	ADMIN	ca	2026-05-31 19:56:21.074	\N	\N	\N	f	2026-05-31 19:56:21.134	2026-12-31 07:38:18.297	\N	1993-07-10 00:00:00	\N	2026-07-08 23:42:23.652	1.0	0	t	v1:xDIdZVOZ2FSqOTxK:FEU2AoZtKZM9c+mtWQBg7w==:5eKIpjzs6cAO6mTaBZCHt9xNb6BexPWsXfQBKooG0Aw=	\N	2026-12-15 07:25:52.469	59956756	2026-12-15 07:26:21.142	\N
 cmxz9dhdq000008jyj7mtnqhv	restaurantsiurana@gmail.com	$2b$12$fsQ3REhNgaymVLUKbRS54.N7sarqKyM4v0FC7sxvqFRS9mWZUwSem	Andreu Bartolomé Regué	SELLER	ca	2026-12-22 22:13:54.644	\N	\N	\N	f	2026-12-22 22:11:28.958	2026-12-22 22:13:54.661	\N	\N	\N	2026-12-22 22:11:28.91	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmy3c37o4000008l6wpoxa95c	marcsellares@gmail.com	$2b$12$4Ds/fK/Cb910zeBgBseg2eIbhEc/3DEp6AX89O5fWqosfalCCsukK	Marc Sellarès i Cots	BUYER	ca	\N	af4ae95fb6c8f157e0d6b3ce68abca21531e5de2bff6f0921ce99548367f12be	\N	\N	f	2026-12-25 18:38:33.364	2026-12-25 18:38:33.364	\N	\N	\N	2026-12-25 18:38:32.955	1.0	0	f	\N	\N	\N	\N	\N	\N
 cmxztfrjh000007l2foc8vp4n	info@bcnfotomaton.com	$2b$12$aMP77kCKTKPPH2CjdWsWO.zqmIlTunWp/Za3f59uUuY.oPnX0De0e	Marta Jimenez Aguilella	SELLER	ca	2026-12-23 07:50:32.975	\N	\N	\N	f	2026-12-23 07:33:07.757	2026-12-23 07:50:32.981	\N	\N	\N	2026-12-23 07:33:07.694	1.0	0	f	\N	\N	\N	\N	\N	\N
@@ -824,6 +825,7 @@ cmy47ul5v000308jtdr18asya	cmy47ul4x000008jtrjo0cvx6	CIPSA	cipsa	\N	\N	\N	\N	BARC
 cmpy87w4o000204l1twrbo7ye	cmpy87vzd000004l1nekjm03g	Quota Vita	quota-vita	Whey protein amb gustos locals de crema catalana i orxata	Whey protein amb gustos locals de crema catalana i orxata	Whey protein amb gustos locals de crema catalana i orxata	\N	Premià de Mar	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-06-03 15:33:43.465	2026-12-29 08:00:10.364	\N	ES	\N	\N	\N	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	683338038	\N	1	\N	\N	2026-12-24 07:59:12.012	2.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
 cmu08q83y000504lbb7gqsrfi	cmu08q82o000004lbsvv8htxc	Brilla despacio	brilla-despacio	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	Botiga d'espelmes artesanes, i col.laboradora amb una fundació que lluita contra l'abús sexual infantil.	\N	Blanes	APPROVED	\N	10.00	\N	f	f	f	f	2026-09-14 05:28:54.103	2026-09-13 20:02:20.64	2026-12-29 08:00:11.635	Blanes	ES	17300	Girona	Carrer s'Auguer 72	Carrer sauguer	72	Blanes	ES	17300	Girona	ES	\N	Carmen Mata Caro	\N	39436291P	\N	GENERAL	603801661	cmata838@gmail.com	1	CG-39436291P	\N	2026-09-13 20:02:20.609	1.2	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
 cmy9yuuyp000408l0l20g75mn	cmy9yuuwt000108l0ho7yi72m	EMÓVERE | Nutrició i Psicologia	emovere-nutricio-i-psicologia	\N	\N	\N	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798625232/cangerard/stores/t9di4tlzcjjgss1xeeiw.png	GIRONA	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-31 07:38:29.46	2026-12-30 10:02:31.805	2026-12-31 07:38:36.317	GIRONA	ES	17002	Girona	carrer Emili Grahit, 55, entresol 1	\N	\N	\N	ES	\N	\N	ES	6b34d73a6b06ca22240625c9	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-30 10:02:31.769	2.3	\N	\N	f	t	f	f	\N	cus_Vu7y6sVukb5aj5	f	\N	\N	ACTIVE	YEARLY	sub_1UsJkHGrwsKLqRAQdOv40rN1	12.00	\N	2027-12-30 10:04:35	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-31 07:38:36.314	{SERVICES}	\N
+cmycp3u9c000307icd2el4szf	cmycp3u88000007ico1leqz9g	BYGENS	bygens	\N	\N	\N	\N	Barcelona	APPROVED	\N	10.00	\N	f	f	f	f	2027-01-01 09:55:19.953	2027-01-01 07:52:53.192	2027-01-01 09:55:19.961	Barcelona	ES	08021	Barcelona	Vico 31	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2027-01-01 07:52:53.154	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
 cmxanoqpt000307kzmvo9une2	cmxanoqog000007kzdq7xgj5e	Doitwithalba	doitwithalba	\N	\N	\N	\N	Badalona	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-05 18:17:43.158	2026-12-05 16:57:54.448	2026-12-05 18:18:15.05	Badalona	ES	08915	Barcelona	Carrer De La Sardana, 5, 1r	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-05 16:57:54.409	2.2	\N	\N	t	t	f	f	\N	cus_Vks2sbe8DkR16h	t	2026-12-05 18:18:15.041	ADMIN	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	2026-12-05 18:17:51.53	{SERVICES}	\N
 cmy5r3ecg000408la0s2nt2pf	cmy5r3ebf000108la5j375w21	Ferreteria Decofer	ferreteria-decofer	\N	\N	\N	\N	Sarrià de Ter	APPROVED	\N	10.00	\N	f	f	f	f	2026-12-27 13:29:40.85	2026-12-27 11:14:08.571	2026-12-27 13:29:40.851	Sarrià de Ter	ES	17840	Girona	Avda de França, 183	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	\N	\N	1	\N	\N	2026-12-27 11:14:08.521	2.3	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{SERVICES}	\N
 cmsf6qv7e00000akk4khdsled	cmsevmhnf000004juxs39ww7f	iamassa	iamassa	\N	\N	\N	\N	Barcelona	PENDING	\N	10.00	\N	f	f	f	f	\N	2026-08-04 21:43:59.354	2026-12-29 08:00:10.473	Barcelona	ES	08009	Barcelona	Carrer de Girona 120	\N	\N	\N	ES	\N	\N	ES	\N	\N	\N	\N	\N	GENERAL	+34692614446	\N	1	\N	\N	2026-08-04 21:43:59.316	1.0	\N	\N	f	t	f	f	\N	\N	f	\N	\N	NONE	\N	\N	\N	\N	\N	f	\N	\N	\N	\N	\N	\N	\N	\N	{}	\N	{}	\N	SHOWCASE	\N	{PRODUCTS}	2026-12-29 08:00:10.283
@@ -1187,6 +1189,7 @@ cmy430sdj000408kw9hw39y4s	cmy430scz000308kwab7wlnuc	all-ship-2006-castelldefels	
 cmy5r3ect000508lahqrkx6yz	cmy5r3ecg000408la0s2nt2pf	ferreteria-decofer-sarria-de-ter	Ferreteria Decofer	DRAFT	f		17840	Sarrià de Ter	Girona	ES	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	{}	{}	\N	\N	2026-12-27 11:14:08.571	2026-12-27 11:14:08.571	[]	f	\N	PROFESSIONAL	f	f	f	\N	\N	\N	\N	{}	\N	f
 cmy729g3j000607lekbbfqg9s	cmy729g2y000307lelhqz36ni	loom-baga	LOOM	ACTIVE	f		08695	Bagà	Barcelona	ES	080168	14	42.272746	1.825257	42.272746	1.825257	GEOCODER	\N	{"fri": [], "mon": [], "sat": [], "sun": [], "thu": [], "tue": [], "wed": []}	\N	34683618830	\N	https://www.instagram.com/loom__projects/	Soc l'Adrià i al darrere de Loom dissenyo i fabrico a mida des de Bagà (Berguedà).\n\n**Mobiliari i interiors**\nTot tipus de mobles a mida, també els que potser no penses a encarregar: un capçal de llit, un moble per a la ràdio o el tocadiscos, una taula amb mosaic o la solució per a aquell racó que no saps com aprofitar.\n\n**Objectes i decoració**\nDe llums a rellotges, passant per marcs de fotos, penjadors, rètols i accessoris per a mascotes. Peces úniques o petites sèries.\n\n**Qualsevol material**\nNo treballo només la fusta. També ciment, metall, plàstic, tèxtil o el que demani el projecte, combinats amb tall làser, CNC i impressió 3D.\n\n**Locals, estudis i empreses**\nEquipament de botigues, imatge gràfica, renders i fabricació de peces per encàrrec.\n\n**Com treballo**\nM'expliques la idea, et preparo una proposta amb disseny i pressupost, i la fabrico al taller o amb col·laboradors especialitzats.\n\nSi ho pots imaginar i no ho trobes fet, escriu-me.	\N	\N	{}	{}	2026-12-28 10:24:00.299	\N	2026-12-28 09:14:32.701	2026-12-28 10:37:38.624	[]	f	loom.studioprojects@gmail.com	PROFESSIONAL	t	f	t	50	\N	other	Disseny i Fabricació de Mobiliari i Decoració	{}	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798452767/cangerard/stores/v5yy8yejffhjne5jf5jg.png	f
 cmy9yuuz8000508l0mc4rjy78	cmy9yuuyp000408l0l20g75mn	emovere-nutricio-i-psicologia-girona	EMÓVERE | Nutrició i Psicologia	ACTIVE	f	carrer Emili Grahit, 55, entresol 1	17002	GIRONA	Girona	ES	170792	20	41.974685	2.821661	\N	\N	MANUAL	2026-12-30 10:26:24.318	{"fri": [{"open": "09:00", "close": "20:30"}], "mon": [{"open": "09:00", "close": "20:30"}], "sat": [], "sun": [], "thu": [{"open": "09:00", "close": "20:30"}], "tue": [{"open": "09:00", "close": "20:30"}], "wed": [{"open": "09:00", "close": "20:30"}]}	Amb cita prèvia, de dilluns a divendres.	34972913646	https://www.emovere.cat/	https://www.instagram.com/emovere_nutricion_psicologia/	Molt més que un centre de salut. És un espai on t'acompanyem perquè milloris la teva alimentació, amb professionalitat, dedicació i experiència. Investiguem i indaguem què pot amagar-se darrera de com et sents, et trobes i et veus, per a poder treballar-ho amb l'alimentació, amb els pensaments i les conductes.\nT'ensenyem a menjar de forma intel·ligent, adequada i saludable, mitjançant sessions dinàmiques, motivadores i fent ús d'una metodologia educativa visual adaptada; amb un llenguatge molt planer, perquè entenguis com la teva alimentació és, en el fons, la millor aliada de salut. Aconseguiràs els teus objectius sense haver de sotmetre't a dietes severament restrictives de forma injustificada. Des de l'inici del tractament dietoterapèutic observaràs que, si vas aplicant els canvis alimentaris suggerits, et trobaràs cada cop millor, en el descans, rendiment diari, en l'aspecte físic i l'estat emocional, a més de millorar substancialment la teva relació i criteri del que menges.	\N	\N	{}	{https://res.cloudinary.com/gerardcsaperas/image/upload/v1798626333/cangerard/stores/pny6qcts7swznhjkoehf.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798626331/cangerard/stores/eaoh9lrwwaidzvegyvjx.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798626330/cangerard/stores/l7skjdpgu0gjmp4bpvej.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798626328/cangerard/stores/rvneloxdorvmyugngsrd.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798626326/cangerard/stores/ncgll9mittvyshhvcvqa.webp,https://res.cloudinary.com/gerardcsaperas/image/upload/v1798626325/cangerard/stores/os22navbpbqvfgyewtwf.webp}	2026-12-30 10:26:24.59	\N	2026-12-30 10:02:31.805	2026-12-30 10:26:24.597	[]	f	info@emovere.cat	PROFESSIONAL	f	t	f	\N	Dietoteràpia per tractament de patologies |  Psicologia lligada a l'alimentació	nutrition	\N	{nutricionista,dietista,psicologia,alimentació,nutrició,dietoteràpia,cognitivo-conductual,sistèmic,"nutrició clínica","hàbits alimentaris","psicologia de l'alimentació","trastorns conducta alimentària",digestiu,hormonal,autoimmune}	https://res.cloudinary.com/gerardcsaperas/image/upload/v1798626263/cangerard/stores/mfwzkjxebhwdxnjgefbu.png	f
+cmycp3u9s000407ic0mhlq6kf	cmycp3u9c000307icd2el4szf	bygens-barcelona	BYGENS	DRAFT	f		08021	Barcelona	Barcelona	ES	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	{}	{}	\N	\N	2027-01-01 07:52:53.192	2027-01-01 07:52:53.192	[]	f	\N	PROFESSIONAL	f	f	f	\N	\N	\N	\N	{}	\N	f
 \.
 
 
@@ -13116,6 +13119,8 @@ cmybc9oen000408l14wefkxf1	cmybc9od3000008l1cn6ep9jb	MARKETING_EMAIL	t	Vull rebre
 cmybyahsz000208k1ootj6n55	cmybyahs6000008k1g6cp5j7e	PRIVACY_NOTICE	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	83.43.104.120	2026-12-31 19:22:14.022
 cmybyahsz000308k1kj723wvl	cmybyahs6000008k1g6cp5j7e	BUYER_TERMS	t	Accepto les condicions d’ús i he llegit la política de privadesa. [v2.0]	ca	83.43.104.120	2026-12-31 19:22:14.022
 cmybyahsz000408k1b7t0ayh5	cmybyahs6000008k1g6cp5j7e	MARKETING_EMAIL	t	Vull rebre per correu les novetats de CATMercat (opcional). Me’n puc donar de baixa quan vulgui.	ca	83.43.104.120	2026-12-31 19:22:14.022
+cmycp3u8p000107icy78hp3vx	cmycp3u88000007ico1leqz9g	PRIVACY_NOTICE	t	He llegit la política de privacitat.	ca	85.85.177.141	2027-01-01 07:52:53.192
+cmycp3u8p000207icc5cm2vyv	cmycp3u88000007ico1leqz9g	SELLER_TERMS	t	Accepto les condicions de venedor i la política de productes prohibits, i declaro que soc un professional donat d'alta. [v2.3]	ca	85.85.177.141	2027-01-01 07:52:53.192
 \.
 
 
@@ -18536,6 +18541,7 @@ cmxrxr746000508l7sg9vbxjg	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName
 cmwf1ju4i000e08kzpopheqtf	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "jordi rota", "email": "jordirota@hotmail.com"}	2026-11-16 06:17:10.017	\N	2026-11-13 13:57:22.626
 cmy430sjl000508kwsgtzhqom	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "All Ship 2006"}	2026-12-26 08:50:41.791	2026-12-26 07:12:30.079	2026-12-26 07:12:30.081
 cmwi73gm4000l07gtx0dmtk9f	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "TresVoltes.Cat"}	2026-11-16 06:17:10.017	2026-11-15 18:55:54.843	2026-11-15 18:55:54.844
+cmycp3uf0000507icnkrgsznq	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_SELLER	{"storeName": "BYGENS"}	\N	2027-01-01 07:52:53.434	2027-01-01 07:52:53.436
 cmwixy3uw000408kydi98m70y	cmwi73gex000c07gtqk67205c	SELLER_SUBSCRIPTION_STARTED	{"plan": "MONTHLY", "priceNet": 10, "trialEndsAt": "2026-11-30T07:26:32.000Z"}	\N	2026-11-16 07:27:34.662	2026-11-16 07:27:34.664
 cmwiy20ay000508ky96duygn3	cmqmvftz6000304jxm441kpeg	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 3, "productTitles": "Cervesa Super Suck Comet, Cervesa Super Suck Vista, Cervesa Cassis"}	\N	2026-11-16 07:30:36.681	2026-11-16 07:30:36.682
 cmwiy20fb000608kykyzmrlip	cmsiutxhk000004jodggt83b3	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 1, "productTitles": "Làmpada Bauhaus"}	\N	2026-11-16 07:30:36.839	2026-11-16 07:30:36.839
@@ -18564,6 +18570,7 @@ cmy44n9iq000608l8c4ap0tau	cmy430sb0000008kwen84aqfb	SELLER_STATUS_CHANGED	{"stat
 cmwagy3ko000108jtlqdtdqfi	cmwabumwr000608l5dckc42h3	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	2026-11-16 23:18:47.263	2026-11-10 09:09:31.413	2026-11-10 09:09:31.416
 cmy44nto1000308l2bagoej8x	cmy3ftbwr000007jtaiukh1x3	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-26 07:58:24.239	2026-12-26 07:58:24.241
 cmy44oq0z000408l2kvnfuo1i	cmy2sxy38000007l5fy2zdspe	SELLER_STATUS_CHANGED	{"status": "APPROVED"}	\N	2026-12-26 07:59:06.178	2026-12-26 07:59:06.179
+cmycthb6j000008l7mc6n7cxw	cmycp3u88000007ico1leqz9g	SELLER_STATUS_CHANGED	{"feeNet": 12, "status": "APPROVED", "feePlan": "YEARLY"}	\N	2027-01-01 09:55:20.151	2027-01-01 09:55:20.156
 cmwiy21hg000g08kyskxc7rn7	cmwabumwr000608l5dckc42h3	SELLER_DRAFT_PRODUCTS_REMINDER	{"count": 1037, "productTitles": "Molinet de cafè per a botiga Compak iR8, moles planes de 83 mm, Molinet de cafè Compak PK100 Shop, moles planes de 98 mm, Molinet de cafè de dosi única Compak PK100 Single Dose, 98 mm, Premsador automàtic Compak Cube Tamp, pressió de 10 a 30 kg, Molinet de cafè Compak F8 OD, moles planes de 83 mm i sistema LLS, Molinet de cafè Compak E8 OD, moles planes de 83 mm i 630 W, Molinet de cafè Compak Bolt 83, moles planes de 83 mm i 630 W, Molinet de cafè professional Compak Bolt 64, moles planes de 64 mm, +1029"}	2026-11-16 23:18:47.263	2026-11-16 07:30:38.212	2026-11-16 07:30:38.212
 cmwjnvjk9000108kzph63ibv7	cmpu7a2oe0000l8t232dsj2jq	ADMIN_CONTACT_MESSAGE	{"body": "Soc de la terra alta i voldria saber quin treball podria fer desde la meva zona .", "name": "Josep Grau", "excerpt": "Soc de la terra alta i voldria saber quin treball podria fer desde la meva zona .", "subject": "Batea", "fromEmail": "jgraupallares@gmail.com"}	2026-11-18 05:04:15.961	2026-11-16 19:33:25.062	2026-11-16 19:33:25.065
 cmwjpoac7000408l5pdb7ah1q	cmpu7a2oe0000l8t232dsj2jq	ADMIN_NEW_USER	{"name": "Beatriz Fernández González", "email": "beafergo0508@gmail.com"}	2026-11-18 05:04:15.961	\N	2026-11-16 20:23:45.751
@@ -30949,6 +30956,7 @@ cmwarnd6d000007l0r9fe2s6r	Neceser	neceser	ca	0	\N	2026-11-10 14:09:06.421	f	{}
 cmwaro7cb000008l9nlsofb38	Bossa de viatge	bossa de viatge	ca	0	\N	2026-11-10 14:09:45.515	f	{}
 cmyaqjm0n000608l5c0wideqo	Bany	bany	ca	113	\N	2026-12-30 22:57:36.311	f	{cmt76tzum000504jw9uxs78na,cmssm8wtj000504jqj714t0qy,cmx3hu0pk000507l8uur87y3v,cmxkghiaa000707jsuzhyc54k,cmwyu0vpk000707jnh7b6l3i2,cmsq2qfh9000504jor63lbyxz,cmy5s3nu6000007l8wyekvlbq,cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0}
 cmyaqqn51000008l9c3okcuyj	Pa	pa	ca	105	\N	2026-12-30 23:03:04.357	f	{cmxni3f7g000408l20lhy71dn,cmschno2s000504i9u18et026,cmx4wq6r2000308list5rabx5,cmwql4hkn000308l8lcd344lz,cmsfp9jqk000a04lam2x5k8c6,cmvb37nm5000606k04r27atac,cmveacks3000808jwogg6z0kj,cmvdeurhk000608jw49r1an3u,cmszywj3r000504k3hsrpz7a0,cmuoevn7h000604l6tvjg76ky}
+cmydf76nz000008l8hzwokb9b	Filtro monodosis solac CE4481	filtro monodosis solac ce4481	en	0	\N	2027-01-01 20:03:19.295	f	{}
 cmwbyvtat000008l5ts95jh7p	wisku	wisku	ca	0	\N	2026-11-11 10:19:24.053	f	{}
 cmwdadcmb000007l1vtjr48c7	Il·lustració	illustracio	ca	0	\N	2026-11-12 08:28:44.195	f	{}
 cmwf5jz9o000008jvdy8sh89e	Jerseis	jerseis	ca	0	\N	2026-11-13 15:49:27.756	f	{}
@@ -32211,9 +32219,12 @@ cmy19prhl000208jkug7im7b7	Nadal	nadal	es	70	\N	2026-12-24 07:56:34.281	t	{cmx1r9
 cmy19vwyb000808jzglo1gn91	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:21.299	t	{cmtt5e5ni000504jpg4lzgr78,cmxhclu9h000308jngmxxlh8b,cmx33aqbf000408lbw4oufmim,cmsq9vcg3000504ii72boaqr9,cmww3xj6w000308jvj7qi0vdl,cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmx4wq6r2000308list5rabx5}
 cmy19w0jw000a08jzbznqqmtb	Personalizado	personalizado	es	16	\N	2026-12-24 08:01:25.964	t	{cmtt5e5ni000504jpg4lzgr78,cmxhclu9h000308jngmxxlh8b,cmx33aqbf000408lbw4oufmim,cmsq9vcg3000504ii72boaqr9,cmww3xj6w000308jvj7qi0vdl,cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj,cmx4wq6r2000308list5rabx5}
 cmyah1lc3000108lcw06qe7ui	Moda	moda	ca	2	\N	2026-12-30 18:31:39.075	f	{cmx4wq6r2000308list5rabx5,cmu48zg1j000804latnnz8suj}
+cmyct5ymw000007jwbkm4cczg	Beguda	beguda	ca	14	\N	2027-01-01 09:46:30.681	f	{cmssm8wtj000504jqj714t0qy,cmu48zg1j000804latnnz8suj,cmxre4lsy000308l8mmar4a1n,cmwabumzb000c08l5qg9pp7e4}
+cmyctw5m8000007jt8bj5z4ng	Beguda	beguda	ca	14	\N	2027-01-01 10:06:52.785	f	{cmssm8wtj000504jqj714t0qy,cmu48zg1j000804latnnz8suj,cmxre4lsy000308l8mmar4a1n,cmwabumzb000c08l5qg9pp7e4}
 cmy19oti2000107jzdbew5lus	Oli humificador	oli humificador	es	0	\N	2026-12-24 07:55:50.234	f	{}
 cmy19oxk0000207jzae2qhxpd	Oli humificador	oli humificador	es	0	\N	2026-12-24 07:55:55.488	f	{}
 cmyajfwct000208lclessujj5	Vcf149x	vcf149x	en	5	\N	2026-12-30 19:38:45.774	f	{cmwabumzb000c08l5qg9pp7e4}
+cmyctllcg000108l76pd2sssa	La canonja	la canonja	ca	0	\N	2027-01-01 09:58:39.952	f	{}
 cmy1dkyqq000008jj98glges9	ARQUITECTURA	arquitectura	ca	0	\N	2026-12-24 09:44:48.866	f	{}
 cmy1mmdh7000008jsvyws7zpk	Tomacas	tomacas	ca	0	\N	2026-12-24 13:57:51.163	f	{}
 cmy368iuu000008l0ktp1ma97	Reybar blanc	reybar blanc	ca	0	\N	2026-12-25 15:54:43.446	f	{}
@@ -32252,6 +32263,7 @@ cmyaqi8db000c08l29m6hnnmo	Bufandes	bufandes	ca	9	\N	2026-12-30 22:56:31.967	f	{c
 cmyaqooi3000h08l27l1ub1np	Bany	bany	ca	113	\N	2026-12-30 23:01:32.811	f	{cmsq2qfh9000504jor63lbyxz,cmy5s3nu6000007l8wyekvlbq,cmszywj3r000504k3hsrpz7a0,cmx3hu0pk000507l8uur87y3v,cmxkghiaa000707jsuzhyc54k,cmtt5e5ni000504jpg4lzgr78,cmx1r9g6n000408jm229l1ost,cmwyu0vpk000707jnh7b6l3i2}
 cmyaqozk0000i08l2qh00enij	Pa	pa	ca	105	\N	2026-12-30 23:01:47.136	f	{cmwabumzb000c08l5qg9pp7e4,cmxni3f7g000408l20lhy71dn,cmumzn74i000504l6rajo6gsl,cmx4wq6r2000308list5rabx5,cmy5s3nu6000007l8wyekvlbq,cmtttwq1d000504joleuz8k9q,cmsfp9jqk000a04lam2x5k8c6,cmschno2s000504i9u18et026,cmvb37nm5000606k04r27atac,cmx1wbo25000308jn6keh9xza,cmvdeurhk000608jw49r1an3u}
 cmyaqsgu5000j08l2xsvlwpd7	Bolso	bolso	es	275	\N	2026-12-30 23:04:29.501	f	{cmszywj3r000504k3hsrpz7a0,cmx561mjx000307jyu2ebehh6}
+cmyd215cq000008l8le37vkwg	fregall luffa cuina	fregall luffa cuina	ca	1	\N	2027-01-01 13:54:42.65	f	{cmx3hu0pk000507l8uur87y3v}
 cmy4y57vw000508kwlk3z7ge7	suport mòbil	suport mobil	ca	1	\N	2026-12-26 21:43:44.684	f	{cmu48zg1j000804latnnz8suj}
 cmy4y5cs3000008l8gn81vi5z	bossa Salut i força	bossa salut i forca	ca	0	\N	2026-12-26 21:43:51.027	f	{}
 cmy4y5f0v000108l85v1iob45	Salut senyera	salut senyera	ca	0	\N	2026-12-26 21:43:53.935	f	{}
@@ -32310,6 +32322,7 @@ cmyaqaxcg000508l2l5m7jhy9	Cera abella	cera abella	ca	29	\N	2026-12-30 22:50:51.0
 cmyaqb8fp000608l2komtzhx3	Roll up	roll up	ca	18	\N	2026-12-30 22:51:05.461	f	{cmx561mjx000307jyu2ebehh6,cmu48zg1j000804latnnz8suj}
 cmyaqc6ce000708l26kuo40rj	Cosmetica	cosmetica	ca	47	\N	2026-12-30 22:51:49.406	f	{cmutnkcio000604l30ke9ahad,cmx3hu0pk000507l8uur87y3v,cmx0s7b1k000308jp2vaoke4y,cmx2a88z7000508l84oosijfx}
 cmyaqejv3000908l259yxcd47	Ulls	ulls	ca	44	\N	2026-12-30 22:53:40.239	f	{cmxni3f7g000408l20lhy71dn,cmwi73gfs000f07gt0ofk54p6,cmtt5e5ni000504jpg4lzgr78,cmt76tzum000504jw9uxs78na,cmu48zg1j000804latnnz8suj,cmssm8wtj000504jqj714t0qy,cmx4wq6r2000308list5rabx5}
+cmyd9zq8c000008kx0cabc4y0	Puf	puf	ca	0	\N	2027-01-01 17:37:33.324	f	{}
 cmy7jmsv9000008kx4xjkhk8c	Perfum	perfum	ca	201	\N	2026-12-28 17:20:49.318	f	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9,cmy5s3nu6000007l8wyekvlbq,cmssm8wtj000504jqj714t0qy,cmumzn74i000504l6rajo6gsl,cmxre4lsy000308l8mmar4a1n}
 cmy7jneut000308kxpc4mrb7h	Perfum	perfum	ca	201	\N	2026-12-28 17:21:17.813	f	{cmvdeurhk000608jw49r1an3u,cmveacks3000808jwogg6z0kj,cmsq9vcg3000504ii72boaqr9,cmy5s3nu6000007l8wyekvlbq,cmssm8wtj000504jqj714t0qy,cmumzn74i000504l6rajo6gsl,cmxre4lsy000308l8mmar4a1n}
 cmy7jnwy0000408kxjcw5a0kz	Perfum	perfum	ca	201	\N	2026-12-28 17:21:41.256	f	{cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmumzn74i000504l6rajo6gsl,cmy5s3nu6000007l8wyekvlbq,cmsq9vcg3000504ii72boaqr9,cmveacks3000808jwogg6z0kj}
@@ -34361,6 +34374,7 @@ cmyapwrtl000i07l0a9kys7ec	Roba de cotó	roba de coto	ca	2	\N	2026-12-30 22:39:50
 cmyapwxf2000j07l04sodd9uq	Roba de cotó	roba de coto	ca	2	\N	2026-12-30 22:39:57.998	f	{cmxwcqjnv000308lbd3tjogmv}
 cmyaq5mqe000008l55ci5989j	bosses	bosses	ca	426	\N	2026-12-30 22:46:44.054	f	{cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza,cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0}
 cmyaq5o3g000208l5p9awneyg	bosses	bosses	ca	426	\N	2026-12-30 22:46:45.82	f	{cmu48zg1j000804latnnz8suj,cmx561mjx000307jyu2ebehh6,cmx1wbo25000308jn6keh9xza,cmtt5e5ni000504jpg4lzgr78,cmszywj3r000504k3hsrpz7a0}
+cmydbzzst000008lej6sgzgoc	Espelmes	espelmes	ca	255	\N	2027-01-01 18:33:44.957	f	{cmvdeurhk000608jw49r1an3u,cmx1r9g6n000408jm229l1ost,cmy5s3nu6000007l8wyekvlbq,cmveacks3000808jwogg6z0kj,cmvf45woi000608i3j2edq9ve,cmu48zg1j000804latnnz8suj,cmumzn74i000504l6rajo6gsl}
 \.
 
 
@@ -37599,6 +37613,7 @@ cmybtracg000808le4lqogcs1	cmxre4lsy000308l8mmar4a1n	PRODUCT_VIEW	\N	SEARCH	es	20
 cmyc95pso000007jtgvrvwgvd	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2027-01-01 00:26:26.904	cmwbpstlf70mc2ngpv6wuozv2
 cmycak3dg000107jtfc5jztch	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2027-01-01 01:05:37.3	\N
 cmycakews000207jtmzoirj0s	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 01:05:52.252	cmxno0ivz7jrp2f994gai3tfi
+cmyd0hu6v000208l8zth4j51h	cmufpbpez000504jvim1xuoet	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 13:11:42.103	cmulfmcln000004l3ax5clg73
 cmxf9tagn000p08l77oh8yy6o	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-08 22:28:22.967	cmvednuf3432b2rxdyce1kdv0
 cmxf9wh4z000s08l7xevgm4n8	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-08 22:30:51.587	cmvgci62v5t9d2og6hdtu7qe9
 cmxfbdw91000t08l7pmigdvy5	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-08 23:12:23.941	cmwys7dmhklvn01uxtw9o68ku
@@ -37724,6 +37739,7 @@ cmybth1wa000008jyqqrkl3fi	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	es	
 cmybtkq6b000608lejxhdx8ot	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	DIRECT	es	2026-12-31 17:10:13.379	cmwbpsc9t70cv24wlya6qu7ey
 cmybtp509000108jybbxm1p8q	cmwi73gfs000f07gt0ofk54p6	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-31 17:13:39.225	cmwj4qvkxjvhj2ibyf0l2knxd
 cmybuby7x000008jtd96m8vep	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	SEARCH	en	2026-12-31 17:31:23.517	cmvetasrffwdz4xzppuvvaqh7
+cmydaqaoh000b07l5jr48zm2i	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2027-01-01 17:58:12.881	\N
 cmxft0c7i000707jw7s0s1nyx	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 07:25:44.526	cmwys7ednklw12fawyvcysrpo
 cmxft0i69000807jwyeqbdz8t	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 07:25:52.257	cmwys7e44klvw205v31a7lsxm
 cmxvpblje000708l9v37bfx6k	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-20 10:26:50.186	cmwbpttbk71522ho212mr5imr
@@ -37782,6 +37798,13 @@ cmyb9cjzx000j07job6egigzd	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmyb9fi7g000o07jojcx10gpm	cmssm8wtj000504jqj714t0qy	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-31 07:46:17.452	cmvgci21m5t723oicmbl6o70w
 cmybhz7ge000108jpqs8ljeof	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-31 11:45:33.566	cmwbpwrsl72ow023n3iszmzo6
 cmybthgik000408le7zs5dl9m	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-31 17:07:40.892	cmwyxk9yw7bbx4izfammn5axl
+cmycp0e42000008l5z3qhgkni	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2027-01-01 07:50:12.338	cmwbq0hk074o60ka6moztpy5l
+cmyd15m8a000008ky209ac8dx	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 13:30:11.53	cmwbpxo7m73640sb2rjff4qku
+cmyd20xke000408l8icnmb57i	cmx3hu0pk000507l8uur87y3v	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 13:54:32.558	cmx3n9lbp8j6u0m63xbglhiqb
+cmyd23bpu000208kybqiwm3lq	cmx0s7b1k000308jp2vaoke4y	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 13:56:24.21	cmx1079lbh0191xcjt31gd2jq
+cmydaqd9i000c07l5bolytjit	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 17:58:16.23	cmu4afr2w000004l8m4d84qlq
+cmydaql8v000d07l5c19z1jha	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2027-01-01 17:58:26.575	\N
+cmydar26b000f07l519fjto6e	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2027-01-01 17:58:48.515	\N
 cmxft110d000907jwffurhxfa	cmwyqhrwi000307jpxky3q1ug	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-09 07:26:16.669	cmwys7e44klvw205v31a7lsxm
 cmxftkvq9000a07jwvqml9e0f	cmssm8wtj000504jqj714t0qy	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-09 07:41:42.945	cmvgci1lu5t6s18k5hlb9ru7z
 cmxfuqhmk000008jr568zkwd5	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 08:14:04.22	cmwbprfos6zwl52piqmglcg7n
@@ -38026,6 +38049,15 @@ cmybhznuk000408k43dt62kgp	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	
 cmybhzzrf000508k410a8cxnm	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-31 11:46:10.251	cmwbpws5e72p42yvft9r38382
 cmybtlr37000708le5pujyk19	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-31 17:11:01.219	cmxulkyqz7m68287ezj1njm95
 cmybv3yqr000308jy48dmzrso	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2026-12-31 17:53:10.563	\N
+cmycs8zar000008l4hm9g93yu	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 09:20:51.891	cmx5u4rtfsfi64sbufum3rx57
+cmyd1qkkx000308l866jad9ao	cmtttwq1d000504joleuz8k9q	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 13:46:29.169	cmtzuv46y000004l8lyliewwb
+cmyd23frv000308kye56cad4e	cmx3hu0pk000507l8uur87y3v	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 13:56:29.467	cmx3n9lbp8j6u0m63xbglhiqb
+cmyd69biz000307jtonpje7vq	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2027-01-01 15:53:02.363	cmwbq0c0o74lg02afm18e8otg
+cmyd69mn1000407jtil5bpyds	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2027-01-01 15:53:16.766	cmwbq0dgf74m80civ5ebh60v0
+cmyd867m8000008jv7xit49y6	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 16:46:36.56	cmwbpst8070m42zg2mpj1jng5
+cmyd9dyhm000208jv9bd9z2tr	cmwi73gfs000f07gt0ofk54p6	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 17:20:37.594	cmwj4qvkxjvhj2ibyf0l2knxd
+cmyd9t25w000107l51upnlruw	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 17:32:22.196	cmx5u4qwbsfht5e4mb4nnoiwt
+cmydapx0a000a07l54dz3k8x0	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 17:57:55.162	cmu5dniuf000004l2hsvp41c1
 cmxgnqhw7000607l51atiuz0a	cmutnkcio000604l30ke9ahad	PURCHASE_CLICK	WEBSITE	DIRECT	ca	2026-12-09 21:45:53.431	cmuvlkwcf000004l3o54twt88
 cmxgnqshe000707l50dof6q7m	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 21:46:07.154	cmwyxkak07bc921up3cwswk9f
 cmxgnt1m3000807l599mknmeq	cmvdeurhk000608jw49r1an3u	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-09 21:47:52.299	cmwpka6fjc5ib2jj2q2ngyf2q
@@ -38526,6 +38558,8 @@ cmybjuz46000508jpkzd7rrs7	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	SEARCH	ca	20
 cmybjyuw4000608jptzeybge2	cmwyqhrwi000307jpxky3q1ug	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-31 12:41:16.516	cmwys7ct0klva5427f1z4e9qf
 cmybjyvnv000708jpisgwr5h5	cmun1w1c8000304jyitxai684	VIEW	\N	INTERNAL	ca	2026-12-31 12:41:17.515	\N
 cmybujrli000208jyjupxsoyl	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-31 17:37:28.182	cmwbpxdwd730y0pheqecnme45
+cmycsasvm000108l4sknv4nrb	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 09:22:16.882	cmwbpr4zw6zqq4jxcl8zz2tzf
+cmyd21awl000508l84mulkmnk	cmx3hu0pk000507l8uur87y3v	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 13:54:49.845	cmx3n9lbp8j6u0m63xbglhiqb
 cmxiy389c000007kz9nzu5nsg	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	SEARCH	es	2026-12-11 12:11:15.984	cmx30y4qncl7p0d7441yb10s8
 cmxizjijm000107kz78ai8o9v	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-11 12:51:55.426	cmwbq09vc74ka02tyts2a1se0
 cmxizsxyn000207kzkfrgvj8b	cmvjevfn3000607jklupgg325	VIEW	\N	SEARCH	ca	2026-12-11 12:59:15.311	\N
@@ -38709,6 +38743,12 @@ cmybkx1j9000a08jpgjzg30tr	cmufpbpez000504jvim1xuoet	LINK_CLICK	INSTAGRAM	SEARCH	
 cmyblmc2g000008l2rikymgby	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-31 13:27:31.48	cmwbpyjx673nj1v1b8ky8k8vn
 cmybmrhfx000208l2ymu3p0ib	cmw2eb3h2000808l4gduephaq	PRODUCT_VIEW	\N	DIRECT	en	2026-12-31 13:59:31.341	cmwb8goa52dfj2l65uv7j8hft
 cmybvda49000408jyzxedxlws	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-31 18:00:25.209	cmwbpxojl736b3r81eilo9wqc
+cmyctcf91000208l4oxeeu4w9	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	SEARCH	en	2027-01-01 09:51:32.149	cmwbq09vc74ka02tyts2a1se0
+cmyd22k4h000108kyx5dup4pb	cmx3hu0pk000507l8uur87y3v	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 13:55:48.449	cmx3n9lbp8j6u0m63xbglhiqb
+cmydbt15g000408jvord03d6e	cmxwcqjnv000308lbd3tjogmv	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 18:28:20.116	cmxx5euu16wyn0g1rmkysv05s
+cmydfzsae000008ijmeo97vig	cmww3xj6w000308jvj7qi0vdl	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 20:25:33.686	cmwwce4xuuhv75ct0r6285upm
+cmydp3l1y000308jshb1ajh7k	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-02 00:40:27.478	cmwbppxt56z5e2ve52h2ytrtn
+cmydp6jmc000208lccfsc9kid	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2027-01-02 00:42:45.588	cmwbpq98k6zax2s7slzxr8qxk
 cmxk2248o000h08jvxzbnqrdt	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 06:50:08.76	cmu2umwqc000004l531ihk0qi
 cmxk246h7000k08jv0v8tpr64	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2026-12-12 06:51:44.971	\N
 cmxk25joo000m08jvo4urbnpe	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-12 06:52:48.744	cmtr11len000004jyajo1979x
@@ -38824,6 +38864,14 @@ cmyba390f000708jmb6rp6g9m	cmtmtvvcf000504l2a133x04p	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmyba6kxv001107jodmttx2we	cmy5s3nu6000007l8wyekvlbq	VIEW	\N	INTERNAL	ca	2026-12-31 08:07:20.707	\N
 cmybl1lg3000008jtv1crfgl3	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-31 13:11:23.859	cmveta1mpfw1x2vun0cai2tdh
 cmybvybux000108jt94npc4ds	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2026-12-31 18:16:47.241	\N
+cmycvyuf8000008ifges193f0	cmvjevfn3000607jklupgg325	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 11:04:57.476	cmvjlhf9xa9fk5bcla8gqweev
+cmyd3nt4f000007jt3jomyjrx	cmvf45woi000608i3j2edq9ve	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 14:40:19.503	cmvf74ffgsc3w4dtuuehwmbyc
+cmydbt653000508jvix6kdz75	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 18:28:26.583	cmwbpvb6271wq3w3wtncpqt7m
+cmydhw7jk000008jtm0civwee	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2027-01-01 21:18:46.064	cmwbq0hk074o60ka6moztpy5l
+cmydiu2we000108jtjv8ryeju	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2027-01-01 21:45:06.35	cmwbpst8070m42zg2mpj1jng5
+cmydp4jgo000008lc1pvqibk9	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2027-01-02 00:41:12.072	cmwbq0bp274l92p0hyc4xxqpd
+cmydpvoe3000008liias5cu6f	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-02 01:02:18.171	cmwbptzhk718h473wgxbwxyho
+cmydpvya5000108liyugufk3n	cmwabumzb000c08l5qg9pp7e4	PURCHASE_CLICK	WEBSITE	SEARCH	es	2027-01-02 01:02:30.989	cmwbptzhk718h473wgxbwxyho
 cmxkzcopz000008l06h14xpj1	cmxdb5eo3000308i4ljs0c1bl	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 22:22:09.191	cmxeglg1i5v3x2t7eh36z24cn
 cmxl19u0e000108l0rylkeup1	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-12 23:15:55.31	cmwbpwhel72j92kszs3eksno6
 cmxl1be1z000208l057oucfm6	cmsfp9jqk000a04lam2x5k8c6	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-12 23:17:07.943	cmspbwr37000004lf4tfuu756
@@ -39256,6 +39304,16 @@ cmybmrhoi000308l2kmohuvdi	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	DIRECT	ca	20
 cmybmrigz000508l21ct2tvke	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	DIRECT	es	2026-12-31 13:59:32.675	cmx58a600jwak2d5yd6q22tbp
 cmyby75p4000108l8hpnwtny5	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-31 19:19:38.392	cmxno0rbp7juj0q7f5rzc08ol
 cmyby7bbt000208l84ftkc29g	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-31 19:19:45.689	\N
+cmycw8aq7000008i3cnp5ascc	cmu5df56z000504jsvxlxuzav	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 11:12:18.511	cmucnug8b000j04jtkk18wlkb
+cmycwrkyg000108i37nquk9o9	cmt76tzum000504jw9uxs78na	VIEW	\N	SEARCH	en	2027-01-01 11:27:18.232	\N
+cmycx1hp8000108ifcisooyhp	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 11:35:00.572	cmwbpxojl736b3r81eilo9wqc
+cmycx2n0o000208ifhaqohyyt	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 11:35:54.12	cmwbpxojl736b3r81eilo9wqc
+cmycx3uwu000308i3ds432zlx	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 11:36:51.006	cmwbpxojl736b3r81eilo9wqc
+cmycx58sy000508i3gklxtccw	cmschno2s000504i9u18et026	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 11:37:55.666	cmsfwt2fe000004l3fslev7ad
+cmycx7ez1000608i360aip6jf	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 11:39:36.973	cmwbpxojl736b3r81eilo9wqc
+cmycx84l4000808i3iiufgajz	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 11:40:10.168	cmwbpxojl736b3r81eilo9wqc
+cmyd47c8b000107jtiyh1j4p0	cmx4wq6r2000308list5rabx5	VIEW	\N	DIRECT	es	2027-01-01 14:55:30.731	\N
+cmyd47gvn000408kyztf8d3xa	cmx4wq6r2000308list5rabx5	LINK_CLICK	WEBSITE	DIRECT	es	2027-01-01 14:55:36.755	\N
 cmxoa1vww000607lh6hutrpzy	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-15 05:44:59.6	cmxno0syj7jv34wgtmotg1uym
 cmxoc0thz000008l6w4aznr1h	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-15 06:40:09.047	cmwbpwhel72j92kszs3eksno6
 cmxod4yvs000108l6bo8p0lyi	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-15 07:11:22.264	cmwbpsqit70kp2yh74zxhhx42
@@ -39383,6 +39441,7 @@ cmyan8ru9000208jj9oemikmr	cmu5df56z000504jsvxlxuzav	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmyan9hog000308jj9w3jcq18	cmu5df56z000504jsvxlxuzav	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-30 21:25:45.28	cmucn40x1000004l57dm5bsi2
 cmyao7dj0000107kwzx3ftb0q	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-30 21:52:06.204	cmx5894w8jvn70gx7d9o1yhww
 cmyb3ehaq000308jy1q3rpffw	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-31 04:57:31.922	cmvetaa0afw5b4dscn6p5hm1c
+cmydja858000208jtjbzr83a3	cmx2a88z7000508l84oosijfx	VIEW	\N	SEARCH	ca	2027-01-01 21:57:39.644	\N
 cmxp1ud5h000407jsfw6efjfw	cmu5df56z000504jsvxlxuzav	VIEW	\N	SEARCH	es	2026-12-15 18:42:57.941	\N
 cmxp4ed08000007jnh1x744ta	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-15 19:54:30.104	cmvkwfimb000008jmnpw6eo1y
 cmxp4ehsi000107jni329txih	cmvb37nm5000606k04r27atac	VIEW	\N	INTERNAL	ca	2026-12-15 19:54:36.306	\N
@@ -39501,6 +39560,16 @@ cmybb88hn001b07jo4ohbo7if	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	ca	20
 cmybbc75z001c07johfvkf9w2	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-31 08:39:42.407	cmwbpzabk741f2dcy1stp2zed
 cmybmri51000408l271m96xeq	cmx3hu0pk000507l8uur87y3v	PRODUCT_VIEW	\N	DIRECT	es	2026-12-31 13:59:32.245	cmx3n9p558j8v3jcwpcy5i8eh
 cmyby825k000308l891pdz5er	cmxni3f7g000408l20lhy71dn	LINK_CLICK	INSTAGRAM	INTERNAL	ca	2026-12-31 19:20:20.456	\N
+cmycwrtd1000208i3g5cfgbdh	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	en	2027-01-01 11:27:29.125	cmu5du9kr000004i3s6hxirla
+cmycx2sj9000308ifkqfy2id4	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2027-01-01 11:36:01.269	cmwbpulhz71jj3rnfbko098lh
+cmycx6ukk000408if7f6p4yrq	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 11:39:10.532	cmwbpxojl736b3r81eilo9wqc
+cmycx7ial000708i3y7ebqq4i	cmschno2s000504i9u18et026	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 11:39:41.277	cmschx8xu000004jzgc3iltzg
+cmycxckt6000708ifgsi8em28	cmu400wnd000804l46nzu9ujl	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2027-01-01 11:43:37.818	cmuuzbt42000204lbi8yivae9
+cmycy0f52000h08i3dndfqnoo	cmwyu0vpk000707jnh7b6l3i2	VIEW	\N	SEARCH	ca	2027-01-01 12:02:10.214	\N
+cmycz4uvk000i08i3agupbac2	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	SEARCH	en	2027-01-01 12:33:36.848	cmxull47sj9ok43y77i714ehv
+cmyd0018d000108l8issqfbp3	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	en	2027-01-01 12:57:51.421	cmxno04oo7jmy19vovus7n6v4
+cmyd5lq1s000008l8dzicgxvg	cmy5s3nu6000007l8wyekvlbq	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 15:34:41.44	cmy5xn01og8162ul19ijj4tj0
+cmyd68p1c000108l8l0w6nc28	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 15:52:33.216	cmwbps3q8708n2jiq5zn1chow
 cmxqach8d000607jp7kat7dtp	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	SEARCH	es	2026-12-16 15:28:46.141	cmxno0dh17jpv212pq1pjgd24
 cmxqb7fjj000a07jpyaon1zut	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	INTERNAL	es	2026-12-16 15:52:50.287	cmvkzzw8c000008l0lb9bshbj
 cmxqcahsz000f07jpe60pbytc	cmschno2s000504i9u18et026	PRODUCT_VIEW	\N	INTERNAL	en	2026-12-16 16:23:12.803	cmsfuvgp0000004l15hhh90a0
@@ -39661,6 +39730,15 @@ cmybb82zl001a07joaf6vg8tc	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	20
 cmybmrozz000608l2h8xdu8h5	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-31 13:59:41.135	\N
 cmybzmc0d000008jti99gjx7w	cmx4wq6r2000308list5rabx5	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-31 19:59:26.029	cmx589ipsjvvx4nfg9yt7sxax
 cmyc3jaqz000008lhihllrvk9	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-31 21:49:02.892	cmwbpvb6271wq3w3wtncpqt7m
+cmycx43kr000408i3i6tqa4bd	cmwyu0vpk000707jnh7b6l3i2	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 11:37:02.235	cmwyxk9yw7bbx4izfammn5axl
+cmycx95q7000908i324xyyq3m	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 11:40:58.303	cmwbpoz6b6yoa2f66ggqglqc0
+cmyd69av4000207jtnk0e2tbi	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2027-01-01 15:53:01.504	cmwbq0e8b74mn0xmd5j5hxc8k
+cmyddvziw000008jz2s4lrxyu	cmufpbpez000504jvim1xuoet	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 19:26:37.209	cmulfmcln000004l3ax5clg73
+cmydl39h9000008ku31m2qwlk	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2027-01-01 22:48:14.013	\N
+cmydp4nqa000108lcb3ql2agf	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2027-01-02 00:41:17.602	cmwbppxt56z5e2ve52h2ytrtn
+cmydpid0m000308lckm7prteo	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-02 00:51:56.902	cmxno0dh17jpv212pq1pjgd24
+cmydr30x3000308li9tn7yswm	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-02 01:36:00.615	cmwbpxojl736b3r81eilo9wqc
+cmydr361g000408lioq9emw6t	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-02 01:36:07.252	cmwbpttbk71522ho212mr5imr
 cmxr83tvf000008kw3v3rsnm6	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-17 07:13:49.563	cmu5du9kr000004i3s6hxirla
 cmxrbozgk000608l8jcrt5jw9	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-17 08:54:15.428	cmwbpth0b70yq43hknv5x1l3u
 cmxvzkros000f07kyw2zatsku	cmtt5e5ni000504jpg4lzgr78	PURCHASE_CLICK	WEBSITE	INTERNAL	ca	2026-12-20 15:13:54.22	cmusz7fyr000504k2g00hofgx
@@ -39832,6 +39910,22 @@ cmybnvfvv000208jt607m9dy6	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	20
 cmyboof3u000908l2hljqmk69	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2026-12-31 14:53:07.578	\N
 cmybopls8000308jtse4abe3j	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2026-12-31 14:54:02.888	\N
 cmyc140wh000308jto26ewaox	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	SEARCH	es	2026-12-31 20:41:11.057	cmxno0lom7jsn45etv64aogx7
+cmycxau92000a08i3lofdqlf3	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 11:42:16.742	cmwbpxojl736b3r81eilo9wqc
+cmycxfo9u000c08i3o5gjfn1j	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 11:46:02.274	cmwbpstvc70mh4mgshxmy3gyd
+cmycy01ya000g08i3wg3nf3jl	cmwyu0vpk000707jnh7b6l3i2	VIEW	\N	SEARCH	ca	2027-01-01 12:01:53.122	\N
+cmyd7bct9000507jtmnpfibjp	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2027-01-01 16:22:36.957	cmwbpsd8i70dg1nd595egm0k3
+cmydall9v000308jvugget589	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	DIRECT	en	2027-01-01 17:54:33.331	cmu49udkl000004l3cn9v846d
+cmydanida000307l5tn0tz9sp	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2027-01-01 17:56:02.878	\N
+cmydanqi9000407l53tui8cg7	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 17:56:13.425	cmu5oyse8000004l513andspn
+cmydapjls000807l50qjum616	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 17:57:37.792	cmu5ng41k000004jlhaboungj
+cmydapts1000907l5qr8jzdt9	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2027-01-01 17:57:50.977	\N
+cmydar7t0000g07l51qbxwzg4	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 17:58:55.812	cmu5du9kr000004i3s6hxirla
+cmydas5mo000i07l5ij64fqk3	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 17:59:39.648	cmu4892nx000004jwd7tbx1qf
+cmydasdah000j07l5amnxxb7x	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2027-01-01 17:59:49.577	\N
+cmyddx2x1000108jz1zfh7l32	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	ca	2027-01-01 19:27:28.261	\N
+cmyddxbsf000008l6ej8npfrv	cmufpbpez000504jvim1xuoet	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 19:27:39.759	cmulfmcln000004l3ax5clg73
+cmyddz7v1000108l6543kxwja	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 19:29:07.981	cmwbpsv0370n42ufj6mldesd1
+cmydf79tl000408jzjl4udp0z	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2027-01-01 20:03:23.385	cmwbpuxjs71pq2hnxxs1giun2
 cmxs46l04000708jgcwkka33b	cmxkghiaa000707jsuzhyc54k	VIEW	\N	SOCIAL	ca	2026-12-17 22:11:45.748	\N
 cmxs4mn8u000908jgju9kp9ys	cmx4wq6r2000308list5rabx5	PURCHASE_CLICK	WEBSITE	SEARCH	en	2026-12-17 22:24:15.15	cmx589zf1jw6i3jc3sco1c50f
 cmxs5egxh000a08jgruyxprju	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-17 22:45:53.333	cmwbpz7f173zw5g4rgi29kv2a
@@ -39941,6 +40035,18 @@ cmyb6ywcj000a08js97reeim3	cmtt5e5ni000504jpg4lzgr78	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmybcfzck001g07jopvqfruq3	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	OTHER	en	2026-12-31 09:10:38.516	cmwbpul8q71je27uby5pg6ofv
 cmyboo5m7000808l24zgxtfu4	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	en	2026-12-31 14:52:55.279	cmwbpwrh172op53x9bgu6hthd
 cmyc4avuz000108lhl02c1mog	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-31 22:10:29.963	cmxno0ld27jsj0q20ftdmj01o
+cmycxbtae000508ifzorronc6	cmu400wnd000804l46nzu9ujl	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 11:43:02.15	cmuuzbt42000204lbi8yivae9
+cmycxbzrk000608if81wuvooo	cmu48zg1j000804latnnz8suj	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 11:43:10.544	cmxullh0gj9tk27ommkcpnjlb
+cmycxf51x000b08i3kafw06wf	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 11:45:37.365	cmwbpxojl736b3r81eilo9wqc
+cmycxg3qa000d08i3zyqmdsyl	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	en	2027-01-01 11:46:22.306	cmwbpstvc70mh4mgshxmy3gyd
+cmycxix1d000e08i3vsvih2ns	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2027-01-01 11:48:33.601	cmwbpxojl736b3r81eilo9wqc
+cmycxj6hm000808if8z7d0jce	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 11:48:45.85	cmwbpxojl736b3r81eilo9wqc
+cmyd8za2y000108jvoxy56pmk	cmvjevfn3000607jklupgg325	VIEW	\N	SEARCH	ca	2027-01-01 17:09:12.778	\N
+cmyd9f96i000007l5z2oii8re	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 17:21:38.106	cmwbpvbec71wu4u70b2diemvc
+cmydf0kfb000208jz5d1iok7z	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 19:58:10.535	cmwbpx32k72v45b5umdqlk65r
+cmydf4dwp000308jz6u6d9ygh	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2027-01-01 20:01:08.713	cmwbpuxjs71pq2hnxxs1giun2
+cmydmfx4g000008jswe4sa8df	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	es	2027-01-01 23:26:04.144	\N
+cmydr25of000208lid50fe1ko	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-02 01:35:20.127	cmwbpzhxf745k3ud2eove83zx
 cmxt9spgj000908ijdw379no6	cmxni3f7g000408l20lhy71dn	PURCHASE_CLICK	WHATSAPP	SEARCH	ca	2026-12-18 17:36:42.211	cmxno0e9z7jq543ltv2fpwivd
 cmxt9t7le000a08ij712cttk6	cmxre4lsy000308l8mmar4a1n	VIEW	\N	DIRECT	ca	2026-12-18 17:37:05.714	\N
 cmxt9way3000c08ijuqtzhlc7	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-18 17:39:30.027	cmxno0e9z7jq543ltv2fpwivd
@@ -40001,6 +40107,10 @@ cmybcvspp000008l8oh4biafm	cmx33aqbf000408lbw4oufmim	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmybcwarl000108l8ijln103b	cmszywj3r000504k3hsrpz7a0	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-31 09:23:19.809	cmta3ubsh000204l73v93jzgi
 cmybpd7yk000a08l2pff1qsua	cmxhclu9h000308jngmxxlh8b	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-31 15:12:24.717	cmxhjyio7p43140r16nzq94nf
 cmyc4b4xe000208lhjdi1nxzs	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-31 22:10:41.714	\N
+cmycxlxue000908ifqjyprma2	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	es	2027-01-01 11:50:54.614	cmwbpxojl736b3r81eilo9wqc
+cmycxxd48000f08i321fyccw6	cmu17ltw7000504l191l8596j	PRODUCT_VIEW	\N	SEARCH	ca	2027-01-01 11:59:47.624	cmu3x6gaa000304lg2mhibmhz
+cmydam7y4000207l5pacj8wfg	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 17:55:02.716	cmu49udkl000004l3cn9v846d
+cmydaofwm000507l5oi60wrtl	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2027-01-01 17:56:46.342	\N
 cmxt9vkbm000b08ijy1kdq8fl	cmxni3f7g000408l20lhy71dn	VIEW	\N	INTERNAL	ca	2026-12-18 17:38:55.522	\N
 cmxta2l75000f08ij4x48ubj6	cmvjevfn3000607jklupgg325	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-18 17:44:23.249	cmvjlhf9xa9fk5bcla8gqweev
 cmxta3drv000h08ijq2022tuy	cmvjevfn3000607jklupgg325	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-18 17:45:00.283	cmvjlhfi5a9fo0vg5lzsk981p
@@ -40126,6 +40236,7 @@ cmyapckvp000b07kw84kt7viv	cmqmvftzu000504jxy963ldl9	PRODUCT_VIEW	\N	INTERNAL	ca	
 cmyapewqm000d07kwesbnjr0m	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-30 22:25:57.31	cmx5u4pg2sfgy0tijzr2nzqlh
 cmyaph9tc000h07kw712u73pe	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-30 22:27:47.568	cmx5u4q60sfhe2i75tm9v16lp
 cmyaphqiv000i07kw7rtg8mbm	cmx561mjx000307jyu2ebehh6	PRODUCT_VIEW	\N	INTERNAL	ca	2026-12-30 22:28:09.223	cmx5u55ecsfpd3gbgdo35dp6g
+cmydmj4nv000108ku923pwb1n	cmufpbpez000504jvim1xuoet	VIEW	\N	SEARCH	es	2027-01-01 23:28:33.883	\N
 cmxudd5aa000808le6p4y190g	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-19 12:04:20.866	cmwbptnw7712c1zj2r1ftoecl
 cmxw62z6e000308l51mcoehbt	cmvb37nm5000606k04r27atac	PRODUCT_VIEW	\N	SEARCH	ca	2026-12-20 18:16:01.43	cmvkxse2u000008l25rx1kqto
 cmxw66yat000808l5im6tyxcx	cmvb37nm5000606k04r27atac	VIEW	\N	INTERNAL	ca	2026-12-20 18:19:06.917	\N
@@ -40307,6 +40418,15 @@ cmybf3u0a000408l82z8697ta	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	DIRECT	es	20
 cmybf48c6000508l81hdd5jqr	cmxni3f7g000408l20lhy71dn	PURCHASE_CLICK	WHATSAPP	DIRECT	es	2026-12-31 10:25:29.142	cmxno0fa57jqh47a6aa5wc8cj
 cmybqk4wx000108lebqkbm9jo	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2026-12-31 15:45:46.977	cmwbpwhel72j92kszs3eksno6
 cmyc6ou1e000308lhgoll44xa	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2026-12-31 23:17:20.018	cmwbpst8070m42zg2mpj1jng5
+cmyczpgqe000008l8slr477fk	cmxni3f7g000408l20lhy71dn	PRODUCT_VIEW	\N	DIRECT	ca	2027-01-01 12:49:38.294	cmxno0fa57jqh47a6aa5wc8cj
+cmydaouvr000607l5pdvbandd	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 17:57:05.751	cmu5e152l000804jsmm1syraz
+cmydapgd5000707l5qfp2bo6q	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2027-01-01 17:57:33.593	\N
+cmydaqow2000e07l5wjuw8ucv	cmt76tzum000504jw9uxs78na	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 17:58:31.298	cmu4a4ivy000004l9bpde6ysj
+cmydarh9s000h07l5mr2o3545	cmt76tzum000504jw9uxs78na	VIEW	\N	INTERNAL	ca	2027-01-01 17:59:08.08	\N
+cmydfak56000508jzrm04nvqj	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	es	2027-01-01 20:05:56.73	cmwbpwh2a72j22z0pq8o2bgws
+cmydfu7ij000608jzwof402jw	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	INTERNAL	ca	2027-01-01 20:21:13.483	cmwbpo7i96yag56dgvc6qswnp
+cmydo9s6d000108jsv4a9wip7	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2027-01-02 00:17:17.029	cmwbpy37673eh3lvnwy8yg01f
+cmydofjht000208jskg171fiv	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	DIRECT	es	2027-01-02 00:21:45.713	cmwbq01oa74g64zlq8gpwrwm1
 cmxutsbh9000308l6k86hedts	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-19 19:44:02.589	cmx30y42vcl7h3kj8r21b9gtt
 cmxutsbl0000408l6lu1t66qc	cmx2a88z7000508l84oosijfx	PRODUCT_VIEW	\N	DIRECT	ca	2026-12-19 19:44:02.724	cmx30y3q5cl7d0s5jr8clvfiy
 cmxw97k1v000108l6i03dmgs9	cmwabumzb000c08l5qg9pp7e4	PRODUCT_VIEW	\N	SEARCH	en	2026-12-20 19:43:33.955	cmwbpst8070m42zg2mpj1jng5
@@ -40814,6 +40934,7 @@ COPY "public"."ServicesConversion" ("day", "kind", "source", "locale", "count") 
 2026-12-26	MEMBER_SIGNUP	/requests	ca	4
 2026-12-27	MEMBER_SIGNUP	/	ca	1
 2026-12-30	MEMBER_SIGNUP	/	ca	1
+2027-01-01	MEMBER_SIGNUP	header	ca	1
 \.
 
 
@@ -40848,12 +40969,13 @@ accounting.bankAccount	57200002	2026-10-18 19:29:38.786
 accounting.stripeSupplierContactId	6ac48f2eb8d645b6ef0ef115	2026-10-18 19:29:38.828
 accounting.treasuryBalance	578.22	2026-12-30 10:10:04.452
 platform.mode	marketplace	2026-11-05 06:09:45.454
-accounting.lockedAt		2027-01-01 04:25:03.641
 support.stripe.productId.live	prod_Vkowgzpq9TEknT	2026-12-05 13:46:59.969
 accounting.clearingTreasuryId	6af4b13727323916c001779a	2026-11-11 18:17:27.292
 accounting.clearingAccount	55500001	2026-11-11 18:17:28.191
 accounting.clearingBalance	0	2026-11-11 18:17:30.265
 seo.noIndexDistributed	["cafes-sole-s-l"]	2026-12-12 13:10:47.086
+sellerReport.sentMonth	2026-12	2027-01-01 06:00:23.421
+accounting.lockedAt		2027-01-02 03:55:03.661
 subscriptions.plans	{"monthly":{"enabled":false,"priceNet":10},"yearly":{"enabled":true,"priceNet":12},"trialDays":0}	2026-11-20 16:38:53.761
 \.
 
@@ -41549,6 +41671,6 @@ SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 1, false);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict DRD5Fc3SO2dTJQ7adBUhAJctYjGVncpwhpjtZMhBekkddh1knISKNRcCHfpDLe8
+-- \unrestrict DhgOVHxbQnoemRcOJLnP1uXQGnmaW654WODCwULE8KrLnVPPNRVTnaYfrHxInB6
 
 RESET ALL;
